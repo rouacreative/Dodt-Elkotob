@@ -27,13 +27,8 @@ export const bank: Bank = {
             "unit": "Unit 2: The Power of Machines",
             "lesson": "Lesson 2: Technical Support Call (vocabulary)",
             "text": "The new software updates will prevent the system from ...",
-            "options": [
-                "crashing",
-                "replacing",
-                "selecting",
-                "restarting"
-            ],
-            "answer": 0,
+            "options": ["restarting","crashing","selecting","replacing"],
+            "answer": 1,
             "explain": "المعلم في الفيديو: التحديثات الجديدة تمنع التعطلات (crashes)، و prevent someone from doing = يمنع من (1:28–1:51).",
             "tag": "توقعات",
             "source": {
@@ -54,13 +49,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Marine Life",
             "lesson": "Lesson 2: The Ocean's Gentle Giants (vocabulary)",
             "text": "When the small bird came out of the egg, we say it ...",
-            "options": [
-                "hatched",
-                "detected",
-                "discovered",
-                "glanced"
-            ],
-            "answer": 0,
+            "options": ["discovered","detected","hatched","glanced"],
+            "answer": 2,
             "explain": "المعلم في الفيديو: الخروج من البيضة اسمه hatch = يفقس (2:01–2:11).",
             "tag": "توقعات",
             "source": {
@@ -81,13 +71,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Protect Nature, Protect Future",
             "lesson": "Lesson 2: An Interview with a Meteorologist (vocabulary)",
             "text": "Coastal cities invest in ... to protect themselves against rising sea levels.",
-            "options": [
-                "sea walls",
-                "migrations",
-                "projections",
-                "standstills"
-            ],
-            "answer": 0,
+            "options": ["standstills","migrations","projections","sea walls"],
+            "answer": 3,
             "explain": "المعلم في الفيديو: المدن الساحلية تستثمر في الجدران البحرية (sea walls) للحماية من ارتفاع مستوى البحر (2:24–2:35).",
             "tag": "توقعات",
             "source": {
@@ -108,12 +93,7 @@ export const bank: Bank = {
             "unit": "Unit 3: Protect Nature, Protect Future",
             "lesson": "Lesson 2: An Interview with a Meteorologist (vocabulary)",
             "text": "The word that means 'to stop completely' is ...",
-            "options": [
-                "standstill",
-                "routine",
-                "projection",
-                "migration"
-            ],
+            "options": ["standstill","projection","routine","migration"],
             "answer": 0,
             "explain": "المعلم في الفيديو: (come to a standstill) معناها يتوقف تمامًا، وقد وردت عن توقف حركة المرور بالمدينة (3:00–3:18).",
             "tag": "توقعات",
@@ -135,13 +115,8 @@ export const bank: Bank = {
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 2: Skills for the Future (vocabulary)",
             "text": "The expression that means 'responsible for' is ...",
-            "options": [
-                "in charge of",
-                "in place of",
-                "in favour of",
-                "in need of"
-            ],
-            "answer": 0,
+            "options": ["in need of","in charge of","in place of","in favour of"],
+            "answer": 1,
             "explain": "المعلم في الفيديو: in charge of = مسؤول عن (3:18–3:34).",
             "tag": "توقعات",
             "source": {
@@ -162,13 +137,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Inside the World of Care",
             "lesson": "Lesson 2: Emergency Call",
             "text": "When the fire alarm rang, the firefighters ... to the scene.",
-            "options": [
-                "dashed",
-                "glanced",
-                "hatched",
-                "prevented"
-            ],
-            "answer": 0,
+            "options": ["glanced","hatched","dashed","prevented"],
+            "answer": 2,
             "explain": "المعلم في الفيديو: الفعل الذي يعني الانطلاق بسرعة هو dashed (3:41–3:50).",
             "tag": "توقعات",
             "source": {
@@ -189,13 +159,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Inside the World of Care",
             "lesson": "Lesson 1: My Day in the Hospital",
             "text": "He stayed up late studying and now he is feeling ... the weather.",
-            "options": [
-                "under",
-                "over",
-                "in",
-                "on"
-            ],
-            "answer": 0,
+            "options": ["over","on","in","under"],
+            "answer": 3,
             "explain": "المعلم في الفيديو: التعبير under the weather معناه مريض (3:56).",
             "tag": "توقعات",
             "source": {

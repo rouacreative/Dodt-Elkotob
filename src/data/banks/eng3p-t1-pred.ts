@@ -41,12 +41,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "Reading books helps you gain knowledge and understand different cultures. So, reading books is ...",
-            "options": [
-                "useful",
-                "dangerous",
-                "boring",
-                "brave"
-            ],
+            "options": ["useful","dangerous","boring","brave"],
             "answer": 0,
             "explain": "المعلمة في الفيديو: قراءة الكتب تساعد على اكتساب المعرفة وفهم الثقافات المختلفة، فهي useful (0:57–1:22).",
             "tag": "توقعات",
@@ -68,13 +63,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "A series of steps or actions that are taken to achieve something is called a ...",
-            "options": [
-                "process",
-                "message",
-                "gesture",
-                "conflict"
-            ],
-            "answer": 0,
+            "options": ["conflict","process","message","gesture"],
+            "answer": 1,
             "explain": "المعلمة في الفيديو: سلسلة الخطوات أو الأفعال لتحقيق شيء ما هي process (1:22–1:46).",
             "tag": "توقعات",
             "source": {
@@ -95,13 +85,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "The adverb form of the adjective \"careful\" is ...",
-            "options": [
-                "carefully",
-                "carefuly",
-                "carefulness",
-                "careless"
-            ],
-            "answer": 0,
+            "options": ["carefulness","careless","carefully","carefuly"],
+            "answer": 2,
             "explain": "المعلمة في الفيديو: لتحويل الصفة إلى حال نضيف ly، فتصبح careful ← carefully (1:55–2:11).",
             "tag": "توقعات",
             "source": {
@@ -122,13 +107,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "The synonym of \"kind\" is ...",
-            "options": [
-                "friendly",
-                "cruel",
-                "unkind",
-                "bad"
-            ],
-            "answer": 0,
+            "options": ["cruel","bad","unkind","friendly"],
+            "answer": 3,
             "explain": "المعلمة في الفيديو: مرادف kind (طيب أو عطوف) هو friendly (2:11–2:26).",
             "tag": "توقعات",
             "source": {
@@ -149,12 +129,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "The opposite of \"patient\" is ...",
-            "options": [
-                "impatient",
-                "unpatient",
-                "dispatient",
-                "patiently"
-            ],
+            "options": ["impatient","patiently","unpatient","dispatient"],
             "answer": 0,
             "explain": "المعلمة في الفيديو: عكس patient نصنعه بإضافة البادئة im- فتصبح impatient، مثل possible ← impossible (2:32–2:58).",
             "tag": "توقعات",
@@ -176,13 +151,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Lesson 2: The Silent Dinner",
             "text": "During their meals, the family sat in an awkward silence because everyone was busy with a glowing device. The word \"awkward\" means ...",
-            "options": [
-                "uncomfortable",
-                "happy",
-                "noisy",
-                "relaxed"
-            ],
-            "answer": 0,
+            "options": ["happy","uncomfortable","relaxed","noisy"],
+            "answer": 1,
             "explain": "المعلمة في الفيديو: كلمة awkward تعني محرج أو غير مريح (4:31–5:02).",
             "tag": "توقعات",
             "source": {
@@ -203,13 +173,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Lesson 2: The Silent Dinner",
             "text": "Tamer felt frustrated with this cold atmosphere and decided to take the initiative. The word \"frustrated\" means ...",
-            "options": [
-                "upset because he cannot change the situation",
-                "very pleased",
-                "calm and patient",
-                "proud of himself"
-            ],
-            "answer": 0,
+            "options": ["very pleased","proud of himself","upset because he cannot change the situation","calm and patient"],
+            "answer": 2,
             "explain": "المعلمة في الفيديو: frustrated تعني شعر بالإحباط من هذا الجو البارد (5:02–5:19).",
             "tag": "توقعات",
             "source": {
@@ -230,13 +195,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "The noun formed from the verb \"read\" is ...",
-            "options": [
-                "reader",
-                "readable",
-                "read",
-                "reading"
-            ],
-            "answer": 0,
+            "options": ["read","reading","readable","reader"],
+            "answer": 3,
             "explain": "المعلم في الفيديو: اسم الفاعل من read هو reader بإضافة er، أما readable فتعني قابل للقراءة (1:46–2:13).",
             "tag": "توقعات",
             "source": {
@@ -257,12 +217,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "The opposite of \"unique\" is ...",
-            "options": [
-                "common",
-                "special",
-                "rare",
-                "strange"
-            ],
+            "options": ["common","rare","strange","special"],
             "answer": 0,
             "explain": "المعلم في الفيديو: unique تعني مميز أو فريد، وعكسها common أي عادي (2:35–3:02).",
             "tag": "توقعات",
@@ -284,13 +239,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "The word that means \"to trust or believe in something\" is ...",
-            "options": [
-                "believe",
-                "refuse",
-                "doubt",
-                "distrust"
-            ],
-            "answer": 0,
+            "options": ["refuse","believe","doubt","distrust"],
+            "answer": 1,
             "explain": "المعلم في الفيديو: الكلمة التي تعني يثق ب أو يؤمن بشيء هي believe (3:12–3:23).",
             "tag": "توقعات",
             "source": {
@@ -311,13 +261,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "Encouraging your children and supporting them gives them great ...",
-            "options": [
-                "confidence",
-                "fear",
-                "weakness",
-                "worry"
-            ],
-            "answer": 0,
+            "options": ["weakness","fear","confidence","worry"],
+            "answer": 2,
             "explain": "المعلم في الفيديو: تشجيع الأطفال ودعمهم يمنحهم ثقة عظيمة، أي confidence (1:12–1:27).",
             "tag": "توقعات",
             "source": {
@@ -338,13 +283,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 1: Beyond My Looks",
             "text": "The opposite of \"comfortable\" is ...",
-            "options": [
-                "uncomfortable",
-                "comforting",
-                "comfortably",
-                "discomforting"
-            ],
-            "answer": 0,
+            "options": ["comfortably","discomforting","comforting","uncomfortable"],
+            "answer": 3,
             "explain": "المعلم في الفيديو: عكس comfortable هو uncomfortable أي غير مرتاح (1:43–1:56).",
             "tag": "توقعات",
             "source": {
@@ -365,12 +305,7 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Lesson 1: Stay Connected",
             "text": "Social media and texting have made it easy to ... with friends and family.",
-            "options": [
-                "stay in touch",
-                "break up",
-                "give up",
-                "take off"
-            ],
+            "options": ["stay in touch","give up","break up","take off"],
             "answer": 0,
             "explain": "المعلم في الفيديو: وسائل التواصل والمراسلة جعلت التواصل مع الآخرين سهلًا، والتعبير المطلوب هو stay in touch (1:17–1:35).",
             "tag": "توقعات",
@@ -392,13 +327,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "Now she is focusing on her ...",
-            "options": [
-                "strengths",
-                "weaknesses",
-                "mistakes",
-                "fears"
-            ],
-            "answer": 0,
+            "options": ["fears","strengths","mistakes","weaknesses"],
+            "answer": 1,
             "explain": "المعلم في الفيديو: الفعل focus on يحتاج كلمة strengths، أي تركز على نقاط قوتها (2:38–2:54).",
             "tag": "توقعات",
             "source": {

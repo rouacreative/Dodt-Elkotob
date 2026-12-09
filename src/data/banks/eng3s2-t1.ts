@@ -16,13 +16,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "سهل",
             "text": "According to the text, what helps us reach our dreams?",
-            "options": [
-                "Sleeping all day",
-                "Education",
-                "Watching television",
-                "Playing with friends"
-            ],
-            "answer": 1,
+            "options": ["Sleeping all day","Playing with friends","Watching television","Education"],
+            "answer": 3,
             "page": "8",
             "explain": "النص يقول إن التعليم هو المفتاح لمستقبل مشرق ويساعدنا على الوصول إلى أحلامنا."
         },
@@ -33,13 +28,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "سهل",
             "text": "Why is having an ambition important?",
-            "options": [
-                "It helps you sleep better.",
-                "It gives you a lot of free time.",
-                "It gives you a reason to work hard.",
-                "It replaces homework."
-            ],
-            "answer": 2,
+            "options": ["It gives you a reason to work hard.","It helps you sleep better.","It gives you a lot of free time.","It replaces homework."],
+            "answer": 0,
             "page": "8",
             "explain": "الطموح يمنحك سببًا للعمل الجاد، كما ورد في النص."
         },
@@ -50,13 +40,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What must students do to prepare for their exams?",
-            "options": [
-                "Eat healthy food",
-                "Go to the cinema",
-                "Buy new clothes",
-                "Study hard every day"
-            ],
-            "answer": 3,
+            "options": ["Go to the cinema","Study hard every day","Buy new clothes","Eat healthy food"],
+            "answer": 1,
             "page": "8",
             "explain": "النص: على الطلاب أن يدرسوا بجد كل يوم ليتعلموا أشياء جديدة ويستعدوا لامتحاناتهم."
         },
@@ -67,13 +52,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What is «homework»?",
-            "options": [
-                "School work you do at home",
-                "A test at the end of the year",
-                "A strong desire to do something",
-                "A school trip"
-            ],
-            "answer": 0,
+            "options": ["A school trip","A strong desire to do something","School work you do at home","A test at the end of the year"],
+            "answer": 2,
             "page": "9",
             "explain": "من جدول المفردات في الدرس: homework هو العمل المدرسي الذي يُؤدى في المنزل."
         },
@@ -84,13 +64,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What does «ambition» mean?",
-            "options": [
-                "Getting new knowledge",
-                "Important tests to check what you know",
-                "A strong desire to do something",
-                "Something you want to achieve"
-            ],
-            "answer": 2,
+            "options": ["Important tests to check what you know","Something you want to achieve","Getting new knowledge","A strong desire to do something"],
+            "answer": 3,
             "page": "9",
             "explain": "ambition أي الرغبة القوية في فعل شيء، أما goal فهو الهدف الذي تريد تحقيقه."
         },
@@ -101,12 +76,7 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "سهل",
             "text": "Why does doing homework help students?",
-            "options": [
-                "It helps them practise what they learned in class.",
-                "It gives them free time.",
-                "It replaces the exam.",
-                "It makes the teacher happy."
-            ],
+            "options": ["It helps them practise what they learned in class.","It makes the teacher happy.","It replaces the exam.","It gives them free time."],
             "answer": 0,
             "page": "8",
             "explain": "النص: الواجب المنزلي يساعدك على ممارسة ما تعلمته في الفصل وتحسين مهاراتك."
@@ -118,13 +88,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Complete: «Look! The teacher ___ on the board.»",
-            "options": [
-                "writes",
-                "write",
-                "is writing",
-                "wrote"
-            ],
-            "answer": 2,
+            "options": ["writes","is writing","write","wrote"],
+            "answer": 1,
             "page": "12",
             "explain": "الفعل الجاري الآن يأخذ المضارع المستمر: is + verb-ing."
         },
@@ -135,13 +100,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Complete: «I ___ my homework at the moment.»",
-            "options": [
-                "do",
-                "am doing",
-                "does",
-                "did"
-            ],
-            "answer": 1,
+            "options": ["does","did","am doing","do"],
+            "answer": 2,
             "page": "12",
             "explain": "مع I نستخدم am + الفعل مع ing، لأن الفعل يحدث في هذه اللحظة."
         },
@@ -152,13 +112,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Complete: «Shh! We ___ for our exams right now.»",
-            "options": [
-                "study",
-                "are studying",
-                "studies",
-                "studying"
-            ],
-            "answer": 1,
+            "options": ["study","studies","studying","are studying"],
+            "answer": 3,
             "page": "12",
             "explain": "مع we نستخدم are + studying في المضارع المستمر."
         },
@@ -169,13 +124,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Complete: «He ___ hard to reach his goal this year.»",
-            "options": [
-                "are working",
-                "is working",
-                "work",
-                "am working"
-            ],
-            "answer": 1,
+            "options": ["is working","work","am working","are working"],
+            "answer": 0,
             "page": "12",
             "explain": "مع he نستخدم is + working، لأن are وam للجمع والمتكلم."
         },
@@ -186,13 +136,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Which sentence is correct?",
-            "options": [
-                "She are reading a book about famous ambitions.",
-                "She is read a book about famous ambitions.",
-                "She reading a book about famous ambitions.",
-                "She is reading a book about famous ambitions."
-            ],
-            "answer": 3,
+            "options": ["She are reading a book about famous ambitions.","She is reading a book about famous ambitions.","She reading a book about famous ambitions.","She is read a book about famous ambitions."],
+            "answer": 1,
             "page": "12",
             "explain": "المضارع المستمر يحتاج is + verb-ing، لذا الصواب she is reading."
         },
@@ -203,13 +148,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "سهل",
             "text": "When do we use the Present Continuous?",
-            "options": [
-                "For actions happening now",
-                "For actions in the past",
-                "For habits only",
-                "For future plans only"
-            ],
-            "answer": 0,
+            "options": ["For habits only","For actions in the past","For actions happening now","For future plans only"],
+            "answer": 2,
             "page": "12",
             "explain": "نستخدم المضارع المستمر لوصف ما يحدث في هذه اللحظة بالضبط."
         },
@@ -220,13 +160,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "سهل",
             "text": "According to the text, what is the first step to succeed in life?",
-            "options": [
-                "Playing games",
-                "Sleeping more",
-                "Setting goals",
-                "Watching TV"
-            ],
-            "answer": 2,
+            "options": ["Sleeping more","Playing games","Watching TV","Setting goals"],
+            "answer": 3,
             "page": "13",
             "explain": "النص: وضع الأهداف هو الخطوة الأولى للنجاح في الحياة."
         },
@@ -237,12 +172,7 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "How does teamwork help students during a project?",
-            "options": [
-                "It helps them share ideas and finish big projects on time.",
-                "It helps them work alone.",
-                "It helps them forget homework.",
-                "It helps them avoid exams."
-            ],
+            "options": ["It helps them share ideas and finish big projects on time.","It helps them work alone.","It helps them avoid exams.","It helps them forget homework."],
             "answer": 0,
             "page": "13",
             "explain": "العمل الجماعي يساعد الجميع على تبادل الأفكار وإنجاز المشاريع الكبيرة في وقتها."
@@ -254,13 +184,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "What do all successful students have in common, according to the lesson?",
-            "options": [
-                "They avoid teamwork.",
-                "They never study.",
-                "They focus on their goals.",
-                "They give up easily."
-            ],
-            "answer": 2,
+            "options": ["They never study.","They focus on their goals.","They give up easily.","They avoid teamwork."],
+            "answer": 1,
             "page": "14",
             "explain": "الدرس يؤكد أن الطلاب الناجحين يركزون على أهدافهم ولا يستسلمون."
         },
@@ -271,13 +196,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "سهل",
             "text": "Which word has the stress on the first syllable?",
-            "options": [
-                "succeed",
-                "focus",
-                "exam",
-                "achieve"
-            ],
-            "answer": 1,
+            "options": ["succeed","achieve","focus","exam"],
+            "answer": 2,
             "page": "14",
             "explain": "من قاعدة النبر: fo-cus وpro-ject وhome-work نبرتها على المقطع الأول."
         },
@@ -288,12 +208,7 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "Which word has the stress on the second syllable?",
-            "options": [
-                "teamwork",
-                "homework",
-                "project",
-                "exam"
-            ],
+            "options": ["teamwork","homework","project","exam"],
             "answer": 3,
             "page": "14",
             "explain": "ex-am وsuc-ceed نبرتها على المقطع الثاني."
@@ -305,13 +220,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "In the word «ambition», which part is the strongest?",
-            "options": [
-                "The first part",
-                "The middle part",
-                "The last part",
-                "All parts are the same."
-            ],
-            "answer": 1,
+            "options": ["The middle part","The last part","All parts are the same.","The first part"],
+            "answer": 0,
             "page": "15",
             "explain": "الكلمات الثلاثية مثل am-bi-tion وa-chieve-ment نبرتها على المقطع الأوسط."
         },
@@ -322,13 +232,8 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "سهل",
             "text": "What is the writer's main goal this year in the post?",
-            "options": [
-                "To travel abroad",
-                "To learn cooking",
-                "To improve English",
-                "To play football"
-            ],
-            "answer": 2,
+            "options": ["To learn cooking","To improve English","To play football","To travel abroad"],
+            "answer": 1,
             "page": "16",
             "explain": "في التدوينة: هدفي الأساسي هذا العام هو تحسين لغتي الإنجليزية."
         },
@@ -339,13 +244,8 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "According to the writer, what makes learning easier and more fun?",
-            "options": [
-                "Buying new books",
-                "Studying alone at night",
-                "Watching television",
-                "Teamwork with classmates"
-            ],
-            "answer": 3,
+            "options": ["Watching television","Buying new books","Teamwork with classmates","Studying alone at night"],
+            "answer": 2,
             "page": "16",
             "explain": "الكاتب يقول إن العمل الجماعي مع زملائه يجعل التعلم أسهل وأكثر متعة."
         },
@@ -356,12 +256,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "سهل",
             "text": "Complete: «Right now, I ___ very hard for my English exam.» (study)",
-            "options": [
-                "studied",
-                "study",
-                "studies",
-                "am studying"
-            ],
+            "options": ["studies","studied","study","am studying"],
             "answer": 3,
             "page": "18",
             "explain": "من تمارين تقييم الوحدة: right now تدل على المضارع المستمر am studying."
@@ -373,13 +268,8 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "Complete: «Look! The students ___ on their science project together.» (work)",
-            "options": [
-                "works",
-                "is working",
-                "are working",
-                "worked"
-            ],
-            "answer": 2,
+            "options": ["are working","worked","is working","works"],
+            "answer": 0,
             "page": "18",
             "explain": "students جمع، لذا نستخدم are working في المضارع المستمر."
         },
@@ -390,12 +280,7 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "سهل",
             "text": "According to the text, what are sports in the community about?",
-            "options": [
-                "Only winning games",
-                "More than just winning games",
-                "Only money",
-                "Only famous players"
-            ],
+            "options": ["Only famous players","More than just winning games","Only money","Only winning games"],
             "answer": 1,
             "page": "20",
             "explain": "النص يبدأ بأن الرياضة في المجتمع أكبر من مجرد الفوز بالمباريات."
@@ -407,13 +292,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What does the coach always say?",
-            "options": [
-                "Volunteers must clean the centre.",
-                "Winning is the only important thing.",
-                "Only adults can play sports.",
-                "Being a good person is as important as being a good athlete."
-            ],
-            "answer": 3,
+            "options": ["Volunteers must clean the centre.","Only adults can play sports.","Being a good person is as important as being a good athlete.","Winning is the only important thing."],
+            "answer": 2,
             "page": "20",
             "explain": "المدرب يقول إن أن تكون شخصًا جيدًا لا يقل أهمية عن أن تكون لاعبًا جيدًا."
         },
@@ -424,13 +304,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "سهل",
             "text": "What is a «coach»?",
-            "options": [
-                "A group of people who play a sport together",
-                "A person who teaches people how to play a sport",
-                "Someone who plays in competitions",
-                "A person who works for free"
-            ],
-            "answer": 1,
+            "options": ["A person who works for free","A group of people who play a sport together","Someone who plays in competitions","A person who teaches people how to play a sport"],
+            "answer": 3,
             "page": "21",
             "explain": "من جدول المفردات: coach هو من يعلّم الآخرين كيفية ممارسة الرياضة."
         },
@@ -441,12 +316,7 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What is a «volunteer»?",
-            "options": [
-                "A person who works for free to help others",
-                "A person who teaches a sport",
-                "A member of a national team",
-                "A famous champion"
-            ],
+            "options": ["A person who works for free to help others","A member of a national team","A person who teaches a sport","A famous champion"],
             "answer": 0,
             "page": "21",
             "explain": "volunteer هو من يعمل بلا مقابل لمساعدة الآخرين."
@@ -458,12 +328,7 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What do volunteers do at the local sports centre?",
-            "options": [
-                "They sell tickets.",
-                "They help keep it clean and safe.",
-                "They train the national team.",
-                "They write the rules."
-            ],
+            "options": ["They write the rules.","They help keep it clean and safe.","They train the national team.","They sell tickets."],
             "answer": 1,
             "page": "20",
             "explain": "النص: متطوعون يخصصون وقتهم للمساعدة في إبقاء مركز الرياضة المحلي نظيفًا وآمنًا."
@@ -475,13 +340,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "سهل",
             "text": "What does «responsibility» mean?",
-            "options": [
-                "A group that plays together",
-                "Something that is your duty to take care of",
-                "A strong desire to win",
-                "A sports competition"
-            ],
-            "answer": 1,
+            "options": ["A group that plays together","A sports competition","Something that is your duty to take care of","A strong desire to win"],
+            "answer": 2,
             "page": "21",
             "explain": "responsibility أي شيء من واجبك الاعتناء به، وكل لاعب في الفريق يتحمل مسؤولية كبيرة."
         },
@@ -492,12 +352,7 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What does «respect» mean?",
-            "options": [
-                "Winning a game",
-                "Working for free",
-                "Teaching a sport",
-                "Admiring someone and treating them well"
-            ],
+            "options": ["Working for free","Teaching a sport","Winning a game","Admiring someone and treating them well"],
             "answer": 3,
             "page": "21",
             "explain": "respect أي تقدير الشخص ومعاملته معاملة حسنة، وهو من قيم الدرس."
@@ -509,13 +364,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Complete: «Gold is ___ than silver.» (expensive)",
-            "options": [
-                "most expensive",
-                "expensiver",
-                "more expensive",
-                "the more expensive"
-            ],
-            "answer": 2,
+            "options": ["more expensive","most expensive","expensiver","the more expensive"],
+            "answer": 0,
             "page": "24",
             "explain": "الصفات الطويلة تأخذ more في المقارنة: more expensive than."
         },
@@ -526,12 +376,7 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Complete: «This is the ___ phone.» (expensive)",
-            "options": [
-                "more expensive",
-                "most expensive",
-                "expensiver",
-                "expensive"
-            ],
+            "options": ["more expensive","most expensive","expensive","expensiver"],
             "answer": 1,
             "page": "24",
             "explain": "التفضيل مع الصفات الطويلة يكون the most + الصفة: the most expensive phone."
@@ -543,13 +388,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Which sentence is correct?",
-            "options": [
-                "Ali is more intelligent than Omar.",
-                "Ali is most intelligent than Omar.",
-                "Ali is intelligenter than Omar.",
-                "Ali is more intelligent that Omar."
-            ],
-            "answer": 0,
+            "options": ["Ali is most intelligent than Omar.","Ali is intelligenter than Omar.","Ali is more intelligent than Omar.","Ali is more intelligent that Omar."],
+            "answer": 2,
             "page": "24",
             "explain": "المقارنة بين شخصين: more + الصفة + than، ولا نستخدم most في المقارنة."
         },
@@ -560,13 +400,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Rearrange to make a correct sentence: (the – famous – is – Salah – most – player)",
-            "options": [
-                "Salah is most the famous player.",
-                "Salah is the most famous player.",
-                "The Salah is famous most player.",
-                "Salah the most famous is player."
-            ],
-            "answer": 1,
+            "options": ["The Salah is famous most player.","Salah is most the famous player.","Salah the most famous is player.","Salah is the most famous player."],
+            "answer": 3,
             "page": "24",
             "explain": "الترتيب الصحيح: الفاعل + is + the most + الصفة + الاسم: Salah is the most famous player."
         },
@@ -577,13 +412,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "سهل",
             "text": "What is the comparative form of «good»?",
-            "options": [
-                "more good",
-                "gooder",
-                "better",
-                "the best"
-            ],
-            "answer": 2,
+            "options": ["better","the best","more good","gooder"],
+            "answer": 0,
             "page": "24",
             "explain": "من الصفات الشاذة: good – better – the best."
         },
@@ -594,13 +424,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "What is the superlative form of «bad»?",
-            "options": [
-                "the worst",
-                "the baddest",
-                "the most bad",
-                "worse"
-            ],
-            "answer": 0,
+            "options": ["worse","the worst","the most bad","the baddest"],
+            "answer": 1,
             "page": "30",
             "explain": "bad – worse – the worst، ولا نقول the baddest."
         },
@@ -611,12 +436,7 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "Who is described as the most successful Egyptian athlete?",
-            "options": [
-                "Farida Osman",
-                "Hassan Shehata",
-                "Mohamed Salah",
-                "Omar"
-            ],
+            "options": ["Hassan Shehata","Omar","Mohamed Salah","Farida Osman"],
             "answer": 2,
             "page": "25",
             "explain": "النص يصف محمد صلاح بأنه أنجح رياضي مصري ويحترم الجميع."
@@ -628,13 +448,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "What is a «champion»?",
-            "options": [
-                "A person who has defeated all others in a competition",
-                "A person who leads a group",
-                "A group of the best players",
-                "A person who works for free"
-            ],
-            "answer": 0,
+            "options": ["A person who works for free","A person who leads a group","A group of the best players","A person who has defeated all others in a competition"],
+            "answer": 3,
             "page": "26",
             "explain": "champion هو من تغلب على جميع منافسيه في مسابقة."
         },
@@ -645,13 +460,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "سهل",
             "text": "What is a «national team»?",
-            "options": [
-                "A group of volunteers",
-                "A group of the best players who play for their country",
-                "A person who coaches children",
-                "A sports centre in the town"
-            ],
-            "answer": 1,
+            "options": ["A group of the best players who play for their country","A sports centre in the town","A person who coaches children","A group of volunteers"],
+            "answer": 0,
             "page": "26",
             "explain": "national team أي منتخب الدولة، ومعه في الدرس كلمات heroes وchampion وleader وproud."
         },
@@ -662,13 +472,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "Which word has the same vowel sound as «clean»?",
-            "options": [
-                "app",
-                "help",
-                "park",
-                "team"
-            ],
-            "answer": 3,
+            "options": ["app","team","park","help"],
+            "answer": 1,
             "page": "26",
             "explain": "clean تُنطق بحرف علة طويل، ومثلها team، أما help فبصوت قصير."
         },
@@ -679,13 +484,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "In connected speech, «help us» sounds like:",
-            "options": [
-                "help-us with a pause",
-                "hel-pus",
-                "hel-ap-us",
-                "help us separately"
-            ],
-            "answer": 1,
+            "options": ["help us separately","hel-ap-us","hel-pus","help-us with a pause"],
+            "answer": 2,
             "page": "26",
             "explain": "في الكلام المتصل تندمج الكلمات: help us تُسمع hel-pus."
         },
@@ -696,12 +496,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "What does «civic engagement» mean?",
-            "options": [
-                "Travelling to other countries",
-                "Playing sports for a famous club",
-                "Studying hard for exams",
-                "Working together to help others and make the community better"
-            ],
+            "options": ["Studying hard for exams","Playing sports for a famous club","Travelling to other countries","Working together to help others and make the community better"],
             "answer": 3,
             "page": "28",
             "explain": "النص: civic engagement أي العمل معًا لمساعدة الآخرين وجعل المجتمع أفضل."
@@ -713,12 +508,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "What did the group of students do last week?",
-            "options": [
-                "They became volunteers and helped in the park and the library.",
-                "They travelled to another city.",
-                "They played a football match.",
-                "They wrote a school report."
-            ],
+            "options": ["They became volunteers and helped in the park and the library.","They travelled to another city.","They wrote a school report.","They played a football match."],
             "answer": 0,
             "page": "28",
             "explain": "الطلاب تحولوا إلى متطوعين: بعضهم نظف الحديقة والبعض الآخر ساعد في المكتبة."
@@ -730,12 +520,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "سهل",
             "text": "What are «heroes»?",
-            "options": [
-                "People who work for free",
-                "People who are admired for their courage or great acts",
-                "People who teach sports",
-                "People who win money"
-            ],
+            "options": ["People who win money","People who are admired for their courage or great acts","People who teach sports","People who work for free"],
             "answer": 1,
             "page": "26",
             "explain": "heroes هم الأشخاص الذين يُعجب بهم الناس لشجاعتهم أو أعمالهم العظيمة."
@@ -747,13 +532,8 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "Complete: «My house is ___ than yours.» (big)",
-            "options": [
-                "the bigger",
-                "more big",
-                "biggest",
-                "bigger"
-            ],
-            "answer": 3,
+            "options": ["more big","biggest","bigger","the bigger"],
+            "answer": 2,
             "page": "30",
             "explain": "الصفات القصيرة تأخذ er في المقارنة مع مضاعفة الحرف الأخير: bigger than."
         },
@@ -764,13 +544,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What is Amir's job?",
-            "options": [
-                "He is a programmer.",
-                "He is a doctor.",
-                "He is a teacher.",
-                "He is an engineer."
-            ],
-            "answer": 0,
+            "options": ["He is a doctor.","He is a teacher.","He is an engineer.","He is a programmer."],
+            "answer": 3,
             "page": "32",
             "explain": "النص: أمير مبرمج شاب يعمل في مكتب صغير ويستخدم الحاسوب كل يوم."
         },
@@ -781,13 +556,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "سهل",
             "text": "Where does Sana work?",
-            "options": [
-                "In a park",
-                "In a school",
-                "In an office",
-                "In a hospital"
-            ],
-            "answer": 3,
+            "options": ["In a hospital","In a park","In a school","In an office"],
+            "answer": 0,
             "page": "32",
             "explain": "سانا طبيبة تعمل في مستشفى وتساعد المرضى كل يوم."
         },
@@ -798,13 +568,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What can Amir do at work?",
-            "options": [
-                "He can write code and create simple apps.",
-                "He can give medicine to patients.",
-                "He can teach students English.",
-                "He can drive a bus."
-            ],
-            "answer": 0,
+            "options": ["He can give medicine to patients.","He can write code and create simple apps.","He can teach students English.","He can drive a bus."],
+            "answer": 1,
             "page": "32",
             "explain": "أمير يستطيع كتابة الكود وإنشاء تطبيقات بسيطة للناس."
         },
@@ -815,13 +580,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "What is the main idea of the text about Amir and Sana?",
-            "options": [
-                "Jobs and how people use technology",
-                "Hospitals are big places",
-                "Computers are difficult",
-                "Sana and Amir like food"
-            ],
-            "answer": 0,
+            "options": ["Sana and Amir like food","Hospitals are big places","Jobs and how people use technology","Computers are difficult"],
+            "answer": 2,
             "page": "32",
             "explain": "الفكرة الرئيسة أن الناس في وظائف مختلفة يستخدمون التكنولوجيا في عملهم."
         },
@@ -832,13 +592,8 @@ export const bank: Bank = {
             "topic": "Unit 1",
             "level": "متوسط",
             "text": "Why do Sana and Amir use technology?",
-            "options": [
-                "To help them do their jobs",
-                "To play games only",
-                "To travel to work",
-                "To meet friends"
-            ],
-            "answer": 0,
+            "options": ["To play games only","To meet friends","To travel to work","To help them do their jobs"],
+            "answer": 3,
             "page": "33",
             "explain": "النص يقول إنهما يستخدمان التكنولوجيا للتواصل والعمل معًا لإنجاز وظيفتهما جيدًا."
         },
@@ -849,13 +604,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Which sentence follows the rule «subject + can + base verb»?",
-            "options": [
-                "She cans read English.",
-                "She can reads English.",
-                "She can read English.",
-                "She can to read English."
-            ],
-            "answer": 2,
+            "options": ["She can read English.","She can reads English.","She cans read English.","She can to read English."],
+            "answer": 0,
             "page": "36",
             "explain": "بعد can يأتي الفعل في المصدر بدون to وبدون إضافة s."
         },
@@ -866,13 +616,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Find and correct the mistake: «She can plays tennis.»",
-            "options": [
-                "She can play tennis.",
-                "She can played tennis.",
-                "She can to play tennis.",
-                "She plays can tennis."
-            ],
-            "answer": 0,
+            "options": ["She can played tennis.","She can play tennis.","She plays can tennis.","She can to play tennis."],
+            "answer": 1,
             "page": "36",
             "explain": "can يأتي بعدها الفعل في المصدر، فنحذف s من plays."
         },
@@ -883,13 +628,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Find and correct the mistake: «You should to eat healthy food.»",
-            "options": [
-                "You should eats healthy food.",
-                "You should eating healthy food.",
-                "You should to eating healthy food.",
-                "You should eat healthy food."
-            ],
-            "answer": 3,
+            "options": ["You should eats healthy food.","You should eating healthy food.","You should eat healthy food.","You should to eating healthy food."],
+            "answer": 2,
             "page": "36",
             "explain": "بعد should يأتي الفعل في المصدر مباشرة بدون to."
         },
@@ -900,13 +640,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "سهل",
             "text": "What is the negative form of «should»?",
-            "options": [
-                "not should",
-                "don't should",
-                "should not / shouldn't",
-                "shouldn't to"
-            ],
-            "answer": 2,
+            "options": ["shouldn't to","not should","don't should","should not / shouldn't"],
+            "answer": 3,
             "page": "36",
             "explain": "النفي: should not أو shouldn't ثم الفعل في المصدر."
         },
@@ -917,12 +652,7 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "Rearrange the words: (can – swim – I)",
-            "options": [
-                "I can swim.",
-                "I swim can.",
-                "Can I swim.",
-                "I can swimming."
-            ],
+            "options": ["I can swim.","I can swimming.","Can I swim.","I swim can."],
             "answer": 0,
             "page": "36",
             "explain": "الترتيب: الفاعل + can + الفعل في المصدر: I can swim."
@@ -934,13 +664,8 @@ export const bank: Bank = {
             "topic": "Unit 2",
             "level": "متوسط",
             "text": "What do we use «should» for?",
-            "options": [
-                "To give advice",
-                "To talk about the past",
-                "To compare two things",
-                "To ask about a job"
-            ],
-            "answer": 0,
+            "options": ["To compare two things","To give advice","To ask about a job","To talk about the past"],
+            "answer": 1,
             "page": "36",
             "explain": "should تُستخدم لإعطاء نصيحة، مثل: He should sleep early."
         },
@@ -951,13 +676,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "Why is teamwork important?",
-            "options": [
-                "Because it makes work slower.",
-                "Because people can share ideas and help each other.",
-                "Because people work alone.",
-                "Because it saves money only."
-            ],
-            "answer": 1,
+            "options": ["Because it makes work slower.","Because people work alone.","Because people can share ideas and help each other.","Because it saves money only."],
+            "answer": 2,
             "page": "37",
             "explain": "النص: العمل الجماعي مهم لأن الناس يتبادلون الأفكار ويساعد بعضهم بعضًا."
         },
@@ -968,13 +688,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "سهل",
             "text": "Who does a doctor work with in a hospital?",
-            "options": [
-                "Farmers",
-                "Engineers",
-                "Nurses",
-                "Drivers"
-            ],
-            "answer": 2,
+            "options": ["Farmers","Drivers","Engineers","Nurses"],
+            "answer": 3,
             "page": "37",
             "explain": "الطبيب يعمل مع الممرضين في المستشفى لمساعدة المرضى."
         },
@@ -985,13 +700,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "According to the text, good teamwork makes work:",
-            "options": [
-                "more difficult",
-                "harder and slower",
-                "more expensive",
-                "easier, faster and better"
-            ],
-            "answer": 3,
+            "options": ["easier, faster and better","more difficult","more expensive","harder and slower"],
+            "answer": 0,
             "page": "37",
             "explain": "النص: العمل الجماعي الجيد يجعل العمل أسهل وأسرع وأفضل للجميع."
         },
@@ -1002,13 +712,8 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "How does technology help people communicate online?",
-            "options": [
-                "They can cook food.",
-                "They can travel faster.",
-                "They can build houses.",
-                "They can send emails, share files and talk together."
-            ],
-            "answer": 3,
+            "options": ["They can travel faster.","They can send emails, share files and talk together.","They can cook food.","They can build houses."],
+            "answer": 1,
             "page": "37",
             "explain": "النص: التكنولوجيا تساعدهم على إرسال رسائل ومشاركة ملفات والتحدث معًا."
         },
@@ -1019,12 +724,7 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "How many syllables are in the word «programmer»?",
-            "options": [
-                "Four",
-                "Two",
-                "Three",
-                "One"
-            ],
+            "options": ["Four","One","Three","Two"],
             "answer": 2,
             "page": "39",
             "explain": "pro-gram-mer ثلاثة مقاطع، والنبر على المقطع الثاني."
@@ -1036,12 +736,7 @@ export const bank: Bank = {
             "topic": "Unit 3",
             "level": "متوسط",
             "text": "Which syllable is stressed in the word «computer»?",
-            "options": [
-                "No syllable is stressed",
-                "The first syllable",
-                "The third syllable",
-                "The second syllable"
-            ],
+            "options": ["No syllable is stressed","The third syllable","The first syllable","The second syllable"],
             "answer": 3,
             "page": "39",
             "explain": "comPUter: النبر على المقطع الثاني، وليس على الأول."
@@ -1053,13 +748,8 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "According to the blog post, what does a doctor use computers for?",
-            "options": [
-                "To send games to friends",
-                "To create lessons and videos",
-                "To write code and create apps",
-                "To check patients and write reports"
-            ],
-            "answer": 3,
+            "options": ["To check patients and write reports","To send games to friends","To create lessons and videos","To write code and create apps"],
+            "answer": 0,
             "page": "40",
             "explain": "الطبيب يستخدم الحاسوب لفحص المرضى وكتابة التقارير."
         },
@@ -1070,13 +760,8 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "According to the blog post, how should we use technology?",
-            "options": [
-                "Only for games",
-                "Only at home",
-                "Safely and responsibly",
-                "Quickly and carelessly"
-            ],
-            "answer": 2,
+            "options": ["Quickly and carelessly","Safely and responsibly","Only at home","Only for games"],
+            "answer": 1,
             "page": "40",
             "explain": "المنشور يقول: يجب أن نستخدم التكنولوجيا بأمان ومسؤولية."
         },
@@ -1087,12 +772,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "What does a teacher use technology for, according to the blog post?",
-            "options": [
-                "To build apps",
-                "To check patients",
-                "To create lessons and videos",
-                "To drive to school"
-            ],
+            "options": ["To check patients","To drive to school","To create lessons and videos","To build apps"],
             "answer": 2,
             "page": "40",
             "explain": "المعلم يستخدم التكنولوجيا لإنشاء الدروس والفيديوهات."
@@ -1104,12 +784,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "سهل",
             "text": "What does a programmer use a computer for?",
-            "options": [
-                "To write reports about patients",
-                "To give medicine",
-                "To teach children",
-                "To write code and create apps"
-            ],
+            "options": ["To teach children","To give medicine","To write reports about patients","To write code and create apps"],
             "answer": 3,
             "page": "40",
             "explain": "المبرمج يستخدم الحاسوب لكتابة الكود وإنشاء التطبيقات."
@@ -1121,12 +796,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "According to the blog post, technology makes our jobs:",
-            "options": [
-                "easier and helps us learn new things",
-                "harder and slower",
-                "shorter and easier to lose",
-                "more expensive"
-            ],
+            "options": ["easier and helps us learn new things","more expensive","shorter and easier to lose","harder and slower"],
             "answer": 0,
             "page": "40",
             "explain": "المنشور: التكنولوجيا تجعل أعمالنا أسهل وتساعدنا على تعلم أشياء جديدة كل يوم."
@@ -1138,12 +808,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "سهل",
             "text": "A «patient» is someone who is:",
-            "options": [
-                "happy",
-                "sick",
-                "busy",
-                "fast"
-            ],
+            "options": ["happy","sick","busy","fast"],
             "answer": 1,
             "page": "42",
             "explain": "patient هو المريض، أي الشخص الذي يحتاج إلى علاج."
@@ -1155,12 +820,7 @@ export const bank: Bank = {
             "topic": "Unit 4",
             "level": "متوسط",
             "text": "Fill in: «We ___ be careful online.»",
-            "options": [
-                "are",
-                "can not",
-                "should",
-                "should to"
-            ],
+            "options": ["are","can not","should","should to"],
             "answer": 2,
             "page": "42",
             "explain": "نستخدم should لإعطاء نصيحة: We should be careful online."
@@ -1172,13 +832,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "According to the text, what does learning help us do?",
-            "options": [
-                "Reach our dreams",
-                "Forget our exams",
-                "Avoid homework",
-                "Change schools"
-            ],
-            "answer": 0,
+            "options": ["Forget our exams","Change schools","Avoid homework","Reach our dreams"],
+            "answer": 3,
             "explain": "النص يبدأ بأن التعلّم يساعدنا على الوصول إلى أحلامنا (ص٨).",
             "page": "8"
         },
@@ -1189,12 +844,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What must students do every day to reach their goals?",
-            "options": [
-                "Study hard",
-                "Play sports",
-                "Sleep early",
-                "Travel abroad"
-            ],
+            "options": ["Study hard","Travel abroad","Sleep early","Play sports"],
             "answer": 0,
             "explain": "ذكر النص أن الطالب يجب أن يدرس بجد كل يوم للوصول إلى هدفه (ص٨).",
             "page": "8"
@@ -1206,13 +856,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "How do students feel when they pass their exams?",
-            "options": [
-                "Proud and happy",
-                "Angry and tired",
-                "Bored and sleepy",
-                "Worried and afraid"
-            ],
-            "answer": 0,
+            "options": ["Worried and afraid","Proud and happy","Angry and tired","Bored and sleepy"],
+            "answer": 1,
             "explain": "النص يقول إن الطالب يشعر بالفخر والسعادة عند النجاح في الامتحانات (ص٨).",
             "page": "8"
         },
@@ -1223,13 +868,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Why do teachers give students homework?",
-            "options": [
-                "So students can improve their skills",
-                "To keep them busy at home",
-                "To punish them for talking",
-                "To stop them playing sports"
-            ],
-            "answer": 0,
+            "options": ["To stop them playing sports","To keep them busy at home","So students can improve their skills","To punish them for talking"],
+            "answer": 2,
             "explain": "المعلمون يعطون الواجب لتحسين مهارات الطلاب (ص٨).",
             "page": "8"
         },
@@ -1240,13 +880,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does doing homework help you do?",
-            "options": [
-                "Practise what you learned in class",
-                "Meet new teachers",
-                "Choose a school",
-                "Win a competition"
-            ],
-            "answer": 0,
+            "options": ["Choose a school","Meet new teachers","Win a competition","Practise what you learned in class"],
+            "answer": 3,
             "explain": "الواجب يساعدك على تطبيق ما تعلمته في الحصة (ص٨).",
             "page": "8"
         },
@@ -1257,12 +892,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What keeps you moving forward when the work is difficult?",
-            "options": [
-                "Having a clear goal",
-                "Working without a plan",
-                "Waiting for help",
-                "Studying only at night"
-            ],
+            "options": ["Having a clear goal","Waiting for help","Working without a plan","Studying only at night"],
             "answer": 0,
             "explain": "حسب النص، الهدف الواضح يجعلك تكمل حتى لو كان العمل صعبًا (ص٨).",
             "page": "8"
@@ -1274,13 +904,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "Having an ambition gives you ...... to work hard.",
-            "options": [
-                "a reason",
-                "a holiday",
-                "a problem",
-                "a game"
-            ],
-            "answer": 0,
+            "options": ["a holiday","a reason","a problem","a game"],
+            "answer": 1,
             "explain": "النص: «Having an ambition is very important. It gives you a reason to work hard» (ص٨).",
             "page": "8"
         },
@@ -1291,13 +916,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "In the text, «ambition» means ...... .",
-            "options": [
-                "a strong wish to achieve something",
-                "a short break from study",
-                "a kind of exam",
-                "a place to study"
-            ],
-            "answer": 0,
+            "options": ["a short break from study","a kind of exam","a strong wish to achieve something","a place to study"],
+            "answer": 2,
             "explain": "الطموح هو رغبة قوية في تحقيق شيء، ومنه يأتي دافع العمل الجاد (ص٨).",
             "page": "8"
         },
@@ -1308,13 +928,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Which jobs does the text mention that students want to do?",
-            "options": [
-                "Doctors and engineers",
-                "Pilots and drivers",
-                "Farmers and cooks",
-                "Teachers and artists"
-            ],
-            "answer": 0,
+            "options": ["Pilots and drivers","Teachers and artists","Farmers and cooks","Doctors and engineers"],
+            "answer": 3,
             "explain": "ذكر النص أن بعض الطلاب يريدون أن يصبحوا أطباء وآخرين مهندسين (ص٨).",
             "page": "8"
         },
@@ -1325,12 +940,7 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «I is studying for my math exam.»",
-            "options": [
-                "I am studying",
-                "I are studying",
-                "I be studying",
-                "I studying"
-            ],
+            "options": ["I am studying","I are studying","I studying","I be studying"],
             "answer": 0,
             "explain": "مع I نستخدم am وليس is (ص١٢).",
             "page": "12"
@@ -1342,13 +952,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «She is read a book about famous ambitions.»",
-            "options": [
-                "She is reading",
-                "She is reads",
-                "She reading",
-                "She are reading"
-            ],
-            "answer": 0,
+            "options": ["She are reading","She is reading","She is reads","She reading"],
+            "answer": 1,
             "explain": "بعد is يأتي الفعل مضافًا إليه ing: is reading (ص١٢).",
             "page": "12"
         },
@@ -1359,13 +964,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «We are do our school project together right now.»",
-            "options": [
-                "We are doing",
-                "We are does",
-                "We is doing",
-                "We doing"
-            ],
-            "answer": 0,
+            "options": ["We are does","We is doing","We are doing","We doing"],
+            "answer": 2,
             "explain": "الصيغة الصحيحة are + doing لأن الحدث يجري الآن (ص١٢).",
             "page": "12"
         },
@@ -1376,13 +976,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «He am working very hard this week.»",
-            "options": [
-                "He is working",
-                "He are working",
-                "He working",
-                "He be working"
-            ],
-            "answer": 0,
+            "options": ["He working","He are working","He be working","He is working"],
+            "answer": 3,
             "explain": "مع He نستخدم is وليس am (ص١٢).",
             "page": "12"
         },
@@ -1393,12 +988,7 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Which tense do we use to describe actions happening at this exact moment?",
-            "options": [
-                "The present continuous",
-                "The past simple",
-                "The future simple",
-                "The present simple"
-            ],
+            "options": ["The present continuous","The past simple","The present simple","The future simple"],
             "answer": 0,
             "explain": "نصيحة الكتاب: عند وصف ما يحدث في هذه اللحظة نستخدم المضارع المستمر (ص١٢).",
             "page": "12"
@@ -1410,13 +1000,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Which sentence is in the present continuous tense?",
-            "options": [
-                "Omar is studying plants for his project.",
-                "Omar studies plants every day.",
-                "Omar studied plants last week.",
-                "Omar will study plants tomorrow."
-            ],
-            "answer": 0,
+            "options": ["Omar studies plants every day.","Omar is studying plants for his project.","Omar studied plants last week.","Omar will study plants tomorrow."],
+            "answer": 1,
             "explain": "الجملة التي بها is + studying هي المضارع المستمر (ص١٢).",
             "page": "12"
         },
@@ -1427,13 +1012,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "صعب",
             "text": "Choose the correct sentence:",
-            "options": [
-                "They are trying their best this week.",
-                "They is trying their best this week.",
-                "They are try their best this week.",
-                "They trying their best this week."
-            ],
-            "answer": 0,
+            "options": ["They are try their best this week.","They is trying their best this week.","They are trying their best this week.","They trying their best this week."],
+            "answer": 2,
             "explain": "الصيغة الصحيحة: are + الفعل + ing مع الفاعل الجمع They (ص١٢).",
             "page": "12"
         },
@@ -1444,13 +1024,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "سهل",
             "text": "Complete: Look! The students ...... on their science project together.",
-            "options": [
-                "are working",
-                "works",
-                "worked",
-                "work"
-            ],
-            "answer": 0,
+            "options": ["work","worked","works","are working"],
+            "answer": 3,
             "explain": "Look! تدل على الحدث الجاري الآن، والجمع يأخذ are working (ص١٢).",
             "page": "12"
         },
@@ -1461,12 +1036,7 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Complete: Shh! She ...... on her homework at the moment.",
-            "options": [
-                "is focusing",
-                "focus",
-                "focuses",
-                "focused"
-            ],
+            "options": ["is focusing","focus","focuses","focused"],
             "answer": 0,
             "explain": "at the moment + Shh! تعني حدثًا جاريًا، ومع She نستخدم is focusing (ص١٢).",
             "page": "12"
@@ -1478,13 +1048,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "How does having a clear ambition help students?",
-            "options": [
-                "They can focus on their studies better",
-                "They get more free time",
-                "They never take exams",
-                "They finish school early"
-            ],
-            "answer": 0,
+            "options": ["They get more free time","They can focus on their studies better","They never take exams","They finish school early"],
+            "answer": 1,
             "explain": "الطموح الواضح يساعد الطالب على التركيز في دراسته بشكل أفضل (ص١٣).",
             "page": "13"
         },
@@ -1495,13 +1060,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What may students face while learning?",
-            "options": [
-                "A challenge along the way",
-                "A long holiday",
-                "A new school",
-                "A free book"
-            ],
-            "answer": 0,
+            "options": ["A long holiday","A new school","A challenge along the way","A free book"],
+            "answer": 2,
             "explain": "التعلّم ليس سهلًا دائمًا، وقد يواجه الطالب تحديًا في طريقه (ص١٣).",
             "page": "13"
         },
@@ -1512,13 +1072,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "How can students overcome difficulties?",
-            "options": [
-                "By working together",
-                "By giving up quickly",
-                "By studying alone at night",
-                "By avoiding homework"
-            ],
-            "answer": 0,
+            "options": ["By avoiding homework","By giving up quickly","By studying alone at night","By working together"],
+            "answer": 3,
             "explain": "النص يقول إن الطلاب يتغلبون على الصعاب بالعمل معًا (ص١٣).",
             "page": "13"
         },
@@ -1529,12 +1084,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does teamwork help students do?",
-            "options": [
-                "Share ideas and finish big projects on time",
-                "Forget their lessons",
-                "Change their teachers",
-                "Skip the exams"
-            ],
+            "options": ["Share ideas and finish big projects on time","Forget their lessons","Skip the exams","Change their teachers"],
             "answer": 0,
             "explain": "العمل الجماعي يجعل الجميع يتبادلون الأفكار وينهون المشروعات الكبيرة في وقتها (ص١٣).",
             "page": "13"
@@ -1546,13 +1096,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "In the science project example, what does one student do while another writes the report?",
-            "options": [
-                "Draws the pictures",
-                "Buys the tools",
-                "Gives the lesson",
-                "Marks the papers"
-            ],
-            "answer": 0,
+            "options": ["Buys the tools","Draws the pictures","Marks the papers","Gives the lesson"],
+            "answer": 1,
             "explain": "المثال في النص: طالب يرسم الصور وطالب آخر يكتب التقرير (ص١٣).",
             "page": "13"
         },
@@ -1563,13 +1108,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does the text say about every small step?",
-            "options": [
-                "It is important to reach a great achievement",
-                "It wastes time",
-                "It is harder than the goal",
-                "It is the teacher's job"
-            ],
-            "answer": 0,
+            "options": ["It is the teacher's job","It wastes time","It is important to reach a great achievement","It is harder than the goal"],
+            "answer": 2,
             "explain": "كل خطوة صغيرة مهمة للوصول إلى إنجاز كبير (ص١٣).",
             "page": "13"
         },
@@ -1580,13 +1120,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "According to the text, success requires ...... .",
-            "options": [
-                "patience and a lot of effort",
-                "luck and money",
-                "a big team only",
-                "a quick start"
-            ],
-            "answer": 0,
+            "options": ["luck and money","a quick start","a big team only","patience and a lot of effort"],
+            "answer": 3,
             "explain": "النص يصف النجاح بأنه رحلة تحتاج صبرًا ومجهودًا كبيرًا (ص١٣).",
             "page": "13"
         },
@@ -1597,12 +1132,7 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Choose the synonym of «achievement».",
-            "options": [
-                "Success",
-                "Failure",
-                "Holiday",
-                "Homework"
-            ],
+            "options": ["Success","Failure","Holiday","Homework"],
             "answer": 0,
             "explain": "الإنجاز قريب في المعنى من النجاح، وكلاهما يعني الوصول إلى نتيجة جيدة (ص١٤).",
             "page": "14"
@@ -1614,13 +1144,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Choose the antonym of «succeed».",
-            "options": [
-                "Fail",
-                "Try",
-                "Focus",
-                "Plan"
-            ],
-            "answer": 0,
+            "options": ["Try","Fail","Focus","Plan"],
+            "answer": 1,
             "explain": "عكس النجاح هو الفشل (ص١٤).",
             "page": "14"
         },
@@ -1631,13 +1156,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "How long is the writer going to study every night?",
-            "options": [
-                "Thirty minutes",
-                "One hour",
-                "Ten minutes",
-                "Three hours"
-            ],
-            "answer": 0,
+            "options": ["One hour","Three hours","Thirty minutes","Ten minutes"],
+            "answer": 2,
             "explain": "الخطة في المنشور: الدراسة لمدة ثلاثين دقيقة كل ليلة (ص١٦).",
             "page": "16"
         },
@@ -1648,13 +1168,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does the writer find a big challenge?",
-            "options": [
-                "Staying quiet and calm",
-                "Finding a book",
-                "Meeting friends",
-                "Going to school"
-            ],
-            "answer": 0,
+            "options": ["Meeting friends","Going to school","Finding a book","Staying quiet and calm"],
+            "answer": 3,
             "explain": "ذكر الكاتب أن البقاء هادئًا ومسترخيًا يمثل تحديًا كبيرًا له (ص١٦).",
             "page": "16"
         },
@@ -1665,12 +1180,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does the writer hope?",
-            "options": [
-                "That hard work will be an example to friends",
-                "That school will close early",
-                "That exams will be easy",
-                "That friends will study for him"
-            ],
+            "options": ["That hard work will be an example to friends","That friends will study for him","That school will close early","That exams will be easy"],
             "answer": 0,
             "explain": "يتمنى الكاتب أن يكون اجتهاده قدوة لأصدقائه (ص١٦).",
             "page": "16"
@@ -1682,13 +1192,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete from the box (achievement – succeed – challenge – teamwork – goal – focus):\nTo ...... at school, you must see that the real challenge is staying on track.",
-            "options": [
-                "succeed",
-                "focus",
-                "achieve",
-                "plan"
-            ],
-            "answer": 0,
+            "options": ["focus","succeed","achieve","plan"],
+            "answer": 1,
             "explain": "الفراغ يحتاج فعلًا معناه ينجح، وهو succeed من صندوق الكلمات (ص١٦).",
             "page": "16"
         },
@@ -1699,13 +1204,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete from the box (achievement – succeed – challenge – teamwork – goal – focus):\nSet a clear ...... and keep your focus on your weak subjects.",
-            "options": [
-                "goal",
-                "challenge",
-                "teamwork",
-                "success"
-            ],
-            "answer": 0,
+            "options": ["challenge","success","goal","teamwork"],
+            "answer": 2,
             "explain": "نضع هدفًا واضحًا، أي goal (ص١٦).",
             "page": "16"
         },
@@ -1716,13 +1216,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete from the box (achievement – succeed – challenge – teamwork – goal – focus):\nEach small step is an ...... you can be proud of.",
-            "options": [
-                "achievement",
-                "ambition",
-                "exam",
-                "effort"
-            ],
-            "answer": 0,
+            "options": ["ambition","exam","effort","achievement"],
+            "answer": 3,
             "explain": "كل خطوة صغيرة إنجاز تفتخر به، أي achievement (ص١٦).",
             "page": "16"
         },
@@ -1733,12 +1228,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What does the writer say you can do if you believe in yourself?",
-            "options": [
-                "Reach your dreams",
-                "Avoid all exams",
-                "Study without a goal",
-                "Work alone"
-            ],
+            "options": ["Reach your dreams","Avoid all exams","Work alone","Study without a goal"],
             "answer": 0,
             "explain": "خاتمة المنشور: «if you believe in yourself, you can reach your dreams» (ص١٦).",
             "page": "16"
@@ -1750,13 +1240,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "According to the post, what does the writer try to do when staying calm is hard?",
-            "options": [
-                "Focus on the books",
-                "Leave the room",
-                "Call a friend",
-                "Stop studying"
-            ],
-            "answer": 0,
+            "options": ["Stop studying","Focus on the books","Leave the room","Call a friend"],
+            "answer": 1,
             "explain": "الكاتب يحاول التركيز على كتبه رغم صعوبة الهدوء (ص١٦).",
             "page": "16"
         },
@@ -1767,13 +1252,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Which sentence is TRUE according to the post?",
-            "options": [
-                "The writer believes teamwork makes learning more fun",
-                "The writer studies for three hours every night",
-                "The writer wants to be an engineer",
-                "The writer dislikes working with classmates"
-            ],
-            "answer": 0,
+            "options": ["The writer dislikes working with classmates","The writer wants to be an engineer","The writer believes teamwork makes learning more fun","The writer studies for three hours every night"],
+            "answer": 2,
             "explain": "المنشور يذكر أن العمل الجماعي يجعل التعلّم أسهل وأكثر متعة (ص١٦).",
             "page": "16"
         },
@@ -1784,13 +1264,8 @@ export const bank: Bank = {
             "topic": "الكتابة",
             "level": "متوسط",
             "text": "According to the writing tip, what should a social media post start with?",
-            "options": [
-                "A catchy headline or title",
-                "A long story",
-                "A list of marks",
-                "A question about exams"
-            ],
-            "answer": 0,
+            "options": ["A list of marks","A long story","A question about exams","A catchy headline or title"],
+            "answer": 3,
             "explain": "نصيحة الكتاب: ابدأ بعنوان جذاب (headline) (ص١٧).",
             "page": "17"
         },
@@ -1801,12 +1276,7 @@ export const bank: Bank = {
             "topic": "الكتابة",
             "level": "متوسط",
             "text": "According to the writing tip, what are the main parts of the post?",
-            "options": [
-                "The goal, the plan and advice or inspiration",
-                "The name, the age and the address",
-                "The marks, the school and the teacher",
-                "The problem, the price and the date"
-            ],
+            "options": ["The goal, the plan and advice or inspiration","The marks, the school and the teacher","The name, the age and the address","The problem, the price and the date"],
             "answer": 0,
             "explain": "النصيحة تحدد: الهدف، ثم الخطة، ثم نصيحة أو فكرة إيجابية (ص١٧).",
             "page": "17"
@@ -1818,13 +1288,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What must players show to their team and the other players?",
-            "options": [
-                "Respect",
-                "Money",
-                "New shirts",
-                "Free tickets"
-            ],
-            "answer": 0,
+            "options": ["Free tickets","Respect","New shirts","Money"],
+            "answer": 1,
             "explain": "على كل لاعب أن يُظهر الاحترام لفريقه وللاعبين الآخرين (ص٢٠).",
             "page": "20"
         },
@@ -1835,13 +1300,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does the coach say is as important as being a good athlete?",
-            "options": [
-                "Being a good person",
-                "Winning every match",
-                "Buying a new ball",
-                "Training at night"
-            ],
-            "answer": 0,
+            "options": ["Winning every match","Training at night","Being a good person","Buying a new ball"],
+            "answer": 2,
             "explain": "المدرب يقول إن أن تكون شخصًا جيدًا لا يقل أهمية عن أن تكون لاعبًا جيدًا (ص٢٠).",
             "page": "20"
         },
@@ -1852,13 +1312,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What do many people volunteer to do?",
-            "options": [
-                "Help keep the local sports center clean and safe",
-                "Sell tickets for matches",
-                "Teach new sports",
-                "Build new stadiums"
-            ],
-            "answer": 0,
+            "options": ["Build new stadiums","Teach new sports","Sell tickets for matches","Help keep the local sports center clean and safe"],
+            "answer": 3,
             "explain": "كثيرون يتطوعون للحفاظ على نظافة وأمان المركز الرياضي المحلي (ص٢٠).",
             "page": "20"
         },
@@ -1869,12 +1324,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What do we build when we work together?",
-            "options": [
-                "A stronger and happier community",
-                "A bigger stadium",
-                "A longer season",
-                "A new team"
-            ],
+            "options": ["A stronger and happier community","A longer season","A bigger stadium","A new team"],
             "answer": 0,
             "explain": "العمل معًا يبني مجتمعًا أقوى وأكثر سعادة (ص٢٠).",
             "page": "20"
@@ -1886,13 +1336,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "In the text, «coach» means ...... .",
-            "options": [
-                "a person who teaches people how to play a sport",
-                "someone who plays a sport",
-                "a group of players",
-                "a place where people train"
-            ],
-            "answer": 0,
+            "options": ["a place where people train","a person who teaches people how to play a sport","someone who plays a sport","a group of players"],
+            "answer": 1,
             "explain": "من تدريب المفردات: المدرب هو من يعلّم الناس كيفية اللعب (ص٢١).",
             "page": "21"
         },
@@ -1903,13 +1348,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "Complete with words from the box (volunteer – coach – respect – responsibility – team):\nWe play together in one ...... .",
-            "options": [
-                "team",
-                "coach",
-                "respect",
-                "responsibility"
-            ],
-            "answer": 0,
+            "options": ["respect","coach","team","responsibility"],
+            "answer": 2,
             "explain": "من تدريب الكتاب: نلعب معًا في فريق واحد (ص٢١).",
             "page": "21"
         },
@@ -1920,13 +1360,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete with words from the box (volunteer – coach – respect – responsibility – team):\nIt is our ...... to help our community.",
-            "options": [
-                "responsibility",
-                "coach",
-                "team",
-                "respect"
-            ],
-            "answer": 0,
+            "options": ["respect","team","coach","responsibility"],
+            "answer": 3,
             "explain": "مساعدة المجتمع مسؤولية علينا (ص٢١).",
             "page": "21"
         },
@@ -1937,12 +1372,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Which statement is TRUE according to the text?",
-            "options": [
-                "Winning the game is not the only important thing",
-                "Only adults can play sports",
-                "Volunteers get money for their work",
-                "The coach thinks respect is not important"
-            ],
+            "options": ["Winning the game is not the only important thing","Volunteers get money for their work","Only adults can play sports","The coach thinks respect is not important"],
             "answer": 0,
             "explain": "النص يوضح أن الرياضة أكثر من الفوز، وأن الاحترام أساسي (ص٢٠).",
             "page": "20"
@@ -1954,13 +1384,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Match: The event starts ...... .",
-            "options": [
-                "at ٩:٠٠ a.m.",
-                "at the local club",
-                "your water bottle",
-                "sports shoes"
-            ],
-            "answer": 0,
+            "options": ["at the local club","at ٩:٠٠ a.m.","your water bottle","sports shoes"],
+            "answer": 1,
             "explain": "من تدريب المطابقة: يبدأ الحدث في التاسعة صباحًا (ص٢٤).",
             "page": "24"
         },
@@ -1971,13 +1396,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Match: Children can ...... .",
-            "options": [
-                "play sports too",
-                "at ٩:٠٠ a.m.",
-                "your water bottle",
-                "sports shoes"
-            ],
-            "answer": 0,
+            "options": ["sports shoes","at ٩:٠٠ a.m.","play sports too","your water bottle"],
+            "answer": 2,
             "explain": "الأطفال يمكنهم ممارسة الرياضة أيضًا (ص٢٤).",
             "page": "24"
         },
@@ -1988,13 +1408,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Match: Please bring ...... .",
-            "options": [
-                "your water bottle",
-                "at the local club",
-                "play sports too",
-                "sports shoes"
-            ],
-            "answer": 0,
+            "options": ["at the local club","play sports too","sports shoes","your water bottle"],
+            "answer": 3,
             "explain": "من تدريب المطابقة: أحضر زجاجة الماء (ص٢٤).",
             "page": "24"
         },
@@ -2005,12 +1420,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Match: Wear your ...... .",
-            "options": [
-                "sports shoes",
-                "at ٩:٠٠ a.m.",
-                "your water bottle",
-                "play sports too"
-            ],
+            "options": ["sports shoes","your water bottle","at ٩:٠٠ a.m.","play sports too"],
             "answer": 0,
             "explain": "ارتدِ حذاءك الرياضي (ص٢٤).",
             "page": "24"
@@ -2022,13 +1432,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «Ali is most intelligent than Omar.»",
-            "options": [
-                "Ali is more intelligent than Omar",
-                "Ali is the most intelligent than Omar",
-                "Ali is intelligenter than Omar",
-                "Ali is more intelligent that Omar"
-            ],
-            "answer": 0,
+            "options": ["Ali is the most intelligent than Omar","Ali is more intelligent than Omar","Ali is more intelligent that Omar","Ali is intelligenter than Omar"],
+            "answer": 1,
             "explain": "الصفة الطويلة تأخذ more في المقارنة بين شخصين: more intelligent than (ص٢٤).",
             "page": "24"
         },
@@ -2039,13 +1444,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «Gold is expensiver than silver.»",
-            "options": [
-                "Gold is more expensive than silver",
-                "Gold is the most expensive than silver",
-                "Gold is expensive than silver",
-                "Gold is most expensive than silver"
-            ],
-            "answer": 0,
+            "options": ["Gold is expensive than silver","Gold is the most expensive than silver","Gold is more expensive than silver","Gold is most expensive than silver"],
+            "answer": 2,
             "explain": "الصفة الطويلة لا تأخذ er، بل more expensive than (ص٢٤).",
             "page": "24"
         },
@@ -2056,13 +1456,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "صعب",
             "text": "Find and correct the mistake: «This is the beautifuler girl ever.»",
-            "options": [
-                "This is the most beautiful girl ever",
-                "This is the more beautiful girl ever",
-                "This is the beautifulest girl ever",
-                "This is the beautiful girl ever"
-            ],
-            "answer": 0,
+            "options": ["This is the beautiful girl ever","This is the beautifulest girl ever","This is the more beautiful girl ever","This is the most beautiful girl ever"],
+            "answer": 3,
             "explain": "التفضيل مع الصفة الطويلة يكون the most + الصفة (ص٢٤).",
             "page": "24"
         },
@@ -2073,12 +1468,7 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "صعب",
             "text": "Find and correct the mistake: «This bag is good than yours.»",
-            "options": [
-                "This bag is better than yours",
-                "This bag is gooder than yours",
-                "This bag is the best than yours",
-                "This bag is more good than yours"
-            ],
+            "options": ["This bag is better than yours","This bag is more good than yours","This bag is the best than yours","This bag is gooder than yours"],
             "answer": 0,
             "explain": "good صفة شاذة، ومقارنتها better وليس gooder (ص٢٤).",
             "page": "24"
@@ -2090,13 +1480,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Rearrange: the – famous – is – Salah – most – player – Mohamed",
-            "options": [
-                "Mohamed Salah is the most famous player",
-                "Mohamed Salah is most the famous player",
-                "The most famous is Salah Mohamed player",
-                "Mohamed is Salah the most famous player"
-            ],
-            "answer": 0,
+            "options": ["Mohamed Salah is most the famous player","Mohamed Salah is the most famous player","Mohamed is Salah the most famous player","The most famous is Salah Mohamed player"],
+            "answer": 1,
             "explain": "الترتيب الصحيح: Mohamed Salah is the most famous player (ص٢٤).",
             "page": "24"
         },
@@ -2107,13 +1492,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does Mohamed Salah do for people in his village?",
-            "options": [
-                "He helps them",
-                "He trains them only",
-                "He sells them tickets",
-                "He writes about them"
-            ],
-            "answer": 0,
+            "options": ["He sells them tickets","He trains them only","He helps them","He writes about them"],
+            "answer": 2,
             "explain": "النص يذكر أنه يساعد الناس في قريته (ص٢٥).",
             "page": "25"
         },
@@ -2124,13 +1504,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What sport does Farida Osman play?",
-            "options": [
-                "Swimming",
-                "Football",
-                "Basketball",
-                "Tennis"
-            ],
-            "answer": 0,
+            "options": ["Basketball","Tennis","Football","Swimming"],
+            "answer": 3,
             "explain": "فريدة عثمان بطلة في السباحة (ص٢٥).",
             "page": "25"
         },
@@ -2141,12 +1516,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does Farida Osman teach us?",
-            "options": [
-                "That hard work is a big responsibility",
-                "That swimming is easy",
-                "That winning is everything",
-                "That sport is only for fun"
-            ],
+            "options": ["That hard work is a big responsibility","That winning is everything","That sport is only for fun","That swimming is easy"],
             "answer": 0,
             "explain": "النص يقول إنها تعلّمنا أن الاجتهاد مسؤولية كبيرة (ص٢٥).",
             "page": "25"
@@ -2158,13 +1528,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Who was a great coach and leader for our national team?",
-            "options": [
-                "Hassan Shehata",
-                "Mohamed Salah",
-                "Farida Osman",
-                "Ali"
-            ],
-            "answer": 0,
+            "options": ["Farida Osman","Hassan Shehata","Mohamed Salah","Ali"],
+            "answer": 1,
             "explain": "حسن شحاتة كان مدربًا وقائدًا عظيمًا للمنتخب الوطني (ص٢٥).",
             "page": "25"
         },
@@ -2175,13 +1540,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What do these heroes do with their time and effort?",
-            "options": [
-                "They volunteer to help others",
-                "They keep it for themselves",
-                "They spend it on travel",
-                "They use it to buy cars"
-            ],
-            "answer": 0,
+            "options": ["They use it to buy cars","They keep it for themselves","They volunteer to help others","They spend it on travel"],
+            "answer": 2,
             "explain": "الأبطال يتطوعون بوقتهم ومجهودهم لمساعدة الآخرين (ص٢٥).",
             "page": "25"
         },
@@ -2192,13 +1552,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«heroes» means ...... .",
-            "options": [
-                "people who are admired for their courage or great acts",
-                "people who sell sports clothes",
-                "a group of players",
-                "people who watch matches"
-            ],
-            "answer": 0,
+            "options": ["a group of players","people who sell sports clothes","people who watch matches","people who are admired for their courage or great acts"],
+            "answer": 3,
             "explain": "الأبطال أشخاص يُعجب الناس بشجاعتهم وأعمالهم العظيمة (ص٢٦).",
             "page": "26"
         },
@@ -2209,12 +1564,7 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«champion» means ...... .",
-            "options": [
-                "a person who has defeated all others in a competition",
-                "a person who teaches sport",
-                "a place for training",
-                "a kind of medal"
-            ],
+            "options": ["a person who has defeated all others in a competition","a person who teaches sport","a kind of medal","a place for training"],
             "answer": 0,
             "explain": "البطل في المنافسة هو من تغلّب على جميع منافسيه (ص٢٦).",
             "page": "26"
@@ -2226,13 +1576,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«leader» means ...... .",
-            "options": [
-                "a person who leads or commands a group or team",
-                "a person who plays alone",
-                "a person who watches the game",
-                "a person who sells tickets"
-            ],
-            "answer": 0,
+            "options": ["a person who plays alone","a person who leads or commands a group or team","a person who sells tickets","a person who watches the game"],
+            "answer": 1,
             "explain": "القائد هو من يقود أو يدير مجموعة أو فريقًا (ص٢٦).",
             "page": "26"
         },
@@ -2243,13 +1588,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«national team» means ...... .",
-            "options": [
-                "a group of the best players who play for their country",
-                "a team from one school",
-                "a group of coaches",
-                "a team of volunteers"
-            ],
-            "answer": 0,
+            "options": ["a group of coaches","a team from one school","a group of the best players who play for their country","a team of volunteers"],
+            "answer": 2,
             "explain": "المنتخب الوطني هو أفضل اللاعبين الذين يمثلون بلدهم (ص٢٦).",
             "page": "26"
         },
@@ -2260,13 +1600,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«proud» means ...... .",
-            "options": [
-                "feeling very happy and pleased about something you did",
-                "feeling tired after training",
-                "feeling angry with the team",
-                "feeling afraid of losing"
-            ],
-            "answer": 0,
+            "options": ["feeling tired after training","feeling afraid of losing","feeling angry with the team","feeling very happy and pleased about something you did"],
+            "answer": 3,
             "explain": "الفخر شعور بالسعادة والرضا عن عمل قمت به (ص٢٦).",
             "page": "26"
         },
@@ -2277,12 +1612,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "How can you be a hero in your town?",
-            "options": [
-                "By taking action",
-                "By travelling away",
-                "By waiting for others",
-                "By buying a new shirt"
-            ],
+            "options": ["By taking action","By travelling away","By buying a new shirt","By waiting for others"],
             "answer": 0,
             "explain": "النص يقول إنك تكون بطلًا بأخذ المبادرة والعمل في مدينتك (ص٢٨).",
             "page": "28"
@@ -2294,13 +1624,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What did some students do at the park?",
-            "options": [
-                "They helped clean it",
-                "They played football",
-                "They painted the walls",
-                "They sold water"
-            ],
-            "answer": 0,
+            "options": ["They sold water","They helped clean it","They played football","They painted the walls"],
+            "answer": 1,
             "explain": "بعض الطلاب ساعدوا في تنظيف الحديقة المحلية (ص٢٨).",
             "page": "28"
         },
@@ -2311,13 +1636,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Where did the students help last week?",
-            "options": [
-                "At the local park and the library",
-                "At the hospital and the market",
-                "At school and the club",
-                "At home and the shop"
-            ],
-            "answer": 0,
+            "options": ["At the hospital and the market","At school and the club","At the local park and the library","At home and the shop"],
+            "answer": 2,
             "explain": "الطلاب ساعدوا في الحديقة المحلية وفي المكتبة (ص٢٨).",
             "page": "28"
         },
@@ -2328,13 +1648,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What did the students show for their neighbors?",
-            "options": [
-                "Responsibility and respect",
-                "Anger and fear",
-                "Money and food",
-                "Books and pens"
-            ],
-            "answer": 0,
+            "options": ["Money and food","Books and pens","Anger and fear","Responsibility and respect"],
+            "answer": 3,
             "explain": "أظهروا مسؤولية واحترامًا لجيرانهم (ص٢٨).",
             "page": "28"
         },
@@ -2345,12 +1660,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "According to the text, being a hero doesn't always mean ...... .",
-            "options": [
-                "being a famous player",
-                "helping your neighbors",
-                "working with a team",
-                "taking action in your town"
-            ],
+            "options": ["being a famous player","taking action in your town","helping your neighbors","working with a team"],
             "answer": 0,
             "explain": "النص: أن تكون بطلًا لا يعني دائمًا أن تكون لاعبًا مشهورًا (ص٢٨).",
             "page": "28"
@@ -2362,13 +1672,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "Complete from the box (hero – volunteer – neighbors – community – team – help):\nKareem loves helping people in his ...... .",
-            "options": [
-                "community",
-                "team",
-                "hero",
-                "neighbor"
-            ],
-            "answer": 0,
+            "options": ["team","community","neighbor","hero"],
+            "answer": 1,
             "explain": "من تدريب الكتاب: كريم يحب مساعدة الناس في مجتمعه (ص٢٨).",
             "page": "28"
         },
@@ -2379,13 +1684,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "Complete from the box (hero – volunteer – neighbors – community – team – help):\nEvery weekend, he works as a ...... at the local sports club.",
-            "options": [
-                "volunteer",
-                "hero",
-                "neighbor",
-                "team"
-            ],
-            "answer": 0,
+            "options": ["neighbor","hero","volunteer","team"],
+            "answer": 2,
             "explain": "يعمل متطوعًا في النادي الرياضي المحلي (ص٢٨).",
             "page": "28"
         },
@@ -2396,13 +1696,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "Complete from the box (hero – volunteer – neighbors – community – team – help):\nHe and his football ...... clean the playground and plant trees.",
-            "options": [
-                "team",
-                "hero",
-                "community",
-                "neighbor"
-            ],
-            "answer": 0,
+            "options": ["neighbor","community","hero","team"],
+            "answer": 3,
             "explain": "هو وفريقه ينظفون الملعب ويزرعون الأشجار (ص٢٨).",
             "page": "28"
         },
@@ -2413,12 +1708,7 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete from the box (hero – volunteer – neighbors – community – team – help):\nHis ...... are happy because he is kind and friendly.",
-            "options": [
-                "neighbors",
-                "heroes",
-                "teams",
-                "volunteers"
-            ],
+            "options": ["neighbors","teams","heroes","volunteers"],
             "answer": 0,
             "explain": "جيرانه سعداء لأنه طيب وودود (ص٢٩).",
             "page": "29"
@@ -2430,13 +1720,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete from the box (hero – volunteer – neighbors – community – team – help):\nMany students think Kareem is a real ...... because he cares about others.",
-            "options": [
-                "hero",
-                "volunteer",
-                "neighbor",
-                "team"
-            ],
-            "answer": 0,
+            "options": ["neighbor","hero","team","volunteer"],
+            "answer": 1,
             "explain": "كثير من الطلاب يرونه بطلًا حقيقيًا لأنه يهتم بالآخرين (ص٢٩).",
             "page": "29"
         },
@@ -2447,13 +1732,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Which of these is an example of civic engagement from the text?",
-            "options": [
-                "Cleaning the local park with classmates",
-                "Watching a match on television",
-                "Buying a new football",
-                "Travelling to another city"
-            ],
-            "answer": 0,
+            "options": ["Watching a match on television","Travelling to another city","Cleaning the local park with classmates","Buying a new football"],
+            "answer": 2,
             "explain": "تنظيف الحديقة مع الزملاء هو مثال على المشاركة المجتمعية في النص (ص٢٨).",
             "page": "28"
         },
@@ -2464,13 +1744,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What can Sana do?",
-            "options": [
-                "Give medicine and talk to patients kindly",
-                "Write code and create apps",
-                "Build houses",
-                "Sell computers"
-            ],
-            "answer": 0,
+            "options": ["Write code and create apps","Build houses","Sell computers","Give medicine and talk to patients kindly"],
+            "answer": 3,
             "explain": "تستطيع سنا إعطاء الدواء والتحدث مع المرضى بلطف (ص٣٢).",
             "page": "32"
         },
@@ -2481,12 +1756,7 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«programmer» means ...... .",
-            "options": [
-                "a person who writes code on a computer",
-                "a person who treats patients",
-                "a place where people work",
-                "a program on a phone"
-            ],
+            "options": ["a person who writes code on a computer","a program on a phone","a place where people work","a person who treats patients"],
             "answer": 0,
             "explain": "المبرمج هو من يكتب الكود على الحاسوب (ص٣٣).",
             "page": "33"
@@ -2498,13 +1768,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«code» means ...... .",
-            "options": [
-                "words and symbols used to make programs",
-                "a kind of medicine",
-                "a place of work",
-                "a machine in a hospital"
-            ],
-            "answer": 0,
+            "options": ["a place of work","words and symbols used to make programs","a machine in a hospital","a kind of medicine"],
+            "answer": 1,
             "explain": "الكود كلمات ورموز تُستخدم لصنع البرامج (ص٣٣).",
             "page": "33"
         },
@@ -2515,13 +1780,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«apps» means ...... .",
-            "options": [
-                "programs on a phone or computer",
-                "letters sent by post",
-                "medical tools",
-                "office desks"
-            ],
-            "answer": 0,
+            "options": ["letters sent by post","office desks","programs on a phone or computer","medical tools"],
+            "answer": 2,
             "explain": "التطبيقات برامج على الهاتف أو الحاسوب (ص٣٣).",
             "page": "33"
         },
@@ -2532,13 +1792,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«patient» means ...... .",
-            "options": [
-                "a person who is sick and needs help",
-                "a person who writes code",
-                "a person who teaches",
-                "a place where people work"
-            ],
-            "answer": 0,
+            "options": ["a place where people work","a person who writes code","a person who teaches","a person who is sick and needs help"],
+            "answer": 3,
             "explain": "المريض شخص مريض ويحتاج إلى مساعدة (ص٣٣).",
             "page": "33"
         },
@@ -2549,12 +1804,7 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "«communicate» means ...... .",
-            "options": [
-                "to talk or share information with others",
-                "to work alone",
-                "to take medicine",
-                "to build a program"
-            ],
+            "options": ["to talk or share information with others","to take medicine","to build a program","to work alone"],
             "answer": 0,
             "explain": "التواصل هو التحدث أو مشاركة المعلومات مع الآخرين (ص٣٣).",
             "page": "33"
@@ -2566,13 +1816,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "«office» means ...... .",
-            "options": [
-                "a place where people work",
-                "a person who writes code",
-                "a program on a phone",
-                "a kind of medicine"
-            ],
-            "answer": 0,
+            "options": ["a kind of medicine","a place where people work","a person who writes code","a program on a phone"],
+            "answer": 1,
             "explain": "المكتب مكان يعمل فيه الناس (ص٣٣).",
             "page": "33"
         },
@@ -2583,13 +1828,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Which statement is TRUE according to the text?",
-            "options": [
-                "Amir and Sana both use technology in their jobs",
-                "Sana works in a small office",
-                "Amir works in a hospital",
-                "Sana writes code every day"
-            ],
-            "answer": 0,
+            "options": ["Amir works in a hospital","Sana writes code every day","Amir and Sana both use technology in their jobs","Sana works in a small office"],
+            "answer": 2,
             "explain": "النص يذكر أن كليهما يستخدم التكنولوجيا في عمله (ص٣٢).",
             "page": "32"
         },
@@ -2600,13 +1840,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Amir works with a team and shares ...... with his friends.",
-            "options": [
-                "ideas",
-                "money",
-                "medicine",
-                "tickets"
-            ],
-            "answer": 0,
+            "options": ["medicine","tickets","money","ideas"],
+            "answer": 3,
             "explain": "النص يذكر أن أمير يعمل مع فريق ويشارك أفكاره مع أصدقائه (ص٣٢).",
             "page": "32"
         },
@@ -2617,12 +1852,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "According to the text, Sana helps ...... people every day.",
-            "options": [
-                "sick",
-                "famous",
-                "young",
-                "rich"
-            ],
+            "options": ["sick","rich","young","famous"],
             "answer": 0,
             "explain": "سنا تساعد المرضى كل يوم في المستشفى (ص٣٢).",
             "page": "32"
@@ -2634,13 +1864,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "سهل",
             "text": "Rearrange: should / You / study / hard",
-            "options": [
-                "You should study hard",
-                "Should you study hard",
-                "You study should hard",
-                "Study you should hard"
-            ],
-            "answer": 0,
+            "options": ["Should you study hard","You should study hard","Study you should hard","You study should hard"],
+            "answer": 1,
             "explain": "الترتيب: الفاعل + should + الفعل في المصدر (ص٣٦).",
             "page": "36"
         },
@@ -2651,13 +1876,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "سهل",
             "text": "Rearrange: play / can / They / football",
-            "options": [
-                "They can play football",
-                "Can they play football",
-                "They play can football",
-                "Football they can play"
-            ],
-            "answer": 0,
+            "options": ["Football they can play","They play can football","They can play football","Can they play football"],
+            "answer": 2,
             "explain": "الترتيب الصحيح: They can play football (ص٣٦).",
             "page": "36"
         },
@@ -2668,13 +1888,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "سهل",
             "text": "Rearrange: eat / We / should / food / healthy",
-            "options": [
-                "We should eat healthy food",
-                "We eat should healthy food",
-                "Should we eat healthy food",
-                "Healthy food we should eat"
-            ],
-            "answer": 0,
+            "options": ["We eat should healthy food","Should we eat healthy food","Healthy food we should eat","We should eat healthy food"],
+            "answer": 3,
             "explain": "الترتيب الصحيح: We should eat healthy food (ص٣٦).",
             "page": "36"
         },
@@ -2685,12 +1900,7 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "سهل",
             "text": "Rearrange: can / read / She / English",
-            "options": [
-                "She can read English",
-                "Can she read English",
-                "She read can English",
-                "English she can read"
-            ],
+            "options": ["She can read English","She read can English","English she can read","Can she read English"],
             "answer": 0,
             "explain": "الترتيب الصحيح: She can read English (ص٣٦).",
             "page": "36"
@@ -2702,13 +1912,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «He can drives a car.»",
-            "options": [
-                "He can drive a car",
-                "He can driving a car",
-                "He cans drive a car",
-                "He can drove a car"
-            ],
-            "answer": 0,
+            "options": ["He can drove a car","He can drive a car","He can driving a car","He cans drive a car"],
+            "answer": 1,
             "explain": "can + المصدر: can drive (ص٣٦).",
             "page": "36"
         },
@@ -2719,13 +1924,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «We should helping others.»",
-            "options": [
-                "We should help others",
-                "We should to help others",
-                "We should helps others",
-                "We should helped others"
-            ],
-            "answer": 0,
+            "options": ["We should helps others","We should helped others","We should help others","We should to help others"],
+            "answer": 2,
             "explain": "should + المصدر بدون ing: should help (ص٣٦).",
             "page": "36"
         },
@@ -2736,13 +1936,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "Find and correct the mistake: «They can playing football.»",
-            "options": [
-                "They can play football",
-                "They can to play football",
-                "They can plays football",
-                "They cans playing football"
-            ],
-            "answer": 0,
+            "options": ["They can plays football","They cans playing football","They can to play football","They can play football"],
+            "answer": 3,
             "explain": "can + المصدر: can play (ص٣٦).",
             "page": "36"
         },
@@ -2753,12 +1948,7 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "What is the structure of «can» for ability?",
-            "options": [
-                "Subject + can + base verb",
-                "Subject + can + verb + ing",
-                "Subject + to + can + verb",
-                "Subject + can + verb + ed"
-            ],
+            "options": ["Subject + can + base verb","Subject + to + can + verb","Subject + can + verb + ing","Subject + can + verb + ed"],
             "answer": 0,
             "explain": "حسب صندوق النصيحة: الفاعل + can + الفعل في المصدر (ص٣٦).",
             "page": "36"
@@ -2770,13 +1960,8 @@ export const bank: Bank = {
             "topic": "قواعد",
             "level": "متوسط",
             "text": "How do we make a question with «can»?",
-            "options": [
-                "Can + subject + verb?",
-                "Do + subject + can + verb?",
-                "Subject + can + verb?",
-                "Can + verb + subject?"
-            ],
-            "answer": 0,
+            "options": ["Can + verb + subject?","Can + subject + verb?","Subject + can + verb?","Do + subject + can + verb?"],
+            "answer": 1,
             "explain": "السؤال يبدأ بـ Can ثم الفاعل ثم الفعل (ص٣٦).",
             "page": "36"
         },
@@ -2787,13 +1972,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Why do doctors work with nurses?",
-            "options": [
-                "To help patients",
-                "To build houses",
-                "To teach students",
-                "To write apps"
-            ],
-            "answer": 0,
+            "options": ["To teach students","To write apps","To help patients","To build houses"],
+            "answer": 2,
             "explain": "الطبيب يعمل مع الممرضين في المستشفى لمساعدة المرضى (ص٣٧).",
             "page": "37"
         },
@@ -2804,13 +1984,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What do engineers do with other engineers?",
-            "options": [
-                "Build things and solve problems",
-                "Sell medicine",
-                "Teach lessons",
-                "Write reports only"
-            ],
-            "answer": 0,
+            "options": ["Write reports only","Sell medicine","Teach lessons","Build things and solve problems"],
+            "answer": 3,
             "explain": "المهندسون يعملون معًا لبناء الأشياء وحل المشكلات (ص٣٧).",
             "page": "37"
         },
@@ -2821,12 +1996,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Where does a doctor work?",
-            "options": [
-                "In a hospital",
-                "In a school",
-                "In an office",
-                "In a park"
-            ],
+            "options": ["In a hospital","In a park","In a school","In an office"],
             "answer": 0,
             "explain": "من أسئلة الكتاب: الطبيب يعمل في مستشفى (ص٣٧).",
             "page": "37"
@@ -2838,13 +2008,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "Who do teachers work with at school?",
-            "options": [
-                "Other teachers",
-                "Nurses",
-                "Engineers",
-                "Drivers"
-            ],
-            "answer": 0,
+            "options": ["Drivers","Other teachers","Engineers","Nurses"],
+            "answer": 1,
             "explain": "المعلم يعمل مع معلمين آخرين في المدرسة كل يوم (ص٣٧).",
             "page": "37"
         },
@@ -2855,13 +2020,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Choose the synonym of «fast».",
-            "options": [
-                "Quick",
-                "Slow",
-                "Late",
-                "Heavy"
-            ],
-            "answer": 0,
+            "options": ["Late","Slow","Quick","Heavy"],
+            "answer": 2,
             "explain": "fast تعني سريع، ومن مرادفاتها quick (ص٣٨).",
             "page": "38"
         },
@@ -2872,13 +2032,8 @@ export const bank: Bank = {
             "topic": "النطق",
             "level": "صعب",
             "text": "Which word has the stress on the FIRST syllable?",
-            "options": [
-                "DOC-tor",
-                "pro-GRAM-mer",
-                "com-PU-ter",
-                "be-GIN"
-            ],
-            "answer": 0,
+            "options": ["be-GIN","pro-GRAM-mer","com-PU-ter","DOC-tor"],
+            "answer": 3,
             "explain": "حسب صندوق النطق: DOCtor القوة على المقطع الأول (ص٣٩).",
             "page": "39"
         },
@@ -2889,12 +2044,7 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What do people use every day according to the post?",
-            "options": [
-                "Computers, phones and apps",
-                "Books and pens only",
-                "Bikes and cars",
-                "Tools and machines"
-            ],
+            "options": ["Computers, phones and apps","Books and pens only","Bikes and cars","Tools and machines"],
             "answer": 0,
             "explain": "المنشور يذكر أن الناس يستخدمون الحواسيب والهواتف والتطبيقات كل يوم (ص٤٠).",
             "page": "40"
@@ -2906,13 +2056,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "What does a doctor do with a computer?",
-            "options": [
-                "Checks patients and writes reports",
-                "Creates videos for students",
-                "Sells apps",
-                "Fixes cars"
-            ],
-            "answer": 0,
+            "options": ["Fixes cars","Checks patients and writes reports","Creates videos for students","Sells apps"],
+            "answer": 1,
             "explain": "الطبيب يستخدم الحاسوب لفحص المرضى وكتابة التقارير (ص٤٠).",
             "page": "40"
         },
@@ -2923,13 +2068,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "سهل",
             "text": "What does a programmer write?",
-            "options": [
-                "Code",
-                "Reports about patients",
-                "Lessons",
-                "Letters to parents"
-            ],
-            "answer": 0,
+            "options": ["Letters to parents","Lessons","Code","Reports about patients"],
+            "answer": 2,
             "explain": "المبرمج يكتب الكود وينشئ التطبيقات (ص٤٠).",
             "page": "40"
         },
@@ -2940,13 +2080,8 @@ export const bank: Bank = {
             "topic": "الفهم والتحليل",
             "level": "متوسط",
             "text": "Why is technology important according to the post?",
-            "options": [
-                "It helps people work faster and better",
-                "It makes work harder",
-                "It stops people communicating",
-                "It costs a lot of money"
-            ],
-            "answer": 0,
+            "options": ["It makes work harder","It stops people communicating","It costs a lot of money","It helps people work faster and better"],
+            "answer": 3,
             "explain": "التكنولوجيا تساعد الناس على العمل بسرعة وبشكل أفضل (ص٤٠).",
             "page": "40"
         },
@@ -2957,12 +2092,7 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "Complete from the box (code – communicate – safely – patients – computers – jobs):\nTechnology is important in many ...... around the world.",
-            "options": [
-                "jobs",
-                "patients",
-                "codes",
-                "computers"
-            ],
+            "options": ["jobs","codes","patients","computers"],
             "answer": 0,
             "explain": "التكنولوجيا مهمة في وظائف كثيرة حول العالم (ص٤١).",
             "page": "41"
@@ -2974,13 +2104,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "سهل",
             "text": "Complete from the box (code – communicate – safely – patients – computers – jobs):\nPeople use ...... and phones every day at home and at work.",
-            "options": [
-                "computers",
-                "jobs",
-                "patients",
-                "codes"
-            ],
-            "answer": 0,
+            "options": ["jobs","computers","patients","codes"],
+            "answer": 1,
             "explain": "الناس يستخدمون الحواسيب والهواتف كل يوم (ص٤١).",
             "page": "41"
         },
@@ -2991,13 +2116,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete from the box (code – communicate – safely – patients – computers – jobs):\nA doctor uses a computer to check ...... and write reports.",
-            "options": [
-                "patients",
-                "codes",
-                "jobs",
-                "apps"
-            ],
-            "answer": 0,
+            "options": ["codes","apps","patients","jobs"],
+            "answer": 2,
             "explain": "الطبيب يفحص المرضى ويكتب التقارير (ص٤١).",
             "page": "41"
         },
@@ -3008,13 +2128,8 @@ export const bank: Bank = {
             "topic": "المفردات",
             "level": "متوسط",
             "text": "Complete from the box (code – communicate – safely – patients – computers – jobs):\nA programmer writes ...... and creates apps.",
-            "options": [
-                "code",
-                "patients",
-                "jobs",
-                "files"
-            ],
-            "answer": 0,
+            "options": ["files","jobs","patients","code"],
+            "answer": 3,
             "explain": "المبرمج يكتب الكود (ص٤١).",
             "page": "41"
         },
@@ -3025,13 +2140,8 @@ export const bank: Bank = {
             "topic": "Pronunciation: Word Stress",
             "level": "سهل",
             "text": "How many syllables are in the word «hospital»?",
-            "options": [
-                "One",
-                "Two",
-                "Three",
-                "Four"
-            ],
-            "answer": 2,
+            "options": ["Three","Four","One","Two"],
+            "answer": 0,
             "explain": "كلمة «hospital» بتتقسّم hos-pi-tal، يعني تلات مقاطع، والضغط على المقطع الأول HOSpital (ص٣٩).",
             "page": "39"
         },
@@ -3042,13 +2152,8 @@ export const bank: Bank = {
             "topic": "Pronunciation: Word Stress",
             "level": "متوسط",
             "text": "Which word has a DIFFERENT stress pattern from the other three?",
-            "options": [
-                "begin",
-                "teacher",
-                "doctor",
-                "worker"
-            ],
-            "answer": 0,
+            "options": ["worker","begin","doctor","teacher"],
+            "answer": 1,
             "explain": "«begin» الضغط فيها على المقطع الأخير beGIN، أما teacher وdoctor وworker فالضغط على المقطع الأول (ص٣٩).",
             "page": "39"
         },
@@ -3059,13 +2164,8 @@ export const bank: Bank = {
             "topic": "Vocabulary: Synonyms",
             "level": "سهل",
             "text": "Choose the synonym of «easy».",
-            "options": [
-                "difficult",
-                "simple",
-                "slow",
-                "late"
-            ],
-            "answer": 1,
+            "options": ["late","difficult","simple","slow"],
+            "answer": 2,
             "explain": "من مفردات الدرس: easy معناها simple (سهل) (ص٣٨).",
             "page": "38"
         }

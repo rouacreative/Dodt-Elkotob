@@ -16,12 +16,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "سهل",
             text: "Ergänze: «Mein Kopf ___ weh.»",
-            options: [
-                "tut",
-                "tun",
-                "tust",
-                "tuhen"
-            ],
+            options: ["tut","tun","tuhen","tust"],
             answer: 0,
             "page": "8",
             explain: "مع العضو المفرد نقول Mein Kopf tut weh، ومع الجمع Mein Bein und mein Arm tun weh."
@@ -33,13 +28,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Meine Augen ___ weh.»",
-            options: [
-                "tun",
-                "tut",
-                "tust",
-                "ist"
-            ],
-            answer: 0,
+            options: ["ist","tun","tut","tust"],
+            answer: 1,
             "page": "8",
             explain: "مع الأعضاء في الجمع يأتي الفعل tun: Meine Augen tun weh."
         },
@@ -50,13 +40,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Timo ist krank. ___ Ohren tun sehr weh.»",
-            options: [
-                "Seine",
-                "Ihre",
-                "Deine",
-                "Meine"
-            ],
-            answer: 0,
+            options: ["Meine","Ihre","Seine","Deine"],
+            answer: 2,
             "page": "8",
             explain: "Timo مذكر غائب، فيأخذ الضمير الملكي sein: seine Ohren."
         },
@@ -67,13 +52,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Corinna arbeitet zu viel. ___ Augen sind ganz rot.»",
-            options: [
-                "Ihre",
-                "Seine",
-                "Eure",
-                "Unsere"
-            ],
-            answer: 0,
+            options: ["Eure","Seine","Unsere","Ihre"],
+            answer: 3,
             "page": "8",
             explain: "Corinna مؤنث غائب، فيأخذ الضمير الملكي ihr: ihre Augen."
         },
@@ -84,12 +64,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "سهل",
             text: "Welches Körperteil bedeutet «الرأس»?",
-            options: [
-                "der Kopf",
-                "der Bauch",
-                "der Rücken",
-                "der Hals"
-            ],
+            options: ["der Kopf","der Hals","der Bauch","der Rücken"],
             answer: 0,
             "page": "8",
             explain: "من أجزاء الجسم في الدرس: der Kopf أي الرأس، وder Bauch البطن، وder Rücken الظهر."
@@ -101,13 +76,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Der Doktor sagt, Sie ___ eine Woche zu Hause bleiben.»",
-            options: [
-                "sollen",
-                "soll",
-                "sollst",
-                "sollt"
-            ],
-            answer: 0,
+            options: ["soll","sollen","sollst","sollt"],
+            answer: 1,
             "page": "8",
             explain: "مع Sie (احترامًا أو جمعًا) تكون صيغة sollen هي sollen: Sie sollen zu Hause bleiben."
         },
@@ -118,13 +88,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Ich ___ drei Tabletten nehmen.» (Verb: sollen)",
-            options: [
-                "soll",
-                "sollst",
-                "sollen",
-                "sollt"
-            ],
-            answer: 0,
+            options: ["sollen","sollst","soll","sollt"],
+            answer: 2,
             "page": "8",
             explain: "تصريف sollen: ich soll, du sollst, er/sie soll, wir sollen."
         },
@@ -135,13 +100,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Du ___ viel Tee trinken.» (Verb: sollen)",
-            options: [
-                "sollst",
-                "soll",
-                "sollen",
-                "sollt"
-            ],
-            answer: 0,
+            options: ["sollen","sollt","soll","sollst"],
+            answer: 3,
             "page": "8",
             explain: "مع du تكون صيغة sollen هي sollst، ويأتي الفعل الأصلي في نهاية الجملة."
         },
@@ -152,12 +112,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Was bekommt man beim Arzt, um Medizin zu holen?",
-            options: [
-                "ein Rezept",
-                "eine Fahrkarte",
-                "einen Stadtplan",
-                "eine Speisekarte"
-            ],
+            options: ["ein Rezept","eine Speisekarte","einen Stadtplan","eine Fahrkarte"],
             answer: 0,
             "page": "8",
             explain: "الطبيب يكتب Rezept أي وصفة، ثم نأخذها إلى الصيدلية Apotheke."
@@ -169,13 +124,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "سهل",
             text: "Wohin geht man mit dem Rezept?",
-            options: [
-                "in die Apotheke",
-                "in die Schule",
-                "zum Bahnhof",
-                "ins Kino"
-            ],
-            answer: 0,
+            options: ["zum Bahnhof","in die Apotheke","in die Schule","ins Kino"],
+            answer: 1,
             "page": "8",
             explain: "بعد الوصفة نذهب إلى الصيدلية: in die Apotheke، وهناك نشتري Medizin."
         },
@@ -186,13 +136,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Das ist ___ Medizin.» (ich)",
-            options: [
-                "meine",
-                "mein",
-                "meinen",
-                "meiner"
-            ],
-            answer: 0,
+            options: ["meiner","mein","meine","meinen"],
+            answer: 2,
             "page": "8",
             explain: "Medizin مؤنث، فيأخذ الضمير الملكي meine في حالة الرفع."
         },
@@ -203,13 +148,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «___ Arzt ist heute nicht da.» (wir)",
-            options: [
-                "Unser",
-                "Unsere",
-                "Unseren",
-                "Unserer"
-            ],
-            answer: 0,
+            options: ["Unseren","Unsere","Unserer","Unser"],
+            answer: 3,
             "page": "8",
             explain: "Arzt مذكر، ومع wir نستخدم unser: unser Arzt، وللمؤنث unsere."
         },
@@ -220,12 +160,7 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Ergänze: «Gehen Sie einfach hier ___ weiter.»",
-            options: [
-                "geradeaus",
-                "links",
-                "rechts",
-                "zurück"
-            ],
+            options: ["geradeaus","rechts","zurück","links"],
             answer: 0,
             "page": "18",
             explain: "لوصف الطريق: geradeaus أي إلى الأمام مباشرة، ثم die erste Straße links."
@@ -237,13 +172,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Ergänze: «Gehen Sie geradeaus und dann die dritte Straße ___.»",
-            options: [
-                "rechts",
-                "geradeaus",
-                "oben",
-                "hinten"
-            ],
-            answer: 0,
+            options: ["geradeaus","rechts","hinten","oben"],
+            answer: 1,
             "page": "18",
             explain: "لوصف الاتجاه نستخدم rechts أي يمينًا وlinks أي يسارًا: die dritte Straße rechts."
         },
@@ -254,13 +184,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Wir sind ___ dem Buchladen.» (Wo?)",
-            options: [
-                "vor",
-                "zu",
-                "nach",
-                "in"
-            ],
-            answer: 0,
+            options: ["in","nach","vor","zu"],
+            answer: 2,
             "page": "18",
             explain: "مع السؤال Wo نستخدم حروف الجر المكانية مع الداتيف: vor dem Buchladen."
         },
@@ -271,13 +196,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Ich fahre ___ dem Zug.»",
-            options: [
-                "mit",
-                "in",
-                "auf",
-                "zu"
-            ],
-            answer: 0,
+            options: ["in","zu","auf","mit"],
+            answer: 3,
             "page": "18",
             explain: "وسيلة النقل تأتي مع mit + Dativ: mit dem Zug, mit dem Auto, mit der U-Bahn."
         },
@@ -288,12 +208,7 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Ich fahre mit ___ U-Bahn.»",
-            options: [
-                "der",
-                "dem",
-                "die",
-                "den"
-            ],
+            options: ["der","dem","den","die"],
             answer: 0,
             "page": "18",
             explain: "U-Bahn مؤنث، وفي الداتيف تصبح die إلى der: mit der U-Bahn."
@@ -305,13 +220,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Sie geht ___ Arzt.» (Wohin?)",
-            options: [
-                "zum",
-                "beim",
-                "im",
-                "dem"
-            ],
-            answer: 0,
+            options: ["im","zum","dem","beim"],
+            answer: 1,
             "page": "18",
             explain: "مع السؤال Wohin نستخدم zu: zu + dem = zum، وzu + der = zur."
         },
@@ -322,13 +232,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Timo fährt ___ Post.» (Wohin?)",
-            options: [
-                "zur",
-                "zum",
-                "nach",
-                "in"
-            ],
-            answer: 0,
+            options: ["nach","zum","zur","in"],
+            answer: 2,
             "page": "18",
             explain: "Post مؤنث، لذا zu + der = zur: zur Post."
         },
@@ -339,13 +244,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Wir fahren ___ Berlin.» (Wohin?)",
-            options: [
-                "nach",
-                "zu",
-                "in",
-                "bei"
-            ],
-            answer: 0,
+            options: ["zu","in","bei","nach"],
+            answer: 3,
             "page": "18",
             explain: "مع المدن والبلاد (بلا أداة) نستخدم nach: nach Berlin, nach Italien."
         },
@@ -356,12 +256,7 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Sie fährt ___ die Schweiz.» (Wohin?)",
-            options: [
-                "in",
-                "nach",
-                "zu",
-                "an"
-            ],
+            options: ["in","zu","nach","an"],
             answer: 0,
             "page": "18",
             explain: "البلاد التي تأخذ أداة تحتاج in + Akkusativ: in die Schweiz, in die Türkei."
@@ -373,13 +268,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Timo ist ___ Buchladen.» (Wo?)",
-            options: [
-                "im",
-                "zum",
-                "zur",
-                "nach"
-            ],
-            answer: 0,
+            options: ["zur","im","nach","zum"],
+            answer: 1,
             "page": "18",
             explain: "in + dem = im: Timo ist im Buchladen، لأن السؤال هنا Wo."
         },
@@ -390,13 +280,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Sie ist ___ Arzt.» (Wo?)",
-            options: [
-                "beim",
-                "zum",
-                "zur",
-                "im"
-            ],
-            answer: 0,
+            options: ["zur","zum","beim","im"],
+            answer: 2,
             "page": "18",
             explain: "bei + dem = beim: Sie ist beim Arzt، والسؤال Wo يطلب الداتيف."
         },
@@ -407,13 +292,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Wie fragt man höflich nach dem Weg?",
-            options: [
-                "Entschuldigung, gibt es hier eine Buchhandlung?",
-                "Wie spät ist es?",
-                "Was kostet das?",
-                "Wie heißen Sie?"
-            ],
-            answer: 0,
+            options: ["Wie heißen Sie?","Wie spät ist es?","Was kostet das?","Entschuldigung, gibt es hier eine Buchhandlung?"],
+            answer: 3,
             "page": "18",
             explain: "للسؤال عن مكان نبدأ بـ Entschuldigung ثم نسأل: gibt es hier ...؟"
         },
@@ -424,12 +304,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Das ist Frau Weber ___ der Arbeit.»",
-            options: [
-                "bei",
-                "vor",
-                "nach",
-                "in"
-            ],
+            options: ["bei","vor","nach","in"],
             answer: 0,
             "page": "28",
             explain: "bei + Dativ تعني «عند»: bei der Arbeit أي في العمل."
@@ -441,13 +316,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «___ dem Mittagessen gehen wir spazieren.»",
-            options: [
-                "Nach",
-                "Bei",
-                "In",
-                "Ab"
-            ],
-            answer: 0,
+            options: ["In","Nach","Bei","Ab"],
+            answer: 1,
             "page": "28",
             explain: "nach + Dativ تعني «بعد»: nach dem Mittagessen أي بعد الغداء."
         },
@@ -458,13 +328,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «___ dem Ausflug kaufen wir Getränke.»",
-            options: [
-                "Vor",
-                "Nach",
-                "Bei",
-                "Bis"
-            ],
-            answer: 0,
+            options: ["Nach","Bis","Vor","Bei"],
+            answer: 2,
             "page": "28",
             explain: "vor + Dativ تعني «قبل»: vor dem Ausflug أي قبل الرحلة."
         },
@@ -475,13 +340,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Er ist ___ Mittagessen.» (bei + dem)",
-            options: [
-                "beim",
-                "bei dem",
-                "beim dem",
-                "bei den"
-            ],
-            answer: 0,
+            options: ["bei den","bei dem","beim dem","beim"],
+            answer: 3,
             "page": "28",
             explain: "bei + dem = beim، كما في in + dem = im وan + dem = am."
         },
@@ -492,12 +352,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Ich bin in ___ Stunde wieder da.»",
-            options: [
-                "einer",
-                "eine",
-                "einem",
-                "ein"
-            ],
+            options: ["einer","eine","einem","ein"],
             answer: 0,
             "page": "28",
             explain: "in + Dativ مع الزمن: in einer Stunde أي بعد ساعة."
@@ -509,13 +364,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Wie lange dauert es? — ___ morgen.»",
-            options: [
-                "Bis",
-                "Ab",
-                "In",
-                "Vor"
-            ],
-            answer: 0,
+            options: ["Ab","Bis","In","Vor"],
+            answer: 1,
             "page": "28",
             explain: "للسؤال Wie lange نستخدم bis أي حتى: bis morgen."
         },
@@ -526,13 +376,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «___ wann kann ich die Brille abholen?»",
-            options: [
-                "Ab",
-                "Bis",
-                "Von",
-                "In"
-            ],
-            answer: 0,
+            options: ["In","Von","Ab","Bis"],
+            answer: 2,
             "page": "28",
             explain: "للسؤال عن البداية نستخدم ab wann أي من متى، والجواب ab achtzehn Uhr."
         },
@@ -543,13 +388,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "سهل",
             text: "Wie bittet man höflich um eine Reparatur?",
-            options: [
-                "Könnten Sie bitte die Brille reparieren?",
-                "Reparieren Sie die Brille!",
-                "Die Brille ist kaputt.",
-                "Ich brauche eine Brille."
-            ],
-            answer: 0,
+            options: ["Ich brauche eine Brille.","Reparieren Sie die Brille!","Die Brille ist kaputt.","Könnten Sie bitte die Brille reparieren?"],
+            answer: 3,
             "page": "28",
             explain: "الصيغة المهذبة تكون بـ Könnten Sie bitte ...؟ أو Würden Sie bitte ...؟"
         },
@@ -560,12 +400,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «___ Sie bitte einen Moment warten?» (höfliche Bitte)",
-            options: [
-                "Würden",
-                "Werdet",
-                "Wurden",
-                "Werden"
-            ],
+            options: ["Würden","Werden","Wurden","Werdet"],
             answer: 0,
             "page": "28",
             explain: "من صيغ الطلب المهذب: Würden Sie bitte einen Moment warten؟ أي هل تنتظر لحظة."
@@ -577,13 +412,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "سهل",
             text: "Was ist Frau Weber von Beruf?",
-            options: [
-                "Optikerin",
-                "Verkäuferin",
-                "Ärztin",
-                "Lehrerin"
-            ],
-            answer: 0,
+            options: ["Lehrerin","Optikerin","Ärztin","Verkäuferin"],
+            answer: 1,
             "page": "28",
             explain: "يذكر الدرس أن Frau Weber تعمل Optikerin أي أخصائية بصريات."
         },
@@ -594,13 +424,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Sie können den Fotoapparat ___ siebzehn Uhr abholen.»",
-            options: [
-                "ab",
-                "bis",
-                "vor",
-                "in"
-            ],
-            answer: 0,
+            options: ["vor","in","ab","bis"],
+            answer: 2,
             "page": "28",
             explain: "ab + الوقت تعني «منذ» أو «ابتداءً من»: ab siebzehn Uhr أي من الخامسة مساءً."
         },
@@ -611,13 +436,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Die Hose ___ mir sehr gut.» (Verb: gefallen)",
-            options: [
-                "gefällt",
-                "gefallen",
-                "gefällst",
-                "gefalle"
-            ],
-            answer: 0,
+            options: ["gefällst","gefalle","gefallen","gefällt"],
+            answer: 3,
             "page": "38",
             explain: "مع الاسم المفرد نستخدم gefällt: Die Hose gefällt mir، ومع الجمع gefallen."
         },
@@ -628,12 +448,7 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «___ Ihnen die Jacken?» (Verb: gefallen)",
-            options: [
-                "Gefallen",
-                "Gefällt",
-                "Gefällst",
-                "Gefalle"
-            ],
+            options: ["Gefallen","Gefällt","Gefällst","Gefalle"],
             answer: 0,
             "page": "38",
             explain: "Jacken جمع، فيأتي الفعل gefallen: Gefallen Ihnen die Jacken؟"
@@ -645,13 +460,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «___ Rock gefällt dir? — Dieser hier.»",
-            options: [
-                "Welcher",
-                "Welches",
-                "Welche",
-                "Welchen"
-            ],
-            answer: 0,
+            options: ["Welches","Welcher","Welche","Welchen"],
+            answer: 1,
             "page": "38",
             explain: "Rock مذكر، فأداة السؤال هي welcher: Welcher Rock gefällt dir؟"
         },
@@ -662,13 +472,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «___ Hemd gefällt dir?»",
-            options: [
-                "Welches",
-                "Welcher",
-                "Welche",
-                "Welchen"
-            ],
-            answer: 0,
+            options: ["Welcher","Welche","Welches","Welchen"],
+            answer: 2,
             "page": "38",
             explain: "Hemd محايد، فأداة السؤال هي welches."
         },
@@ -679,13 +484,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «___ Bluse gefällt dir?»",
-            options: [
-                "Welche",
-                "Welcher",
-                "Welches",
-                "Welchen"
-            ],
-            answer: 0,
+            options: ["Welcher","Welches","Welchen","Welche"],
+            answer: 3,
             "page": "38",
             explain: "Bluse مؤنث، فأداة السؤال هي welche."
         },
@@ -696,12 +496,7 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "سهل",
             text: "Welches Kleidungsstück bedeutet «القميص»?",
-            options: [
-                "das Hemd",
-                "die Hose",
-                "der Rock",
-                "der Mantel"
-            ],
+            options: ["das Hemd","die Hose","der Rock","der Mantel"],
             answer: 0,
             "page": "38",
             explain: "من الملابس في الدرس: das Hemd أي القميص، وdie Hose البنطال، وder Mantel المعطف."
@@ -713,13 +508,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "سهل",
             text: "Welches Kleidungsstück bedeutet «المعطف»?",
-            options: [
-                "der Mantel",
-                "die Bluse",
-                "das Kleid",
-                "die Jacke"
-            ],
-            answer: 0,
+            options: ["die Jacke","der Mantel","das Kleid","die Bluse"],
+            answer: 1,
             "page": "38",
             explain: "der Mantel هو المعطف، وdie Jacke السترة، وdas Kleid الفستان."
         },
@@ -730,13 +520,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Wie lautet der Komparativ von «gut»?",
-            options: [
-                "besser",
-                "guter",
-                "mehr gut",
-                "am besten"
-            ],
-            answer: 0,
+            options: ["mehr gut","am besten","besser","guter"],
+            answer: 2,
             "page": "38",
             explain: "الدرجات: gut – besser – am besten، وكذلك gern – lieber – am liebsten."
         },
@@ -747,13 +532,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Wie lautet der Superlativ von «gern»?",
-            options: [
-                "am liebsten",
-                "lieber",
-                "am gernsten",
-                "gernst"
-            ],
-            answer: 0,
+            options: ["gernst","am gernsten","lieber","am liebsten"],
+            answer: 3,
             "page": "38",
             explain: "gern – lieber – am liebsten: أحب شيء هو am liebsten."
         },
@@ -764,12 +544,7 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Ich ___ Schokolade.» (Verb: mögen)",
-            options: [
-                "mag",
-                "magst",
-                "mögt",
-                "mögen"
-            ],
+            options: ["mag","mögen","mögt","magst"],
             answer: 0,
             "page": "38",
             explain: "تصريف mögen: ich mag, du magst, er/sie mag, wir mögen."
@@ -781,13 +556,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Welchen Rock möchten Sie? — ___ da.»",
-            options: [
-                "Diesen",
-                "Dieser",
-                "Dieses",
-                "Diese"
-            ],
-            answer: 0,
+            options: ["Dieser","Diesen","Dieses","Diese"],
+            answer: 1,
             "page": "38",
             explain: "في حالة النصب مع المذكر نستخدم diesen: Welchen Rock؟ — Diesen da."
         },
@@ -798,13 +568,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Wie findest du ___ Mantel?» (Akkusativ)",
-            options: [
-                "den",
-                "der",
-                "dem",
-                "das"
-            ],
-            answer: 0,
+            options: ["der","dem","den","das"],
+            answer: 2,
             "page": "38",
             explain: "في حالة النصب يتحول der إلى den: Wie findest du den Mantel؟"
         },
@@ -815,13 +580,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Welche Ordinalzahl bedeutet «الثاني»?",
-            options: [
-                "der zweite",
-                "der zweiteer",
-                "der zwei",
-                "der zweiten"
-            ],
-            answer: 0,
+            options: ["der zwei","der zweiten","der zweiteer","der zweite"],
+            answer: 3,
             "page": "48",
             explain: "الأعداد الترتيبية: der erste, der zweite, der dritte, der vierte، وتُستخدم مع التاريخ."
         },
@@ -832,12 +592,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Heute ist der ___ Mai.» (العدد الترتيبي للثالث)",
-            options: [
-                "dritte",
-                "dreite",
-                "drei",
-                "dritten"
-            ],
+            options: ["dritte","drei","dreite","dritten"],
             answer: 0,
             "page": "48",
             explain: "العدد الترتيبي للثالث هو dritte: der dritte Mai، كما في der siebte وder zwanzigste."
@@ -849,13 +604,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Ich lade ___ ein.» (du, Akkusativ)",
-            options: [
-                "dich",
-                "dir",
-                "du",
-                "dein"
-            ],
-            answer: 0,
+            options: ["dein","dich","dir","du"],
+            answer: 1,
             "page": "48",
             explain: "ضمير المخاطب في حالة النصب هو dich: ich lade dich ein أي أدعوك."
         },
@@ -866,13 +616,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Können Sie ___ morgen abholen?» (er, Akkusativ)",
-            options: [
-                "ihn",
-                "ihm",
-                "er",
-                "es"
-            ],
-            answer: 0,
+            options: ["er","ihm","ihn","es"],
+            answer: 2,
             "page": "48",
             explain: "ضمير الغائب المذكر في حالة النصب هو ihn، ومع المؤنث sie ومع المحايد es."
         },
@@ -883,13 +628,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Ich danke ___ für die Einladung.» (du, Dativ)",
-            options: [
-                "dir",
-                "dich",
-                "du",
-                "dein"
-            ],
-            answer: 0,
+            options: ["du","dich","dein","dir"],
+            answer: 3,
             "page": "48",
             explain: "الفعل danken يأخذ الداتيف: ich danke dir أي أشكرك."
         },
@@ -900,12 +640,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Ich kann leider nicht kommen, ___ ich habe eine Prüfung.»",
-            options: [
-                "denn",
-                "weil",
-                "dass",
-                "aber"
-            ],
+            options: ["denn","dass","weil","aber"],
             answer: 0,
             "page": "48",
             explain: "الرابط denn يصل الجملتين ويأتي بعده الفعل في الموضع الثاني: denn ich habe eine Prüfung."
@@ -917,13 +652,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "Wie heißt das Fest am letzten Tag des Jahres?",
-            options: [
-                "Silvester",
-                "Ostern",
-                "Weihnachten",
-                "Geburtstag"
-            ],
-            answer: 0,
+            options: ["Geburtstag","Silvester","Ostern","Weihnachten"],
+            answer: 1,
             "page": "48",
             explain: "من الأعياد في الدرس: Silvester أي ليلة رأس السنة، وWeihnachten عيد الميلاد، وOstern عيد الفصح."
         },
@@ -934,13 +664,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "Welche Karte passt zu Ostern?",
-            options: [
-                "Frohe Ostern!",
-                "Frohe Weihnachten!",
-                "Herzlichen Glückwunsch zum Geburtstag!",
-                "Wir gratulieren zur Hochzeit!"
-            ],
-            answer: 0,
+            options: ["Herzlichen Glückwunsch zum Geburtstag!","Wir gratulieren zur Hochzeit!","Frohe Ostern!","Frohe Weihnachten!"],
+            answer: 2,
             "page": "48",
             explain: "بطاقات المعايدة: Frohe Ostern لعيد الفصح، وFrohe Weihnachten لعيد الميلاد."
         },
@@ -951,13 +676,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "Ergänze: «___ Glückwunsch zum Geburtstag!»",
-            options: [
-                "Herzlichen",
-                "Herzliche",
-                "Herzlicher",
-                "Herzliches"
-            ],
-            answer: 0,
+            options: ["Herzlicher","Herzliches","Herzliche","Herzlichen"],
+            answer: 3,
             "page": "48",
             explain: "التهنئة المعتادة: Herzlichen Glückwunsch zum Geburtstag! أي أطيب التهاني بعيد ميلادك."
         },
@@ -968,12 +688,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Er ___ nächstes Jahr Student.» (Verb: werden)",
-            options: [
-                "wird",
-                "werdet",
-                "werden",
-                "wirst"
-            ],
+            options: ["wird","werdet","wirst","werden"],
             answer: 0,
             "page": "48",
             explain: "تصريف werden: ich werde, du wirst, er/sie wird, wir werden."
@@ -985,13 +700,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Wir ___ zusammen feiern.» (Verb: werden)",
-            options: [
-                "werden",
-                "wird",
-                "werdet",
-                "werde"
-            ],
-            answer: 0,
+            options: ["wird","werden","werde","werdet"],
+            answer: 1,
             "page": "48",
             explain: "مع wir تكون صيغة werden هي werden: wir werden zusammen feiern."
         },
@@ -1002,13 +712,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "Was sagt man zur Hochzeit?",
-            options: [
-                "Wir gratulieren zur Hochzeit!",
-                "Frohe Ostern!",
-                "Gute Besserung!",
-                "Guten Appetit!"
-            ],
-            answer: 0,
+            options: ["Gute Besserung!","Guten Appetit!","Wir gratulieren zur Hochzeit!","Frohe Ostern!"],
+            answer: 2,
             "page": "48",
             explain: "لتهنئة الزفاف نقول Wir gratulieren zur Hochzeit، ولعيد الميلاد Herzlichen Glückwunsch."
         },
@@ -1020,13 +725,8 @@ export const bank: Bank = {
             topic: "Lektion 10: Gesundheit (Modalverb sollen)",
             level: "سهل",
             text: "Der Arzt sagt: „Sie ___ eine Woche zu Hause bleiben.“ Welche Form passt?",
-            options: [
-                "sollen",
-                "sollst",
-                "soll",
-                "sollt"
-            ],
-            answer: 0,
+            options: ["soll","sollt","sollst","sollen"],
+            answer: 3,
             explain: "مع Sie في المخاطبة الرسمية بنقول sollen، زي الجدول في الدرس: ich soll، du sollst، er/sie soll، wir sollen، ihr sollt، sie/Sie sollen (ص ١٢)."
         },
         {
@@ -1037,12 +737,7 @@ export const bank: Bank = {
             topic: "Lektion 10: Gesundheit (Gesundheitstelefon)",
             level: "متوسط",
             text: "Herr Lex ruft beim Gesundheitstelefon an. Welchen Rat bekommt er?",
-            options: [
-                "viel trinken und spazieren gehen",
-                "im Bett bleiben und schlafen",
-                "Tabletten dreimal täglich nehmen",
-                "im Fitnessstudio Sport machen"
-            ],
+            options: ["viel trinken und spazieren gehen","Tabletten dreimal täglich nehmen","im Fitnessstudio Sport machen","im Bett bleiben und schlafen"],
             answer: 0,
             explain: "جدول المكالمات في الدرس مكتوب فيه إن Herr Lex تعبان (müde) والنصيحة ليه: viel trinken وspazieren gehen (ص ١٢)."
         },
@@ -1054,13 +749,8 @@ export const bank: Bank = {
             topic: "Lektion 10: Gesundheit (Eine Anfrage schreiben)",
             level: "صعب",
             text: "Frau Kerner schreibt an den Reiterhof Tilly. Was möchte sie wissen?",
-            options: [
-                "ob die Reittherapie gegen Schlafstörungen hilft, was eine Reitstunde kostet und wann der nächste Kurs beginnt",
-                "ob sie im Reiterhof übernachten kann",
-                "wie viele Pferde der Hof hat",
-                "ob sie ihren Termin absagen kann"
-            ],
-            answer: 0,
+            options: ["wie viele Pferde der Hof hat","ob die Reittherapie gegen Schlafstörungen hilft, was eine Reitstunde kostet und wann der nächste Kurs beginnt","ob sie ihren Termin absagen kann","ob sie im Reiterhof übernachten kann"],
+            answer: 1,
             explain: "خطاب Frau Kerner فيه ثلاث أسئلة: Schlafstörungen، وسعر الـ Reitstunde، وميعاد الـ nächste Kurs (ص ١٣)."
         },
         {
@@ -1070,13 +760,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "سهل",
             text: "Ergänze: «Meine Augen ___ weh.»",
-            options: [
-                "tun",
-                "tut",
-                "tust",
-                "tuhen"
-            ],
-            answer: 0,
+            options: ["tust","tut","tun","tuhen"],
+            answer: 2,
             "page": "8",
             explain: "مع الجمع (die Augen) نقول tun: Meine Augen tun weh، ومع المفرد Mein Kopf tut weh."
         },
@@ -1087,12 +772,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "سهل",
             text: "Ergänze: «Timo ist krank. ___ Kopf tut weh.»",
-            options: [
-                "Ihr",
-                "Dein",
-                "Unser",
-                "Sein"
-            ],
+            options: ["Unser","Dein","Ihr","Sein"],
             answer: 3,
             "page": "8",
             explain: "Timo مذكر مفرد، فنستخدم possessivartikel «sein»: Sein Kopf tut weh."
@@ -1104,13 +784,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Corinna hat Halsschmerzen. ___ Hals tut weh.»",
-            options: [
-                "Ihre",
-                "Euer",
-                "Ihr",
-                "Sein"
-            ],
-            answer: 2,
+            options: ["Ihr","Sein","Ihre","Euer"],
+            answer: 0,
             "page": "8",
             explain: "Corinna مؤنث مفرد، فنستخدم «ihr» مع الاسم المذكر Hals: Ihr Hals tut weh."
         },
@@ -1121,12 +796,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Das ist nicht dein Arm. Das ist ___ Fuß.» (du)",
-            options: [
-                "deiner",
-                "dein",
-                "deine",
-                "deinen"
-            ],
+            options: ["deine","dein","deiner","deinen"],
             answer: 1,
             "page": "8",
             explain: "مع الاسم المذكر Fuß ومع ضمير du نقول dein Fuß، ومع المؤنث deine Hand."
@@ -1138,13 +808,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Oh, ___ Hand sieht ja schlimm aus.» (höfliche Anrede, Singular)",
-            options: [
-                "Ihre",
-                "Ihr",
-                "Deine",
-                "Eure"
-            ],
-            answer: 0,
+            options: ["Deine","Eure","Ihre","Ihr"],
+            answer: 2,
             "page": "8",
             explain: "في صيغة الأدب مع Sie نستخدم «Ihr» للمذكر و«Ihre» للمؤنث: Ihre Hand sieht ja schlimm aus."
         },
@@ -1155,12 +820,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «___ Ohren tun sehr weh.» (wir)",
-            options: [
-                "Unser",
-                "Eure",
-                "Ihre",
-                "Unsere"
-            ],
+            options: ["Ihre","Unser","Eure","Unsere"],
             answer: 3,
             "page": "8",
             explain: "مع wir: unser للمفرد المذكر والمحايد وunsere للجمع: Unsere Ohren tun sehr weh."
@@ -1172,13 +832,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "صعب",
             text: "Ergänze: «___ Augen sind ganz rot.» (ihr = mehrere Personen, Plural)",
-            options: [
-                "Ihre",
-                "Unsere",
-                "Eure",
-                "Euer"
-            ],
-            answer: 2,
+            options: ["Eure","Euer","Ihre","Unsere"],
+            answer: 0,
             "page": "8",
             explain: "مع ضمير المخاطب الجمع ihr: euer للمذكر والمحايد وeure للمؤنث والجمع: Eure Augen sind ganz rot."
         },
@@ -1189,12 +844,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Der Arzt sagt, du ___ drei Tabletten nehmen.»",
-            options: [
-                "sollt",
-                "sollst",
-                "soll",
-                "sollen"
-            ],
+            options: ["soll","sollst","sollt","sollen"],
             answer: 1,
             "page": "8",
             explain: "تصريف sollen: ich soll، du sollst، er/sie soll، wir sollen، ihr sollt، sie/Sie sollen."
@@ -1206,13 +856,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Der Arzt sagt, wir ___ viel trinken und spazieren gehen.»",
-            options: [
-                "sollen",
-                "sollt",
-                "sollst",
-                "soll"
-            ],
-            answer: 0,
+            options: ["soll","sollst","sollen","sollt"],
+            answer: 2,
             "page": "8",
             explain: "مع wir يأتي الفعل sollen كما هو: wir sollen viel trinken."
         },
@@ -1223,12 +868,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Ich möchte den Termin bitte ___ .» (auf einen anderen Tag legen)",
-            options: [
-                "absagen",
-                "vereinbaren",
-                "vorbeikommen",
-                "verschieben"
-            ],
+            options: ["vereinbaren","vorbeikommen","absagen","verschieben"],
             answer: 3,
             "page": "8",
             explain: "من عبارات تحديد المواعيد: Ich möchte den Termin bitte verschieben، أي تأجيل الموعد إلى يوم آخر، أما absagen فهو إلغاء الموعد."
@@ -1240,13 +880,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "صعب",
             text: "Welcher Satz ist richtig?",
-            options: [
-                "Sie eine Woche zu Hause bleiben sollen",
-                "Sollen Sie eine Woche zu Hause bleiben.",
-                "Sie sollen eine Woche zu Hause bleiben.",
-                "Sie sollen zu Hause eine Woche bleiben"
-            ],
-            answer: 2,
+            options: ["Sie sollen eine Woche zu Hause bleiben.","Sollen Sie eine Woche zu Hause bleiben.","Sie sollen zu Hause eine Woche bleiben","Sie eine Woche zu Hause bleiben sollen"],
+            answer: 0,
             "page": "8",
             explain: "في الجملة مع الفعل المساعد sollen يأتي الفعل الأصلي bleiben في آخر الجملة: Sie sollen eine Woche zu Hause bleiben."
         },
@@ -1257,12 +892,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "سهل",
             text: "Das Gegenteil von «gesund» ist:",
-            options: [
-                "ruhig",
-                "krank",
-                "müde",
-                "sportlich"
-            ],
+            options: ["sportlich","krank","ruhig","müde"],
             answer: 1,
             "page": "8",
             explain: "في نص الوحدة: Timo ist krank، أي أن عكس gesund هو krank."
@@ -1274,13 +904,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Ich kann nicht schlafen. Ich habe ___ .»",
-            options: [
-                "Schlafstörungen",
-                "Halsschmerzen",
-                "Rückenschmerzen",
-                "Fieber"
-            ],
-            answer: 0,
+            options: ["Fieber","Halsschmerzen","Schlafstörungen","Rückenschmerzen"],
+            answer: 2,
             "page": "8",
             explain: "في إعلان العلاج بالخيول: Ich habe Schlafstörungen. أي أن عدم القدرة على النوم هو Schlafstörungen."
         },
@@ -1291,12 +916,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "سهل",
             text: "Der Teil des Briefes, in dem Name und Anschrift der schreibenden Person stehen, heißt:",
-            options: [
-                "der Empfänger",
-                "der Betreff",
-                "die Anrede",
-                "der Absender"
-            ],
+            options: ["die Anrede","der Empfänger","der Betreff","der Absender"],
             answer: 3,
             "page": "8",
             explain: "في أجزاء الخطاب: der Absender هو المرسل (Maria Berger وأسفلها العنوان)، وder Empfänger هو المستلم."
@@ -1308,13 +928,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «Sehr geehrte Damen und Herren,» ist die ___ des Briefes.",
-            options: [
-                "Betreff",
-                "Unterschrift",
-                "Anrede",
-                "Gruß"
-            ],
-            answer: 2,
+            options: ["Anrede","Betreff","Gruß","Unterschrift"],
+            answer: 0,
             "page": "8",
             explain: "عبارة Sehr geehrte Damen und Herren هي die Anrede أي التحية الافتتاحية في الخطاب الرسمي."
         },
@@ -1325,12 +940,7 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Der Brief endet mit «Mit freundlichen Grüßen». Das ist der ___ .",
-            options: [
-                "Absender",
-                "Gruß",
-                "Betreff",
-                "Anrede"
-            ],
+            options: ["Absender","Gruß","Betreff","Anrede"],
             answer: 1,
             "page": "8",
             explain: "في نهاية الخطاب يأتي der Gruß أي التحية الختامية: Mit freundlichen Grüßen، ثم die Unterschrift."
@@ -1342,13 +952,8 @@ export const bank: Bank = {
             topic: "Lektion 10",
             level: "متوسط",
             text: "Ergänze: «___ : Reittherapie» steht über dem Brieftext und nennt das Thema des Briefes.",
-            options: [
-                "Betreff",
-                "Anrede",
-                "Datum",
-                "Gruß"
-            ],
-            answer: 0,
+            options: ["Datum","Gruß","Betreff","Anrede"],
+            answer: 2,
             "page": "8",
             explain: "كلمة Reittherapie المكتوبة أعلى نص الخطاب هي der Betreff أي موضوع الخطاب."
         },
@@ -1359,13 +964,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Ergänze: «Ich fahre mit ___ Bus zur Schule.»",
-            options: [
-                "dem",
-                "der",
-                "den",
-                "des"
-            ],
-            answer: 0,
+            options: ["den","des","der","dem"],
+            answer: 3,
             "page": "18",
             explain: "حرف الجر mit يأخذ الداتيف: mit dem Bus، mit der U-Bahn، mit dem Zug."
         },
@@ -1376,13 +976,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Ergänze: «Sie fährt mit ___ U-Bahn in die Stadt.»",
-            options: [
-                "dem",
-                "den",
-                "die",
-                "der"
-            ],
-            answer: 3,
+            options: ["der","dem","den","die"],
+            answer: 0,
             "page": "18",
             explain: "die U-Bahn مؤنث، فمع mit يأتي الداتيف der: mit der U-Bahn."
         },
@@ -1393,13 +988,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Ich fahre mit ___ Kindern in den Park.»",
-            options: [
-                "der",
-                "die",
-                "den",
-                "dem"
-            ],
-            answer: 2,
+            options: ["die","den","der","dem"],
+            answer: 1,
             "page": "18",
             explain: "في الجمع مع الداتيف تصبح أداة التعريف den: mit den Kindern."
         },
@@ -1410,13 +1000,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Wo ist Timo? – Er ist vor ___ Buchladen.»",
-            options: [
-                "die",
-                "dem",
-                "der",
-                "den"
-            ],
-            answer: 1,
+            options: ["den","die","dem","der"],
+            answer: 2,
             "page": "18",
             explain: "السؤال بـ Wo? يجاب عنه بحرف جر + داتيف: vor dem Buchladen، vor der Bäckerei."
         },
@@ -1427,13 +1012,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Hanna wartet vor ___ Bäckerei.»",
-            options: [
-                "der",
-                "dem",
-                "den",
-                "die"
-            ],
-            answer: 0,
+            options: ["dem","die","den","der"],
+            answer: 3,
             "page": "18",
             explain: "die Bäckerei مؤنث، فمع حرف الجر vor في الداتيف تصبح der: vor der Bäckerei."
         },
@@ -1444,13 +1024,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Die Kinder sind in ___ Schule.»",
-            options: [
-                "dem",
-                "den",
-                "die",
-                "der"
-            ],
-            answer: 3,
+            options: ["der","die","dem","den"],
+            answer: 0,
             "page": "18",
             explain: "في الداتيف: in der Schule، أما in + dem فتصبح im مثل im Bus."
         },
@@ -1461,13 +1036,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "صعب",
             text: "Ergänze: «Wir treffen uns ___ Bahnhof.» (an + dem)",
-            options: [
-                "beim",
-                "zum",
-                "am",
-                "im"
-            ],
-            answer: 2,
+            options: ["beim","am","zum","im"],
+            answer: 1,
             "page": "18",
             explain: "an + dem = am: Wir treffen uns am Bahnhof، وin + dem = im، وbei + dem = beim."
         },
@@ -1478,13 +1048,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Ich gehe ___ Arzt.» (Wohin?)",
-            options: [
-                "im",
-                "zum",
-                "beim",
-                "am"
-            ],
-            answer: 1,
+            options: ["am","beim","zum","im"],
+            answer: 2,
             "page": "18",
             explain: "مع السؤال Wohin? نستخدم zu + داتيف: zu + dem = zum Arzt، وzu + der = zur Post."
         },
@@ -1495,13 +1060,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Sie geht ___ Post.» (zu + der)",
-            options: [
-                "zur",
-                "zum",
-                "beim",
-                "nach"
-            ],
-            answer: 0,
+            options: ["zum","nach","beim","zur"],
+            answer: 3,
             "page": "18",
             explain: "zu + der = zur: Sie geht zur Post، أما مع المذكر فنقول zum Buchladen."
         },
@@ -1512,13 +1072,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Ergänze: «Wir fahren ___ Berlin.» (Wohin? Stadt)",
-            options: [
-                "zu",
-                "in",
-                "bei",
-                "nach"
-            ],
-            answer: 3,
+            options: ["nach","zu","in","bei"],
+            answer: 0,
             "page": "18",
             explain: "مع أسماء المدن والدول (بدون أداة) نستخدم nach: nach Berlin، nach Wien، nach Österreich."
         },
@@ -1529,13 +1084,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "صعب",
             text: "Ergänze: «Timo fährt ___ Schweiz.»",
-            options: [
-                "zum",
-                "zur",
-                "in die",
-                "nach"
-            ],
-            answer: 2,
+            options: ["zur","in die","nach","zum"],
+            answer: 1,
             "page": "18",
             explain: "بعض الدول مثل die Schweiz وdie Türkei تأخذ in + Akkusativ: in die Schweiz، in die Türkei."
         },
@@ -1546,13 +1096,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Ergänze: «Entschuldigung, wo ist die nächste U-Bahn-Station? – Da ___ .»",
-            options: [
-                "oben",
-                "vorne",
-                "drüben",
-                "hinten"
-            ],
-            answer: 1,
+            options: ["drüben","hinten","vorne","oben"],
+            answer: 2,
             "page": "18",
             explain: "من عبارات تحديد المكان: da vorne أي في الأمام، وda drüben أي في الجهة الأخرى، وda hinten أي في الخلف."
         },
@@ -1563,13 +1108,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Auf welchem ___ fährt der Zug ab?»",
-            options: [
-                "Gleis",
-                "Kiosk",
-                "Schalter",
-                "Anschluss"
-            ],
-            answer: 0,
+            options: ["Schalter","Anschluss","Kiosk","Gleis"],
+            answer: 3,
             "page": "18",
             explain: "السؤال عن رصيف القطار: Auf welchem Gleis fährt der Zug ab? والجواب: Auf Gleis 17."
         },
@@ -1580,13 +1120,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Sie müssen in Stuttgart ___ .» (den Zug wechseln)",
-            options: [
-                "einsteigen",
-                "aussteigen",
-                "ankommen",
-                "umsteigen"
-            ],
-            answer: 3,
+            options: ["umsteigen","einsteigen","aussteigen","ankommen"],
+            answer: 0,
             "page": "18",
             explain: "einsteigen الصعود إلى القطار، aussteigen النزول منه، وumsteigen تغيير القطار: Sie müssen in Stuttgart umsteigen."
         },
@@ -1597,13 +1132,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Wo kann ich eine ___ kaufen? – Am Fahrkartenautomat oder am Kiosk.»",
-            options: [
-                "Verspätung",
-                "Durchsage",
-                "Fahrkarte",
-                "Auskunft"
-            ],
-            answer: 2,
+            options: ["Auskunft","Fahrkarte","Verspätung","Durchsage"],
+            answer: 1,
             "page": "18",
             explain: "تذكرة السفر هي die Fahrkarte، وتُشترى من Fahrkartenautomat أو من الكiosk."
         },
@@ -1614,13 +1144,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "متوسط",
             text: "Ergänze: «Wann kommt der Zug in Ulm ___ ?»",
-            options: [
-                "ein",
-                "an",
-                "ab",
-                "aus"
-            ],
-            answer: 1,
+            options: ["ein","aus","an","ab"],
+            answer: 2,
             "page": "18",
             explain: "الفعل ankommen فعل منفصل: Wann kommt der Zug an? أي متى يصل القطار."
         },
@@ -1631,13 +1156,8 @@ export const bank: Bank = {
             topic: "Lektion 11",
             level: "سهل",
             text: "Ergänze: «Gehen Sie einfach hier ___ weiter und dann die erste Straße links.»",
-            options: [
-                "geradeaus",
-                "links",
-                "rechts",
-                "zurück"
-            ],
-            answer: 0,
+            options: ["zurück","rechts","links","geradeaus"],
+            answer: 3,
             "page": "18",
             explain: "في وصف الطريق: Gehen Sie einfach hier geradeaus weiter und dann die erste Straße links."
         },
@@ -1648,12 +1168,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "سهل",
             text: "Ergänze: «___ dem Frühstück können Sie schwimmen.»",
-            options: [
-                "Vor",
-                "Nach",
-                "Bei",
-                "In"
-            ],
+            options: ["Vor","Nach","In","Bei"],
             answer: 0,
             "page": "28",
             explain: "من برنامج الرحلة: Vor dem Frühstück können Sie schwimmen. وحروف vor/nach/bei تأخذ الداتيف."
@@ -1665,13 +1180,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Das ist Frau Weber ___ der Arbeit.»",
-            options: [
-                "vor",
-                "nach",
-                "in",
-                "bei"
-            ],
-            answer: 3,
+            options: ["in","bei","vor","nach"],
+            answer: 1,
             "page": "28",
             explain: "bei + Dativ: bei der Arbeit، أي أثناء العمل."
         },
@@ -1682,12 +1192,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «___ Mittagessen sprechen wir über den Ausflug.» (bei + dem)",
-            options: [
-                "Im",
-                "Vom",
-                "Beim",
-                "Am"
-            ],
+            options: ["Im","Am","Beim","Vom"],
             answer: 2,
             "page": "28",
             explain: "bei + dem = beim: Beim Mittagessen sprechen wir über den Ausflug."
@@ -1699,13 +1204,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "صعب",
             text: "Ergänze: «Ich repariere das Handy in ___ Stunde.»",
-            options: [
-                "eine",
-                "einer",
-                "einem",
-                "einen"
-            ],
-            answer: 1,
+            options: ["einem","einen","eine","einer"],
+            answer: 3,
             "page": "28",
             explain: "in + Dativ: in einer Stunde أي بعد ساعة، وin einem Tag، وin einem Jahr."
         },
@@ -1716,12 +1216,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Ich brauche das Fahrrad in ___ Tag.»",
-            options: [
-                "einem",
-                "einer",
-                "einen",
-                "ein"
-            ],
+            options: ["einem","ein","einen","einer"],
             answer: 0,
             "page": "28",
             explain: "der Tag مذكر، فمع in في الداتيف نقول in einem Tag."
@@ -1733,13 +1228,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Wie lange hat das Geschäft geöffnet? – ___ acht Uhr.»",
-            options: [
-                "Ab",
-                "In",
-                "Vor",
-                "Bis"
-            ],
-            answer: 3,
+            options: ["Vor","Bis","In","Ab"],
+            answer: 1,
             "page": "28",
             explain: "السؤال بـ Wie lange? يُجاب عنه بـ bis: bis acht Uhr، أي حتى الثامنة."
         },
@@ -1750,12 +1240,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Ab wann kann Timo die Brille abholen? – ___ acht Uhr.»",
-            options: [
-                "Nach",
-                "Bei",
-                "Ab",
-                "Bis"
-            ],
+            options: ["Bei","Bis","Ab","Nach"],
             answer: 2,
             "page": "28",
             explain: "السؤال بـ Ab wann? يُجاب عنه بـ ab: ab acht Uhr، أي من الثامنة."
@@ -1767,13 +1252,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze höflich: «___ Sie bitte die Brille reparieren?»",
-            options: [
-                "Können",
-                "Könnten",
-                "Konnten",
-                "Kann"
-            ],
-            answer: 1,
+            options: ["Können","Kann","Konnten","Könnten"],
+            answer: 3,
             "page": "28",
             explain: "صيغة الطلب المهذب مع Sie: Könnten Sie bitte ...? أو Würden Sie bitte ...?"
         },
@@ -1784,12 +1264,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "صعب",
             text: "Ergänze höflich: «___ du bitte das Fenster aufmachen?»",
-            options: [
-                "Könntest",
-                "Könnten",
-                "Konntest",
-                "Kannst"
-            ],
+            options: ["Könntest","Könnten","Konntest","Kannst"],
             answer: 0,
             "page": "28",
             explain: "مع الضمير du: Könntest du bitte das Fenster aufmachen? أو Würdest du ...?"
@@ -1801,13 +1276,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "سهل",
             text: "Das Gegenteil von «das Licht anmachen» ist:",
-            options: [
-                "das Licht aufmachen",
-                "das Licht zumachen",
-                "das Licht anziehen",
-                "das Licht ausmachen"
-            ],
-            answer: 3,
+            options: ["das Licht aufmachen","das Licht ausmachen","das Licht zumachen","das Licht anziehen"],
+            answer: 1,
             "page": "28",
             explain: "من مفردات الغرفة: anmachen أي يُشعل، وعكسها ausmachen أي يُطفئ، أما aufmachen/zumachen فللفتح والإغلاق."
         },
@@ -1818,12 +1288,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Es ist dunkel. ___ Sie bitte das Licht anmachen?»",
-            options: [
-                "Wurden",
-                "Werden",
-                "Würden",
-                "Werdet"
-            ],
+            options: ["Werdet","Werden","Würden","Wurden"],
             answer: 2,
             "page": "28",
             explain: "الطلب المهذب في صيغة Konjunktiv II: Würden Sie bitte das Licht anmachen?"
@@ -1835,13 +1300,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Was kann ich für Sie tun? – Mein Handy ___ nicht mehr.»",
-            options: [
-                "braucht",
-                "funktioniert",
-                "funktionieren",
-                "repariert"
-            ],
-            answer: 1,
+            options: ["braucht","repariert","funktionieren","funktioniert"],
+            answer: 3,
             "page": "28",
             explain: "في حوار الخدمة: Mein Handy funktioniert nicht mehr، أي أن الهاتف لم يعد يعمل."
         },
@@ -1852,12 +1312,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Wie lange ___ Sie für die Reparatur?»",
-            options: [
-                "brauchen",
-                "dauert",
-                "kostet",
-                "reparieren"
-            ],
+            options: ["brauchen","reparieren","dauert","kostet"],
             answer: 0,
             "page": "28",
             explain: "السؤال عن مدة الإصلاح: Wie lange brauchen Sie für die Reparatur? والجواب: Bis morgen."
@@ -1869,13 +1324,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Bis wann können Sie das Handy ___ ?»",
-            options: [
-                "funktionieren",
-                "abholen",
-                "bezahlen",
-                "reparieren"
-            ],
-            answer: 3,
+            options: ["bezahlen","reparieren","funktionieren","abholen"],
+            answer: 1,
             "page": "28",
             explain: "من عبارات الخدمة: Bis wann können Sie das Handy reparieren? أي حتى متى يمكنكم إصلاح الهاتف."
         },
@@ -1886,12 +1336,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "سهل",
             text: "Eine Nachricht auf dem Anrufbeantworter beginnt mit:",
-            options: [
-                "Mit freundlichen Grüßen",
-                "Betreff:",
-                "Hier spricht ...",
-                "Sehr geehrte Damen und Herren"
-            ],
+            options: ["Sehr geehrte Damen und Herren","Mit freundlichen Grüßen","Hier spricht ...","Betreff:"],
             answer: 2,
             "page": "28",
             explain: "من عبارات الرسالة على جهاز الرد الآلي: Hier spricht ... أي أنا المتحدث."
@@ -1903,13 +1348,8 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "متوسط",
             text: "Ergänze: «Bitte rufen Sie mich ___ der Nummer 0123 zurück.»",
-            options: [
-                "in",
-                "unter",
-                "bei",
-                "auf"
-            ],
-            answer: 1,
+            options: ["auf","bei","in","unter"],
+            answer: 3,
             "page": "28",
             explain: "من عبارات الرسالة: Bitte rufen Sie mich zurück unter der Nummer ... أي على الرقم."
         },
@@ -1920,12 +1360,7 @@ export const bank: Bank = {
             topic: "Lektion 12",
             level: "سهل",
             text: "Beim «Call a Bike» ist das Fahrrad frei, wenn das Licht am Fahrradschloss ___ ist.",
-            options: [
-                "grün",
-                "rot",
-                "gelb",
-                "blau"
-            ],
+            options: ["grün","rot","blau","gelb"],
             answer: 0,
             "page": "28",
             explain: "في نص Call a Bike: Am Fahrradschloss sehen Sie ein Licht. Ist das Licht grün, dann ist das Fahrrad frei."
@@ -1937,13 +1372,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "سهل",
             text: "Ergänze: «Die Bluse ___ mir sehr gut.»",
-            options: [
-                "gefällt",
-                "gefallen",
-                "gehört",
-                "passt"
-            ],
-            answer: 0,
+            options: ["gehört","gefällt","gefallen","passt"],
+            answer: 1,
             "page": "38",
             explain: "الفاعل Die Bluse مفرد، فالفعل gefällt، والضمير في الداتيف mir."
         },
@@ -1954,13 +1384,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Die Jacken ___ mir nicht so gut.»",
-            options: [
-                "gefällt",
-                "gehört",
-                "steht",
-                "gefallen"
-            ],
-            answer: 3,
+            options: ["steht","gefällt","gefallen","gehört"],
+            answer: 2,
             "page": "38",
             explain: "الفاعل جمع Die Jacken، فالفعل gefallen مع الداتيف mir."
         },
@@ -1971,13 +1396,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Das Hemd gehört ___.» (ich)",
-            options: [
-                "mein",
-                "ich",
-                "mir",
-                "mich"
-            ],
-            answer: 2,
+            options: ["mich","mein","ich","mir"],
+            answer: 3,
             "page": "38",
             explain: "الفعل gehören يأخذ الداتيف: gehört mir، أي يخصني."
         },
@@ -1988,13 +1408,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Welcher Pullover steht ___ besser?» (du)",
-            options: [
-                "du",
-                "dir",
-                "dich",
-                "dein"
-            ],
-            answer: 1,
+            options: ["dir","dich","dein","du"],
+            answer: 0,
             "page": "38",
             explain: "الفعل stehen بمعنى يناسب يأخذ الداتيف: steht dir besser."
         },
@@ -2005,13 +1420,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «___ Rock ist super!» (Nominativ)",
-            options: [
-                "Der",
-                "Den",
-                "Dem",
-                "Des"
-            ],
-            answer: 0,
+            options: ["Den","Der","Dem","Des"],
+            answer: 1,
             "page": "38",
             explain: "في حالة الرفع مع الاسم المذكر نقول Der Rock ist super."
         },
@@ -2022,13 +1432,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "صعب",
             text: "Ergänze: «___ finde ich langweilig.» (das Kleid, Akkusativ)",
-            options: [
-                "Der",
-                "Die",
-                "Dem",
-                "Das"
-            ],
-            answer: 3,
+            options: ["Die","Dem","Das","Der"],
+            answer: 2,
             "page": "38",
             explain: "في حالة النصب مع das Kleid نقول Das finde ich langweilig."
         },
@@ -2039,13 +1444,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «___ Kleid gefällt dir?»",
-            options: [
-                "Welche",
-                "Welchen",
-                "Welches",
-                "Welcher"
-            ],
-            answer: 2,
+            options: ["Welchen","Welche","Welcher","Welches"],
+            answer: 3,
             "page": "38",
             explain: "الكلمة Kleid محايدة، فالسؤال بـ Welches في حالة الرفع."
         },
@@ -2056,13 +1456,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «___ Schuhe soll ich anziehen?»",
-            options: [
-                "Welchen",
-                "Welche",
-                "Welcher",
-                "Welches"
-            ],
-            answer: 1,
+            options: ["Welche","Welchen","Welches","Welcher"],
+            answer: 0,
             "page": "38",
             explain: "الكلمة Schuhe جمع، فالسؤال بـ Welche في حالة النصب."
         },
@@ -2073,13 +1468,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "سهل",
             text: "الدرجة الثانية (Komparativ) من «gern» هي:",
-            options: [
-                "lieber",
-                "am liebsten",
-                "mehr",
-                "besser"
-            ],
-            answer: 0,
+            options: ["am liebsten","lieber","mehr","besser"],
+            answer: 1,
             "page": "38",
             explain: "gern – lieber – am liebsten، مثل gut – besser – am besten."
         },
@@ -2090,13 +1480,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "سهل",
             text: "الدرجة الثالثة (Superlativ) من «viel» هي:",
-            options: [
-                "mehr",
-                "am liebsten",
-                "am besten",
-                "am meisten"
-            ],
-            answer: 3,
+            options: ["am besten","mehr","am meisten","am liebsten"],
+            answer: 2,
             "page": "38",
             explain: "viel – mehr – am meisten."
         },
@@ -2107,13 +1492,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Timo sieht mit Hemd ___ aus.» (Komparativ von gut)",
-            options: [
-                "gut",
-                "lieber",
-                "besser",
-                "am besten"
-            ],
-            answer: 2,
+            options: ["am besten","lieber","gut","besser"],
+            answer: 3,
             "page": "38",
             explain: "المقارنة بين صورتين: mit Hemd sieht er besser aus."
         },
@@ -2124,13 +1504,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "صعب",
             text: "Ergänze: «Ich ___ klassische Musik.»",
-            options: [
-                "mögt",
-                "mag",
-                "magst",
-                "mögen"
-            ],
-            answer: 1,
+            options: ["mag","magst","mögen","mögt"],
+            answer: 0,
             "page": "38",
             explain: "تصريف mögen مع ich هو mag."
         },
@@ -2141,13 +1516,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Ihr ___ gern ins Kino.»",
-            options: [
-                "mögt",
-                "mögen",
-                "mag",
-                "magst"
-            ],
-            answer: 0,
+            options: ["mag","mögt","magst","mögen"],
+            answer: 1,
             "page": "38",
             explain: "تصريف mögen مع ihr هو mögt."
         },
@@ -2158,13 +1528,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "في قسم الكتب والصحف: «Wo finde ich ___ ?»",
-            options: [
-                "Kosmetik",
-                "Drogerie",
-                "Camping",
-                "Zeitschriften"
-            ],
-            answer: 3,
+            options: ["Kosmetik","Drogerie","Zeitschriften","Camping"],
+            answer: 2,
             "page": "38",
             explain: "لوحة أقسام Kaufhaus: Bücher وZeitschriften في قسم واحد."
         },
@@ -2175,13 +1540,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Die Hose passt mir nicht. Sie ist zu ___. Ich brauche Größe 52.»",
-            options: [
-                "kurz",
-                "teuer",
-                "klein",
-                "groß"
-            ],
-            answer: 2,
+            options: ["groß","teuer","kurz","klein"],
+            answer: 3,
             "page": "38",
             explain: "لو كانت المقاس المطلوب أكبر (52) فالحالية صغيرة جداً: Sie ist zu klein."
         },
@@ -2192,13 +1552,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "متوسط",
             text: "Ergänze: «Gibt es den Pullover auch ___ Schwarz?»",
-            options: [
-                "bei",
-                "in",
-                "auf",
-                "mit"
-            ],
-            answer: 1,
+            options: ["in","bei","auf","mit"],
+            answer: 0,
             "page": "38",
             explain: "السؤال عن لون آخر: Gibt es den Pullover auch in Schwarz?"
         },
@@ -2209,13 +1564,8 @@ export const bank: Bank = {
             topic: "Lektion 13",
             level: "سهل",
             text: "Christian Adam fuhr 113 km Fahrrad ___ und spielte dabei Geige.",
-            options: [
-                "rückwärts",
-                "vorwärts",
-                "schnell",
-                "bergauf"
-            ],
-            answer: 0,
+            options: ["schnell","rückwärts","bergauf","vorwärts"],
+            answer: 1,
             "page": "38",
             explain: "نص Weltrekord im «Fahrrad-Rückwärts-Geigen»: 113 كم على الدراجة إلى الخلف مع العزف."
         },
@@ -2226,13 +1576,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "Ergänze: «Der ___ Mai ist ein Feiertag.» (1.)",
-            options: [
-                "erste",
-                "einste",
-                "ersten",
-                "erst"
-            ],
-            answer: 0,
+            options: ["einste","ersten","erste","erst"],
+            answer: 2,
             "page": "48",
             explain: "من 1 إلى 19 تأخذ الأعداد الترتيبية النهاية -te: der erste Mai."
         },
@@ -2243,12 +1588,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Am ___ Mai habe ich Geburtstag.» (2.)",
-            options: [
-                "zweite",
-                "zwei",
-                "zweit",
-                "zweiten"
-            ],
+            options: ["zwei","zweite","zweit","zweiten"],
             answer: 3,
             "page": "48",
             explain: "بعد am يكون التاريخ في الداتيف: am zweiten Mai."
@@ -2260,13 +1600,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "صعب",
             text: "Ergänze: «Heute ist der ___.» (21.)",
-            options: [
-                "einundzwanzigsten",
-                "einundzwanzigster",
-                "einundzwanzigste",
-                "einundzwanzig"
-            ],
-            answer: 2,
+            options: ["einundzwanzigste","einundzwanzigster","einundzwanzig","einundzwanzigsten"],
+            answer: 0,
             "page": "48",
             explain: "من 20 وما بعدها تأخذ النهاية -ste: der einundzwanzigste."
         },
@@ -2277,12 +1612,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "الأعداد الترتيبية من 20 وما بعدها تنتهي بـ:",
-            options: [
-                "-en",
-                "-ste",
-                "-te",
-                "-er"
-            ],
+            options: ["-er","-ste","-te","-en"],
             answer: 1,
             "page": "48",
             explain: "القاعدة في الكتاب: 1.–19. ← -te، وab 20 ← -ste."
@@ -2294,13 +1624,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Am 4. März ___ ich 20 und mache eine Party.»",
-            options: [
-                "werde",
-                "wirst",
-                "wird",
-                "werden"
-            ],
-            answer: 0,
+            options: ["wirst","wird","werde","werden"],
+            answer: 2,
             "page": "48",
             explain: "تصريف werden مع ich هو werde: Am 4. März werde ich 20."
         },
@@ -2311,12 +1636,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Du ___ 30.»",
-            options: [
-                "werde",
-                "wird",
-                "werdet",
-                "wirst"
-            ],
+            options: ["werde","wird","werdet","wirst"],
             answer: 3,
             "page": "48",
             explain: "تصريف werden مع du هو wirst."
@@ -2328,13 +1648,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "صعب",
             text: "Ergänze: «Er ___ morgen 25.»",
-            options: [
-                "wirst",
-                "werden",
-                "wird",
-                "werde"
-            ],
-            answer: 2,
+            options: ["wird","wirst","werden","werde"],
+            answer: 0,
             "page": "48",
             explain: "تصريف werden مع er/sie/es هو wird."
         },
@@ -2345,12 +1660,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "صيغة النصب (Akkusativ) من الضمير «er» هي:",
-            options: [
-                "sie",
-                "ihn",
-                "ihm",
-                "es"
-            ],
+            options: ["ihm","ihn","sie","es"],
             answer: 1,
             "page": "48",
             explain: "جدول الضمائر: ich–mich, du–dich, er–ihn, es–es, sie–sie."
@@ -2362,13 +1672,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Ich lade ___ zu meiner Geburtstagsparty ein.» (du)",
-            options: [
-                "dich",
-                "dir",
-                "du",
-                "dein"
-            ],
-            answer: 0,
+            options: ["du","dein","dich","dir"],
+            answer: 2,
             "page": "48",
             explain: "الفعل einladen يأخذ النصب: Ich lade dich ein."
         },
@@ -2379,12 +1684,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Können Sie meinen Drucker reparieren? – Ja, am Freitag können Sie ___ abholen.» (der Drucker)",
-            options: [
-                "ihm",
-                "es",
-                "sie",
-                "ihn"
-            ],
+            options: ["sie","ihm","es","ihn"],
             answer: 3,
             "page": "48",
             explain: "der Drucker مذكر، فالضمير في النصب ihn: Sie können ihn abholen."
@@ -2396,13 +1696,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Wir warten schon auf ___.» (ihr)",
-            options: [
-                "euer",
-                "sie",
-                "euch",
-                "ihr"
-            ],
-            answer: 2,
+            options: ["euch","ihr","euer","sie"],
+            answer: 0,
             "page": "48",
             explain: "صيغة النصب من ihr هي euch: Wir warten auf euch."
         },
@@ -2413,12 +1708,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Ich kann leider nicht kommen, ___ ich habe eine Prüfung.»",
-            options: [
-                "aber",
-                "denn",
-                "weil",
-                "dass"
-            ],
+            options: ["aber","denn","dass","weil"],
             answer: 1,
             "page": "48",
             explain: "من قاعدة الدرس: الجملة الثانية بعد denn يبقى ترتيبها عادياً (فعل في المكان الثاني)."
@@ -2430,13 +1720,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Ich lade euch ___ Grillfest ein.» (zu + dem)",
-            options: [
-                "zum",
-                "zur",
-                "zu",
-                "beim"
-            ],
-            answer: 0,
+            options: ["zu","beim","zum","zur"],
+            answer: 2,
             "page": "48",
             explain: "zu + dem = zum: zum Grillfest، وzu + der = zur مثل zur Hochzeit."
         },
@@ -2447,12 +1732,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Ich lade dich ___ Hochzeit ein.» (zu + der)",
-            options: [
-                "zum",
-                "zu",
-                "bei der",
-                "zur"
-            ],
+            options: ["zu","bei der","zum","zur"],
             answer: 3,
             "page": "48",
             explain: "Hochzeit مؤنث، فـ zu + der = zur: zur Hochzeit."
@@ -2464,13 +1744,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "أفضل تهنئة في عيد الميلاد:",
-            options: [
-                "Frohe Ostern!",
-                "Viel Erfolg!",
-                "Herzlichen Glückwunsch!",
-                "Gute Besserung!"
-            ],
-            answer: 2,
+            options: ["Herzlichen Glückwunsch!","Viel Erfolg!","Gute Besserung!","Frohe Ostern!"],
+            answer: 0,
             "page": "48",
             explain: "من عبارات التهنئة: Herzlichen Glückwunsch zum Geburtstag!"
         },
@@ -2481,12 +1756,7 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "متوسط",
             text: "Ergänze: «Gute ___ !» (jemand ist krank)",
-            options: [
-                "Nacht",
-                "Besserung",
-                "Glück",
-                "Fahrt"
-            ],
+            options: ["Nacht","Besserung","Glück","Fahrt"],
             answer: 1,
             "page": "48",
             explain: "عبارة Gute Besserung! تُقال للمريض، ومعناها شفاءً عاجلاً."
@@ -2498,13 +1768,8 @@ export const bank: Bank = {
             topic: "Lektion 14",
             level: "سهل",
             text: "Das Fest am 31. Dezember heißt:",
-            options: [
-                "Silvester",
-                "Ostern",
-                "Weihnachten",
-                "Neujahr"
-            ],
-            answer: 0,
+            options: ["Neujahr","Ostern","Silvester","Weihnachten"],
+            answer: 2,
             "page": "48",
             explain: "ليلة 31 ديسمبر اسمها Silvester، وأول يناير Neujahr."
         }

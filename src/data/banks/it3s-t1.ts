@@ -16,13 +16,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa il futuro semplice: «io ___ (mandare)»",
-            options: [
-                "manderò",
-                "mando",
-                "manderai",
-                "mandrò"
-            ],
-            answer: 0,
+            options: ["mandrò","manderai","manderò","mando"],
+            answer: 2,
             page: "84",
             explain: "أفعال -are في المستقبل: manderò, manderai, manderà, manderemo."
         },
@@ -33,13 +28,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa il futuro semplice: «tu ___ (scegliere)»",
-            options: [
-                "sceglierai",
-                "sceglierò",
-                "scegli",
-                "sceglierete"
-            ],
-            answer: 0,
+            options: ["sceglierò","scegli","sceglierete","sceglierai"],
+            answer: 3,
             page: "84",
             explain: "scegliere في المستقبل: sceglierò, sceglierai, sceglierà، مثل أفعال -are."
         },
@@ -50,12 +40,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa il futuro semplice: «noi ___ (pulire)»",
-            options: [
-                "puliremo",
-                "pulirò",
-                "pulirete",
-                "puliamo"
-            ],
+            options: ["puliremo","pulirò","puliamo","pulirete"],
             answer: 0,
             page: "84",
             explain: "أفعال -ir في المستقبل: pulirò, pulirai, puliremo, pulirete."
@@ -67,13 +52,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa il futuro semplice: «loro ___ (mandare)»",
-            options: [
-                "manderanno",
-                "manderà",
-                "manderete",
-                "mandano"
-            ],
-            answer: 0,
+            options: ["manderete","manderanno","manderà","mandano"],
+            answer: 1,
             page: "84",
             explain: "مع loro: manderanno، والنهاية -anno في كل التصريفات."
         },
@@ -84,13 +64,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "سهل",
             text: "Qual è il futuro semplice di «essere» (io)?",
-            options: [
-                "sarò",
-                "serò",
-                "sarei",
-                "sono"
-            ],
-            answer: 0,
+            options: ["serò","sarei","sarò","sono"],
+            answer: 2,
             page: "84",
             explain: "من الأفعال الشاذة في المستقبل: essere – sarò، وavere – avrò، وfare – farò."
         },
@@ -101,13 +76,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "سهل",
             text: "Qual è il futuro semplice di «avere» (io)?",
-            options: [
-                "avrò",
-                "averò",
-                "avrei",
-                "ho"
-            ],
-            answer: 0,
+            options: ["ho","averò","avrei","avrò"],
+            answer: 3,
             page: "84",
             explain: "avere في المستقبل: avrò, avrai, avrà, avremo, avrete, avranno."
         },
@@ -118,12 +88,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Qual è il futuro semplice di «fare» (io)?",
-            options: [
-                "farò",
-                "facerò",
-                "farei",
-                "faccio"
-            ],
+            options: ["farò","farei","facerò","faccio"],
             answer: 0,
             page: "84",
             explain: "fare في المستقبل: farò, farai, farà، وهي صيغة شاذة يجب حفظها."
@@ -135,13 +100,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Qual è il futuro semplice di «andare» (io)?",
-            options: [
-                "andrò",
-                "anderò",
-                "andrei",
-                "vado"
-            ],
-            answer: 0,
+            options: ["andrei","andrò","anderò","vado"],
+            answer: 1,
             page: "84",
             explain: "andare في المستقبل: andrò، ومن الشاذة أيضًا venire – verrò وdovere – dovrò."
         },
@@ -152,13 +112,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa il futuro: «cercare» (io)",
-            options: [
-                "cercherò",
-                "cercerò",
-                "cercherò di",
-                "cerco"
-            ],
-            answer: 0,
+            options: ["cercherò di","cerco","cercherò","cercerò"],
+            answer: 2,
             page: "84",
             explain: "أفعال -care تأخذ حرف h قبل النهاية: cercherò، وكذلك spiegare – spiegherò."
         },
@@ -169,13 +124,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa il futuro: «mangiare» (io)",
-            options: [
-                "mangerò",
-                "mangierò",
-                "mangherò",
-                "mangio"
-            ],
-            answer: 0,
+            options: ["mangio","mangherò","mangierò","mangerò"],
+            answer: 3,
             page: "84",
             explain: "أفعال -giare تفقد حرف i في المستقبل: mangerò، وكذلك cominciare – comincerò."
         },
@@ -187,12 +137,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "سهل",
             text: "Per che cosa usiamo il futuro semplice?",
-            options: [
-                "per progetti, previsioni, promesse e ipotesi",
-                "per descrivere il passato",
-                "per dare ordini al presente",
-                "per parlare di abitudini"
-            ],
+            options: ["per progetti, previsioni, promesse e ipotesi","per parlare di abitudini","per descrivere il passato","per dare ordini al presente"],
             answer: 0,
             explain: "يُستخدم المستقبل للتعبير عن مشروع أو توقع أو وعد أو فرضية. (ص٨٤ و٨٥)"
         },
@@ -203,13 +148,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa: «Domenica non ___ .» (piovere, previsione)",
-            options: [
-                "pioverà",
-                "piove",
-                "pioveva",
-                "pioverebbe"
-            ],
-            answer: 0,
+            options: ["pioveva","pioverà","pioverebbe","piove"],
+            answer: 1,
             page: "85",
             explain: "التوقع عن الطقس يكون بالمستقبل: domenica non pioverà."
         },
@@ -220,13 +160,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Come si forma il futuro composto?",
-            options: [
-                "ausiliare essere o avere al futuro + participio passato",
-                "avere al presente + participio passato",
-                "essere al passato + gerundio",
-                "stare + gerundio"
-            ],
-            answer: 0,
+            options: ["stare + gerundio","avere al presente + participio passato","ausiliare essere o avere al futuro + participio passato","essere al passato + gerundio"],
+            answer: 2,
             page: "85",
             explain: "المستقبل المركب = essere أو avere في المستقبل + اسم المفعول."
         },
@@ -237,13 +172,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa: «Quando il concorso ___ finito, saremo delle stelle.»",
-            options: [
-                "sarà",
-                "è",
-                "era",
-                "sarebbe"
-            ],
-            answer: 0,
+            options: ["era","è","sarebbe","sarà"],
+            answer: 3,
             page: "85",
             explain: "في المستقبل المركب نستخدم essere في المستقبل: sarà finito."
         },
@@ -254,12 +184,7 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa: «Uscirete solo dopo che ___ finito i compiti.»",
-            options: [
-                "avrete",
-                "avete",
-                "avreste",
-                "avevate"
-            ],
+            options: ["avrete","avreste","avevate","avete"],
             answer: 0,
             page: "85",
             explain: "مع voi في المستقبل المركب: avrete finito."
@@ -271,13 +196,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Con quali congiunzioni si usa il futuro composto?",
-            options: [
-                "quando, dopo che, appena",
-                "perché, ma, però",
-                "se, come, dove",
-                "prima, poi, infine"
-            ],
-            answer: 0,
+            options: ["se, come, dove","quando, dopo che, appena","perché, ma, però","prima, poi, infine"],
+            answer: 1,
             page: "85",
             explain: "يأتي المستقبل المركب بعد quando وdopo che وappena وnon appena."
         },
@@ -288,13 +208,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa: «Appena ___ arrivati, mangeremo qualcosa.»",
-            options: [
-                "saremo",
-                "siamo",
-                "eravamo",
-                "saremmo"
-            ],
-            answer: 0,
+            options: ["saremmo","eravamo","saremo","siamo"],
+            answer: 2,
             page: "85",
             explain: "مع noi: saremo arrivati، أي فور وصولنا."
         },
@@ -305,13 +220,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Che cosa esprime il futuro composto?",
-            options: [
-                "un'azione futura che accade prima di un'altra azione futura",
-                "un'azione passata lontana",
-                "una descrizione al presente",
-                "un'azione abituale"
-            ],
-            answer: 0,
+            options: ["un'azione abituale","una descrizione al presente","un'azione passata lontana","un'azione futura che accade prima di un'altra azione futura"],
+            answer: 3,
             page: "85",
             explain: "يعبر عن فعل مستقبلي يسبق فعلًا مستقبليًا آخر: dopo che avrò finito..."
         },
@@ -322,12 +232,7 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa: «Perché non ___ risposto al nostro invito?» (dubbio)",
-            options: [
-                "avranno",
-                "hanno",
-                "avrebbero",
-                "avevano"
-            ],
+            options: ["avranno","avrebbero","avevano","hanno"],
             answer: 0,
             page: "85",
             explain: "المستقبل المركب يعبر أيضًا عن الشك: perché non avranno risposto؟"
@@ -339,13 +244,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa: «Quando il concorso sarà finito, ___ tutti delle stelle.»",
-            options: [
-                "saremo",
-                "siamo",
-                "eravamo",
-                "saremmo"
-            ],
-            answer: 0,
+            options: ["siamo","saremo","saremmo","eravamo"],
+            answer: 1,
             page: "13",
             explain: "من حوار الدرس: quando il concorso sarà finito, saremo tutti delle stelle."
         },
@@ -356,13 +256,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa il futuro semplice: «noi ___ (avere)»",
-            options: [
-                "avremo",
-                "avremmo",
-                "abbiamo",
-                "averemo"
-            ],
-            answer: 0,
+            options: ["abbiamo","averemo","avremo","avremmo"],
+            answer: 2,
             page: "84",
             explain: "avere في المستقبل مع noi: avremo."
         },
@@ -373,13 +268,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa il futuro semplice: «voi ___ (essere)»",
-            options: [
-                "sarete",
-                "sarebbe",
-                "siete",
-                "serete"
-            ],
-            answer: 0,
+            options: ["sarebbe","siete","serete","sarete"],
+            answer: 3,
             page: "84",
             explain: "essere في المستقبل مع voi: sarete."
         },
@@ -390,12 +280,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Che cosa sostituisce un pronome diretto?",
-            options: [
-                "un oggetto diretto, cioè un nome non preceduto da preposizione",
-                "un complemento con preposizione",
-                "solo le persone",
-                "solo i verbi"
-            ],
+            options: ["un oggetto diretto, cioè un nome non preceduto da preposizione","solo i verbi","un complemento con preposizione","solo le persone"],
             answer: 0,
             page: "85",
             explain: "الضمير المباشر يحل محل مفعول مباشر غير مسبوق بحرف جر: leggo il giornale = lo leggo."
@@ -407,13 +292,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Leggo il giornale.» — «___ leggo.»",
-            options: [
-                "Lo",
-                "La",
-                "Gli",
-                "Le"
-            ],
-            answer: 0,
+            options: ["La","Lo","Gli","Le"],
+            answer: 1,
             page: "85",
             explain: "giornale مذكر مفرد، فيُستبدل بـ lo: lo leggo."
         },
@@ -424,13 +304,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «La canzone? ___ canteremo in versione rock.»",
-            options: [
-                "La",
-                "Lo",
-                "Le",
-                "Li"
-            ],
-            answer: 0,
+            options: ["Le","Li","La","Lo"],
+            answer: 2,
             page: "85",
             explain: "canzone مؤنث مفرد، فيُستبدل بـ la: la canteremo."
         },
@@ -441,13 +316,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Dove mettiamo il pronome diretto di forma atona?",
-            options: [
-                "prima del verbo",
-                "sempre dopo il verbo",
-                "all'inizio della frase",
-                "alla fine della frase"
-            ],
-            answer: 0,
+            options: ["sempre dopo il verbo","alla fine della frase","all'inizio della frase","prima del verbo"],
+            answer: 3,
             page: "85",
             explain: "الضمير الأتونو يأتي قبل الفعل: Carlo mi saluta، أما التونيكو فبعد الفعل."
         },
@@ -458,12 +328,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Signora, ___ posso aiutare?» (forma di cortesia)",
-            options: [
-                "La",
-                "Lo",
-                "Le",
-                "Ti"
-            ],
+            options: ["La","Ti","Lo","Le"],
             answer: 0,
             page: "86",
             explain: "في صيغة الاحترام نستخدم La للمفرد: Signora, La posso aiutare؟"
@@ -475,13 +340,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «A che ora comincia la partita?» — «Non ___ so.»",
-            options: [
-                "lo",
-                "la",
-                "ne",
-                "ci"
-            ],
-            answer: 0,
+            options: ["ci","lo","ne","la"],
+            answer: 1,
             page: "86",
             explain: "الضمير lo يمكن أن يحل محل جملة كاملة: non lo so أي لا أعرف ذلك."
         },
@@ -492,13 +352,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Sapevi che la ricerca era per oggi?» — «No, non ___ sapevo.»",
-            options: [
-                "lo",
-                "la",
-                "li",
-                "ne"
-            ],
-            answer: 0,
+            options: ["li","ne","lo","la"],
+            answer: 2,
             page: "86",
             explain: "lo تعود على الجملة كلها: non lo sapevo أي لم أكن أعرف ذلك."
         },
@@ -509,13 +364,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Ragazzi, la canzone ___ canteremo benissimo.» (enfasi)",
-            options: [
-                "la",
-                "lo",
-                "le",
-                "ne"
-            ],
-            answer: 0,
+            options: ["ne","lo","le","la"],
+            answer: 3,
             page: "86",
             explain: "للتأكيد نذكر المفعول والضمير معًا: la canzone la canteremo."
         },
@@ -526,12 +376,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "سهل",
             text: "Quali sono i pronomi diretti di terza persona singolare?",
-            options: [
-                "lo e la",
-                "gli e le",
-                "mi e ti",
-                "ci e vi"
-            ],
+            options: ["lo e la","ci e vi","gli e le","mi e ti"],
             answer: 0,
             page: "85",
             explain: "الضمائر المباشرة: mi, ti, lo, la, La, ci, vi, li, le."
@@ -543,13 +388,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Carlo saluta ___ ogni volta che mi vede.» (forma tonica)",
-            options: [
-                "me",
-                "mi",
-                "io",
-                "mio"
-            ],
-            answer: 0,
+            options: ["mio","me","io","mi"],
+            answer: 1,
             page: "86",
             explain: "الضمير التونيكو يأتي بعد الفعل: saluta me، أما الأتونو فقبل الفعل: mi saluta."
         },
@@ -560,13 +400,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Hai visto il film?» — «Sì, ___ ho visto.»",
-            options: [
-                "l'",
-                "lo",
-                "la",
-                "li"
-            ],
-            answer: 0,
+            options: ["li","lo","l'","la"],
+            answer: 2,
             page: "86",
             explain: "lo قبل الفعل avere تفقد حرف o وتأخذ apostrofo: l'ho visto."
         },
@@ -577,13 +412,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Dove hai comprato la camicetta?» — «___ ho comprata a Roma.»",
-            options: [
-                "L'",
-                "La",
-                "Lo",
-                "Le"
-            ],
-            answer: 0,
+            options: ["La","Le","Lo","L'"],
+            answer: 3,
             page: "86",
             explain: "la مع avere تصبح l': l'ho comprata، ويتطابق اسم المفعول مع المؤنث."
         },
@@ -594,12 +424,7 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Avete visto Dino e Paolo?» — «Sì, ___ abbiamo incontrati.»",
-            options: [
-                "li",
-                "le",
-                "gli",
-                "lo"
-            ],
+            options: ["li","le","lo","gli"],
             answer: 0,
             page: "86",
             explain: "مذكر جمع يُستبدل بـ li، ويتطابق اسم المفعول: li abbiamo incontrati."
@@ -611,13 +436,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Le mie chiavi? ___ ho messe nell'ingresso.»",
-            options: [
-                "Le",
-                "Li",
-                "La",
-                "Lo"
-            ],
-            answer: 0,
+            options: ["La","Le","Lo","Li"],
+            answer: 1,
             page: "86",
             explain: "مؤنث جمع يُستبدل بـ le: le ho messe، مع مطابقة اسم المفعول."
         },
@@ -628,13 +448,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Nei tempi composti, con i pronomi lo, la, li, le l'accordo del participio è:",
-            options: [
-                "obbligatorio",
-                "facoltativo",
-                "vietato",
-                "solo con le persone"
-            ],
-            answer: 0,
+            options: ["vietato","facoltativo","obbligatorio","solo con le persone"],
+            answer: 2,
             page: "86",
             explain: "المطابقة إلزامية مع lo, la, li, le، واختيارية مع mi, ti, ci, vi."
         },
@@ -645,13 +460,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Vuoi un caffè?» — «No, grazie, ___ ho già bevuti due.»",
-            options: [
-                "ne",
-                "li",
-                "lo",
-                "ci"
-            ],
-            answer: 0,
+            options: ["li","lo","ci","ne"],
+            answer: 3,
             page: "86",
             explain: "الضمير الجزئي ne يعني «بعضًا منه»: ne ho bevuti due."
         },
@@ -662,12 +472,7 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Che cosa indica il pronome «ne»?",
-            options: [
-                "una parte di un tutto",
-                "la totalità di qualcosa",
-                "una persona",
-                "un luogo"
-            ],
+            options: ["una parte di un tutto","la totalità di qualcosa","un luogo","una persona"],
             answer: 0,
             page: "86",
             explain: "ne تدل على جزء من الكل، أما lo/la/li/le فتدل على الكل."
@@ -679,13 +484,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «La torta era buonissima, ___ ho mangiate due fette.»",
-            options: [
-                "ne",
-                "la",
-                "le",
-                "li"
-            ],
-            answer: 0,
+            options: ["le","ne","li","la"],
+            answer: 1,
             page: "86",
             explain: "ne مع الكمية: ne ho mangiate due fette، ويتطابق اسم المفعول مع fette."
         },
@@ -696,13 +496,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Questa gonna è troppo cara, non ___ posso comprare.»",
-            options: [
-                "la",
-                "le",
-                "lo",
-                "ne"
-            ],
-            answer: 0,
+            options: ["le","lo","la","ne"],
+            answer: 2,
             page: "86",
             explain: "مع الأفعال الناقصة يوضع الضمير قبل الفعل الناقص أو بعد المصدر: non la posso comprare = non posso comprarla."
         },
@@ -713,13 +508,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Queste scarpe sono care, non ___ posso comprare.»",
-            options: [
-                "le",
-                "la",
-                "li",
-                "ne"
-            ],
-            answer: 0,
+            options: ["li","la","ne","le"],
+            answer: 3,
             page: "86",
             explain: "scarpe مؤنث جمع، فيأخذ le: non le posso comprare."
         },
@@ -730,12 +520,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «io ___ (alzarsi)»",
-            options: [
-                "mi alzo",
-                "mi alza",
-                "si alza",
-                "ti alzi"
-            ],
+            options: ["mi alzo","si alza","mi alza","ti alzi"],
             answer: 0,
             page: "87",
             explain: "تصريف الأفعال الانعكاسية: mi alzo, ti alzi, si alza, ci alziamo."
@@ -747,13 +532,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «tu ___ (divertirsi)»",
-            options: [
-                "ti diverti",
-                "mi diverto",
-                "si diverte",
-                "ti diverte"
-            ],
-            answer: 0,
+            options: ["ti diverte","ti diverti","mi diverto","si diverte"],
+            answer: 1,
             page: "87",
             explain: "مع tu: ti diverti، ومع lui/lei: si diverte."
         },
@@ -764,13 +544,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «noi ___ (vedersi)»",
-            options: [
-                "ci vediamo",
-                "si vediamo",
-                "ci vede",
-                "vi vediamo"
-            ],
-            answer: 0,
+            options: ["ci vede","si vediamo","ci vediamo","vi vediamo"],
+            answer: 2,
             page: "87",
             explain: "مع noi: ci vediamo، والضمير الانعكاسي يتغير مع الشخص."
         },
@@ -781,13 +556,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «loro ___ (alzarsi)»",
-            options: [
-                "si alzano",
-                "si alza",
-                "ci alzano",
-                "si alziamo"
-            ],
-            answer: 0,
+            options: ["si alziamo","si alza","ci alzano","si alzano"],
+            answer: 3,
             page: "87",
             explain: "مع loro: si alzano، لأن الضمير si للغائبين."
         },
@@ -798,12 +568,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Che cosa descrive un verbo riflessivo?",
-            options: [
-                "un'azione che ricade sul soggetto stesso",
-                "un'azione tra due persone",
-                "un'azione passata",
-                "un'azione futura"
-            ],
+            options: ["un'azione che ricade sul soggetto stesso","un'azione tra due persone","un'azione passata","un'azione futura"],
             answer: 0,
             page: "87",
             explain: "الفعل الانعكاسي يصف فعلًا يعود على الفاعل نفسه: Maria si lava."
@@ -815,13 +580,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Che cosa descrive un verbo riflessivo reciproco?",
-            options: [
-                "un'azione che si svolge tra due o più persone",
-                "un'azione del soggetto su se stesso",
-                "un'azione senza soggetto",
-                "un'azione impersonale"
-            ],
-            answer: 0,
+            options: ["un'azione impersonale","un'azione che si svolge tra due o più persone","un'azione senza soggetto","un'azione del soggetto su se stesso"],
+            answer: 1,
             page: "87",
             explain: "الانعكاسي المتبادل يصف فعلًا بين شخصين أو أكثر: Andrea e Alessia si amano."
         },
@@ -832,13 +592,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «Andrea e Alessia ___ amano.» (reciproco)",
-            options: [
-                "si",
-                "ci",
-                "mi",
-                "le"
-            ],
-            answer: 0,
+            options: ["mi","ci","si","le"],
+            answer: 2,
             page: "87",
             explain: "مع الغائبين نستخدم si للفعل المتبادل: si amano."
         },
@@ -849,13 +604,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «Maria ___ lava.» (riflessivo)",
-            options: [
-                "si",
-                "la",
-                "mi",
-                "le"
-            ],
-            answer: 0,
+            options: ["mi","le","la","si"],
+            answer: 3,
             page: "87",
             explain: "الفاعل Maria غائب مفرد، فيأخذ si: Maria si lava."
         },
@@ -866,12 +616,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Dove sta il pronome riflessivo con l'infinito?",
-            options: [
-                "dopo il verbo",
-                "prima del verbo",
-                "all'inizio della frase",
-                "non si usa"
-            ],
+            options: ["dopo il verbo","non si usa","all'inizio della frase","prima del verbo"],
             answer: 0,
             page: "87",
             explain: "مع المصدر والأمر والgerundio يأتي الضمير بعد الفعل: alzarsi."
@@ -883,13 +628,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «Giulia ___ guarda allo specchio.»",
-            options: [
-                "si",
-                "ci",
-                "mi",
-                "la"
-            ],
-            answer: 0,
+            options: ["la","si","mi","ci"],
+            answer: 1,
             page: "87",
             explain: "الفعل riflessivo مع الغائب المفرد: Giulia si guarda allo specchio."
         },
@@ -900,13 +640,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nei tempi composti, i verbi riflessivi prendono l'ausiliare:",
-            options: [
-                "essere",
-                "avere",
-                "stare",
-                "fare"
-            ],
-            answer: 0,
+            options: ["stare","avere","essere","fare"],
+            answer: 2,
             page: "87",
             explain: "الأفعال الانعكاسية تأخذ دائمًا essere في الأزمنة المركبة: si è alzato."
         },
@@ -917,13 +652,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Ieri Paolo ___ alzato tardi.»",
-            options: [
-                "si è",
-                "si ha",
-                "è",
-                "ha si"
-            ],
-            answer: 0,
+            options: ["si ha","ha si","è","si è"],
+            answer: 3,
             page: "87",
             explain: "التركيب: si + essere + اسم المفعول: si è alzato."
         },
@@ -934,12 +664,7 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Le ragazze ___ divertite.»",
-            options: [
-                "si sono",
-                "si hanno",
-                "sono si",
-                "si era"
-            ],
+            options: ["si sono","si era","sono si","si hanno"],
             answer: 0,
             page: "87",
             explain: "مع الجمع المؤنث: si sono divertite، مع مطابقة اسم المفعول."
@@ -951,13 +676,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Ieri ci ___ visti al cinema.»",
-            options: [
-                "siamo",
-                "abbiamo",
-                "siamo stati",
-                "eravamo"
-            ],
-            answer: 0,
+            options: ["siamo stati","siamo","eravamo","abbiamo"],
+            answer: 1,
             page: "87",
             explain: "الفعل الانعكاسي مع noi يأخذ essere: ci siamo visti."
         },
@@ -968,13 +688,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Mi ___ comprata una gonna nuova.»",
-            options: [
-                "sono",
-                "ho",
-                "era",
-                "sia"
-            ],
-            answer: 0,
+            options: ["sia","era","sono","ho"],
+            answer: 2,
             page: "87",
             explain: "مع mi نستخدم essere: mi sono comprata، أي اشتريت لنفسي."
         },
@@ -985,13 +700,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Con i verbi modali, il pronome riflessivo:",
-            options: [
-                "può stare prima del modale o dopo l'infinito",
-                "sta sempre dopo il participio",
-                "non si usa",
-                "sta sempre all'inizio della frase"
-            ],
-            answer: 0,
+            options: ["sta sempre all'inizio della frase","non si usa","sta sempre dopo il participio","può stare prima del modale o dopo l'infinito"],
+            answer: 3,
             page: "87",
             explain: "مع الأفعال الناقصة: mi devo alzare = devo alzarmi."
         },
@@ -1002,12 +712,7 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Devo ___ alzare presto domani.»",
-            options: [
-                "mi",
-                "si",
-                "ci",
-                "ti"
-            ],
+            options: ["mi","si","ci","ti"],
             answer: 0,
             page: "87",
             explain: "مع المتكلم: devo alzarmi أو mi devo alzare، والضمير mi."
@@ -1019,13 +724,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Non posso ___ fermare adesso.»",
-            options: [
-                "mi",
-                "si",
-                "ti",
-                "ci"
-            ],
-            answer: 0,
+            options: ["si","mi","ti","ci"],
+            answer: 1,
             page: "87",
             explain: "مع io: non posso fermarmi أو non mi posso fermare."
         },
@@ -1036,13 +736,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «A che ora ci ___ vedere domani?»",
-            options: [
-                "possiamo",
-                "possono",
-                "posso",
-                "potete"
-            ],
-            answer: 0,
+            options: ["potete","possono","possiamo","posso"],
+            answer: 2,
             page: "43",
             explain: "لتحديد موعد نقول: A che ora ci possiamo vedere? أي في أي ساعة نلتقي، والضمير ci مع noi."
         },
@@ -1053,13 +748,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Ci ___ alle sei davanti al cinema.» (darsi appuntamento)",
-            options: [
-                "vediamo",
-                "vedono",
-                "vedo",
-                "vedete"
-            ],
-            answer: 0,
+            options: ["vedo","vedono","vedete","vediamo"],
+            answer: 3,
             page: "87",
             explain: "الفعل المتبادل مع noi يأخذ ci: (noi) ci vediamo alle sei."
         },
@@ -1070,12 +760,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "سهل",
             text: "Completa al futuro semplice: «Sabato noi ___ (pulire) il bosco vicino alla scuola.»",
-            options: [
-                "puliremo",
-                "puliremmo",
-                "pulivamo",
-                "pulimmo"
-            ],
+            options: ["puliremo","pulivamo","pulimmo","puliremmo"],
             answer: 0,
             page: "84",
             explain: "أفعال -ire في المستقبل: pulirò, pulirai, puliremo، و pulire من المجموعة الثالثة."
@@ -1087,13 +772,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa al futuro semplice: «Io ___ (cercare) un altro gruppo musicale.»",
-            options: [
-                "cercerò",
-                "cercherei",
-                "cercavo",
-                "cercherò"
-            ],
-            answer: 3,
+            options: ["cercherei","cercherò","cercerò","cercavo"],
+            answer: 1,
             page: "84",
             explain: "أفعال -care تأخذ h بين الجذر والنهاية حتى يبقى صوت الكاف صلبًا: cercherò, cercherai, cercherà."
         },
@@ -1104,12 +784,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa al futuro semplice: «Tu ___ (mangiare) solo cibi biologici.»",
-            options: [
-                "mangeresti",
-                "mangiavi",
-                "mangerai",
-                "mangierai"
-            ],
+            options: ["mangeresti","mangiavi","mangerai","mangierai"],
             answer: 2,
             page: "84",
             explain: "أفعال -giare تفقد الـ i قبل النهاية: mangerò, mangerai, mangerà."
@@ -1121,13 +796,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa al futuro semplice: «Loro ___ (venire) alla festa di fine anno.»",
-            options: [
-                "vennero",
-                "verranno",
-                "venirebbero",
-                "venivano"
-            ],
-            answer: 1,
+            options: ["venivano","venirebbero","vennero","verranno"],
+            answer: 3,
             page: "84",
             explain: "venire شاذ في المستقبل: verrò, verrai, verrà, verremo, verrete, verranno."
         },
@@ -1138,12 +808,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Completa al futuro semplice: «Io ___ (tenere) il dizionario nello zaino.»",
-            options: [
-                "terrò",
-                "tenerò",
-                "terrei",
-                "tenevo"
-            ],
+            options: ["terrò","terrei","tenerò","tenevo"],
             answer: 0,
             page: "84",
             explain: "tenere شاذ: terrò, terrai, terrà، بجذر terr."
@@ -1155,13 +820,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "«Domenica non pioverà.» Questo uso del futuro esprime:",
-            options: [
-                "una promessa",
-                "un ordine",
-                "un periodo ipotetico",
-                "una previsione"
-            ],
-            answer: 3,
+            options: ["un periodo ipotetico","una previsione","una promessa","un ordine"],
+            answer: 1,
             page: "85",
             explain: "من استخدامات المستقبل: التوقع (previsione)، ومثاله Domenica non pioverà."
         },
@@ -1172,12 +832,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Tra le attività che, secondo pagina 7, si possono svolgere a scuola, quale di queste NON è elencata?",
-            options: [
-                "organizzare una mostra",
-                "fare lezioni di cucina",
-                "scrivere un libro",
-                "cantare in un concorso"
-            ],
+            options: ["cantare in un concorso","fare lezioni di cucina","scrivere un libro","organizzare una mostra"],
             answer: 2,
             page: "7",
             explain: "الأنشطة المذكورة في ص٧: دروس القيادة، الغناء في مسابقة، تنظيم معرض، حماية البيئة، التوأمة مع مدرسة أخرى، دروس الطبخ."
@@ -1189,13 +844,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Nell'unità, «fare il gemellaggio con un'altra scuola» significa:",
-            options: [
-                "vendere i libri usati",
-                "collaborare con una scuola di un altro paese",
-                "preparare una mostra nella palestra",
-                "seguire lezioni di guida"
-            ],
-            answer: 1,
+            options: ["vendere i libri usati","preparare una mostra nella palestra","seguire lezioni di guida","collaborare con una scuola di un altro paese"],
+            answer: 3,
             page: "7",
             explain: "الصورة والتعليق في ص٧ يربطان fare il gemellaggio بالتعاون مع مدرسة أخرى."
         },
@@ -1206,12 +856,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Secondo la pagina «in questa unità», gli studenti imparano a:",
-            options: [
-                "fare progetti, previsioni, promesse e ipotesi",
-                "scrivere una lettera formale al preside",
-                "descrivere la propria famiglia",
-                "raccontare una gita al mare"
-            ],
+            options: ["fare progetti, previsioni, promesse e ipotesi","scrivere una lettera formale al preside","raccontare una gita al mare","descrivere la propria famiglia"],
             answer: 0,
             page: "7",
             explain: "صفحة ٧ تقول: impariamo a fare progetti, previsioni, promesse e ipotesi, a parlare dei segni zodiacali."
@@ -1223,13 +868,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Nel dialogo, di che cosa parla il prof come prima lezione dell'anno?",
-            options: [
-                "della gita di fine anno",
-                "degli esami di maggio",
-                "della biblioteca della scuola",
-                "dei progetti extracurricolari"
-            ],
-            answer: 3,
+            options: ["della biblioteca della scuola","dei progetti extracurricolari","degli esami di maggio","della gita di fine anno"],
+            answer: 1,
             page: "8",
             explain: "أول جملة للأستاذ في ص٨: «oggi, come prima lezione, parleremo dei progetti extracurricolari che organizzeremo quest'anno»."
         },
@@ -1240,12 +880,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Nel dialogo, la scuola quest'anno parteciperà a:",
-            options: [
-                "un corso di cucina per genitori",
-                "una mostra di libri usati",
-                "un gemellaggio con una scuola straniera",
-                "un campionato di calcio tra classi"
-            ],
+            options: ["una mostra di libri usati","un corso di cucina per genitori","un gemellaggio con una scuola straniera","un campionato di calcio tra classi"],
             answer: 2,
             page: "8",
             explain: "الأستاذ في ص٨: «quest'anno la nostra scuola parteciperà ai seguenti progetti: il gemellaggio con una scuola straniera...»."
@@ -1257,13 +892,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "سهل",
             text: "Nel dialogo, quando si terrà la gara finale del concorso musicale?",
-            options: [
-                "a dicembre",
-                "a maggio",
-                "a settembre",
-                "a giugno"
-            ],
-            answer: 1,
+            options: ["a settembre","a dicembre","a giugno","a maggio"],
+            answer: 3,
             page: "8",
             explain: "الأستاذ يقول: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!»"
         },
@@ -1274,12 +904,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Nel dialogo, che cosa farà ogni gruppo alla gara finale?",
-            options: [
-                "canterà una canzone",
-                "suonerà un brano classico",
-                "presenterà una mostra",
-                "leggerà una poesia"
-            ],
+            options: ["canterà una canzone","leggerà una poesia","suonerà un brano classico","presenterà una mostra"],
             answer: 0,
             page: "8",
             explain: "الأستاذ في ص٨: «Alla gara finale, a maggio, ogni gruppo canterà una canzone!»"
@@ -1291,13 +916,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "سهل",
             text: "Nel dialogo, che cosa farà Dino nel gruppo musicale?",
-            options: [
-                "canterà una canzone",
-                "suonerà la chitarra",
-                "sceglierà il gruppo",
-                "sarà il manager del gruppo"
-            ],
-            answer: 3,
+            options: ["canterà una canzone","sarà il manager del gruppo","suonerà la chitarra","sceglierà il gruppo"],
+            answer: 1,
             page: "8",
             explain: "دينو يقول: «io sarò il manager del gruppo quindi potete stare tranquilli: vinceremo noi!»"
         },
@@ -1308,12 +928,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Nel dialogo, il progetto di educazione ambientale prevede di:",
-            options: [
-                "cantare in un concorso tra le scuole",
-                "fare lezioni di cucina a scuola",
-                "pulire un bosco vicino a casa di una studentessa",
-                "organizzare una mostra di fotografia"
-            ],
+            options: ["cantare in un concorso tra le scuole","fare lezioni di cucina a scuola","pulire un bosco vicino a casa di una studentessa","organizzare una mostra di fotografia"],
             answer: 2,
             page: "8",
             explain: "أحد الطلاب يقول عن مشروع التربية البيئية: «Potremo pulire un bosco! Magari quello vicino a casa mia»."
@@ -1325,13 +940,8 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "Nel dialogo, il concorso musicale è organizzato:",
-            options: [
-                "tra i professori di musica",
-                "tra le scuole della città",
-                "tra le classi della stessa scuola",
-                "tra scuole di paesi diversi"
-            ],
-            answer: 1,
+            options: ["tra le classi della stessa scuola","tra scuole di paesi diversi","tra i professori di musica","tra le scuole della città"],
+            answer: 3,
             page: "8",
             explain: "الأستاذ في ص٨ يتحدث عن «un concorso musicale tra le scuole della città»."
         },
@@ -1342,12 +952,7 @@ export const bank: Bank = {
             topic: "Unità 1",
             level: "متوسط",
             text: "A pagina 12, l'immagine del tablet con la rivista illustra:",
-            options: [
-                "non dover portare tanti libri",
-                "studiare in modo divertente",
-                "parlare una sola lingua",
-                "vivere sulla Luna"
-            ],
+            options: ["non dover portare tanti libri","studiare in modo divertente","vivere sulla Luna","parlare una sola lingua"],
             answer: 0,
             page: "12",
             explain: "التعليق رقم ٦ في ص١٢: «...non dover portare tanti libri» بجانب صورة التابلت."
@@ -1359,13 +964,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Il futuro composto si forma con:",
-            options: [
-                "l'ausiliare essere o avere al futuro semplice + il participio passato",
-                "l'ausiliare essere o avere al presente + il participio passato",
-                "il participio passato + l'ausiliare al passato prossimo",
-                "solo il participio passato del verbo"
-            ],
-            answer: 0,
+            options: ["solo il participio passato del verbo","l'ausiliare essere o avere al futuro semplice + il participio passato","l'ausiliare essere o avere al presente + il participio passato","il participio passato + l'ausiliare al passato prossimo"],
+            answer: 1,
             page: "85",
             explain: "الفوتورو كومبوستو = مساعد essere أو avere في المستقبل البسيط + اسم المفعول (participio passato)."
         },
@@ -1376,13 +976,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa al futuro composto: «Dopo che ___ (io-finire) i compiti, uscirò.»",
-            options: [
-                "avevo finito",
-                "finirò",
-                "avrei finito",
-                "avrò finito"
-            ],
-            answer: 3,
+            options: ["avevo finito","finirò","avrò finito","avrei finito"],
+            answer: 2,
             page: "14",
             explain: "الجملة في ص١٤: Dopo che avrò finito la scuola... farò un viaggio، والفعل finire يأخذ avere."
         },
@@ -1393,13 +988,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa al futuro composto: «Quando ___ (noi-arrivare) a scuola, ti chiamerò.»",
-            options: [
-                "eravamo arrivati",
-                "saremmo arrivati",
-                "saremo arrivati",
-                "arriveremo"
-            ],
-            answer: 2,
+            options: ["eravamo arrivati","saremmo arrivati","arriveremo","saremo arrivati"],
+            answer: 3,
             page: "14",
             explain: "في جدول ص١٤: saremo/sarete/saranno arrivati/e، و arrivare يأخذ essere."
         },
@@ -1410,13 +1000,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa al futuro composto: «Ti scriverò non appena ___ (io-tornare) a casa.»",
-            options: [
-                "sarei tornato",
-                "sarò tornato",
-                "tornerò",
-                "ero tornato"
-            ],
-            answer: 1,
+            options: ["sarò tornato","tornerò","sarei tornato","ero tornato"],
+            answer: 0,
             page: "14",
             explain: "في جدول ص١٤: sarò/sarai/sarà tornato/a، و tornare يأخذ essere."
         },
@@ -1427,13 +1012,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Completa al futuro composto: «Giulia e Sara ___ (arrivare) prima di mezzanotte.»",
-            options: [
-                "saranno arrivate",
-                "sarà arrivato",
-                "arriveranno",
-                "saranno arrivato"
-            ],
-            answer: 0,
+            options: ["saranno arrivato","saranno arrivate","sarà arrivato","arriveranno"],
+            answer: 1,
             page: "14",
             explain: "مع essere يتطابق اسم المفعول مع الفاعل: saremo/sarete/saranno arrivati/e، والفاعل مؤنث جمع."
         },
@@ -1444,13 +1024,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Il futuro composto indica:",
-            options: [
-                "un'azione passata che si ripete nel presente",
-                "un'azione che accade nello stesso momento di un'altra",
-                "un ordine dato nel presente",
-                "un'azione futura che accade prima di un'altra azione futura"
-            ],
-            answer: 3,
+            options: ["un'azione che accade nello stesso momento di un'altra","un'azione passata che si ripete nel presente","un'azione futura che accade prima di un'altra azione futura","un ordine dato nel presente"],
+            answer: 2,
             page: "85",
             explain: "الفوتورو كومبوستو يعبّر عن حدث مستقبلي يقع قبل حدث مستقبلي آخر."
         },
@@ -1461,13 +1036,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "سهل",
             text: "Quale di queste parole è un segno zodiacale italiano?",
-            options: [
-                "Caporale",
-                "Capriccio",
-                "Capricorno",
-                "Cappuccino"
-            ],
-            answer: 2,
+            options: ["Cappuccino","Capriccio","Caporale","Capricorno"],
+            answer: 3,
             page: "15",
             explain: "أسماء الأبراج في ص١٥: Vergine, Toro, Gemelli, Leone, Scorpione, Ariete, Capricorno, Acquario, Sagittario, Bilancia, Pesci, Cancro."
         },
@@ -1478,13 +1048,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Quale grafia è corretta per il segno zodiacale dell'acqua?",
-            options: [
-                "Acquaruio",
-                "Acquario",
-                "Aquario",
-                "Acuario"
-            ],
-            answer: 1,
+            options: ["Acquario","Acuario","Acquaruio","Aquario"],
+            answer: 0,
             page: "15",
             explain: "الكتاب يكتب الاسم Acquario بالـ cqu."
         },
@@ -1495,13 +1060,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Secondo le descrizioni del carattere a pagina 16, chi «ha una grande fantasia» è:",
-            options: [
-                "creativo",
-                "timido",
-                "realista",
-                "paziente"
-            ],
-            answer: 0,
+            options: ["realista","creativo","timido","paziente"],
+            answer: 1,
             page: "16",
             explain: "الوصف رقم ٧ في ص١٦: Sei creativo e hai una grande fantasia."
         },
@@ -1512,13 +1072,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Secondo le descrizioni del carattere a pagina 16, chi «sa risolvere problemi» è:",
-            options: [
-                "logico",
-                "romantico",
-                "ottimista",
-                "forte"
-            ],
-            answer: 3,
+            options: ["logico","ottimista","forte","romantico"],
+            answer: 2,
             page: "16",
             explain: "الوصف رقم ١٢ في ص١٦: Sei forte e sai risolvere problemi."
         },
@@ -1529,13 +1084,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Secondo la descrizione 3 di pagina 16, alla persona descritta non piace:",
-            options: [
-                "essere ottimista",
-                "fare progetti",
-                "quando gli altri le dicono cosa fare",
-                "l'avventura"
-            ],
-            answer: 2,
+            options: ["fare progetti","l'avventura","essere ottimista","quando gli altri le dicono cosa fare"],
+            answer: 3,
             page: "16",
             explain: "الوصف رقم ٣ في ص١٦: Ti piace l'avventura. Sei ottimista, ma non ti piace quando gli altri ti dicono cosa fare."
         },
@@ -1546,13 +1096,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "سهل",
             text: "Per chiedere conferma in italiano si usa:",
-            options: [
-                "Dico sul serio...",
-                "È vero che...?",
-                "Ma certo che...",
-                "Ti giuro..."
-            ],
-            answer: 1,
+            options: ["È vero che...?","Ma certo che...","Ti giuro...","Dico sul serio..."],
+            answer: 0,
             page: "17",
             explain: "في ص١٧: chiedere conferma ← Ma veramente...? / Ma sul serio...? / È vero che...? / Davvero...? / Ma dai!"
         },
@@ -1563,13 +1108,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "سهل",
             text: "Per confermare in italiano si usa:",
-            options: [
-                "Ma certo che...",
-                "Ma veramente...?",
-                "Davvero...?",
-                "Ma sul serio...?"
-            ],
-            answer: 0,
+            options: ["Ma sul serio...?","Ma certo che...","Ma veramente...?","Davvero...?"],
+            answer: 1,
             page: "17",
             explain: "في ص١٧: confermare ← Ma certo che... / Scherzi? / Chiaro! / Ti giuro... / Dico sul serio..."
         },
@@ -1580,13 +1120,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Quale di queste espressioni NON serve a confermare?",
-            options: [
-                "Chiaro!",
-                "Ti giuro...",
-                "Dico sul serio...",
-                "Ma dai!"
-            ],
-            answer: 3,
+            options: ["Chiaro!","Ti giuro...","Ma dai!","Dico sul serio..."],
+            answer: 2,
             page: "17",
             explain: "Ma dai! مذكورة في ص١٧ ضمن عبارات طلب التأكيد (chiedere conferma)، لا ضمن عبارات التأكيد."
         },
@@ -1597,13 +1132,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Nel dialogo, quale strumento suona Giulia?",
-            options: [
-                "il basso",
-                "il pianoforte",
-                "la chitarra",
-                "la batteria"
-            ],
-            answer: 2,
+            options: ["il basso","il pianoforte","la batteria","la chitarra"],
+            answer: 3,
             page: "13",
             explain: "في ص١٣ يقول أحدهم: «Giulia è brava con la chitarra»."
         },
@@ -1614,13 +1144,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Nel dialogo, secondo i ragazzi la cosa più difficile è:",
-            options: [
-                "leggere le note",
-                "cantare bene",
-                "suonare la chitarra",
-                "suonare la batteria"
-            ],
-            answer: 1,
+            options: ["cantare bene","suonare la chitarra","suonare la batteria","leggere le note"],
+            answer: 0,
             page: "13",
             explain: "في ص١٣: «la cosa più difficile è cantare bene»."
         },
@@ -1631,13 +1156,8 @@ export const bank: Bank = {
             topic: "Unità 2",
             level: "متوسط",
             text: "Nel dialogo, uno dei ragazzi racconta di aver fatto tre anni di:",
-            options: [
-                "conservatorio",
-                "scuola serale di musica",
-                "teatro",
-                "coro della chiesa"
-            ],
-            answer: 0,
+            options: ["scuola serale di musica","conservatorio","coro della chiesa","teatro"],
+            answer: 1,
             page: "13",
             explain: "في ص١٣: «prima di scegliere il calcio, ho fatto tre anni di conservatorio»."
         },
@@ -1648,13 +1168,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Chi accompagna Alessia a casa? — ___ accompagna un amico.»",
-            options: [
-                "La",
-                "Lo",
-                "Le",
-                "Li"
-            ],
-            answer: 0,
+            options: ["Le","Lo","La","Li"],
+            answer: 2,
             page: "24",
             explain: "اسم مؤنث مفرد (Alessia) ← الضمير المباشر la."
         },
@@ -1665,12 +1180,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Chi vedrà Paolo e Dino oggi? — ___ vedrò io.»",
-            options: [
-                "Le",
-                "Lo",
-                "La",
-                "Li"
-            ],
+            options: ["Le","Lo","La","Li"],
             answer: 3,
             page: "24",
             explain: "مفعول به مذكر جمع (Paolo e Dino) ← li."
@@ -1682,13 +1192,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Quando incontri le tue amiche? — ___ incontro oggi.»",
-            options: [
-                "La",
-                "Loro",
-                "Le",
-                "Li"
-            ],
-            answer: 2,
+            options: ["Le","Li","La","Loro"],
+            answer: 0,
             page: "24",
             explain: "مفعول به مؤنث جمع (le amiche) ← le."
         },
@@ -1699,12 +1204,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Conosci anche tu Carlo? — Sì, ___ conosco bene.»",
-            options: [
-                "gli",
-                "lo",
-                "la",
-                "li"
-            ],
+            options: ["li","lo","gli","la"],
             answer: 1,
             page: "24",
             explain: "Carlo مذكر مفرد ← lo."
@@ -1716,13 +1216,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Pronto, mi senti? — ___ sento male.»",
-            options: [
-                "Ti",
-                "Mi",
-                "Ci",
-                "Vi"
-            ],
-            answer: 0,
+            options: ["Ci","Vi","Ti","Mi"],
+            answer: 2,
             page: "24",
             explain: "المتكلم يجيب المخاطب: ti sento male."
         },
@@ -1733,12 +1228,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Per anni suonavano il pianoforte. — Davvero? Non ___ .»",
-            options: [
-                "ne sapevo",
-                "lo saprò",
-                "lo so",
-                "lo sapevo"
-            ],
+            options: ["lo saprò","lo so","ne sapevo","lo sapevo"],
             answer: 3,
             page: "24",
             explain: "للتعبير عن عدم معرفة شيء في الماضي نستخدم lo sapevo، وفي الحاضر lo so، وفي المستقبل lo saprò."
@@ -1750,13 +1240,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Secondo la pagina «in questa unità», gli studenti imparano a:",
-            options: [
-                "raccontare un viaggio",
-                "scrivere una ricetta",
-                "esprimere gioia, rammarico o disappunto",
-                "descrivere il proprio carattere"
-            ],
-            answer: 2,
+            options: ["esprimere gioia, rammarico o disappunto","scrivere una ricetta","descrivere il proprio carattere","raccontare un viaggio"],
+            answer: 0,
             page: "21",
             explain: "صفحة ٢١: impariamo a esprimere gioia, rammarico o disappunto; a offrire, accettare e rifiutare collaborazione o aiuto."
         },
@@ -1767,12 +1252,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Nel dialogo, perché i ragazzi pensano di fare le prove nella casa in campagna di Dino?",
-            options: [
-                "perché la casa ha una sala di registrazione",
-                "perché lì non daranno fastidio a nessuno",
-                "perché la casa è più grande della scuola",
-                "perché il padre di Dino è un musicista famoso"
-            ],
+            options: ["perché la casa ha una sala di registrazione","perché lì non daranno fastidio a nessuno","perché il padre di Dino è un musicista famoso","perché la casa è più grande della scuola"],
             answer: 1,
             page: "22",
             explain: "دينو في ص٢٢: «Possiamo andare alla casa che hanno i miei in campagna... e lì non daremo fastidio a nessuno»."
@@ -1784,13 +1264,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Nel dialogo, dove si trova la casa in campagna?",
-            options: [
-                "vicino a Sesto Fiorentino, in mezzo al verde",
-                "in centro a Firenze",
-                "sulla costa, vicino al mare",
-                "in montagna, sopra le nuvole"
-            ],
-            answer: 0,
+            options: ["in centro a Firenze","in montagna, sopra le nuvole","vicino a Sesto Fiorentino, in mezzo al verde","sulla costa, vicino al mare"],
+            answer: 2,
             page: "22",
             explain: "دينو في ص٢٢: «La casa è vicino a Sesto Fiorentino, praticamente in mezzo al verde»."
         },
@@ -1801,12 +1276,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Nel dialogo, chi suonava la tastiera da giovane?",
-            options: [
-                "la madre di Alessia",
-                "il professore di musica",
-                "la nonna di Giulia",
-                "il padre di Dino"
-            ],
+            options: ["la madre di Alessia","il professore di musica","la nonna di Giulia","il padre di Dino"],
             answer: 3,
             page: "22",
             explain: "في ص٢٢: «Tuo padre suona la tastiera?» — «La suonava da giovane»."
@@ -1818,13 +1288,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Nel dialogo, come pensano di arrivare alla casa in campagna?",
-            options: [
-                "con la macchina di Giulia",
-                "in bicicletta",
-                "con il padre di Dino, se riescono a convincerlo",
-                "con il treno della scuola"
-            ],
-            answer: 2,
+            options: ["con il padre di Dino, se riescono a convincerlo","in bicicletta","con la macchina di Giulia","con il treno della scuola"],
+            answer: 0,
             page: "22",
             explain: "دينو في ص٢٢: «Forse ci può portare mio padre... Lo devo ancora convincere»."
         },
@@ -1835,12 +1300,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Nel dialogo, «non essere portato per qualcosa» significa:",
-            options: [
-                "non avere paura di quella cosa",
-                "non avere attitudine per quella cosa",
-                "non avere tempo per quella cosa",
-                "non avere voglia di quella cosa"
-            ],
+            options: ["non avere paura di quella cosa","non avere attitudine per quella cosa","non avere tempo per quella cosa","non avere voglia di quella cosa"],
             answer: 1,
             page: "23",
             explain: "من تمارين ص٢٣: «ho capito che non era per niente portato per la pittura»."
@@ -1852,13 +1312,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Uno che sull'autobus parla ad alta voce probabilmente ___ a tutti.»",
-            options: [
-                "dà fastidio",
-                "dà una mano",
-                "fa fortuna",
-                "dà ragione"
-            ],
-            answer: 0,
+            options: ["dà ragione","fa fortuna","dà fastidio","dà una mano"],
+            answer: 2,
             page: "23",
             explain: "من تمارين ص٢٣: dà fastidio a tutti، أي يضايق الجميع."
         },
@@ -1869,12 +1324,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Completa: «Non amo le feste, non mi piace stare ___ tanta gente!»",
-            options: [
-                "in fondo a",
-                "al posto di",
-                "per conto di",
-                "in mezzo a"
-            ],
+            options: ["in fondo a","per conto di","al posto di","in mezzo a"],
             answer: 3,
             page: "23",
             explain: "من تمارين ص٢٣: stare in mezzo a tanta gente، أي بين كثير من الناس."
@@ -1886,13 +1336,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "سهل",
             text: "Quale di queste espressioni esprime gioia?",
-            options: [
-                "Che brutta notizia!",
-                "Purtroppo no.",
-                "Che fortuna!",
-                "Peccato!"
-            ],
-            answer: 2,
+            options: ["Che fortuna!","Peccato!","Che brutta notizia!","Purtroppo no."],
+            answer: 0,
             page: "25",
             explain: "في ص٢٥، dentro «Esprimere gioia»: Che bella idea!, Che bella sorpresa!, Che fortuna!"
         },
@@ -1903,12 +1348,7 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "سهل",
             text: "Quale di queste espressioni esprime rammarico o disappunto?",
-            options: [
-                "Volentieri!",
-                "Peccato!",
-                "Che bella idea!",
-                "Che fortuna!"
-            ],
+            options: ["Volentieri!","Peccato!","Che bella idea!","Che fortuna!"],
             answer: 1,
             page: "25",
             explain: "في ص٢٥، dentro «Esprimere rammarico, disappunto»: Peccato!, Che brutta notizia!"
@@ -1920,13 +1360,8 @@ export const bank: Bank = {
             topic: "Unità 3",
             level: "متوسط",
             text: "Quale di questi fattori NON è elencato tra quelli positivi per il pianeta a pagina 26?",
-            options: [
-                "il taglio delle foreste",
-                "il riciclaggio",
-                "l'energia eolica",
-                "l'uso della bici"
-            ],
-            answer: 0,
+            options: ["l'uso della bici","l'energia eolica","il taglio delle foreste","il riciclaggio"],
+            answer: 2,
             page: "26",
             explain: "العوامل المذكورة في ص٢٦: riciclaggio, risparmio di acqua, energia eolica, lampadine led, protezione delle foreste, energia solare, uso dei mezzi pubblici, uso della bici, auto elettriche."
         },
@@ -1937,13 +1372,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Quella ragazza ___ ho vista proprio ieri.»",
-            options: [
-                "l'",
-                "la",
-                "le",
-                "li"
-            ],
-            answer: 0,
+            options: ["li","la","le","l'"],
+            answer: 3,
             page: "28",
             explain: "قبل ho يُختصر الضمير: l'ho vista، والمفعول مؤنث مفرد فيتطابق اسم المفعول (vista)."
         },
@@ -1954,13 +1384,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Quei ragazzi ___ ho incontrati la settimana scorsa.»",
-            options: [
-                "le",
-                "lo",
-                "l'",
-                "li"
-            ],
-            answer: 3,
+            options: ["li","lo","le","l'"],
+            answer: 0,
             page: "28",
             explain: "مذكر جمع ← li، واسم المفعول يتطابق: incontrati."
         },
@@ -1971,13 +1396,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa con il pronome diretto: «Quelle ragazze ___ ho invitate a casa mia.»",
-            options: [
-                "la",
-                "l'",
-                "le",
-                "li"
-            ],
-            answer: 2,
+            options: ["la","le","l'","li"],
+            answer: 1,
             page: "28",
             explain: "مؤنث جمع ← le، واسم المفعول يتطابق: invitate."
         },
@@ -1988,13 +1408,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa con il partitivo: «Quanti sms ricevi al giorno? — ___ ricevo tanti.»",
-            options: [
-                "Ci",
-                "Ne",
-                "Lo",
-                "Li"
-            ],
-            answer: 1,
+            options: ["Ci","Li","Ne","Lo"],
+            answer: 2,
             page: "28",
             explain: "عند السؤال عن الكمية نستخدم الضمير الجزئي ne: Ne ricevo tanti."
         },
@@ -2005,13 +1420,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Non ho il biglietto per il ritorno: devo ___ uno anche per il ritorno.»",
-            options: [
-                "comprarne",
-                "comprarlo",
-                "comprarci",
-                "comprarli"
-            ],
-            answer: 0,
+            options: ["comprarci","comprarlo","comprarli","comprarne"],
+            answer: 3,
             page: "29",
             explain: "مع الفعل المشروط (dovere) يلتحق ne بالمصدر: devo comprarne uno."
         },
@@ -2022,13 +1432,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Completa: «Hai le borse pesanti? ___ posso portare un paio io.»",
-            options: [
-                "Le",
-                "Li",
-                "La",
-                "Ne"
-            ],
-            answer: 3,
+            options: ["Ne","Li","Le","La"],
+            answer: 0,
             page: "29",
             explain: "من ص٢٩: Ne posso portare un paio io، والضمير ne يعوّض عن الكمية."
         },
@@ -2039,13 +1444,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "سهل",
             text: "Nell'autovalutazione, quale espressione corrisponde a «offrire aiuto»?",
-            options: [
-                "Peccato!",
-                "Questa volta arriverò in orario.",
-                "Vuoi una mano?",
-                "Che bella sorpresa!"
-            ],
-            answer: 2,
+            options: ["Peccato!","Vuoi una mano?","Questa volta arriverò in orario.","Che bella sorpresa!"],
+            answer: 1,
             page: "34",
             explain: "في ص٣٤: offrire aiuto ← Vuoi una mano?"
         },
@@ -2056,13 +1456,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "سهل",
             text: "Nell'autovalutazione, quale espressione corrisponde a «accettare collaborazione»?",
-            options: [
-                "No, non lo so ancora.",
-                "Volentieri!",
-                "Peccato!",
-                "Mi dispiace, ne ho preso solo uno."
-            ],
-            answer: 1,
+            options: ["Peccato!","No, non lo so ancora.","Volentieri!","Mi dispiace, ne ho preso solo uno."],
+            answer: 2,
             page: "34",
             explain: "في ص٣٤: accettare collaborazione ← Volentieri!"
         },
@@ -2073,13 +1468,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Nell'autovalutazione, quale espressione corrisponde a «esprimere gioia»?",
-            options: [
-                "Che bella sorpresa!",
-                "Vuoi una mano?",
-                "Questa volta arriverò in orario.",
-                "Purtroppo non puoi aiutarmi."
-            ],
-            answer: 0,
+            options: ["Purtroppo non puoi aiutarmi.","Questa volta arriverò in orario.","Vuoi una mano?","Che bella sorpresa!"],
+            answer: 3,
             page: "34",
             explain: "في ص٣٤: esprimere gioia ← Che bella sorpresa!"
         },
@@ -2090,13 +1480,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Nell'autovalutazione, quale espressione corrisponde a «fare promesse»?",
-            options: [
-                "Che bella sorpresa!",
-                "Vuoi una mano?",
-                "Volentieri!",
-                "Questa volta arriverò in orario."
-            ],
-            answer: 3,
+            options: ["Questa volta arriverò in orario.","Che bella sorpresa!","Volentieri!","Vuoi una mano?"],
+            answer: 0,
             page: "34",
             explain: "في ص٣٤: fare promesse ← Questa volta arriverò in orario."
         },
@@ -2107,13 +1492,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Per offrire aiuto in modo formale si dice:",
-            options: [
-                "Posso fare qualcosa per te?",
-                "Vuoi una mano?",
-                "La posso aiutare?",
-                "Ti posso aiutare?"
-            ],
-            answer: 2,
+            options: ["Vuoi una mano?","La posso aiutare?","Ti posso aiutare?","Posso fare qualcosa per te?"],
+            answer: 1,
             page: "29",
             explain: "في ص٢٩: La posso aiutare? مع صيغة الاحترام، و «Signorina, ha dei problemi?»."
         },
@@ -2124,13 +1504,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Per accettare un aiuto con gentilezza si dice:",
-            options: [
-                "Sono solo di cattivo umore.",
-                "Grazie, molto gentile.",
-                "No, grazie!",
-                "Purtroppo non puoi aiutarmi."
-            ],
-            answer: 1,
+            options: ["Sono solo di cattivo umore.","Purtroppo non puoi aiutarmi.","Grazie, molto gentile.","No, grazie!"],
+            answer: 2,
             page: "29",
             explain: "من العبارات في ص٢٩: Grazie, molto gentile."
         },
@@ -2141,13 +1516,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Secondo «Tutti in bici!», la bicicletta è:",
-            options: [
-                "ecologica, economica e fa bene alla salute",
-                "veloce, rumorosa e costosa",
-                "comoda solo in montagna",
-                "utile solo agli studenti"
-            ],
-            answer: 0,
+            options: ["veloce, rumorosa e costosa","utile solo agli studenti","comoda solo in montagna","ecologica, economica e fa bene alla salute"],
+            answer: 3,
             page: "33",
             explain: "أول جملة في ص٣٣: La bicicletta è ecologica, economica e fa bene alla salute!"
         },
@@ -2158,13 +1528,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Secondo «Tutti in bici!», quanti italiani dai 14 anni in su usano la bici almeno 2-3 volte a settimana?",
-            options: [
-                "circa il 10%",
-                "circa il 50%",
-                "circa il 70%",
-                "circa il 30%"
-            ],
-            answer: 3,
+            options: ["circa il 30%","circa il 50%","circa il 70%","circa il 10%"],
+            answer: 0,
             page: "33",
             explain: "في ص٣٣: circa il 30% degli italiani dai 14 anni in su la utilizza almeno 2-3 volte a settimana."
         },
@@ -2175,13 +1540,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Nel testo di pagina 33, le «bombe ecologiche» sono:",
-            options: [
-                "le biciclette vecchie",
-                "i rifiuti delle fabbriche",
-                "i rifiuti tecnologici",
-                "i sacchetti di plastica"
-            ],
-            answer: 2,
+            options: ["i rifiuti delle fabbriche","i rifiuti tecnologici","i sacchetti di plastica","le biciclette vecchie"],
+            answer: 1,
             page: "33",
             explain: "في ص٣٣: i rifiuti tecnologici sono considerati delle vere «bombe ecologiche»."
         },
@@ -2192,13 +1552,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Secondo «Conosciamo l'Italia», il Parco Nazionale dello Stelvio è:",
-            options: [
-                "un parco solo per le bici",
-                "il più grande d'Italia",
-                "il più piccolo d'Europa",
-                "il secondo d'Italia"
-            ],
-            answer: 1,
+            options: ["il secondo d'Italia","il più piccolo d'Europa","il più grande d'Italia","un parco solo per le bici"],
+            answer: 2,
             page: "32",
             explain: "في ص٣٢: Il Parco Nazionale dello Stelvio, sulle Alpi, è il più grande d'Italia."
         },
@@ -2209,13 +1564,8 @@ export const bank: Bank = {
             topic: "Unità 4",
             level: "متوسط",
             text: "Quale associazione ambientalista è citata a pagina 32?",
-            options: [
-                "Legambiente",
-                "Italia Nostra",
-                "Slow Food",
-                "Croce Rossa"
-            ],
-            answer: 0,
+            options: ["Slow Food","Italia Nostra","Croce Rossa","Legambiente"],
+            answer: 3,
             page: "32",
             explain: "في ص٣٢: le grandi associazioni ambientalistiche: Legambiente, Greenpeace Italia e WWF Italia."
         },
@@ -2226,12 +1576,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa con il riflessivo: «Io ___ sveglio molto presto.»",
-            options: [
-                "mi",
-                "ti",
-                "si",
-                "ci"
-            ],
+            options: ["mi","ci","ti","si"],
             answer: 0,
             page: "38",
             explain: "svegliarsi: mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano."
@@ -2243,13 +1588,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa con il riflessivo: «Voi ___ svegliate alle sette.»",
-            options: [
-                "ci",
-                "si",
-                "mi",
-                "vi"
-            ],
-            answer: 3,
+            options: ["ci","vi","si","mi"],
+            answer: 1,
             page: "38",
             explain: "ضمير الجمع المخاطب مع الفعل الانعكاسي: voi vi svegliate."
         },
@@ -2260,12 +1600,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa con il riflessivo: «Loro ___ svegliano sempre alla stessa ora.»",
-            options: [
-                "vi",
-                "mi",
-                "si",
-                "ci"
-            ],
+            options: ["mi","ci","si","vi"],
             answer: 2,
             page: "38",
             explain: "ضمير الجمع الغائب: loro si svegliano."
@@ -2277,13 +1612,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «Io ti vedo spesso, tu mi vedi spesso» = «Noi ___ spesso.»",
-            options: [
-                "ci vedono",
-                "ci vediamo",
-                "si vedono",
-                "vi vedete"
-            ],
-            answer: 1,
+            options: ["vi vedete","ci vedono","si vedono","ci vediamo"],
+            answer: 3,
             page: "38",
             explain: "الفعل الانعكاسي المتبادل: (noi) Ci vediamo spesso."
         },
@@ -2294,12 +1624,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «Piero guarda Lisa, Lisa guarda Piero» = «Piero e Lisa ___ .»",
-            options: [
-                "si guardano",
-                "ci guardiamo",
-                "si guarda",
-                "vi guardate"
-            ],
+            options: ["si guardano","vi guardate","si guarda","ci guardiamo"],
             answer: 0,
             page: "38",
             explain: "من جدول ص٣٨: Piero guarda Lisa, Lisa guarda Piero = Piero e Lisa si guardano."
@@ -2311,13 +1636,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Completa: «Quando sono molto stanca, ___ davanti alla tv.»",
-            options: [
-                "si addormenta",
-                "mi addormenta",
-                "ci addormentiamo",
-                "mi addormento"
-            ],
-            answer: 3,
+            options: ["mi addormenta","mi addormento","si addormenta","ci addormentiamo"],
+            answer: 1,
             page: "38",
             explain: "من تمرين ص٣٨: Quando sono molto stanca, mi addormento davanti alla tv!"
         },
@@ -2328,12 +1648,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Secondo la pagina «in questa unità», gli studenti imparano a:",
-            options: [
-                "parlare della salute e dei rimedi naturali",
-                "descrivere la propria famiglia e i propri amici",
-                "parlare di spese e negozi e a chiedere ed esprimere un parere",
-                "raccontare un viaggio e descrivere un paesaggio"
-            ],
+            options: ["parlare della salute e dei rimedi naturali","raccontare un viaggio e descrivere un paesaggio","parlare di spese e negozi e a chiedere ed esprimere un parere","descrivere la propria famiglia e i propri amici"],
             answer: 2,
             page: "35",
             explain: "صفحة ٣٥: impariamo a parlare di spese e negozi, a chiedere ed esprimere un parere, a parlare di colori e abbigliamento, a fissare un appuntamento."
@@ -2345,13 +1660,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, dove pensano di andare a fare spese?",
-            options: [
-                "al centro commerciale fuori città",
-                "al nuovo centro commerciale dietro il Duomo",
-                "al mercato del paese",
-                "in un negozio vicino alla scuola"
-            ],
-            answer: 1,
+            options: ["in un negozio vicino alla scuola","al mercato del paese","al centro commerciale fuori città","al nuovo centro commerciale dietro il Duomo"],
+            answer: 3,
             page: "36",
             explain: "في ص٣٦: «Al nuovo centro commerciale, sai quello che si trova dietro il Duomo»."
         },
@@ -2362,12 +1672,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, a che ora si danno appuntamento alla fine?",
-            options: [
-                "alle 10 e mezza",
-                "alle 9 e mezza",
-                "alle 11 e mezza",
-                "alle 12 e mezza"
-            ],
+            options: ["alle 10 e mezza","alle 11 e mezza","alle 9 e mezza","alle 12 e mezza"],
             answer: 0,
             page: "36",
             explain: "في نهاية ص٣٦: «domani a che ora ci diamo appuntamento? Alle 11 e mezza?» — «Alle 10 e mezza!!!»"
@@ -2379,13 +1684,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, una delle ragazze vuole comprare:",
-            options: [
-                "una borsa nuova",
-                "un vestito per il concorso",
-                "un paio di jeans",
-                "un paio di scarpe"
-            ],
-            answer: 3,
+            options: ["un vestito per il concorso","un paio di scarpe","un paio di jeans","una borsa nuova"],
+            answer: 1,
             page: "36",
             explain: "في ص٣٦: «Veramente sì, un paio di scarpe. Poi giriamo, mangiamo, sai»."
         },
@@ -2396,12 +1696,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, perché le ragazze cercano qualcosa per il concorso?",
-            options: [
-                "perché hanno già comprato tutto",
-                "perché il professore glielo ha chiesto",
-                "perché vogliono vestirsi tutti allo stesso modo",
-                "perché il regolamento lo impone"
-            ],
+            options: ["perché il regolamento lo impone","perché hanno già comprato tutto","perché vogliono vestirsi tutti allo stesso modo","perché il professore glielo ha chiesto"],
             answer: 2,
             page: "36",
             explain: "في ص٣٦: «perché non cerchiamo anche qualcosa per il concorso? non abbiamo detto che ci vestiamo tutti allo stesso modo?»"
@@ -2413,13 +1708,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, una delle proposte per il colore del gruppo è:",
-            options: [
-                "tutti di giallo",
-                "tutti di nero",
-                "tutti di rosso",
-                "tutti di verde"
-            ],
-            answer: 1,
+            options: ["tutti di giallo","tutti di rosso","tutti di verde","tutti di nero"],
+            answer: 3,
             page: "36",
             explain: "في ص٣٦: «siamo una rock band, possiamo vestirci tutti di nero, no?»"
         },
@@ -2430,12 +1720,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, quale idea mette d'accordo le ragazze?",
-            options: [
-                "jeans blu e magliette bianche con il nome del gruppo",
-                "tutti di nero con il nome del gruppo",
-                "tutti di bianco come la band della gelateria",
-                "un colore diverso per ognuna"
-            ],
+            options: ["jeans blu e magliette bianche con il nome del gruppo","un colore diverso per ognuna","tutti di nero con il nome del gruppo","tutti di bianco come la band della gelateria"],
             answer: 0,
             page: "36",
             explain: "في ص٣٦: «Magari jeans blu e magliette bianche... con sopra il nome del nostro gruppo!» — «È un'idea»."
@@ -2447,13 +1732,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, che cosa vuole fare una delle ragazze oltre a comprare?",
-            options: [
-                "andare al cinema",
-                "tornare a casa presto",
-                "studiare in biblioteca",
-                "girare e mangiare"
-            ],
-            answer: 3,
+            options: ["studiare in biblioteca","girare e mangiare","andare al cinema","tornare a casa presto"],
+            answer: 1,
             page: "36",
             explain: "في ص٣٦: «Poi giriamo, mangiamo, sai»."
         },
@@ -2464,12 +1744,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "متوسط",
             text: "Nel dialogo, perché una delle ragazze vuole svegliarsi tardi?",
-            options: [
-                "perché il centro apre tardi",
-                "perché deve aspettare sua sorella",
-                "perché si sente un po' stanca",
-                "perché ha studiato tutta la notte"
-            ],
+            options: ["perché deve aspettare sua sorella","perché ha studiato tutta la notte","perché si sente un po' stanca","perché il centro apre tardi"],
             answer: 2,
             page: "36",
             explain: "في ص٣٦: «Io vorrei svegliarmi tardi domattina, mi sento un po' stanca»."
@@ -2481,13 +1756,8 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "سهل",
             text: "Per chiedere un parere si dice:",
-            options: [
-                "Credo che sia...",
-                "Che ne pensi?",
-                "Secondo me, è...",
-                "Penso che sia..."
-            ],
-            answer: 1,
+            options: ["Penso che sia...","Secondo me, è...","Credo che sia...","Che ne pensi?"],
+            answer: 3,
             page: "39",
             explain: "في ص٣٩: chiedere un parere ← che ne pensi? / che ...? / cosa ne pensi di...?"
         },
@@ -2498,12 +1768,7 @@ export const bank: Bank = {
             topic: "Unità 5",
             level: "سهل",
             text: "Per esprimere un parere si dice:",
-            options: [
-                "Secondo me, è...",
-                "Che ne pensi?",
-                "Cosa ne pensi di...?",
-                "Che cosa ne dici di...?"
-            ],
+            options: ["Secondo me, è...","Che cosa ne dici di...?","Che ne pensi?","Cosa ne pensi di...?"],
             answer: 0,
             page: "39",
             explain: "في ص٣٩: esprimere un parere ← la ... molto / secondo me, è... / penso che sia... / credo che sia..."
@@ -2515,13 +1780,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa con l'ausiliare e il riflessivo: «Io ___ preparato in tempo.»",
-            options: [
-                "mi sono",
-                "si è",
-                "mi ho",
-                "sono mi"
-            ],
-            answer: 0,
+            options: ["mi ho","mi sono","sono mi","si è"],
+            answer: 1,
             page: "42",
             explain: "في الأزمنة المركبة الفعل الانعكاسي يأخذ essere: io mi sono preparato in tempo."
         },
@@ -2532,13 +1792,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Giorgia ___ sentita male.»",
-            options: [
-                "si ha",
-                "mi sono",
-                "si sono",
-                "si è"
-            ],
-            answer: 3,
+            options: ["si ha","mi sono","si è","si sono"],
+            answer: 2,
             page: "42",
             explain: "Giorgia (مفرد غائب) ← si è sentita male."
         },
@@ -2549,13 +1804,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Voi ___ fermati a Piazza Navona?»",
-            options: [
-                "si sono",
-                "ci siamo",
-                "vi siete",
-                "vi avete"
-            ],
-            answer: 2,
+            options: ["ci siamo","vi avete","si sono","vi siete"],
+            answer: 3,
             page: "42",
             explain: "Voi ← vi siete fermati a Piazza Navona?"
         },
@@ -2566,13 +1816,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Trasforma come nel modello: «Mi devo fermare per un attimo» →",
-            options: [
-                "Fermarmi devo per un attimo.",
-                "Devo fermarmi per un attimo.",
-                "Devo mi fermare per un attimo.",
-                "Mi devo fermarmi per un attimo."
-            ],
-            answer: 1,
+            options: ["Devo fermarmi per un attimo.","Fermarmi devo per un attimo.","Devo mi fermare per un attimo.","Mi devo fermarmi per un attimo."],
+            answer: 0,
             page: "44",
             explain: "مع الأفعال المودالية الضمير إما قبل الفعل المودالي أو في آخر المصدر: Mi devo fermare = Devo fermarmi."
         },
@@ -2583,13 +1828,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Completa: «Possiamo ___ stasera?» (vederci)",
-            options: [
-                "vederci",
-                "ci vedere",
-                "vederci noi",
-                "vedere ci"
-            ],
-            answer: 0,
+            options: ["vedere ci","vederci","vederci noi","ci vedere"],
+            answer: 1,
             page: "44",
             explain: "Possiamo vederci stasera? — الضمير في آخر المصدر."
         },
@@ -2600,13 +1840,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Trasforma al passato prossimo come nel modello: «Ci vediamo molto spesso. (anche ieri)» →",
-            options: [
-                "Ci abbiamo visto anche ieri.",
-                "Ci vediamo anche ieri.",
-                "Ci siamo veduti anche ieri spesso.",
-                "Ci siamo visti anche ieri."
-            ],
-            answer: 3,
+            options: ["Ci vediamo anche ieri.","Ci siamo veduti anche ieri spesso.","Ci siamo visti anche ieri.","Ci abbiamo visto anche ieri."],
+            answer: 2,
             page: "42",
             explain: "من تمرين ص٤٢: Ci vediamo molto spesso. (anche ieri) ↔ Ci siamo visti anche ieri."
         },
@@ -2617,13 +1852,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel dialogo, da quale negozio cominciano le ragazze?",
-            options: [
-                "da Stefanel",
-                "da Zara",
-                "da GEOX",
-                "da Nike"
-            ],
-            answer: 2,
+            options: ["da Nike","da Stefanel","da Zara","da GEOX"],
+            answer: 3,
             page: "41",
             explain: "في ص٤١: «Da dove cominciamo?» — «Da GEOX. Andiamo»."
         },
@@ -2634,13 +1864,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel dialogo, quanto costano le scarpe prima dello sconto?",
-            options: [
-                "29 euro",
-                "59 euro",
-                "50 euro",
-                "79 euro"
-            ],
-            answer: 1,
+            options: ["59 euro","29 euro","50 euro","79 euro"],
+            answer: 0,
             page: "41",
             explain: "في ص٤١: «Costano 59 euro, ma c'è un 15% di sconto»."
         },
@@ -2651,13 +1876,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel dialogo, qual è il prezzo delle scarpe dopo lo sconto?",
-            options: [
-                "50 euro e 19 centesimi",
-                "59 euro e 15 centesimi",
-                "45 euro",
-                "36 euro"
-            ],
-            answer: 0,
+            options: ["59 euro e 15 centesimi","50 euro e 19 centesimi","36 euro","45 euro"],
+            answer: 1,
             page: "41",
             explain: "في ص٤١: «quindi... 50 e 19 centesimi... 50»."
         },
@@ -2668,13 +1888,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel dialogo, che numero di scarpe porta una delle ragazze?",
-            options: [
-                "il 38",
-                "il 39",
-                "il 35",
-                "il 36"
-            ],
-            answer: 3,
+            options: ["il 35","il 38","il 36","il 39"],
+            answer: 2,
             page: "41",
             explain: "في ص٤١: «Certo, che numero porti?» — «Il 36»."
         },
@@ -2685,13 +1900,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel dialogo, in quali colori c'è la maglietta?",
-            options: [
-                "in rosso e verde",
-                "in rosa e giallo",
-                "in nero, bianco e blu",
-                "solo in bianco"
-            ],
-            answer: 2,
+            options: ["in rosso e verde","solo in bianco","in rosa e giallo","in nero, bianco e blu"],
+            answer: 3,
             page: "41",
             explain: "في ص٤١: «Questa maglietta c'è anche in blu?» — «Sì, in nero, bianco e blu»."
         },
@@ -2702,13 +1912,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel dialogo, quanto pagano le ragazze in totale?",
-            options: [
-                "88 euro",
-                "79 euro",
-                "59 euro",
-                "50 euro"
-            ],
-            answer: 1,
+            options: ["79 euro","50 euro","88 euro","59 euro"],
+            answer: 0,
             page: "41",
             explain: "في ص٤١: «Pagate insieme?» — «Eh... sì, ecco a lei. 79 euro, no?»"
         },
@@ -2719,13 +1924,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel testo «Moda e giovani», Milano è considerata:",
-            options: [
-                "la capitale della moda",
-                "la città più economica d'Italia",
-                "la capitale del cinema",
-                "la città dove si producono solo scarpe"
-            ],
-            answer: 0,
+            options: ["la città più economica d'Italia","la capitale della moda","la città dove si producono solo scarpe","la capitale del cinema"],
+            answer: 1,
             page: "47",
             explain: "في ص٤٧: «Milano è considerata la capitale della moda»."
         },
@@ -2736,13 +1936,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel testo, quanti adolescenti italiani vanno al centro commerciale almeno una volta alla settimana?",
-            options: [
-                "il 15%",
-                "il 30%",
-                "il 70%",
-                "il 50%"
-            ],
-            answer: 3,
+            options: ["il 30%","il 15%","il 50%","il 70%"],
+            answer: 2,
             page: "46",
             explain: "في ص٤٦: «i centri commerciali sono sempre più un punto d'incontro... il 50% ci va almeno 1 volta alla settimana»."
         },
@@ -2753,13 +1948,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "متوسط",
             text: "Nel testo, che cosa fanno gli adolescenti al centro commerciale?",
-            options: [
-                "tutti vanno solo per mangiare",
-                "la maggior parte va per studiare",
-                "solo la metà va per fare acquisti, gli altri per girare, vedere gente, mangiare",
-                "tutti vanno solo per fare acquisti"
-            ],
-            answer: 2,
+            options: ["tutti vanno solo per fare acquisti","tutti vanno solo per mangiare","la maggior parte va per studiare","solo la metà va per fare acquisti, gli altri per girare, vedere gente, mangiare"],
+            answer: 3,
             page: "46",
             explain: "في ص٤٦: «Solo la metà va al centro commerciale per fare acquisti, gli altri per girare, per vedere gente, per mangiare ecc.»."
         },
@@ -2770,13 +1960,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "سهل",
             text: "Per chiedere il prezzo in un negozio si dice:",
-            options: [
-                "Che numero porta?",
-                "Quant'è?",
-                "Che taglia è?",
-                "Di che colore è?"
-            ],
-            answer: 1,
+            options: ["Quant'è?","Che taglia è?","Che numero porta?","Di che colore è?"],
+            answer: 0,
             page: "43",
             explain: "في ص٤٣: chiedere il prezzo ← quant'è? / quanto viene? / quanto costa? / c'è lo sconto?"
         },
@@ -2787,13 +1972,8 @@ export const bank: Bank = {
             topic: "Unità 6",
             level: "سهل",
             text: "Per parlare della taglia si dice:",
-            options: [
-                "Che taglia è?",
-                "Quant'è?",
-                "C'è anche in blu?",
-                "È di moda!"
-            ],
-            answer: 0,
+            options: ["È di moda!","Che taglia è?","C'è anche in blu?","Quant'è?"],
+            answer: 1,
             page: "43",
             explain: "في ص٤٣: parlare del numero/della taglia ← che numero porta? / che taglia è? / è un po' stretto!"
         }

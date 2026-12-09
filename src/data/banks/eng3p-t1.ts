@@ -17,13 +17,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to Ahmed, identity is about:",
-            "options": [
-                "how other people see you",
-                "who you really are inside",
-                "the clothes you wear",
-                "being the loudest person in class"
-            ],
-            "answer": 1,
+            "options": ["who you really are inside","being the loudest person in class","how other people see you","the clothes you wear"],
+            "answer": 0,
             "explain": "أحمد يقرر أن الهوية ليست ما يراه الآخرون، بل من يكون الإنسان في داخله."
         },
         {
@@ -34,13 +29,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "How old is Ahmed?",
-            "options": [
-                "fifteen",
-                "thirteen",
-                "fourteen",
-                "sixteen"
-            ],
-            "answer": 0,
+            "options": ["sixteen","fifteen","thirteen","fourteen"],
+            "answer": 1,
             "explain": "يقول أحمد في النص إنه في الخامسة عشرة من عمره."
         },
         {
@@ -51,13 +41,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Where does Ahmed live?",
-            "options": [
-                "Cairo",
-                "Alexandria",
-                "Aswan",
-                "Giza"
-            ],
-            "answer": 3,
+            "options": ["Aswan","Cairo","Giza","Alexandria"],
+            "answer": 2,
             "explain": "يذكر النص أن أحمد يعيش في الجيزة."
         },
         {
@@ -68,13 +53,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which values does Ahmed's family value?",
-            "options": [
-                "money and fame",
-                "silence and obedience",
-                "hard work and kindness",
-                "travel and adventure"
-            ],
-            "answer": 2,
+            "options": ["silence and obedience","money and fame","travel and adventure","hard work and kindness"],
+            "answer": 3,
             "explain": "يقول أحمد إنه من أسرة تقدّر العمل الجاد واللطف."
         },
         {
@@ -85,13 +65,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Ahmed consider one of his strengths?",
-            "options": [
-                "speaking loudly",
-                "listening",
-                "drawing faces",
-                "playing football"
-            ],
-            "answer": 1,
+            "options": ["listening","drawing faces","speaking loudly","playing football"],
+            "answer": 0,
             "explain": "يقول أحمد إنه قد لا يكون أعلى صوتًا في الفصل، لكنه يرى أن الاستماع من نقاط قوته."
         },
         {
@@ -102,13 +77,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What sometimes makes Ahmed feel stressed?",
-            "options": [
-                "pressure from social media to change how he acts or dresses",
-                "too much homework",
-                "his marks in science",
-                "moving to a new school"
-            ],
-            "answer": 0,
+            "options": ["his marks in science","pressure from social media to change how he acts or dresses","too much homework","moving to a new school"],
+            "answer": 1,
             "explain": "يذكر أحمد أنه يشعر أحيانًا بالضغط من وسائل التواصل الاجتماعي لتغيير سلوكه أو ملبسه."
         },
         {
@@ -119,13 +89,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "In the text, being unique means being:",
-            "options": [
-                "strange",
-                "popular",
-                "perfect",
-                "real"
-            ],
-            "answer": 3,
+            "options": ["popular","perfect","real","strange"],
+            "answer": 2,
             "explain": "يقول أحمد إن أن تكون فريدًا لا يعني أن تكون غريبًا، بل أن تكون حقيقيًّا."
         },
         {
@@ -136,13 +101,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (background) means:",
-            "options": [
-                "who a person is",
-                "learning more about who you are",
-                "where someone comes from",
-                "a high opinion of something"
-            ],
-            "answer": 2,
+            "options": ["who a person is","a high opinion of something","learning more about who you are","where someone comes from"],
+            "answer": 3,
             "explain": "كلمة background تعني الأصل أو البيئة التي يأتي منها الإنسان."
         },
         {
@@ -153,13 +113,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The word (self-discovery) means:",
-            "options": [
-                "changing how you look",
-                "learning more about who you are",
-                "being popular at school",
-                "respecting other people's ideas"
-            ],
-            "answer": 1,
+            "options": ["learning more about who you are","being popular at school","respecting other people's ideas","changing how you look"],
+            "answer": 0,
             "explain": "كلمة self-discovery تعني اكتشاف الإنسان لنفسه ومعرفته بذاته."
         },
         {
@@ -170,13 +125,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (identity) means:",
-            "options": [
-                "who a person is",
-                "where someone comes from",
-                "a feeling of worry",
-                "a kind of drawing"
-            ],
-            "answer": 0,
+            "options": ["a feeling of worry","who a person is","where someone comes from","a kind of drawing"],
+            "answer": 1,
             "explain": "كلمة identity تعني هوية الشخص، أي من يكون."
         },
         {
@@ -187,13 +137,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Complete: So much homework usually makes students feel ______.",
-            "options": [
-                "confident",
-                "unique",
-                "honest",
-                "stressed"
-            ],
-            "answer": 3,
+            "options": ["unique","confident","stressed","honest"],
+            "answer": 2,
             "explain": "الواجب الكثير يجعل الطلاب يشعرون بالتوتر، وهي معنى كلمة stressed."
         },
         {
@@ -204,13 +149,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Complete: His ______ grew after he scored three goals in the final match.",
-            "options": [
-                "stress",
-                "background",
-                "confidence",
-                "honesty"
-            ],
-            "answer": 2,
+            "options": ["background","honesty","stress","confidence"],
+            "answer": 3,
             "explain": "الثقة تنمو بعد الإنجاز، وهي معنى كلمة confidence."
         },
         {
@@ -221,13 +161,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Complete: People usually ______ those who do something useful like scientists.",
-            "options": [
-                "blame",
-                "value",
-                "ignore",
-                "forget"
-            ],
-            "answer": 1,
+            "options": ["value","ignore","forget","blame"],
+            "answer": 0,
             "explain": "كلمة value تعني أن يُقدّر الناس من يفعل شيئًا نافعًا ويحترموه."
         },
         {
@@ -238,13 +173,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "سهل",
             "text": "The present perfect tense is formed with:",
-            "options": [
-                "have / has + the past participle",
-                "have / has + the base form",
-                "was / were + the past participle",
-                "will + the base form"
-            ],
-            "answer": 0,
+            "options": ["have / has + the base form","have / has + the past participle","will + the base form","was / were + the past participle"],
+            "answer": 1,
             "explain": "يُكوَّن المضارع التام من have أو has متبوعة باسم المفعول (التصريف الثالث)."
         },
         {
@@ -255,13 +185,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "The passive form of the present perfect is:",
-            "options": [
-                "have / has + the past participle",
-                "be + the past participle",
-                "had + the past participle",
-                "have / has + been + the past participle"
-            ],
-            "answer": 3,
+            "options": ["be + the past participle","have / has + the past participle","have / has + been + the past participle","had + the past participle"],
+            "answer": 2,
             "explain": "المبني للمجهول في المضارع التام يُكوَّن من have أو has ثم been ثم اسم المفعول."
         },
         {
@@ -272,13 +197,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: I ______ English since I was six.",
-            "options": [
-                "studied",
-                "has studied",
-                "have studied",
-                "am studying"
-            ],
-            "answer": 2,
+            "options": ["am studying","studied","has studied","have studied"],
+            "answer": 3,
             "explain": "وجود since مع بداية زمنية في الماضي يقتضي المضارع التام، والفاعل I يأخذ have."
         },
         {
@@ -289,13 +209,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: The lesson ______ by the teacher.",
-            "options": [
-                "has explained",
-                "has been explained",
-                "have explained",
-                "explained"
-            ],
-            "answer": 1,
+            "options": ["has been explained","explained","have explained","has explained"],
+            "answer": 0,
             "explain": "المعنى مبني للمجهول لأن الدرس هو الذي شُرح، فيُستخدم has been explained."
         },
         {
@@ -306,13 +221,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: The visitors have ______.",
-            "options": [
-                "just left",
-                "just been left",
-                "left just",
-                "been just leaving"
-            ],
-            "answer": 0,
+            "options": ["been just leaving","just left","left just","just been left"],
+            "answer": 1,
             "explain": "الفاعل هو الذي يقوم بالفعل، فيُستخدم just left مع المضارع التام."
         },
         {
@@ -323,13 +233,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "We use (since) with:",
-            "options": [
-                "a period of time",
-                "a repeated action",
-                "a future plan",
-                "a point of time"
-            ],
-            "answer": 3,
+            "options": ["a future plan","a repeated action","a point of time","a period of time"],
+            "answer": 2,
             "explain": "تُستخدم since مع نقطة زمنية محددة، بينما تُستخدم for مع مدة زمنية."
         },
         {
@@ -340,13 +245,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "The sentence (She has finished her work) expresses an action that:",
-            "options": [
-                "happens every day",
-                "will happen tomorrow",
-                "has recently been completed",
-                "started and ended in the distant past"
-            ],
-            "answer": 2,
+            "options": ["will happen tomorrow","started and ended in the distant past","happens every day","has recently been completed"],
+            "answer": 3,
             "explain": "المضارع التام يعبّر عن فعل اكتمل حديثًا، وهو ما تظهره الجملة."
         },
         {
@@ -357,13 +257,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What was the project that Ms. Hanan introduced?",
-            "options": [
-                "Write a story about your family",
-                "Create your Identity Map",
-                "Draw a map of your school",
-                "Prepare a science fair project"
-            ],
-            "answer": 1,
+            "options": ["Create your Identity Map","Draw a map of your school","Prepare a science fair project","Write a story about your family"],
+            "answer": 0,
             "explain": "تقدم المعلمة حنان مشروع (خريطة الهوية) الذي يعبّر فيه الطالب عن نفسه."
         },
         {
@@ -374,13 +269,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Nour love drawing?",
-            "options": [
-                "faces, real ones and not perfect ones",
-                "buildings and streets",
-                "animals in the zoo",
-                "maps of countries"
-            ],
-            "answer": 0,
+            "options": ["maps of countries","faces, real ones and not perfect ones","animals in the zoo","buildings and streets"],
+            "answer": 1,
             "explain": "كانت نور تحب رسم الوجوه الحقيقية لا المثالية، وكانت ترى الجمال حيث لا يراه غيرها."
         },
         {
@@ -391,13 +281,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What three words did Nour write around her own face?",
-            "options": [
-                "Quiet. Shy. Sad.",
-                "Popular. Perfect. Pretty.",
-                "Kind. Honest. Brave.",
-                "Strong. Creative. Curious."
-            ],
-            "answer": 3,
+            "options": ["Kind. Honest. Brave.","Quiet. Shy. Sad.","Strong. Creative. Curious.","Popular. Perfect. Pretty."],
+            "answer": 2,
             "explain": "كتبت نور حول صورتها الكلمات: قوية، مبدعة، فضولية، وهي الصفات التي عرّفت بها نفسها."
         },
         {
@@ -408,13 +293,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Zeina was a new student at:",
-            "options": [
-                "a primary school",
-                "a secondary school",
-                "a preparatory school",
-                "a language institute"
-            ],
-            "answer": 2,
+            "options": ["a language institute","a secondary school","a primary school","a preparatory school"],
+            "answer": 3,
             "explain": "يذكر النص أن زينة كانت طالبة جديدة في مدرسة إعدادية."
         },
         {
@@ -425,13 +305,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Zeina describe the school playground?",
-            "options": [
-                "small but beautiful",
-                "large but empty and gray",
-                "full of trees and flowers",
-                "new and colourful"
-            ],
-            "answer": 1,
+            "options": ["large but empty and gray","new and colourful","full of trees and flowers","small but beautiful"],
+            "answer": 0,
             "explain": "كانت الفناء واسعة لكنها خالية ورمادية، أرضها من الخرسانة وفيها مقاعد قديمة قليلة."
         },
         {
@@ -442,13 +317,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who was Zeina's new friend?",
-            "options": [
-                "Nancy",
-                "Nour",
-                "Leila",
-                "Hanan"
-            ],
-            "answer": 0,
+            "options": ["Leila","Nancy","Hanan","Nour"],
+            "answer": 1,
             "explain": "جلست زينة مع صديقتها الجديدة نانسي التي كانت لطيفة وصادقة."
         },
         {
@@ -459,13 +329,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was Zeina's idea to change the playground?",
-            "options": [
-                "to paint the walls",
-                "to build a football pitch",
-                "to buy new benches",
-                "to plant a garden"
-            ],
-            "answer": 3,
+            "options": ["to paint the walls","to build a football pitch","to plant a garden","to buy new benches"],
+            "answer": 2,
             "explain": "اقترحت زينة أن يزرعوا حديقة في الفناء ليتغير المكان."
         },
         {
@@ -476,13 +341,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "Why did Zeina say (I want to learn)?",
-            "options": [
-                "because she wanted to be the class leader",
-                "because her teacher asked her to",
-                "because she was honest that she did not know how to grow plants",
-                "because she had a garden at home"
-            ],
-            "answer": 2,
+            "options": ["because she had a garden at home","because her teacher asked her to","because she wanted to be the class leader","because she was honest that she did not know how to grow plants"],
+            "answer": 3,
             "explain": "أجابت زينة بصدق أنها لا تعرف كيف تزرع النباتات، لكنها تريد أن تتعلم مع صديقتها."
         },
         {
@@ -493,13 +353,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which linking words are suggested for a descriptive paragraph?",
-            "options": [
-                "however, although, despite",
-                "and, because, so, also",
-                "first, next, finally",
-                "if, unless, whether"
-            ],
-            "answer": 1,
+            "options": ["and, because, so, also","however, although, despite","first, next, finally","if, unless, whether"],
+            "answer": 0,
             "explain": "يذكر الدرس روابط and وbecause وso وalso لربط الأفكار في الفقرة الوصفية."
         },
         {
@@ -510,13 +365,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "To describe an action received by the subject, the writer uses:",
-            "options": [
-                "the present perfect passive",
-                "the present perfect active",
-                "the past simple",
-                "the future simple"
-            ],
-            "answer": 0,
+            "options": ["the future simple","the present perfect passive","the present perfect active","the past simple"],
+            "answer": 1,
             "explain": "يُستخدم المضارع التام المبني للمجهول لوصف فعل يقع على الفاعل، مثل I have been trusted by my friends."
         },
         {
@@ -527,13 +377,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to the passage, good communication is the key to:",
-            "options": [
-                "good marks at school",
-                "strong relationships",
-                "finding a job",
-                "travelling abroad"
-            ],
-            "answer": 1,
+            "options": ["finding a job","travelling abroad","strong relationships","good marks at school"],
+            "answer": 2,
             "explain": "يفتتح النص بأن التواصل الجيد هو مفتاح العلاقات القوية مع الوالدين والإخوة والأصدقاء."
         },
         {
@@ -544,13 +389,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Besides words, communication includes:",
-            "options": [
-                "tone of voice, facial expressions and body language",
-                "only written messages",
-                "money and gifts",
-                "the places we visit"
-            ],
-            "answer": 0,
+            "options": ["only written messages","the places we visit","money and gifts","tone of voice, facial expressions and body language"],
+            "answer": 3,
             "explain": "يوضح النص أن التواصل ليس كلمات فقط، بل يشمل نبرة الصوت وتعبيرات الوجه ولغة الجسد."
         },
         {
@@ -561,13 +401,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What can messages on social media sometimes cause?",
-            "options": [
-                "better marks",
-                "more free time",
-                "stronger trust at once",
-                "misunderstanding that leads to conflict or distance"
-            ],
-            "answer": 3,
+            "options": ["misunderstanding that leads to conflict or distance","more free time","stronger trust at once","better marks"],
+            "answer": 0,
             "explain": "تسهّل وسائل التواصل البقاء على اتصال، لكن الرسائل قد تُفهم خطأ، وقد يؤدي سوء الفهم إلى الخلاف أو الجفاء."
         },
         {
@@ -578,13 +413,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What helps solve problems and build trust between people?",
-            "options": [
-                "keeping silent about feelings",
-                "sending long messages only",
-                "open and respectful conversations",
-                "avoiding the other person"
-            ],
-            "answer": 2,
+            "options": ["keeping silent about feelings","open and respectful conversations","sending long messages only","avoiding the other person"],
+            "answer": 1,
             "explain": "يقرر النص أن المحادثات الصريحة والمحترمة تساعد على حل المشكلات وبناء الثقة."
         },
         {
@@ -595,13 +425,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What is the best way to resolve conflicts in close relationships?",
-            "options": [
-                "shouting until one side gives up",
-                "calm, honest discussion",
-                "stopping all communication",
-                "asking other people to decide"
-            ],
-            "answer": 1,
+            "options": ["stopping all communication","shouting until one side gives up","calm, honest discussion","asking other people to decide"],
+            "answer": 2,
             "explain": "يذكر النص أن أفضل طريق لحل الخلافات هو النقاش الهادئ الصادق."
         },
         {
@@ -612,13 +437,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "When people feel heard and respected, they are more likely to:",
-            "options": [
-                "forgive and move forward",
-                "repeat the same mistake",
-                "end the friendship",
-                "forget the conversation"
-            ],
-            "answer": 0,
+            "options": ["repeat the same mistake","end the friendship","forget the conversation","forgive and move forward"],
+            "answer": 3,
             "explain": "عندما يشعر الناس بأنهم مسموعون ومحترمون، يصبحون أكثر ميلًا للتسامح والمضي قدمًا."
         },
         {
@@ -629,13 +449,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (siblings) means:",
-            "options": [
-                "close friends",
-                "teachers",
-                "neighbours",
-                "brothers and sisters"
-            ],
-            "answer": 3,
+            "options": ["brothers and sisters","teachers","close friends","neighbours"],
+            "answer": 0,
             "explain": "كلمة siblings تعني الإخوة والأخوات."
         },
         {
@@ -646,13 +461,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "A (bond) is:",
-            "options": [
-                "a kind of message",
-                "a small argument",
-                "a strong connection between people",
-                "a school subject"
-            ],
-            "answer": 2,
+            "options": ["a kind of message","a strong connection between people","a school subject","a small argument"],
+            "answer": 1,
             "explain": "كلمة bond تعني رابطة قوية بين الأشخاص."
         },
         {
@@ -663,13 +473,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A (misunderstanding) is:",
-            "options": [
-                "a strong friendship",
-                "failure to understand correctly",
-                "a calm discussion",
-                "a written proposal"
-            ],
-            "answer": 1,
+            "options": ["a written proposal","a calm discussion","failure to understand correctly","a strong friendship"],
+            "answer": 2,
             "explain": "سوء الفهم (misunderstanding) هو عدم فهم المقصود فهمًا صحيحًا."
         },
         {
@@ -680,13 +485,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To be (supportive) means:",
-            "options": [
-                "giving help or encouragement",
-                "being angry with others",
-                "talking very loudly",
-                "keeping your opinion secret"
-            ],
-            "answer": 0,
+            "options": ["talking very loudly","keeping your opinion secret","being angry with others","giving help or encouragement"],
+            "answer": 3,
             "explain": "كلمة supportive تعني تقديم المساعدة أو التشجيع للآخرين."
         },
         {
@@ -697,13 +497,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To (resolve) a problem means to:",
-            "options": [
-                "repeat it again",
-                "ignore it completely",
-                "make it bigger",
-                "find a solution to it"
-            ],
-            "answer": 3,
+            "options": ["find a solution to it","make it bigger","repeat it again","ignore it completely"],
+            "answer": 0,
             "explain": "كلمة resolve تعني إيجاد حل للمشكلة أو الخلاف."
         },
         {
@@ -714,13 +509,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Showing care and regard for others means you are:",
-            "options": [
-                "distant",
-                "frustrated",
-                "respectful",
-                "awkward"
-            ],
-            "answer": 2,
+            "options": ["awkward","respectful","frustrated","distant"],
+            "answer": 1,
             "explain": "كلمة respectful تعني إظهار الاهتمام والتقدير للآخرين."
         },
         {
@@ -731,13 +521,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "سهل",
             "text": "The third conditional is used to talk about:",
-            "options": [
-                "daily habits",
-                "unreal situations in the past",
-                "future plans",
-                "general facts"
-            ],
-            "answer": 1,
+            "options": ["general facts","future plans","unreal situations in the past","daily habits"],
+            "answer": 2,
             "explain": "المضارع الشرطي الثالث (Third Conditional) يعبّر عن مواقف غير حقيقية في الماضي ونتائج كان يمكن أن تحدث لكنها لم تحدث."
         },
         {
@@ -748,13 +533,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "The form of the third conditional is:",
-            "options": [
-                "If + past perfect, would have + past participle",
-                "If + present simple, will + base form",
-                "If + past simple, would + base form",
-                "If + past perfect, will have + past participle"
-            ],
-            "answer": 0,
+            "options": ["If + past simple, would + base form","If + past perfect, will have + past participle","If + present simple, will + base form","If + past perfect, would have + past participle"],
+            "answer": 3,
             "explain": "صيغته: If ثم الماضي التام، ثم would have مع اسم المفعول."
         },
         {
@@ -765,13 +545,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: If I ______ hard, I'd have passed the exam.",
-            "options": [
-                "have studied",
-                "studied",
-                "study",
-                "had studied"
-            ],
-            "answer": 3,
+            "options": ["had studied","study","studied","have studied"],
+            "answer": 0,
             "explain": "الفعل في شرط الماضي التام يكون had + التصريف الثالث، وهو ما يناسب المعنى هنا."
         },
         {
@@ -782,13 +557,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: If she had left early, she would have ______ the train.",
-            "options": [
-                "catch",
-                "catching",
-                "caught",
-                "catches"
-            ],
-            "answer": 2,
+            "options": ["catching","caught","catches","catch"],
+            "answer": 1,
             "explain": "بعد would have يأتي اسم المفعول (التصريف الثالث)، وهو caught."
         },
         {
@@ -799,13 +569,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: If we had brought the map, we ______ gotten lost.",
-            "options": [
-                "won't have",
-                "wouldn't have",
-                "wouldn't",
-                "haven't"
-            ],
-            "answer": 1,
+            "options": ["won't have","wouldn't","wouldn't have","haven't"],
+            "answer": 2,
             "explain": "النفي في نتيجة الماضي غير الحقيقي يكون wouldn't have + اسم المفعول."
         },
         {
@@ -816,13 +581,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: If I had brought my umbrella, I ______ wet.",
-            "options": [
-                "wouldn't have got",
-                "won't get",
-                "didn't get",
-                "wouldn't get"
-            ],
-            "answer": 0,
+            "options": ["wouldn't get","won't get","didn't get","wouldn't have got"],
+            "answer": 3,
             "explain": "الحدث في الماضي والنتيجة غير حقيقية، فتأخذ wouldn't have got."
         },
         {
@@ -833,13 +593,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "In the conversation, Naglaa says: If we had communicated better, we wouldn't have argued. This sentence expresses:",
-            "options": [
-                "a plan for next week",
-                "a habit in the present",
-                "a rule that always happens",
-                "regret about something that did not happen in the past"
-            ],
-            "answer": 3,
+            "options": ["regret about something that did not happen in the past","a rule that always happens","a plan for next week","a habit in the present"],
+            "answer": 0,
             "explain": "الجملة تعبّر عن أسف على أمر لم يحدث في الماضي، وهو استعمال المضارع الشرطي الثالث."
         },
         {
@@ -850,13 +605,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What is the best title for the passage?",
-            "options": [
-                "Food Traditions",
-                "Family Discipline",
-                "Reconnecting",
-                "School Stress"
-            ],
-            "answer": 2,
+            "options": ["Food Traditions","Reconnecting","Family Discipline","School Stress"],
+            "answer": 1,
             "explain": "النص كله عن أسرة استعادت تواصلها بعد صمت، فأفضل عنوان هو Reconnecting."
         },
         {
@@ -867,13 +617,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why did Omar and his parents become distant?",
-            "options": [
-                "they moved to a new house",
-                "they were busy and distracted",
-                "they spent too much money",
-                "they stopped eating dinner"
-            ],
-            "answer": 1,
+            "options": ["they spent too much money","they stopped eating dinner","they were busy and distracted","they moved to a new house"],
+            "answer": 2,
             "explain": "يذكر النص أن ضغط المدرسة وإلهاء الهاتف والخلاف على أمور صغيرة جعلت التواصل يكاد يختفي."
         },
         {
@@ -884,13 +629,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What helped Omar's family start talking again?",
-            "options": [
-                "an honest and simple sentence",
-                "a big family meeting",
-                "a written letter",
-                "a holiday trip"
-            ],
-            "answer": 0,
+            "options": ["a holiday trip","a written letter","a big family meeting","an honest and simple sentence"],
+            "answer": 3,
             "explain": "بدأ الحوار بجملة صادقة بسيطة قالها عمر على مائدة العشاء."
         },
         {
@@ -901,13 +641,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did the silence at dinner feel to Omar?",
-            "options": [
-                "relaxing and peaceful",
-                "funny and warm",
-                "short and unimportant",
-                "heavy and awkward"
-            ],
-            "answer": 3,
+            "options": ["heavy and awkward","short and unimportant","relaxing and peaceful","funny and warm"],
+            "answer": 0,
             "explain": "يصف النص الصمت بأنه صمت غريب ثقيل يجعل كل شيء محرجًا."
         },
         {
@@ -918,13 +653,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A movement or action that shows emotion is a:",
-            "options": [
-                "distraction",
-                "silence",
-                "gesture",
-                "bond"
-            ],
-            "answer": 2,
+            "options": ["silence","gesture","distraction","bond"],
+            "answer": 1,
             "explain": "كلمة gesture تعني حركة أو إشارة تعبّر عن شعور."
         },
         {
@@ -935,13 +665,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The absence of sound is:",
-            "options": [
-                "gesture",
-                "silence",
-                "conflict",
-                "connection"
-            ],
-            "answer": 1,
+            "options": ["gesture","conflict","silence","connection"],
+            "answer": 2,
             "explain": "كلمة silence تعني غياب الصوت أو السكون."
         },
         {
@@ -952,13 +677,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Something that stops you from paying attention is a:",
-            "options": [
-                "distraction",
-                "gesture",
-                "solution",
-                "proposal"
-            ],
-            "answer": 0,
+            "options": ["solution","gesture","proposal","distraction"],
+            "answer": 3,
             "explain": "كلمة distraction تعني ما يشغل الانتباه ويصرفك عن التركيز."
         },
         {
@@ -969,13 +689,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Feeling annoyed or upset means you are:",
-            "options": [
-                "meaningful",
-                "supportive",
-                "respectful",
-                "frustrated"
-            ],
-            "answer": 3,
+            "options": ["frustrated","respectful","supportive","meaningful"],
+            "answer": 0,
             "explain": "كلمة frustrated تعني الشعور بالضيق أو الانزعاج."
         },
         {
@@ -986,13 +701,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To build a relationship again after distance is to:",
-            "options": [
-                "resolve",
-                "misunderstand",
-                "reconnect",
-                "communicate"
-            ],
-            "answer": 2,
+            "options": ["resolve","reconnect","communicate","misunderstand"],
+            "answer": 1,
             "explain": "كلمة reconnect تعني إعادة بناء العلاقة بعد جفاء."
         },
         {
@@ -1003,13 +713,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Having a purpose or deep importance means:",
-            "options": [
-                "awkward",
-                "meaningful",
-                "distant",
-                "silent"
-            ],
-            "answer": 1,
+            "options": ["silent","distant","meaningful","awkward"],
+            "answer": 2,
             "explain": "كلمة meaningful تعني ذا معنى أو أهمية عميقة."
         },
         {
@@ -1020,13 +725,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Zeina write to support her idea?",
-            "options": [
-                "a simple proposal",
-                "a long letter to the parents",
-                "a poem",
-                "a list of rules"
-            ],
-            "answer": 0,
+            "options": ["a long letter to the parents","a poem","a list of rules","a simple proposal"],
+            "answer": 3,
             "explain": "كتبت زينة مقترحًا بسيطًا شرحت فيه الجانبين السهل والصعب من فكرتها."
         },
         {
@@ -1037,13 +737,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Zeina show courage?",
-            "options": [
-                "by painting the playground",
-                "by planting vegetables alone",
-                "by writing to the newspaper",
-                "by speaking at the student council meeting"
-            ],
-            "answer": 3,
+            "options": ["by speaking at the student council meeting","by painting the playground","by writing to the newspaper","by planting vegetables alone"],
+            "answer": 0,
             "explain": "ظهرت شجاعتها وهي تتحدث في اجتماع مجلس الطلاب رغم ارتجاف يديها."
         },
         {
@@ -1054,13 +749,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did some students react to Zeina's idea at first?",
-            "options": [
-                "they clapped for her",
-                "they offered to help her at once",
-                "they laughed and said she was just a new student",
-                "they told the teacher"
-            ],
-            "answer": 2,
+            "options": ["they told the teacher","they laughed and said she was just a new student","they clapped for her","they offered to help her at once"],
+            "answer": 1,
             "explain": "ضحك بعض الطلاب وقالوا إنها طالبة جديدة وليس من حقها أن يتحدثوا إليها."
         },
         {
@@ -1071,13 +761,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Zeina react to the students who laughed?",
-            "options": [
-                "she cried and left the meeting",
-                "she ignored the comment",
-                "she stopped her idea",
-                "she argued with them loudly"
-            ],
-            "answer": 1,
+            "options": ["she stopped her idea","she cried and left the meeting","she ignored the comment","she argued with them loudly"],
+            "answer": 2,
             "explain": "يذكر النص أن زينة تأذّت لكنها تجاهلت التعليق وأكملت دفاعها عن فكرتها."
         },
         {
@@ -1088,13 +773,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Who helped Zeina speak to different students?",
-            "options": [
-                "Ms. Hoda, the biology teacher",
-                "Ms. Hanan",
-                "Nancy's mother",
-                "the head teacher"
-            ],
-            "answer": 0,
+            "options": ["Nancy's mother","Ms. Hanan","the head teacher","Ms. Hoda, the biology teacher"],
+            "answer": 3,
             "explain": "أعجبت المعلمة هدى مدرّسة الأحياء بعزيمة زينة وساعدتها على التحدث إلى طلاب مختلفين."
         },
         {
@@ -1105,13 +785,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A plan or suggestion for others to consider is a:",
-            "options": [
-                "talent",
-                "gesture",
-                "bond",
-                "proposal"
-            ],
-            "answer": 3,
+            "options": ["proposal","talent","bond","gesture"],
+            "answer": 0,
             "explain": "كلمة proposal تعني مقترحًا أو خطة تُعرض على الآخرين للنظر فيها."
         },
         {
@@ -1122,13 +797,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Not giving up until achieving something means:",
-            "options": [
-                "distraction",
-                "courage",
-                "determination",
-                "silence"
-            ],
-            "answer": 2,
+            "options": ["silence","determination","courage","distraction"],
+            "answer": 1,
             "explain": "كلمة determination تعني العزيمة وعدم التخلي عن الهدف."
         },
         {
@@ -1139,13 +809,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "صعب",
             "text": "Which student was good with tools?",
-            "options": [
-                "Noha",
-                "Nancy",
-                "Sarah",
-                "Amal"
-            ],
-            "answer": 1,
+            "options": ["Sarah","Amal","Nancy","Noha"],
+            "answer": 2,
             "explain": "يذكر النص أن نانسي كانت جيدة في استخدام الأدوات، ونها تحب الرسم، وسارة منظمة جدًّا."
         },
         {
@@ -1156,13 +821,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "سهل",
             "text": "What problem did Naglaa have?",
-            "options": [
-                "a misunderstanding with her cousin",
-                "a fight with her teacher",
-                "a problem with her exams",
-                "a lost phone"
-            ],
-            "answer": 0,
+            "options": ["a problem with her exams","a lost phone","a fight with her teacher","a misunderstanding with her cousin"],
+            "answer": 3,
             "explain": "تحكي نجلا عن سوء فهم صغير حدث بينها وبين ابنة عمتها نهى في نهاية الأسبوع."
         },
         {
@@ -1173,13 +833,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "The phrase (That's cool) means:",
-            "options": [
-                "that's difficult",
-                "that's wrong",
-                "that's expensive",
-                "that's nice"
-            ],
-            "answer": 3,
+            "options": ["that's nice","that's difficult","that's expensive","that's wrong"],
+            "answer": 0,
             "explain": "العبارة (That's cool) تعني أن الأمر لطيف أو جميل."
         },
         {
@@ -1190,13 +845,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "The phrase (For sure) means:",
-            "options": [
-                "not at all",
-                "maybe later",
-                "no doubt",
-                "I disagree"
-            ],
-            "answer": 2,
+            "options": ["not at all","no doubt","I disagree","maybe later"],
+            "answer": 1,
             "explain": "العبارة (For sure) تعني بلا شك أو بالتأكيد."
         },
         {
@@ -1207,13 +857,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "The phrase (I totally get that) means:",
-            "options": [
-                "I do not agree",
-                "I completely understand",
-                "I have no idea",
-                "I will think about it"
-            ],
-            "answer": 1,
+            "options": ["I have no idea","I do not agree","I completely understand","I will think about it"],
+            "answer": 2,
             "explain": "العبارة (I totally get that) تعني أنا أفهمك تمامًا."
         },
         {
@@ -1224,13 +869,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "The phrase (Honestly) means:",
-            "options": [
-                "to be real",
-                "to be quick",
-                "to be polite",
-                "to be funny"
-            ],
-            "answer": 0,
+            "options": ["to be polite","to be quick","to be funny","to be real"],
+            "answer": 3,
             "explain": "العبارة (Honestly) تعني بصراحة أو لنكن واقعيين."
         },
         {
@@ -1241,13 +881,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "The phrase (Right?) is used to ask:",
-            "options": [
-                "what time is it?",
-                "where are you going?",
-                "who said that?",
-                "don't you agree?"
-            ],
-            "answer": 3,
+            "options": ["don't you agree?","who said that?","where are you going?","what time is it?"],
+            "answer": 0,
             "explain": "العبارة (Right?) تُستخدم لطلب الموافقة، أي ألا توافقني؟"
         },
         {
@@ -1258,13 +893,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "Why do speakers use these chatty phrases?",
-            "options": [
-                "to make speech formal and long",
-                "to hide their feelings",
-                "to make speech sound natural and easy",
-                "to end the conversation quickly"
-            ],
-            "answer": 2,
+            "options": ["to end the conversation quickly","to make speech sound natural and easy","to hide their feelings","to make speech formal and long"],
+            "answer": 1,
             "explain": "يذكر الدرس أن هذه العبارات تجعل الكلام طبيعيًّا وسهلًا في المحادثة اليومية."
         },
         {
@@ -1275,13 +905,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "The introduction of a learning-from-experience paragraph should:",
-            "options": [
-                "list all the new words",
-                "start with the experience or topic and give your opinion",
-                "end the paragraph",
-                "tell a joke"
-            ],
-            "answer": 1,
+            "options": ["end the paragraph","tell a joke","start with the experience or topic and give your opinion","list all the new words"],
+            "answer": 2,
             "explain": "يبدأ الجزء الأول من الفقرة بتقديم التجربة أو الموضوع وإبداء الرأي فيه."
         },
         {
@@ -1292,13 +917,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "The (lesson learned) part of the paragraph explains:",
-            "options": [
-                "what you learned or how the experience changed you",
-                "where you spent the holiday",
-                "the names of your friends",
-                "the date of the event"
-            ],
-            "answer": 0,
+            "options": ["where you spent the holiday","the date of the event","the names of your friends","what you learned or how the experience changed you"],
+            "answer": 3,
             "explain": "جزء الدرس المستفاد يوضح ما تعلمته من التجربة أو كيف غيّرتك."
         },
         {
@@ -1309,13 +929,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "The closing sentence of the paragraph should:",
-            "options": [
-                "repeat the first sentence",
-                "introduce a new topic",
-                "ask the reader a question",
-                "show why the experience is important"
-            ],
-            "answer": 3,
+            "options": ["show why the experience is important","repeat the first sentence","ask the reader a question","introduce a new topic"],
+            "answer": 0,
             "explain": "تأتي الجملة الختامية لتؤكد أهمية التجربة في نظر الكاتب."
         },
         {
@@ -1326,13 +941,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "The target language for this paragraph is:",
-            "options": [
-                "the present continuous",
-                "the comparative form",
-                "the third conditional",
-                "the imperative"
-            ],
-            "answer": 2,
+            "options": ["the comparative form","the third conditional","the present continuous","the imperative"],
+            "answer": 1,
             "explain": "يطلب الدرس استخدام المضارع الشرطي الثالث في الفقرة، مثل If she had eaten her breakfast, she wouldn't have been hungry."
         },
         {
@@ -1343,13 +953,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "A robot is:",
-            "options": [
-                "a program on a computer only",
-                "a machine that can move and do tasks",
-                "a kind of smart phone",
-                "a person who repairs machines"
-            ],
-            "answer": 1,
+            "options": ["a kind of smart phone","a person who repairs machines","a machine that can move and do tasks","a program on a computer only"],
+            "answer": 2,
             "explain": "يعرّف النص الروبوت بأنه آلة تستطيع الحركة وتنفيذ مهام، وقد تكون بسيطة كآلة في مصنع."
         },
         {
@@ -1360,13 +965,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What is Artificial Intelligence (AI)?",
-            "options": [
-                "the brain that can go inside a robot and help it make decisions",
-                "a robot that looks like a human",
-                "a machine that only follows basic orders",
-                "a kind of computer screen"
-            ],
-            "answer": 0,
+            "options": ["a kind of computer screen","a robot that looks like a human","a machine that only follows basic orders","the brain that can go inside a robot and help it make decisions"],
+            "answer": 3,
             "explain": "يوضح النص أن الذكاء الاصطناعي هو العقل الذي يدخل الروبوت فيمكنه من اتخاذ القرارات والتعلم وتغيير سلوكه."
         },
         {
@@ -1377,13 +977,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What can a robot vacuum cleaner with AI do?",
-            "options": [
-                "cook food for the family",
-                "answer the phone",
-                "open the door by itself",
-                "learn the shape of the room and clean it better each time"
-            ],
-            "answer": 3,
+            "options": ["learn the shape of the room and clean it better each time","answer the phone","open the door by itself","cook food for the family"],
+            "answer": 0,
             "explain": "المكنسة الروبوتية المزودة بالذكاء الاصطناعي تتعلم شكل الغرفة وتنظفها بصورة أفضل كل مرة."
         },
         {
@@ -1394,13 +989,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How are robots with AI used in hospitals?",
-            "options": [
-                "they teach students languages",
-                "they clean the streets",
-                "they bring medicine to patients and help during surgery",
-                "they sell tickets"
-            ],
-            "answer": 2,
+            "options": ["they teach students languages","they bring medicine to patients and help during surgery","they clean the streets","they sell tickets"],
+            "answer": 1,
             "explain": "يذكر النص استخدام روبوتات الذكاء الاصطناعي في المستشفيات لحمل الدواء إلى المرضى والمساعدة في الجراحات."
         },
         {
@@ -1411,13 +1001,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "Which of the following is a limit of robots and AI mentioned in the text?",
-            "options": [
-                "they never need programming",
-                "they cannot truly understand emotions",
-                "they are always cheap",
-                "they can move faster than people"
-            ],
-            "answer": 1,
+            "options": ["they can move faster than people","they are always cheap","they cannot truly understand emotions","they never need programming"],
+            "answer": 2,
             "explain": "من حدود الروبوتات والذكاء الاصطناعي أنها لا تفهم المشاعر فهمًا حقيقيًّا، وتحتاج إلى البشر لبرمجتها، وقد تكون مكلفة."
         },
         {
@@ -1428,13 +1013,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Feelings like happiness, sadness, anger or fear are:",
-            "options": [
-                "emotions",
-                "tasks",
-                "limits",
-                "programs"
-            ],
-            "answer": 0,
+            "options": ["limits","programs","tasks","emotions"],
+            "answer": 3,
             "explain": "كلمة emotions تعني المشاعر كالسعادة والحزن والغضب والخوف."
         },
         {
@@ -1445,13 +1025,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The way someone or something acts or responds is its:",
-            "options": [
-                "emotion",
-                "limit",
-                "connection",
-                "behavior"
-            ],
-            "answer": 3,
+            "options": ["behavior","limit","emotion","connection"],
+            "answer": 0,
             "explain": "كلمة behavior تعني السلوك، أي طريقة التصرف والاستجابة."
         },
         {
@@ -1462,13 +1037,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Something very modern, developed or complex is:",
-            "options": [
-                "basic",
-                "simple",
-                "advanced",
-                "ordinary"
-            ],
-            "answer": 2,
+            "options": ["ordinary","advanced","simple","basic"],
+            "answer": 1,
             "explain": "كلمة advanced تعني متقدمًا أو حديثًا ومعقدًا، عكس البسيط."
         },
         {
@@ -1479,13 +1049,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The point where something stops or cannot go further is a:",
-            "options": [
-                "task",
-                "limit",
-                "program",
-                "behavior"
-            ],
-            "answer": 1,
+            "options": ["behavior","task","limit","program"],
+            "answer": 2,
             "explain": "كلمة limit تعني الحد الذي يتوقف عنده الشيء ولا يستطيع تجاوزه."
         },
         {
@@ -1496,13 +1061,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Jobs or actions that need to be done are:",
-            "options": [
-                "tasks",
-                "emotions",
-                "limits",
-                "humans"
-            ],
-            "answer": 0,
+            "options": ["humans","limits","emotions","tasks"],
+            "answer": 3,
             "explain": "كلمة tasks تعني المهام أو الأعمال المطلوب تنفيذها."
         },
         {
@@ -1513,13 +1073,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "سهل",
             "text": "The future simple passive is used to describe:",
-            "options": [
-                "habits in the past",
-                "actions happening now",
-                "impossible wishes",
-                "actions that will be done in the future"
-            ],
-            "answer": 3,
+            "options": ["actions that will be done in the future","habits in the past","actions happening now","impossible wishes"],
+            "answer": 0,
             "explain": "يُستخدم المستقبل البسيط المبني للمجهول لوصف أفعال ستُنجز في المستقبل."
         },
         {
@@ -1530,13 +1085,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "The form of the future simple passive is:",
-            "options": [
-                "will + base form",
-                "is + past participle",
-                "will be + past participle",
-                "has been + past participle"
-            ],
-            "answer": 2,
+            "options": ["is + past participle","will be + past participle","will + base form","has been + past participle"],
+            "answer": 1,
             "explain": "صيغة المستقبل البسيط المبني للمجهول هي will be ثم اسم المفعول."
         },
         {
@@ -1547,13 +1097,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: The exam papers will ______ by the teacher.",
-            "options": [
-                "check",
-                "be checked",
-                "checking",
-                "checked"
-            ],
-            "answer": 1,
+            "options": ["checked","checking","be checked","check"],
+            "answer": 2,
             "explain": "بعد will في المبني للمجهول يأتي be ثم اسم المفعول، فيكون be checked."
         },
         {
@@ -1564,13 +1109,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: Our essays will ______ next week.",
-            "options": [
-                "be returned",
-                "return",
-                "returned",
-                "returning"
-            ],
-            "answer": 0,
+            "options": ["returning","returned","return","be returned"],
+            "answer": 3,
             "explain": "المقالات هي التي ستُعاد، فالجملة مبنية للمجهول: will be returned."
         },
         {
@@ -1581,13 +1121,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: The letter will be ______ next week.",
-            "options": [
-                "send",
-                "sending",
-                "sends",
-                "sent"
-            ],
-            "answer": 3,
+            "options": ["sent","sends","send","sending"],
+            "answer": 0,
             "explain": "بعد be يأتي اسم المفعول، وتصريف send الثالث هو sent."
         },
         {
@@ -1598,13 +1133,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "Choose the correct passive form of: Father will fix his car tomorrow.",
-            "options": [
-                "His car will fix tomorrow.",
-                "His car will be fixing tomorrow.",
-                "His car will be fixed tomorrow.",
-                "His car is fixed tomorrow."
-            ],
-            "answer": 2,
+            "options": ["His car will fix tomorrow.","His car will be fixed tomorrow.","His car is fixed tomorrow.","His car will be fixing tomorrow."],
+            "answer": 1,
             "explain": "عند تحويل الجملة إلى المبني للمجهول يصبح المفعول فاعلًا، ويُستخدم will be fixed."
         },
         {
@@ -1615,13 +1145,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "What is wrong in the sentence: The test will corrected by the teacher?",
-            "options": [
-                "the word will must be deleted",
-                "the verb be is missing before corrected",
-                "corrected must be correct",
-                "the word by is wrong"
-            ],
-            "answer": 1,
+            "options": ["the word by is wrong","corrected must be correct","the verb be is missing before corrected","the word will must be deleted"],
+            "answer": 2,
             "explain": "صيغة المبني للمجهول تحتاج will be ثم اسم المفعول، فالصواب will be corrected."
         },
         {
@@ -1632,13 +1157,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Sara see in the classroom on the rainy morning?",
-            "options": [
-                "a shiny robot standing instead of her teacher",
-                "a new student",
-                "a broken computer",
-                "a pile of books"
-            ],
-            "answer": 0,
+            "options": ["a pile of books","a new student","a broken computer","a shiny robot standing instead of her teacher"],
+            "answer": 3,
             "explain": "دخلت سارة الفصل فوجدت روبوتًا لامعًا واقفًا في مكان المعلمة."
         },
         {
@@ -1649,13 +1169,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the robot teacher promise the students?",
-            "options": [
-                "they would have no homework",
-                "they would finish school early",
-                "they would all get full marks",
-                "their lessons would be customized just for them"
-            ],
-            "answer": 3,
+            "options": ["their lessons would be customized just for them","they would all get full marks","they would finish school early","they would have no homework"],
+            "answer": 0,
             "explain": "وعد الروبوت بأن تُخصَّص دروس كل طالب وفق احتياجاته."
         },
         {
@@ -1666,13 +1181,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the robot give Sara and Nader?",
-            "options": [
-                "extra homework for both",
-                "a test every day",
-                "extra grammar practice for Sara and fun math games for Nader",
-                "new tablets"
-            ],
-            "answer": 2,
+            "options": ["new tablets","extra grammar practice for Sara and fun math games for Nader","extra homework for both","a test every day"],
+            "answer": 1,
             "explain": "منح الروبوت سارة تدريبًا إضافيًّا في القواعد، ونادر ألعاب رياضيات ممتعة."
         },
         {
@@ -1683,13 +1193,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why was homework checked instantly useful for the students?",
-            "options": [
-                "the homework became shorter",
-                "no one had to wait long for feedback",
-                "the teacher stopped marking",
-                "the marks were higher"
-            ],
-            "answer": 1,
+            "options": ["the teacher stopped marking","the homework became shorter","no one had to wait long for feedback","the marks were higher"],
+            "answer": 2,
             "explain": "كانت الواجبات تُصحح فورًا، فلم ينتظر أحد طويلًا للحصول على الملاحظات."
         },
         {
@@ -1700,13 +1205,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "Why did Sara miss her real teacher?",
-            "options": [
-                "the robot did not smile or notice when students felt tired or sad",
-                "the robot gave too much homework",
-                "the robot spoke too fast",
-                "the robot was often absent"
-            ],
-            "answer": 0,
+            "options": ["the robot gave too much homework","the robot spoke too fast","the robot was often absent","the robot did not smile or notice when students felt tired or sad"],
+            "answer": 3,
             "explain": "افتقدت سارة معلمتها الحقيقية لأن الروبوت لم يكن يبتسم ولم يلاحظ تعب الطلاب أو حزنهم."
         },
         {
@@ -1717,13 +1217,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "What important lesson did the students learn?",
-            "options": [
-                "robots are better than teachers",
-                "technology is useless in schools",
-                "homework should be cancelled",
-                "technology can help but it cannot replace the care and connection of a real teacher"
-            ],
-            "answer": 3,
+            "options": ["technology can help but it cannot replace the care and connection of a real teacher","technology is useless in schools","robots are better than teachers","homework should be cancelled"],
+            "answer": 0,
             "explain": "تعلّم الطلاب أن التقنية تساعد لكنها لا تحل محل رعاية المعلم الحقيقي وتواصله."
         },
         {
@@ -1734,13 +1229,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To customize something means to:",
-            "options": [
-                "copy it exactly",
-                "buy it cheaply",
-                "change it to make it the way you want",
-                "hide it away"
-            ],
-            "answer": 2,
+            "options": ["copy it exactly","change it to make it the way you want","hide it away","buy it cheaply"],
+            "answer": 1,
             "explain": "كلمة customize تعني تعديل الشيء ليلائم ما تريده."
         },
         {
@@ -1751,13 +1241,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (instantly) means:",
-            "options": [
-                "after a long time",
-                "without any delay",
-                "with difficulty",
-                "by accident"
-            ],
-            "answer": 1,
+            "options": ["with difficulty","after a long time","without any delay","by accident"],
+            "answer": 2,
             "explain": "كلمة instantly تعني في الحال ودون تأخير."
         },
         {
@@ -1768,13 +1253,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To notice something means to:",
-            "options": [
-                "see or become aware of it",
-                "forget it completely",
-                "change it",
-                "repeat it"
-            ],
-            "answer": 0,
+            "options": ["repeat it","change it","forget it completely","see or become aware of it"],
+            "answer": 3,
             "explain": "كلمة notice تعني ملاحظة الشيء أو الانتباه إليه."
         },
         {
@@ -1785,13 +1265,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Feeling unsure or puzzled means being:",
-            "options": [
-                "advanced",
-                "instant",
-                "connected",
-                "confused"
-            ],
-            "answer": 3,
+            "options": ["confused","instant","advanced","connected"],
+            "answer": 0,
             "explain": "كلمة confused تعني الشعور بالحيرة أو عدم اليقين."
         },
         {
@@ -1802,13 +1277,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What problem did the team face first?",
-            "options": [
-                "they had no students to help",
-                "the school refused the garden",
-                "they needed money to buy seeds, tools and soil",
-                "they lost their tools"
-            ],
-            "answer": 2,
+            "options": ["the school refused the garden","they needed money to buy seeds, tools and soil","they had no students to help","they lost their tools"],
+            "answer": 1,
             "explain": "كانت أول مشكلة تواجه الفريق هي جمع المال اللازم لشراء البذور والأدوات والتربة."
         },
         {
@@ -1819,13 +1289,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Zeina try to get money for the project?",
-            "options": [
-                "by selling vegetables",
-                "by asking the local community for donations",
-                "by writing to the ministry",
-                "by borrowing from students"
-            ],
-            "answer": 1,
+            "options": ["by writing to the ministry","by selling vegetables","by asking the local community for donations","by borrowing from students"],
+            "answer": 2,
             "explain": "أظهرت زينة مبادرتها بطلب تبرعات من المجتمع المحلي، وكانت صادقة في بيان وجهة استخدام المال."
         },
         {
@@ -1836,13 +1301,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What happened after it rained for two weeks?",
-            "options": [
-                "some of their first plants died",
-                "the garden flooded completely",
-                "the seeds grew faster",
-                "the team finished the project"
-            ],
-            "answer": 0,
+            "options": ["the garden flooded completely","the team finished the project","the seeds grew faster","some of their first plants died"],
+            "answer": 3,
             "explain": "بعد أسبوعين من المطر ماتت بعض النباتات الأولى، فحزن أعضاء الفريق."
         },
         {
@@ -1853,13 +1313,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was Amal's reaction when the plants died?",
-            "options": [
-                "she laughed at the idea",
-                "she asked for more money",
-                "she left the school",
-                "she was upset and wanted to quit"
-            ],
-            "answer": 3,
+            "options": ["she was upset and wanted to quit","she asked for more money","she laughed at the idea","she left the school"],
+            "answer": 0,
             "explain": "شعرت أمل بالضيق وقالت إن الأمر صعب للغاية وربما يجب أن يتوقفوا."
         },
         {
@@ -1870,13 +1325,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "How did the team solve the plant problem?",
-            "options": [
-                "they planted the same plants again",
-                "they moved the garden inside",
-                "they researched plants that suit their climate and built a better watering system",
-                "they asked another school for plants"
-            ],
-            "answer": 2,
+            "options": ["they moved the garden inside","they researched plants that suit their climate and built a better watering system","they asked another school for plants","they planted the same plants again"],
+            "answer": 1,
             "explain": "بحث الفريق في أنواع النباتات الملائمة للمناخ وكيفية حمايتها من المطر الزائد، وبنوا نظام ري أفضل."
         },
         {
@@ -1887,13 +1337,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Taking action without waiting for others is called:",
-            "options": [
-                "climate",
-                "initiative",
-                "donation",
-                "disappointment"
-            ],
-            "answer": 1,
+            "options": ["climate","donation","initiative","disappointment"],
+            "answer": 2,
             "explain": "كلمة initiative تعني المبادرة، أي التحرك دون انتظار الآخرين."
         },
         {
@@ -1904,13 +1349,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Money or gifts given to help a project are:",
-            "options": [
-                "donations",
-                "tasks",
-                "limits",
-                "programs"
-            ],
-            "answer": 0,
+            "options": ["limits","programs","tasks","donations"],
+            "answer": 3,
             "explain": "كلمة donations تعني التبرعات، وهي أموال أو هدايا تُقدَّم لمساعدة مشروع."
         },
         {
@@ -1921,13 +1361,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "To quit means to:",
-            "options": [
-                "start something new",
-                "repeat something",
-                "ask for help",
-                "stop doing something because it is too hard"
-            ],
-            "answer": 3,
+            "options": ["stop doing something because it is too hard","start something new","ask for help","repeat something"],
+            "answer": 0,
             "explain": "كلمة quit تعني التوقف عن فعل شيء لأنه صعب."
         },
         {
@@ -1938,13 +1373,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The usual weather in a place is its:",
-            "options": [
-                "behavior",
-                "emotion",
-                "climate",
-                "connection"
-            ],
-            "answer": 2,
+            "options": ["emotion","climate","behavior","connection"],
+            "answer": 1,
             "explain": "كلمة climate تعني المناخ، أي حالة الطقس المعتادة في مكان ما."
         },
         {
@@ -1955,13 +1385,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Feeling sad when something does not work out means being:",
-            "options": [
-                "confused",
-                "disappointed",
-                "advanced",
-                "instant"
-            ],
-            "answer": 1,
+            "options": ["confused","instant","disappointed","advanced"],
+            "answer": 2,
             "explain": "كلمة disappointed تعني الشعور بخيبة الأمل عندما لا ينجح الأمر."
         },
         {
@@ -1972,13 +1397,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What do Eman and Ali agree about?",
-            "options": [
-                "AI will do many new things and will be used in schools, hospitals and homes",
-                "AI will replace all teachers",
-                "AI will never change",
-                "AI is useless at home"
-            ],
-            "answer": 0,
+            "options": ["AI will replace all teachers","AI is useless at home","AI will never change","AI will do many new things and will be used in schools, hospitals and homes"],
+            "answer": 3,
             "explain": "يتفق الاثنان على أن الذكاء الاصطناعي سيتطور وسيُستخدم في المدارس والمستشفيات والبيوت لتسهيل الحياة."
         },
         {
@@ -1989,13 +1409,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What does Ali think about AI understanding emotions?",
-            "options": [
-                "AI understands emotions perfectly now",
-                "AI has no limits at all",
-                "AI will never be used again",
-                "AI has limits and understanding feelings is one of them, but it may improve"
-            ],
-            "answer": 3,
+            "options": ["AI has limits and understanding feelings is one of them, but it may improve","AI understands emotions perfectly now","AI has no limits at all","AI will never be used again"],
+            "answer": 0,
             "explain": "يرى علي أن فهم المشاعر من حدود الذكاء الاصطناعي الحالية، لكنه قد يتحسن في المستقبل."
         },
         {
@@ -2006,13 +1421,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "According to Ali, who will control AI to keep everyone safe?",
-            "options": [
-                "robots",
-                "governments only",
-                "humans",
-                "the internet"
-            ],
-            "answer": 2,
+            "options": ["governments only","humans","robots","the internet"],
+            "answer": 1,
             "explain": "يؤكد علي أن الذكاء الاصطناعي، رغم قوته، سيبقى تحت سيطرة البشر للحفاظ على الأمان."
         },
         {
@@ -2023,13 +1433,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "The conversation tip advises you to:",
-            "options": [
-                "answer only with yes or no",
-                "ask open-ended questions to keep the conversation going",
-                "speak as fast as possible",
-                "avoid asking questions"
-            ],
-            "answer": 1,
+            "options": ["speak as fast as possible","avoid asking questions","ask open-ended questions to keep the conversation going","answer only with yes or no"],
+            "answer": 2,
             "explain": "ينصح الدرس بطرح أسئلة مفتوحة تبدأ بـ how أو why لمواصلة الحديث وإشراك الآخر."
         },
         {
@@ -2040,13 +1445,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: AI ______ by people to keep us safe.",
-            "options": [
-                "will be controlled",
-                "will control",
-                "will be controlling",
-                "controls"
-            ],
-            "answer": 0,
+            "options": ["will control","will be controlling","controls","will be controlled"],
+            "answer": 3,
             "explain": "الذكاء الاصطناعي هو الذي يُسيطر عليه، فالجملة مبنية للمجهول في المستقبل: will be controlled."
         },
         {
@@ -2057,13 +1457,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "The target language for the email in this lesson is:",
-            "options": [
-                "the past perfect",
-                "the present continuous",
-                "the imperative",
-                "the future simple passive"
-            ],
-            "answer": 3,
+            "options": ["the future simple passive","the present continuous","the imperative","the past perfect"],
+            "answer": 0,
             "explain": "يطلب الدرس استخدام المستقبل البسيط المبني للمجهول، مثل: In the future robots will be used in many fields of life."
         },
         {
@@ -2074,13 +1469,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which of the following is a helpful hint for writing the email?",
-            "options": [
-                "write one very long sentence",
-                "avoid any greeting",
-                "start with Hi and the friend's name, then say why you are writing",
-                "use only questions"
-            ],
-            "answer": 2,
+            "options": ["avoid any greeting","start with Hi and the friend's name, then say why you are writing","write one very long sentence","use only questions"],
+            "answer": 1,
             "explain": "من إرشادات الدرس بدء الرسالة بالتحية واسم الصديق، وبيان سبب الكتابة، واستخدام جمل قصيرة، والختام بجملة وداع."
         },
         {
@@ -2091,13 +1481,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "Complete: In the future, many things ______ by AI.",
-            "options": [
-                "will do",
-                "will be done",
-                "are doing",
-                "have done"
-            ],
-            "answer": 1,
+            "options": ["will do","are doing","will be done","have done"],
+            "answer": 2,
             "explain": "الأشياء هي التي ستُنجز، فيُستخدم will be done في المبني للمجهول."
         },
         {
@@ -2108,13 +1493,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Screen time means:",
-            "options": [
-                "the time spent doing homework",
-                "the total time a person spends looking at screens",
-                "the number of screens in a house",
-                "the time spent sleeping"
-            ],
-            "answer": 1,
+            "options": ["the number of screens in a house","the time spent sleeping","the time spent doing homework","the total time a person spends looking at screens"],
+            "answer": 3,
             "explain": "يعرّف النص وقت الشاشة بأنه مجموع الوقت الذي يقضيه الشخص في النظر إلى الشاشات كالهواتف والحواسيب والأجهزة اللوحية والتلفاز."
         },
         {
@@ -2125,12 +1505,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which type of screen time does the text describe as useful?",
-            "options": [
-                "doing schoolwork or learning a new skill online",
-                "watching videos for hours",
-                "playing games for hours",
-                "scrolling through social media all day"
-            ],
+            "options": ["doing schoolwork or learning a new skill online","scrolling through social media all day","playing games for hours","watching videos for hours"],
             "answer": 0,
             "explain": "يفرّق النص بين وقت الشاشة المفيد كأداء الواجبات وتعلم مهارة جديدة، وغير المفيد كقضاء ساعات في الفيديو والألعاب."
         },
@@ -2142,13 +1517,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to experts, young people should not spend more than ______ a day on entertainment screen time.",
-            "options": [
-                "one hour",
-                "three hours",
-                "six hours",
-                "two hours"
-            ],
-            "answer": 3,
+            "options": ["three hours","two hours","six hours","one hour"],
+            "answer": 1,
             "explain": "ينصح الخبراء ألا يزيد وقت الترفيه على الشاشات عن ساعتين يوميًّا."
         },
         {
@@ -2159,12 +1529,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Screen use should be balanced with:",
-            "options": [
-                "more homework",
-                "extra lessons",
-                "physical activity, face-to-face time with friends and rest",
-                "sleeping late"
-            ],
+            "options": ["more homework","sleeping late","physical activity, face-to-face time with friends and rest","extra lessons"],
             "answer": 2,
             "explain": "يدعو النص إلى الموازنة بين الشاشات والنشاط البدني واللقاء المباشر بالأصدقاء والراحة."
         },
@@ -2176,13 +1541,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which health problems does too much screen time cause?",
-            "options": [
-                "strong muscles",
-                "tired eyes, headaches and trouble sleeping",
-                "better eyesight",
-                "deeper sleep"
-            ],
-            "answer": 1,
+            "options": ["better eyesight","strong muscles","deeper sleep","tired eyes, headaches and trouble sleeping"],
+            "answer": 3,
             "explain": "يذكر النص أن الإفراط في وقت الشاشة يؤذي الصحة جسديًّا ونفسيًّا فيسبب إجهاد العين والصداع وصعوبة النوم."
         },
         {
@@ -2193,12 +1553,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "What does the text advise you to do to avoid the side effects of screens?",
-            "options": [
-                "take short breaks during meals, before bedtime and while doing homework",
-                "stop using screens for a whole year",
-                "use screens only at school",
-                "increase entertainment screen time"
-            ],
+            "options": ["take short breaks during meals, before bedtime and while doing homework","increase entertainment screen time","stop using screens for a whole year","use screens only at school"],
             "answer": 0,
             "explain": "ينصح النص بأخذ فترات راحة قصيرة في أثناء الطعام وقبل النوم وأثناء الواجب، وممارسة أنشطة بعيدة عن الشاشات."
         },
@@ -2210,13 +1565,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Related to the body means:",
-            "options": [
-                "mental",
-                "useful",
-                "expert",
-                "physical"
-            ],
-            "answer": 3,
+            "options": ["useful","physical","expert","mental"],
+            "answer": 1,
             "explain": "كلمة physical تعني ما يتصل بالجسم."
         },
         {
@@ -2227,12 +1577,7 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Fun activities like games or watching TV are called:",
-            "options": [
-                "balance",
-                "expert",
-                "entertainment",
-                "screen time"
-            ],
+            "options": ["expert","balance","entertainment","screen time"],
             "answer": 2,
             "explain": "كلمة entertainment تعني الترفيه، وهو الأنشطة الممتعة كالألعاب ومشاهدة التلفاز."
         },
@@ -2244,13 +1589,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A person who knows a lot about something is an:",
-            "options": [
-                "entertainment",
-                "expert",
-                "balance",
-                "activity"
-            ],
-            "answer": 1,
+            "options": ["entertainment","activity","balance","expert"],
+            "answer": 3,
             "explain": "كلمة expert تعني الخبير، أي من يعرف الكثير عن مجال معين."
         },
         {
@@ -2261,12 +1601,7 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To keep things equal or in the right amount is to:",
-            "options": [
-                "balance",
-                "waste",
-                "reduce",
-                "scroll"
-            ],
+            "options": ["balance","waste","reduce","scroll"],
             "answer": 0,
             "explain": "كلمة balance تعني الموازنة، أي إبقاء الأمور في المقدار المناسب."
         },
@@ -2278,13 +1613,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "سهل",
             "text": "We use (must) to express:",
-            "options": [
-                "permission",
-                "prohibition",
-                "advice",
-                "obligation"
-            ],
-            "answer": 3,
+            "options": ["permission","obligation","advice","prohibition"],
+            "answer": 1,
             "explain": "يُستخدم must للتعبير عن الإلزام، مثل: You must follow safety rules."
         },
         {
@@ -2295,12 +1625,7 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "We use (mustn't) to express:",
-            "options": [
-                "obligation",
-                "advice",
-                "prohibition",
-                "ability"
-            ],
+            "options": ["obligation","advice","prohibition","ability"],
             "answer": 2,
             "explain": "يُستخدم mustn't للتعبير عن المنع، مثل: You mustn't lie about your identity online."
         },
@@ -2312,13 +1637,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "We use (should / shouldn't) to express:",
-            "options": [
-                "prohibition",
-                "advice",
-                "permission",
-                "obligation"
-            ],
-            "answer": 1,
+            "options": ["obligation","prohibition","permission","advice"],
+            "answer": 3,
             "explain": "يُستخدم should وshouldn't لتقديم النصيحة، مثل: You should limit your screen time."
         },
         {
@@ -2329,12 +1649,7 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: You ______ make noise in the library.",
-            "options": [
-                "mustn't",
-                "must",
-                "should",
-                "can"
-            ],
+            "options": ["mustn't","can","should","must"],
             "answer": 0,
             "explain": "المكتبة مكان يمنع فيه إحداث الضوضاء، فيُستخدم mustn't للمنع."
         },
@@ -2346,13 +1661,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: You ______ cross the road when the light is red.",
-            "options": [
-                "can",
-                "should",
-                "must",
-                "mustn't"
-            ],
-            "answer": 3,
+            "options": ["can","mustn't","should","must"],
+            "answer": 1,
             "explain": "عبور الطريق في الضوء الأحمر ممنوع، فيُستخدم mustn't."
         },
         {
@@ -2363,12 +1673,7 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Which words are used to show contrast?",
-            "options": [
-                "and, also, too",
-                "first, next, finally",
-                "while, although, even though",
-                "so, because, since"
-            ],
+            "options": ["first, next, finally","and, also, too","while, although, even though","so, because, since"],
             "answer": 2,
             "explain": "يذكر الدرس أن while وalthough وeven though تُستخدم لإظهار التعارض أو التناقض."
         },
@@ -2380,13 +1685,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "(On one hand ... on the other hand) is used to:",
-            "options": [
-                "show a sequence of events",
-                "show balance between two sides of an idea",
-                "give a reason",
-                "ask a question"
-            ],
-            "answer": 1,
+            "options": ["ask a question","give a reason","show a sequence of events","show balance between two sides of an idea"],
+            "answer": 3,
             "explain": "يُستخدم هذا التركيب لعرض وجهي الفكرة والتوازن بينهما."
         },
         {
@@ -2397,12 +1697,7 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: ______ it was raining, we went outside.",
-            "options": [
-                "Although",
-                "Because",
-                "So",
-                "And"
-            ],
+            "options": ["Although","So","Because","And"],
             "answer": 0,
             "explain": "الجملة تعبّر عن تعارض بين المطر والخروج، فيناسبها Although."
         },
@@ -2414,13 +1709,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Why was the writer shocked when checking the screen time report?",
-            "options": [
-                "because the phone was lost",
-                "because the report was empty",
-                "because a movie lasted six hours",
-                "because the phone was used for almost six hours each day"
-            ],
-            "answer": 3,
+            "options": ["because the report was empty","because the phone was used for almost six hours each day","because a movie lasted six hours","because the phone was lost"],
+            "answer": 1,
             "explain": "تفاجأ الكاتب من تقرير وقت الشاشة إذ استخدم هاتفه نحو ست ساعات يوميًّا."
         },
         {
@@ -2431,12 +1721,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was the writer's new plan for using the phone?",
-            "options": [
-                "to stop using it completely",
-                "to use it only at weekends",
-                "to use it for only one hour after school",
-                "to buy a new phone"
-            ],
+            "options": ["to buy a new phone","to stop using it completely","to use it for only one hour after school","to use it only at weekends"],
             "answer": 2,
             "explain": "قرر الكاتب استخدام الهاتف ساعة واحدة فقط بعد المدرسة."
         },
@@ -2448,13 +1733,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "To focus better while studying, the writer decided to:",
-            "options": [
-                "listen to music",
-                "turn off social media notifications and keep the phone away",
-                "study with friends online",
-                "keep the phone nearby"
-            ],
-            "answer": 1,
+            "options": ["keep the phone nearby","study with friends online","listen to music","turn off social media notifications and keep the phone away"],
+            "answer": 3,
             "explain": "من خطته إيقاف إشعارات وسائل التواصل وإبعاد الهاتف أثناء الدراسة."
         },
         {
@@ -2465,12 +1745,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "In the evening, the writer plans to:",
-            "options": [
-                "read a book or write in a journal",
-                "play games online",
-                "watch TV",
-                "call friends"
-            ],
+            "options": ["read a book or write in a journal","play games online","call friends","watch TV"],
             "answer": 0,
             "explain": "قبل النوم يخطط الكاتب لقراءة كتاب أو الكتابة في مذكراته."
         },
@@ -2482,13 +1757,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "What does the writer hope to gain from the plan?",
-            "options": [
-                "more followers online",
-                "higher marks only",
-                "a new phone",
-                "better sleep, less stress and more time for fun activities"
-            ],
-            "answer": 3,
+            "options": ["higher marks only","better sleep, less stress and more time for fun activities","more followers online","a new phone"],
+            "answer": 1,
             "explain": "يأمل الكاتب أن ينام أفضل ويشعر بتوتر أقل ويجد وقتًا أكبر لأنشطة ممتعة."
         },
         {
@@ -2499,12 +1769,7 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The word (stressed) is the opposite of:",
-            "options": [
-                "worried",
-                "angry",
-                "relaxed",
-                "nervous"
-            ],
+            "options": ["nervous","worried","relaxed","angry"],
             "answer": 2,
             "explain": "كلمة stressed تعني متوترًا، وعكسها relaxed أي هادئًا مرتاحًا."
         },
@@ -2516,13 +1781,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "How did the garden look after three months of hard work?",
-            "options": [
-                "empty and dry",
-                "amazing, and students started eating lunch outside",
-                "closed to students",
-                "the same as before"
-            ],
-            "answer": 1,
+            "options": ["empty and dry","the same as before","closed to students","amazing, and students started eating lunch outside"],
+            "answer": 3,
             "explain": "بعد ثلاثة أشهر من العمل الجاد أصبحت الحديقة رائعة، وبدأ الطلاب يتناولون غداءهم في الخارج بين الطماطم والخس والزهور."
         },
         {
@@ -2533,12 +1793,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why did everyone feel proud?",
-            "options": [
-                "because the cafeteria began using some of the garden vegetables",
-                "because the school won a prize",
-                "because the garden was sold",
-                "because new classrooms were built"
-            ],
+            "options": ["because the cafeteria began using some of the garden vegetables","because the school won a prize","because the garden was sold","because new classrooms were built"],
             "answer": 0,
             "explain": "بدأت المقصف يستخدم بعض خضر الحديقة، فشعر الجميع بالفخر."
         },
@@ -2550,13 +1805,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Zeina learn about being a leader?",
-            "options": [
-                "it means always having the answers",
-                "it means giving orders only",
-                "it means working alone",
-                "it means being responsible for both the successes and the mistakes"
-            ],
-            "answer": 3,
+            "options": ["it means working alone","it means being responsible for both the successes and the mistakes","it means giving orders only","it means always having the answers"],
+            "answer": 1,
             "explain": "تعلمت زينة أن القيادة ليست امتلاك الإجابات دائمًا، بل تحمّل المسؤولية عن النجاحات والأخطاء معًا."
         },
         {
@@ -2567,12 +1817,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Zeina do when some plants did not grow well?",
-            "options": [
-                "she blamed the other students",
-                "she stopped the project",
-                "she did not blame anyone and worked with the team to find solutions",
-                "she left the team"
-            ],
+            "options": ["she stopped the project","she blamed the other students","she did not blame anyone and worked with the team to find solutions","she left the team"],
             "answer": 2,
             "explain": "لم تُلقِ زينة اللوم على أحد، بل عملت مع الفريق لإيجاد حلول."
         },
@@ -2584,13 +1829,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did the students help the environment?",
-            "options": [
-                "they used more water",
-                "they used eco-friendly methods with no harmful chemicals",
-                "they bought new tools",
-                "they planted plastic flowers"
-            ],
-            "answer": 1,
+            "options": ["they bought new tools","they planted plastic flowers","they used more water","they used eco-friendly methods with no harmful chemicals"],
+            "answer": 3,
             "explain": "استخدم الطلاب أساليب صديقة للبيئة، بلا مواد كيميائية ضارة وبأسمدة طبيعية فقط."
         },
         {
@@ -2601,12 +1841,7 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "How did the garden affect students who were not on the team?",
-            "options": [
-                "students from other classes started visiting and asking how to help",
-                "they refused to enter the garden",
-                "they complained to the head teacher",
-                "they ignored the garden"
-            ],
+            "options": ["students from other classes started visiting and asking how to help","they refused to enter the garden","they complained to the head teacher","they ignored the garden"],
             "answer": 0,
             "explain": "بدأ طلاب من فصول أخرى يزورون الحديقة، بعضهم سأل كيف يمكن أن يساعد."
         },
@@ -2618,13 +1853,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A person who guides or is in charge of a group is a:",
-            "options": [
-                "visitor",
-                "gardener",
-                "tourist",
-                "leader"
-            ],
-            "answer": 3,
+            "options": ["gardener","leader","visitor","tourist"],
+            "answer": 1,
             "explain": "كلمة leader تعني القائد، أي من يوجّه المجموعة أو يديرها."
         },
         {
@@ -2635,12 +1865,7 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Something that is not harmful to nature is:",
-            "options": [
-                "chemical",
-                "harmful",
-                "eco-friendly",
-                "natural"
-            ],
+            "options": ["chemical","natural","eco-friendly","harmful"],
             "answer": 2,
             "explain": "كلمة eco-friendly تعني صديقًا للبيئة وغير ضار بها."
         },
@@ -2652,13 +1877,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Caring for the Earth and future generations is called:",
-            "options": [
-                "natural fertilizer",
-                "global responsibility",
-                "balance",
-                "screen time"
-            ],
-            "answer": 1,
+            "options": ["screen time","balance","natural fertilizer","global responsibility"],
+            "answer": 3,
             "explain": "كلمة global responsibility تعني المسؤولية العالمية، أي رعاية الأرض والأجيال القادمة."
         },
         {
@@ -2669,12 +1889,7 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "To say that someone is responsible for a mistake is to:",
-            "options": [
-                "blame them",
-                "praise them",
-                "thank them",
-                "help them"
-            ],
+            "options": ["blame them","thank them","praise them","help them"],
             "answer": 0,
             "explain": "كلمة blame تعني إلقاء اللوم على شخص في خطأ ما."
         },
@@ -2686,13 +1901,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "سهل",
             "text": "What is the mother's advice in the conversation?",
-            "options": [
-                "to stop using screens at all",
-                "to buy a new tablet",
-                "to study all night",
-                "to find a good balance between entertainment screen time and other activities"
-            ],
-            "answer": 3,
+            "options": ["to stop using screens at all","to find a good balance between entertainment screen time and other activities","to study all night","to buy a new tablet"],
+            "answer": 1,
             "explain": "تنصح الأم ابنها بأن يوازن بين وقت الشاشة للترفيه والأنشطة الأخرى."
         },
         {
@@ -2703,12 +1913,7 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What does the son say in defence of screens?",
-            "options": [
-                "that screens are always harmful",
-                "that he never uses screens",
-                "that screens help him stay focused when he studies",
-                "that screens are cheap"
-            ],
+            "options": ["that screens are always harmful","that he never uses screens","that screens help him stay focused when he studies","that screens are cheap"],
             "answer": 2,
             "explain": "يقول الابن إن الشاشات تساعده على التركيز في الدراسة، فترد الأم بأنها قد تكون إلهاءً كبيرًا إن لم يُحسن استخدامها."
         },
@@ -2720,13 +1925,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What does Nader advise Gamal to do?",
-            "options": [
-                "play games all evening",
-                "set a timer for game and study time and avoid screens before bedtime",
-                "study without any breaks",
-                "buy a bigger screen"
-            ],
-            "answer": 1,
+            "options": ["buy a bigger screen","play games all evening","study without any breaks","set a timer for game and study time and avoid screens before bedtime"],
+            "answer": 3,
             "explain": "ينصح نادر بأن يضع مؤقتًا لوقت اللعب والدراسة، ويتجنب الشاشات قبل النوم لينام جيدًا."
         },
         {
@@ -2737,12 +1937,7 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "Why does the lesson advise using modal verbs when giving advice?",
-            "options": [
-                "because they make the advice sound friendly and polite",
-                "because they make sentences longer",
-                "because they show the past",
-                "because they ask questions"
-            ],
+            "options": ["because they make the advice sound friendly and polite","because they show the past","because they make sentences longer","because they ask questions"],
             "answer": 0,
             "explain": "يذكر الدرس أن كلمات مثل should وcould وmust تجعل النصيحة ودودة ومهذبة."
         },
@@ -2754,13 +1949,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: Turn ______ the lights when you don't need them.",
-            "options": [
-                "on",
-                "up",
-                "away",
-                "off"
-            ],
-            "answer": 3,
+            "options": ["on","off","away","up"],
+            "answer": 1,
             "explain": "الفعل المركب turn off يعني إطفاء الأنوار."
         },
         {
@@ -2771,12 +1961,7 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Complete: Joury keeps her phone ______ when she is studying.",
-            "options": [
-                "up",
-                "off",
-                "away",
-                "on"
-            ],
+            "options": ["off","on","away","up"],
             "answer": 2,
             "explain": "التعبير keep away يعني إبعاد الشيء عن المتناول."
         },
@@ -2788,13 +1973,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "A good blog post should start with:",
-            "options": [
-                "a list of new words",
-                "a title that gets people interested",
-                "a long apology",
-                "the writer's address"
-            ],
-            "answer": 1,
+            "options": ["the writer's address","a long apology","a list of new words","a title that gets people interested"],
+            "answer": 3,
             "explain": "من إرشادات الدرس أن يبدأ المقال بعنوان يجذب اهتمام القارئ، ثم تفاصيل الموضوع وصور مناسبة."
         },
         {
@@ -2805,12 +1985,7 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "How should a blog post end according to the hints?",
-            "options": [
-                "with a call to action",
-                "with a new title",
-                "with a question about grammar",
-                "with the date"
-            ],
+            "options": ["with a call to action","with a new title","with a question about grammar","with the date"],
             "answer": 0,
             "explain": "ينصح الدرس بإنهاء المقال بدعوة القارئ إلى فعل شيء (call to action)."
         },
@@ -2822,13 +1997,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which modal verbs does the lesson use in its target language?",
-            "options": [
-                "may, might and shall",
-                "would, could and ought",
-                "do, does and did",
-                "should, must and can"
-            ],
-            "answer": 3,
+            "options": ["would, could and ought","should, must and can","may, might and shall","do, does and did"],
+            "answer": 1,
             "explain": "أمثلة الدرس تستخدم should في (You should try harder)، وmust في (You must focus on your dream)، وcan في (You can use technological tools wisely)."
         },
         {
@@ -2839,13 +2009,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to the text, designers are:",
-            "options": [
-                "people who only draw pictures",
-                "everyday problem-solvers",
-                "workers in factories",
-                "salespeople in shops"
-            ],
-            "answer": 1,
+            "options": ["salespeople in shops","people who only draw pictures","everyday problem-solvers","workers in factories"],
+            "answer": 2,
             "explain": "يصف النص المصممين بأنهم حلّالو مشكلات في حياتهم اليومية، يصنعون أشياء مفيدة وسهلة الاستخدام وممتعة."
         },
         {
@@ -2856,13 +2021,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which questions does a designer ask?",
-            "options": [
-                "Who will use it? What do they need? How can I make it better?",
-                "How much does it cost? Who will buy it? When will it end?",
-                "Where is it made? Who made it? Why is it famous?",
-                "Is it old? Is it new? Is it cheap?"
-            ],
-            "answer": 0,
+            "options": ["How much does it cost? Who will buy it? When will it end?","Where is it made? Who made it? Why is it famous?","Is it old? Is it new? Is it cheap?","Who will use it? What do they need? How can I make it better?"],
+            "answer": 3,
             "explain": "يذكر النص أن المصمم يسأل: من سيستخدمه؟ وماذا يحتاج؟ وكيف أجعله أفضل؟"
         },
         {
@@ -2873,13 +2033,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What is a prototype?",
-            "options": [
-                "a finished product for sale",
-                "a drawing of a building only",
-                "a list of planned activities",
-                "a simple model of a design that is tested"
-            ],
-            "answer": 3,
+            "options": ["a simple model of a design that is tested","a list of planned activities","a drawing of a building only","a finished product for sale"],
+            "answer": 0,
             "explain": "النموذج الأولي (prototype) نموذج بسيط يختبره المصمم ليطوّر فكرته."
         },
         {
@@ -2890,13 +2045,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which skills are important in design?",
-            "options": [
-                "speed, silence and strength",
-                "memory, spelling and copying",
-                "creativity, listening and curiosity",
-                "money, fame and luck"
-            ],
-            "answer": 2,
+            "options": ["speed, silence and strength","creativity, listening and curiosity","memory, spelling and copying","money, fame and luck"],
+            "answer": 1,
             "explain": "يذكر النص أن الإبداع والاستماع والفضول مهارات مهمة في التصميم."
         },
         {
@@ -2907,13 +2057,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "When designing a school backpack, what matters besides style?",
-            "options": [
-                "colour only",
-                "comfort, weight, space and safety",
-                "price only",
-                "the brand name"
-            ],
-            "answer": 1,
+            "options": ["the brand name","price only","comfort, weight, space and safety","colour only"],
+            "answer": 2,
             "explain": "يوضح النص أن تصميم حقيبة المدرسة ليس مسألة شكل فقط، بل راحة ووزن ومساحة وأمان."
         },
         {
@@ -2924,13 +2069,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Attractive in a fashionable way means:",
-            "options": [
-                "stylish",
-                "practical",
-                "confused",
-                "dedicated"
-            ],
-            "answer": 0,
+            "options": ["practical","dedicated","confused","stylish"],
+            "answer": 3,
             "explain": "كلمة stylish تعني أنيقًا أو جذابًا وفق الموضة."
         },
         {
@@ -2941,13 +2081,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The ability to make new ideas is:",
-            "options": [
-                "comfort",
-                "schedule",
-                "solution",
-                "creativity"
-            ],
-            "answer": 3,
+            "options": ["creativity","schedule","comfort","solution"],
+            "answer": 0,
             "explain": "كلمة creativity تعني القدرة على إنتاج أفكار جديدة."
         },
         {
@@ -2958,13 +2093,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A way of looking at something is a:",
-            "options": [
-                "prototype",
-                "schedule",
-                "point of view",
-                "solution"
-            ],
-            "answer": 2,
+            "options": ["schedule","point of view","prototype","solution"],
+            "answer": 1,
             "explain": "كلمة point of view تعني وجهة النظر، أي طريقة النظر إلى الأمر."
         },
         {
@@ -2975,13 +2105,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A list of planned activities is a:",
-            "options": [
-                "prototype",
-                "schedule",
-                "buddy",
-                "sprint"
-            ],
-            "answer": 1,
+            "options": ["sprint","buddy","schedule","prototype"],
+            "answer": 2,
             "explain": "كلمة schedule تعني جدولًا ببرنامج الأنشطة المخططة."
         },
         {
@@ -2992,13 +2117,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A way to solve a problem is a:",
-            "options": [
-                "solution",
-                "schedule",
-                "comfort",
-                "view"
-            ],
-            "answer": 0,
+            "options": ["comfort","view","schedule","solution"],
+            "answer": 3,
             "explain": "كلمة solution تعني حلًّا للمشكلة."
         },
         {
@@ -3009,13 +2129,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "سهل",
             "text": "Sequence adverbs (first, then, next, finally) are used to:",
-            "options": [
-                "show contrast",
-                "give reasons",
-                "ask questions",
-                "show order"
-            ],
-            "answer": 3,
+            "options": ["show order","ask questions","show contrast","give reasons"],
+            "answer": 0,
             "explain": "تستخدم ظروف الترتيب لإظهار تتابع الخطوات وترتيبها."
         },
         {
@@ -3026,13 +2141,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Imperatives are:",
-            "options": [
-                "questions we ask",
-                "nouns that name things",
-                "commands we give to others",
-                "words that show time"
-            ],
-            "answer": 2,
+            "options": ["nouns that name things","commands we give to others","questions we ask","words that show time"],
+            "answer": 1,
             "explain": "الأوامر (Imperatives) صيغ نطلب بها من الآخرين فعل شيء أو عدم فعله."
         },
         {
@@ -3043,13 +2153,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Which sentence is a positive imperative?",
-            "options": [
-                "Don't judge ideas during brainstorming.",
-                "Brainstorm as many ideas as possible.",
-                "Did you brainstorm ideas?",
-                "Ideas were brainstormed."
-            ],
-            "answer": 1,
+            "options": ["Did you brainstorm ideas?","Don't judge ideas during brainstorming.","Brainstorm as many ideas as possible.","Ideas were brainstormed."],
+            "answer": 2,
             "explain": "المثال الأول أمر إيجابي يطلب فعل شيء، أما الثاني فأمر منفي."
         },
         {
@@ -3060,13 +2165,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Which sentence is a negative imperative?",
-            "options": [
-                "Don't judge ideas during brainstorming.",
-                "Brainstorm as many ideas as possible.",
-                "We judged the ideas.",
-                "Judging ideas is easy."
-            ],
-            "answer": 0,
+            "options": ["Brainstorm as many ideas as possible.","Judging ideas is easy.","We judged the ideas.","Don't judge ideas during brainstorming."],
+            "answer": 3,
             "explain": "الأمر المنفي يبدأ بـ Don't ويطلب الامتناع عن فعل شيء."
         },
         {
@@ -3077,13 +2177,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: ______ open the window. It's very cold outside.",
-            "options": [
-                "Do",
-                "Isn't",
-                "Haven't",
-                "Don't"
-            ],
-            "answer": 3,
+            "options": ["Don't","Haven't","Do","Isn't"],
+            "answer": 0,
             "explain": "الجملة تنهى عن فتح النافذة لأن الجو بارد، فتأخذ الأمر المنفي Don't."
         },
         {
@@ -3094,13 +2189,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Choose: Never ______ smoking. It's harmful.",
-            "options": [
-                "tries",
-                "trying",
-                "try",
-                "tried"
-            ],
-            "answer": 2,
+            "options": ["trying","try","tried","tries"],
+            "answer": 1,
             "explain": "الأمر بعد Never يأتي في الصيغة الأساسية للفعل دون إضافات، فيكون try."
         },
         {
@@ -3111,13 +2201,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "Choose: Don't ______ afraid of cats. They're cute.",
-            "options": [
-                "being",
-                "be",
-                "been",
-                "is"
-            ],
-            "answer": 1,
+            "options": ["been","being","be","is"],
+            "answer": 2,
             "explain": "الفعل be بعد Don't يبقى في صورته الأساسية، فتكون الإجابة be."
         },
         {
@@ -3128,13 +2213,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "In the design thinking steps, which step comes first?",
-            "options": [
-                "identify the problem by talking to users",
-                "build a simple prototype",
-                "test the prototype with real users",
-                "define the problem clearly"
-            ],
-            "answer": 0,
+            "options": ["build a simple prototype","test the prototype with real users","define the problem clearly","identify the problem by talking to users"],
+            "answer": 3,
             "explain": "ترتيب الخطوات يبدأ بتحديد المشكلة بالحديث إلى المستخدمين، ثم العصف الذهني، ثم تحديد المشكلة بوضوح، ثم بناء النموذج واختباره."
         },
         {
@@ -3145,13 +2225,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What was Omar's challenge?",
-            "options": [
-                "to make break time longer",
-                "to draw a school map",
-                "to design a new classroom",
-                "to make life easier for new students at school"
-            ],
-            "answer": 3,
+            "options": ["to make life easier for new students at school","to design a new classroom","to make break time longer","to draw a school map"],
+            "answer": 0,
             "explain": "كلّفت المعلمة الفصل بتحدٍ هو كيف نجعل حياة الطلاب الجدد أسهل في المدرسة."
         },
         {
@@ -3162,13 +2237,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Omar do first?",
-            "options": [
-                "he started designing solutions",
-                "he drew a school map",
-                "he spent a day with a new student named Karim",
-                "he asked his friends"
-            ],
-            "answer": 2,
+            "options": ["he asked his friends","he spent a day with a new student named Karim","he drew a school map","he started designing solutions"],
+            "answer": 1,
             "explain": "بدأ عمر بمشاهدة طالب جديد اسمه كريم ليوم كامل، ليفهم ما يشعر به."
         },
         {
@@ -3179,13 +2249,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Karim feel at school?",
-            "options": [
-                "excited and confident",
-                "nervous and confused",
-                "angry and curious",
-                "happy and relaxed"
-            ],
-            "answer": 1,
+            "options": ["angry and curious","happy and relaxed","nervous and confused","excited and confident"],
+            "answer": 2,
             "explain": "كان كريم قليل الكلام ويبدو حائرًا وقلقًا، لا يعرف أين يجلس ولا ماذا يفعل في الفسحة."
         },
         {
@@ -3196,13 +2261,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which solutions did Omar and his group create?",
-            "options": [
-                "a Welcome Buddy plan, a school map and a break-time corner",
-                "a new timetable and a club",
-                "a garden and a library",
-                "a school bus and a playground"
-            ],
-            "answer": 0,
+            "options": ["a garden and a library","a new timetable and a club","a school bus and a playground","a Welcome Buddy plan, a school map and a break-time corner"],
+            "answer": 3,
             "explain": "أنشأ الفريق خطة (الرفيق المرحّب) وخريطة للمدرسة وركنًا للفسحة خاصًّا بالطلاب الجدد."
         },
         {
@@ -3213,13 +2273,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "What important lesson did Omar learn?",
-            "options": [
-                "design is only about drawing well",
-                "design must be expensive",
-                "design is a fast process",
-                "good design starts with real people and real feelings"
-            ],
-            "answer": 3,
+            "options": ["good design starts with real people and real feelings","design must be expensive","design is a fast process","design is only about drawing well"],
+            "answer": 0,
             "explain": "تعلّم عمر أن التصميم الجيد يبدأ من الناس الحقيقيين ومشاعرهم الحقيقية."
         },
         {
@@ -3230,13 +2285,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Where was the biggest change at the end of the school year?",
-            "options": [
-                "in the garden only",
-                "in the cafeteria",
-                "in the students",
-                "in the classrooms"
-            ],
-            "answer": 2,
+            "options": ["in the garden only","in the students","in the classrooms","in the cafeteria"],
+            "answer": 1,
             "explain": "يقرر النص أن أكبر تغيير لم يكن في الحديقة، بل في الطلاب أنفسهم."
         },
         {
@@ -3247,13 +2297,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did students change their behaviour towards the school?",
-            "options": [
-                "they stopped eating lunch outside",
-                "they threw less trash and showed more respect for the environment",
-                "they left the school garden",
-                "they sold the vegetables"
-            ],
-            "answer": 1,
+            "options": ["they stopped eating lunch outside","they left the school garden","they threw less trash and showed more respect for the environment","they sold the vegetables"],
+            "answer": 2,
             "explain": "أصبح الطلاب أكثر حرصًا على مدرستهم، فألقوا نفايات أقل واحترموا البيئة أكثر."
         },
         {
@@ -3264,13 +2309,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did the project affect Nancy?",
-            "options": [
-                "she discovered a love for growing food and wanted to study agriculture",
-                "she stopped painting",
-                "she left the team",
-                "she became a teacher"
-            ],
-            "answer": 0,
+            "options": ["she stopped painting","she left the team","she became a teacher","she discovered a love for growing food and wanted to study agriculture"],
+            "answer": 3,
             "explain": "اكتشفت نانسي شغفها بزراعة الطعام وأرادت دراسة الزراعة."
         },
         {
@@ -3281,13 +2321,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did the project affect Amal?",
-            "options": [
-                "she quit the project",
-                "she stopped talking to Zeina",
-                "she refused to help",
-                "she became one of the most dedicated gardeners and came early to water the plants"
-            ],
-            "answer": 3,
+            "options": ["she became one of the most dedicated gardeners and came early to water the plants","she stopped talking to Zeina","she refused to help","she quit the project"],
+            "answer": 0,
             "explain": "أمل التي كادت تتوقف أصبحت من أكثر الحرّاس تفانيًا، وكانت تأتي مبكرًا لتسقي النباتات."
         },
         {
@@ -3298,13 +2333,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "What did Zeina realize about honesty and leadership?",
-            "options": [
-                "hiding your limits makes you a better leader",
-                "leaders must never admit mistakes",
-                "being honest with others and with yourself helps people trust you",
-                "honesty makes people leave you"
-            ],
-            "answer": 2,
+            "options": ["honesty makes people leave you","being honest with others and with yourself helps people trust you","hiding your limits makes you a better leader","leaders must never admit mistakes"],
+            "answer": 1,
             "explain": "أدركت زينة أن الصدق مع الآخرين ومع النفس يجعل الناس يثقون بك، وأن حديثها عن حدودها دون تظاهر بالكمال جعلها قائدة أفضل."
         },
         {
@@ -3315,13 +2345,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Farming and growing food belong to the field of:",
-            "options": [
-                "industry",
-                "agriculture",
-                "trade",
-                "design"
-            ],
-            "answer": 1,
+            "options": ["design","trade","agriculture","industry"],
+            "answer": 2,
             "explain": "كلمة agriculture تعني الزراعة، وهي مجال العمل في الأرض لزراعة الغذاء."
         },
         {
@@ -3332,13 +2357,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A student who does her homework on time is:",
-            "options": [
-                "dedicated",
-                "lazy",
-                "late",
-                "angry"
-            ],
-            "answer": 0,
+            "options": ["late","lazy","angry","dedicated"],
+            "answer": 3,
             "explain": "كلمة dedicated تعني متفانيًا أو مخلصًا في عمله."
         },
         {
@@ -3349,13 +2369,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To believe that someone is honest and reliable is to:",
-            "options": [
-                "blame them",
-                "copy them",
-                "teach them",
-                "trust them"
-            ],
-            "answer": 3,
+            "options": ["trust them","copy them","blame them","teach them"],
+            "answer": 0,
             "explain": "كلمة trust تعني الثقة بالشخص والاعتماد عليه."
         },
         {
@@ -3366,13 +2381,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "سهل",
             "text": "What is the first step of design thinking according to Amir?",
-            "options": [
-                "make a prototype",
-                "test the idea",
-                "understand the users and what they need",
-                "brainstorm ideas"
-            ],
-            "answer": 2,
+            "options": ["test the idea","understand the users and what they need","make a prototype","brainstorm ideas"],
+            "answer": 1,
             "explain": "يشرح أمير أن الخطوة الأولى هي فهم المستخدمين واحتياجاتهم، وقد تستغرق وقتًا لكنها مهمة."
         },
         {
@@ -3383,13 +2393,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What comes after understanding the users?",
-            "options": [
-                "sell the product",
-                "think of many ideas and be creative",
-                "write a report",
-                "test the prototype"
-            ],
-            "answer": 1,
+            "options": ["write a report","sell the product","think of many ideas and be creative","test the prototype"],
+            "answer": 2,
             "explain": "الخطوة التالية هي توليد أفكار كثيرة دون القلق من كونها مثالية."
         },
         {
@@ -3400,13 +2405,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What is a prototype in design thinking?",
-            "options": [
-                "a simple model or drawing that you improve many times",
-                "a final product ready to sell",
-                "a long written exam",
-                "a list of users' names"
-            ],
-            "answer": 0,
+            "options": ["a final product ready to sell","a list of users' names","a long written exam","a simple model or drawing that you improve many times"],
+            "answer": 3,
             "explain": "النموذج الأولي نموذج أو رسم بسيط، وتحسّنه مرارًا في أثناء عملية التصميم."
         },
         {
@@ -3417,13 +2417,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What is the final step?",
-            "options": [
-                "publish the idea on the internet",
-                "throw the prototype away",
-                "start again from the beginning",
-                "test the prototype and ask people what they think, then fix it"
-            ],
-            "answer": 3,
+            "options": ["test the prototype and ask people what they think, then fix it","throw the prototype away","start again from the beginning","publish the idea on the internet"],
+            "answer": 0,
             "explain": "الخطوة الأخيرة هي اختبار النموذج وسؤال الناس عن رأيهم ثم تحسينه."
         },
         {
@@ -3434,13 +2429,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "Why does the Real Talk Tip advise repeating key words?",
-            "options": [
-                "it makes the conversation shorter",
-                "it hides that you are confused",
-                "it shows you are listening and helps you remember",
-                "it ends the discussion"
-            ],
-            "answer": 2,
+            "options": ["it ends the discussion","it shows you are listening and helps you remember","it hides that you are confused","it makes the conversation shorter"],
+            "answer": 1,
             "explain": "تكرار الكلمات المهمة يُظهر الاهتمام والاستماع ويساعد على الفهم والتذكر ويُبقي الحوار مستمرًّا."
         },
         {
@@ -3451,13 +2441,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "The target language for writing about a problem-solving process is:",
-            "options": [
-                "the past perfect",
-                "sequence adverbs such as first, next and finally",
-                "the comparative form",
-                "direct speech"
-            ],
-            "answer": 1,
+            "options": ["the past perfect","direct speech","sequence adverbs such as first, next and finally","the comparative form"],
+            "answer": 2,
             "explain": "أمثلة الدرس تستخدم First ثم Next ثم Finally لترتيب خطوات الحل."
         },
         {
@@ -3468,13 +2453,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "A review about a problem-solving process should begin by:",
-            "options": [
-                "explaining the problem the group wants to solve",
-                "describing the final result only",
-                "listing the group members",
-                "giving the price of the solution"
-            ],
-            "answer": 0,
+            "options": ["giving the price of the solution","listing the group members","describing the final result only","explaining the problem the group wants to solve"],
+            "answer": 3,
             "explain": "الإرشادات تبدأ بشرح المشكلة التي تريد المجموعة حلها، ثم عرض الفكرة أو الحل."
         },
         {
@@ -3485,13 +2465,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "How should the writer explain the testing of the idea?",
-            "options": [
-                "by guessing the result",
-                "by skipping the test",
-                "by asking the teacher to test it",
-                "by saying how the idea will be tested"
-            ],
-            "answer": 3,
+            "options": ["by saying how the idea will be tested","by skipping the test","by asking the teacher to test it","by guessing the result"],
+            "answer": 0,
             "explain": "من الإرشادات توضيح طريقة اختبار الفكرة، مثل: We will test by ..."
         },
         {
@@ -3502,13 +2477,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "The lesson's target vocabulary includes:",
-            "options": [
-                "weather, seasons, crops",
-                "poems, rhymes, songs",
-                "challenges, define, prototype, solution, brainstorm",
-                "adjectives, adverbs, pronouns"
-            ],
-            "answer": 2,
+            "options": ["adjectives, adverbs, pronouns","challenges, define, prototype, solution, brainstorm","weather, seasons, crops","poems, rhymes, songs"],
+            "answer": 1,
             "explain": "قائمة مفردات الدرس تضم challenges وdefine وprototype وsolution وbrainstorm وغيرها."
         },
         {
@@ -3519,13 +2489,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Through stories, we can explore problems without:",
-            "options": [
-                "reading about them",
-                "going through them ourselves",
-                "talking about them",
-                "thinking about them"
-            ],
-            "answer": 1,
+            "options": ["thinking about them","reading about them","going through them ourselves","talking about them"],
+            "answer": 2,
             "explain": "تتيح لنا القصص دخول عقول الشخصيات ومواجهة تحدياتها، فنستكشف مشكلات عاطفية واجتماعية وأخلاقية دون أن نمر بها بأنفسنا."
         },
         {
@@ -3536,13 +2501,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Reading stories helps us develop:",
-            "options": [
-                "empathy",
-                "shyness",
-                "anger",
-                "forgetfulness"
-            ],
-            "answer": 0,
+            "options": ["forgetfulness","shyness","anger","empathy"],
+            "answer": 3,
             "explain": "تعرفنا القصص على وجهات نظر وثقافات وأساليب حياة مختلفة، فننمي التعاطف ونفهم أن للمشكلة أكثر من حل."
         },
         {
@@ -3553,13 +2513,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What do stories teach us about problems?",
-            "options": [
-                "that every problem has one answer",
-                "that problems cannot be solved",
-                "that problems are always easy",
-                "that a problem can have more than one solution"
-            ],
-            "answer": 3,
+            "options": ["that a problem can have more than one solution","that problems are always easy","that every problem has one answer","that problems cannot be solved"],
+            "answer": 0,
             "explain": "يوضح النص أن القصص تعلمنا أن المشكلات قد يكون لها أكثر من حل واحد."
         },
         {
@@ -3570,13 +2525,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why do we often remember lessons better when they are part of a story?",
-            "options": [
-                "because stories are shorter",
-                "because stories have no characters",
-                "because stories make learning more enjoyable",
-                "because stories are always true"
-            ],
-            "answer": 2,
+            "options": ["because stories are shorter","because stories make learning more enjoyable","because stories have no characters","because stories are always true"],
+            "answer": 1,
             "explain": "توقظ القصص خيالنا وتجعل التعلم أكثر متعة، ولذلك نتذكر الدروس التي تأتي في سياق قصة أفضل."
         },
         {
@@ -3587,13 +2537,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "How do stories help us think critically about our choices?",
-            "options": [
-                "by giving us rules to memorize",
-                "by showing how characters solve conflicts and make decisions",
-                "by telling us what to choose",
-                "by hiding the results of actions"
-            ],
-            "answer": 1,
+            "options": ["by hiding the results of actions","by telling us what to choose","by showing how characters solve conflicts and make decisions","by giving us rules to memorize"],
+            "answer": 2,
             "explain": "مشاهدة الشخصيات وهي تحل صراعاتها وتتخذ قراراتها تجعلنا نفكر في حياتنا وفي اختياراتنا تفكيرًا نقديًّا."
         },
         {
@@ -3604,13 +2549,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Knowing or noticing something means being:",
-            "options": [
-                "aware",
-                "various",
-                "moral",
-                "calm"
-            ],
-            "answer": 0,
+            "options": ["various","calm","moral","aware"],
+            "answer": 3,
             "explain": "كلمة aware تعني منتبهًا أو مدركًا للأمر."
         },
         {
@@ -3621,13 +2561,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "To start or cause something to happen is to:",
-            "options": [
-                "respond",
-                "define",
-                "reduce",
-                "spark"
-            ],
-            "answer": 3,
+            "options": ["spark","define","respond","reduce"],
+            "answer": 0,
             "explain": "كلمة spark تعني إشعال أو إحداث شيء، كما تُشعل القصة خيالنا."
         },
         {
@@ -3638,13 +2573,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The ability to understand and share someone else's feelings is:",
-            "options": [
-                "criticism",
-                "conflict",
-                "empathy",
-                "ambition"
-            ],
-            "answer": 2,
+            "options": ["ambition","empathy","conflict","criticism"],
+            "answer": 1,
             "explain": "كلمة empathy تعني التعاطف، أي فهم مشاعر الآخر ومشاركته فيها."
         },
         {
@@ -3655,13 +2585,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "What is right or wrong in behaviour is related to:",
-            "options": [
-                "schedules",
-                "morals",
-                "prototypes",
-                "symbols"
-            ],
-            "answer": 1,
+            "options": ["symbols","schedules","morals","prototypes"],
+            "answer": 2,
             "explain": "كلمة moral تتصل بالخير والشر في السلوك، أي بالقيم الأخلاقية."
         },
         {
@@ -3672,13 +2597,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Different kinds or types, many and not the same, means:",
-            "options": [
-                "various",
-                "aware",
-                "moral",
-                "special"
-            ],
-            "answer": 0,
+            "options": ["special","aware","moral","various"],
+            "answer": 3,
             "explain": "كلمة various تعني متنوعًا أو متعدد الأنواع."
         },
         {
@@ -3689,13 +2609,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "سهل",
             "text": "Reported speech means:",
-            "options": [
-                "writing a story from imagination",
-                "asking someone a question",
-                "copying a sentence exactly",
-                "reporting what someone said without quoting their exact words"
-            ],
-            "answer": 3,
+            "options": ["reporting what someone said without quoting their exact words","copying a sentence exactly","writing a story from imagination","asking someone a question"],
+            "answer": 0,
             "explain": "الكلام المنقول (reported speech) هو نقل ما قاله شخص دون استخدام كلماته الحرفية."
         },
         {
@@ -3706,13 +2621,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "In reported speech, pronouns change depending on:",
-            "options": [
-                "the time of the day",
-                "the length of the sentence",
-                "who is speaking and to whom",
-                "the place of the speaker"
-            ],
-            "answer": 2,
+            "options": ["the time of the day","who is speaking and to whom","the length of the sentence","the place of the speaker"],
+            "answer": 1,
             "explain": "تتغير الضمائر في الكلام المنقول بحسب المتحدث والمخاطب."
         },
         {
@@ -3723,13 +2633,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "When we report a present sentence, we change it into:",
-            "options": [
-                "the future",
-                "the past",
-                "the imperative",
-                "the passive"
-            ],
-            "answer": 1,
+            "options": ["the passive","the future","the past","the imperative"],
+            "answer": 2,
             "explain": "عند نقل جملة في المضارع تُحوَّل إلى الماضي، كما في: I play tennis، فيصير He said that he played tennis."
         },
         {
@@ -3740,13 +2645,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Sara said, I will visit my grandmother tomorrow. The reported sentence is:",
-            "options": [
-                "Sara said that she would visit her grandmother the next day",
-                "Sara said that she will visit her grandmother tomorrow",
-                "Sara said that I would visit my grandmother the next day",
-                "Sara says that she visits her grandmother tomorrow"
-            ],
-            "answer": 0,
+            "options": ["Sara said that she will visit her grandmother tomorrow","Sara says that she visits her grandmother tomorrow","Sara said that I would visit my grandmother the next day","Sara said that she would visit her grandmother the next day"],
+            "answer": 3,
             "explain": "will تتحول إلى would، والضمير I يصبح she، وtomorrow تصبح the next day."
         },
         {
@@ -3757,13 +2657,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "Omar said, I played football yesterday. The reported sentence is:",
-            "options": [
-                "Omar said that he played football yesterday",
-                "Omar said that he plays football the day before",
-                "Omar said that he was playing football tomorrow",
-                "Omar said that he had played football the day before"
-            ],
-            "answer": 3,
+            "options": ["Omar said that he had played football the day before","Omar said that he plays football the day before","Omar said that he was playing football tomorrow","Omar said that he played football yesterday"],
+            "answer": 0,
             "explain": "الماضي البسيط في الكلام المنقول يصبح ماضيًا تامًّا، وyesterday تصبح the day before."
         },
         {
@@ -3774,13 +2669,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "متوسط",
             "text": "Malak said, I can help you with your project. The reported sentence is:",
-            "options": [
-                "Malak said that she can help me with my project",
-                "Malak said that I could help her with her project",
-                "Malak said that she could help me with my project",
-                "Malak said that she could helped me with my project"
-            ],
-            "answer": 2,
+            "options": ["Malak said that she could helped me with my project","Malak said that she could help me with my project","Malak said that I could help her with her project","Malak said that she can help me with my project"],
+            "answer": 1,
             "explain": "can تتحول إلى could، والضمير I يصبح she، وyou يصبح me بحسب المخاطب."
         },
         {
@@ -3791,13 +2681,8 @@ export const bank: Bank = {
             "topic": "Grammar",
             "level": "صعب",
             "text": "My friend said, We are going to the park today. The reported sentence is:",
-            "options": [
-                "My friend said that we are going to the park today",
-                "My friend said that they were going to the park that day",
-                "My friend said that they are going to the park today",
-                "My friend said that he is going to the park that day"
-            ],
-            "answer": 1,
+            "options": ["My friend said that he is going to the park that day","My friend said that they are going to the park today","My friend said that they were going to the park that day","My friend said that we are going to the park today"],
+            "answer": 2,
             "explain": "المضارع المستمر يصبح ماضيًا مستمرًّا، وwe تصبح they، وtoday تصبح that day."
         },
         {
@@ -3808,13 +2693,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Fiction means:",
-            "options": [
-                "stories made up with imaginary characters",
-                "true stories based on real events",
-                "traditional stories with lessons",
-                "stories about real historical events"
-            ],
-            "answer": 0,
+            "options": ["traditional stories with lessons","stories about real historical events","true stories based on real events","stories made up with imaginary characters"],
+            "answer": 3,
             "explain": "القصص الخيالية (Fiction) مُختلقة وشخصياتها متخيلة."
         },
         {
@@ -3825,13 +2705,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Folk stories are:",
-            "options": [
-                "funny stories only",
-                "true stories from newspapers",
-                "stories without characters",
-                "traditional stories with lessons"
-            ],
-            "answer": 3,
+            "options": ["traditional stories with lessons","true stories from newspapers","funny stories only","stories without characters"],
+            "answer": 0,
             "explain": "القصص الشعبية (Folk stories) قصص تقليدية تحمل دروسًا وعبرًا."
         },
         {
@@ -3842,13 +2717,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Fables are:",
-            "options": [
-                "long adventure journeys",
-                "true stories from the past",
-                "short tales that teach a moral, often with talking animals",
-                "funny stories without a message"
-            ],
-            "answer": 2,
+            "options": ["long adventure journeys","short tales that teach a moral, often with talking animals","funny stories without a message","true stories from the past"],
+            "answer": 1,
             "explain": "الخرافات (Fables) حكايات قصيرة تعليمية يكون أبطالها غالبًا حيوانات تتكلم، مثل قصة الثعلب المكار."
         },
         {
@@ -3859,13 +2729,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "In (The Clever Fox), what did the fox want?",
-            "options": [
-                "the crow's nest",
-                "the piece of cheese in the crow's beak",
-                "the tree's fruit",
-                "the water in the stream"
-            ],
-            "answer": 1,
+            "options": ["the crow's nest","the water in the stream","the piece of cheese in the crow's beak","the tree's fruit"],
+            "answer": 2,
             "explain": "رأى الثعلب غرابًا يحمل قطعة جبن في منقاره فأرادها بشدة."
         },
         {
@@ -3876,13 +2741,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did the fox get the cheese?",
-            "options": [
-                "he praised the crow's voice until she opened her beak to sing",
-                "he climbed the tree and took it",
-                "he asked the crow politely",
-                "he waited until she slept"
-            ],
-            "answer": 0,
+            "options": ["he waited until she slept","he climbed the tree and took it","he asked the crow politely","he praised the crow's voice until she opened her beak to sing"],
+            "answer": 3,
             "explain": "أثنى الثعلب على جمال صوت الغراب، فلما فتحت منقارها لتغني سقط الجبن والتقطه وهرب."
         },
         {
@@ -3893,13 +2753,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "صعب",
             "text": "What is the conflict in the story?",
-            "options": [
-                "the crow wants the fox's food",
-                "the forest is burning",
-                "the crow cannot fly",
-                "the fox wants the cheese that the crow is holding"
-            ],
-            "answer": 3,
+            "options": ["the fox wants the cheese that the crow is holding","the forest is burning","the crow cannot fly","the crow wants the fox's food"],
+            "answer": 0,
             "explain": "الصراع في القصة هو رغبة الثعلب في الحصول على الجبن الذي يحمله الغراب."
         },
         {
@@ -3910,13 +2765,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "The setting of a story is:",
-            "options": [
-                "the problem in the story",
-                "how the problem ends",
-                "where and when the story happens",
-                "the lesson of the story"
-            ],
-            "answer": 2,
+            "options": ["the lesson of the story","where and when the story happens","the problem in the story","how the problem ends"],
+            "answer": 1,
             "explain": "المكان والزمان (setting) هما حيث ومتى تحدث القصة، وفي هذه القصة غابة بعيدة في يوم من الأيام."
         },
         {
@@ -3927,13 +2777,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "The solution in a story is:",
-            "options": [
-                "the people or animals in it",
-                "how the problem ends",
-                "the place of the events",
-                "the moral of the story"
-            ],
-            "answer": 1,
+            "options": ["the people or animals in it","the moral of the story","how the problem ends","the place of the events"],
+            "answer": 2,
             "explain": "الحل (solution) هو نهاية المشكلة في القصة."
         },
         {
@@ -3944,13 +2789,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What new role did Zeina take on at school?",
-            "options": [
-                "president of the student council",
-                "garden guard",
-                "class monitor",
-                "sports teacher"
-            ],
-            "answer": 0,
+            "options": ["class monitor","sports teacher","garden guard","president of the student council"],
+            "answer": 3,
             "explain": "في العام التالي اختيرت زينة رئيسة لمجلس الطلاب."
         },
         {
@@ -3961,13 +2801,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Zeina describe real leadership?",
-            "options": [
-                "doing everything alone",
-                "giving orders to everyone",
-                "never admitting difficulty",
-                "helping others and being honest when things were hard"
-            ],
-            "answer": 3,
+            "options": ["helping others and being honest when things were hard","giving orders to everyone","doing everything alone","never admitting difficulty"],
+            "answer": 0,
             "explain": "تعلمت زينة أن القيادة الحقيقية لا تعني فعل كل شيء وحدك، بل مساعدة الآخرين والصدق حين تصعب الأمور."
         },
         {
@@ -3978,13 +2813,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was Zeina's new goal for the school?",
-            "options": [
-                "to build a new school building",
-                "to make the garden bigger only",
-                "to help students believe they could change their school and maybe the world",
-                "to win a sports competition"
-            ],
-            "answer": 2,
+            "options": ["to build a new school building","to help students believe they could change their school and maybe the world","to make the garden bigger only","to win a sports competition"],
+            "answer": 1,
             "explain": "أصبح طموحها أكبر من حديقة: أن تساعد الطلاب على الإيمان بأنهم قادرون على تغيير مدرستهم وربما العالم."
         },
         {
@@ -3995,13 +2825,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did the garden continue to grow?",
-            "options": [
-                "students sold the vegetables",
-                "students added more plants, painted benches and created quiet reading spaces",
-                "students built a new classroom",
-                "students stopped visiting it"
-            ],
-            "answer": 1,
+            "options": ["students stopped visiting it","students sold the vegetables","students added more plants, painted benches and created quiet reading spaces","students built a new classroom"],
+            "answer": 2,
             "explain": "أضاف الطلاب نباتات أكثر، ودهنوا المقاعد، وأنشأوا أماكن هادئة للقراءة، فصار الحديقة رمزًا لما يمكن أن يصنعه الطلاب معًا."
         },
         {
@@ -4012,13 +2837,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A strong desire to achieve something big is:",
-            "options": [
-                "ambition",
-                "symbol",
-                "courage",
-                "conflict"
-            ],
-            "answer": 0,
+            "options": ["courage","conflict","symbol","ambition"],
+            "answer": 3,
             "explain": "كلمة ambition تعني الطموح، أي الرغبة القوية في تحقيق أمر كبير."
         },
         {
@@ -4029,13 +2849,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "Bravery to do something new or scary is:",
-            "options": [
-                "ambition",
-                "empathy",
-                "symbol",
-                "courage"
-            ],
-            "answer": 3,
+            "options": ["courage","ambition","empathy","symbol"],
+            "answer": 0,
             "explain": "كلمة courage تعني الشجاعة، أي الإقدام على أمر جديد أو مخيف."
         },
         {
@@ -4046,13 +2861,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "A sign of something is a:",
-            "options": [
-                "conflict",
-                "schedule",
-                "symbol",
-                "prototype"
-            ],
-            "answer": 2,
+            "options": ["schedule","symbol","conflict","prototype"],
+            "answer": 1,
             "explain": "كلمة symbol تعني رمزًا يدل على معنى أكبر، والحديقة صارت رمزًا لتعاون الطلاب."
         },
         {
@@ -4063,13 +2873,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "سهل",
             "text": "According to Sarah's teacher, stories help us:",
-            "options": [
-                "forget our problems",
-                "see the world from various points of view",
-                "win arguments",
-                "learn grammar only"
-            ],
-            "answer": 1,
+            "options": ["win arguments","forget our problems","see the world from various points of view","learn grammar only"],
+            "answer": 2,
             "explain": "قالت المعلمة إن القصص تساعدنا على رؤية العالم من وجهات نظر متعددة."
         },
         {
@@ -4080,13 +2885,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What do stories often teach?",
-            "options": [
-                "a moral or a life lesson",
-                "a list of facts",
-                "a new language",
-                "a set of rules for school"
-            ],
-            "answer": 0,
+            "options": ["a list of facts","a set of rules for school","a new language","a moral or a life lesson"],
+            "answer": 3,
             "explain": "تذكر أمل أنها قرأت أن القصص كثيرًا ما تعلم عبرة أو درسًا في الحياة."
         },
         {
@@ -4097,13 +2897,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "What does every good story have according to Sarah's brother?",
-            "options": [
-                "a funny ending only",
-                "many characters only",
-                "a long description",
-                "conflicts and a clear solution"
-            ],
-            "answer": 3,
+            "options": ["conflicts and a clear solution","a long description","a funny ending only","many characters only"],
+            "answer": 0,
             "explain": "أخبر شقيق سارة أنها قرأت أن كل قصة جيدة فيها صراعات وحل واضح."
         },
         {
@@ -4114,13 +2909,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "Reading stories helps people think more critically about:",
-            "options": [
-                "the weather",
-                "their friends' names",
-                "their choices and actions",
-                "their homework marks"
-            ],
-            "answer": 2,
+            "options": ["their friends' names","their choices and actions","the weather","their homework marks"],
+            "answer": 1,
             "explain": "تساعد القصص الناس على التفكير النقدي في اختياراتهم وأفعالهم."
         },
         {
@@ -4131,13 +2921,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "The conversation tip advises you to:",
-            "options": [
-                "avoid giving examples",
-                "share personal experiences and examples",
-                "change the subject",
-                "speak only in short answers"
-            ],
-            "answer": 1,
+            "options": ["speak only in short answers","avoid giving examples","share personal experiences and examples","change the subject"],
+            "answer": 2,
             "explain": "ينصح الدرس بمشاركة الخبرات والأمثلة الشخصية لجعل الحوار أكثر متعة."
         },
         {
@@ -4148,13 +2933,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "The target language for writing this story is:",
-            "options": [
-                "reported speech",
-                "the future passive",
-                "the imperative",
-                "comparatives"
-            ],
-            "answer": 0,
+            "options": ["the imperative","comparatives","the future passive","reported speech"],
+            "answer": 3,
             "explain": "أمثلة الدرس تستخدم الكلام المنقول، مثل: Omar said it was an interesting story."
         },
         {
@@ -4165,13 +2945,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "When writing a story, the middle part should:",
-            "options": [
-                "introduce the setting only",
-                "give the lesson of the story",
-                "repeat the title",
-                "show the problem or exciting events"
-            ],
-            "answer": 3,
+            "options": ["show the problem or exciting events","introduce the setting only","give the lesson of the story","repeat the title"],
+            "answer": 0,
             "explain": "من إرشادات الدرس أن البداية تقدّم المكان والشخصيات، والوسط يعرض المشكلة أو الأحداث المثيرة، والنهاية تحل المشكلة."
         },
         {
@@ -4182,13 +2957,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "Which sequence words are suggested for telling a story?",
-            "options": [
-                "although, while, even though",
-                "must, can, should",
-                "first, then, after that, finally",
-                "because, so, since"
-            ],
-            "answer": 2,
+            "options": ["must, can, should","first, then, after that, finally","although, while, even though","because, so, since"],
+            "answer": 1,
             "explain": "ينصح الدرس باستخدام كلمات الترتيب First وthen وafter that وfinally لإظهار تتابع الأحداث."
         },
         {
@@ -4199,13 +2969,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "In (The Dog and his Shadow), what did the dog see in the water?",
-            "options": [
-                "a fish swimming",
-                "another dog carrying a bone in its mouth",
-                "a bridge",
-                "a piece of cheese"
-            ],
-            "answer": 1,
+            "options": ["a piece of cheese","a bridge","another dog carrying a bone in its mouth","a fish swimming"],
+            "answer": 2,
             "explain": "رأى الكلب في الماء كلبًا آخر يحمل عظمة، فطمع فيها وأفلتت منه عظمته، والعبرة ذم الطمع."
         },
         {
@@ -4214,13 +2979,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Language: Present Perfect",
             "text": "Choose the correct form: I ___ English since I was six.",
-            "options": [
-                "studied",
-                "have studied",
-                "has studied",
-                "am studying"
-            ],
-            "answer": 1,
+            "options": ["studied","am studying","has studied","have studied"],
+            "answer": 3,
             "explain": "The present perfect is used with a starting point introduced by since. (p. 17)"
         },
         {
@@ -4229,13 +2989,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Language: Present Perfect",
             "text": "Choose the correct passive form: The lesson ___.",
-            "options": [
-                "has explained",
-                "has been explained",
-                "have been explained",
-                "is explaining"
-            ],
-            "answer": 1,
+            "options": ["has been explained","have been explained","has explained","is explaining"],
+            "answer": 0,
             "explain": "Present perfect passive uses has/have + been + past participle. (p. 17)"
         },
         {
@@ -4244,12 +2999,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Language: Present Perfect",
             "text": "Complete: We ___ three chapters already.",
-            "options": [
-                "read",
-                "have read",
-                "has read",
-                "are reading"
-            ],
+            "options": ["read","have read","are reading","has read"],
             "answer": 1,
             "explain": "The book's present-perfect exercise uses have with the subject we and the past participle read. (p. 17)"
         },
@@ -4259,13 +3009,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "Why was Nour standing in front of the mirror on the first day of Grade 9?",
-            "options": [
-                "She was adjusting her blazer and checking her appearance",
-                "She was drawing a class poster",
-                "She was waiting for Leila",
-                "She was practicing a song"
-            ],
-            "answer": 0,
+            "options": ["She was waiting for Leila","She was practicing a song","She was adjusting her blazer and checking her appearance","She was drawing a class poster"],
+            "answer": 2,
             "explain": "The story says Nour adjusted her blazer in front of the mirror. (p. 18)"
         },
         {
@@ -4274,13 +3019,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "What did Nour enjoy drawing?",
-            "options": [
-                "Real faces",
-                "Perfect flowers",
-                "Animals in a forest",
-                "School buildings"
-            ],
-            "answer": 0,
+            "options": ["School buildings","Animals in a forest","Perfect flowers","Real faces"],
+            "answer": 3,
             "explain": "Nour loved drawing real faces, not perfect ones. (p. 18)"
         },
         {
@@ -4289,12 +3029,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "What project did Ms. Hanan give the class?",
-            "options": [
-                "Create an Identity Map",
-                "Build a school garden",
-                "Write a story about a fox",
-                "Design a new uniform"
-            ],
+            "options": ["Create an Identity Map","Write a story about a fox","Design a new uniform","Build a school garden"],
             "answer": 0,
             "explain": "Ms. Hanan asked the class to create an Identity Map showing who they are. (p. 18)"
         },
@@ -4304,13 +3039,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "How did Nour feel when the Identity Map project was introduced?",
-            "options": [
-                "Confused",
-                "Angry",
-                "Proud",
-                "Bored"
-            ],
-            "answer": 0,
+            "options": ["Angry","Confused","Bored","Proud"],
+            "answer": 1,
             "explain": "The story shows Nour panicking and wondering who she was. (p. 18)"
         },
         {
@@ -4319,13 +3049,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "Which words did Nour write around her self-portrait?",
-            "options": [
-                "Strong, creative, curious",
-                "Quiet, tired, worried",
-                "Honest, popular, famous",
-                "Kind, shy, ordinary"
-            ],
-            "answer": 0,
+            "options": ["Honest, popular, famous","Quiet, tired, worried","Strong, creative, curious","Kind, shy, ordinary"],
+            "answer": 2,
             "explain": "Nour wrote “Strong. Creative. Curious.” around her portrait. (p. 18)"
         },
         {
@@ -4334,13 +3059,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "How did Leila respond to Nour's portrait?",
-            "options": [
-                "She gave Nour a thumbs-up",
-                "She laughed at it",
-                "She asked Nour to erase it",
-                "She left the classroom"
-            ],
-            "answer": 0,
+            "options": ["She laughed at it","She asked Nour to erase it","She left the classroom","She gave Nour a thumbs-up"],
+            "answer": 3,
             "explain": "The story says Leila gave Nour a thumbs-up. (p. 18)"
         },
         {
@@ -4349,12 +3069,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Lesson 3: The Mirror Moment",
             "text": "What message did Ms. Hanan say Nour had shown the class?",
-            "options": [
-                "Being different is your strength",
-                "Everyone should draw perfect faces",
-                "Identity never changes",
-                "Students should avoid sharing their work"
-            ],
+            "options": ["Being different is your strength","Students should avoid sharing their work","Identity never changes","Everyone should draw perfect faces"],
             "answer": 0,
             "explain": "Ms. Hanan told Nour she showed that being different is a strength. (p. 19)"
         },
@@ -4364,13 +3079,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Story Time: The School Garden Project - Chapter One",
             "text": "What was the school playground like when Zeina first saw it?",
-            "options": [
-                "Large, empty, and gray",
-                "Small and full of flowers",
-                "Clean and full of trees",
-                "Crowded with sports equipment"
-            ],
-            "answer": 0,
+            "options": ["Clean and full of trees","Large, empty, and gray","Crowded with sports equipment","Small and full of flowers"],
+            "answer": 1,
             "explain": "The chapter describes a large, empty, gray playground with concrete and a few old benches. (p. 20)"
         },
         {
@@ -4379,13 +3089,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Story Time: The School Garden Project - Chapter One",
             "text": "What did Zeina suggest doing with the playground?",
-            "options": [
-                "Planting a garden",
-                "Building a library",
-                "Painting a classroom",
-                "Starting a sports team"
-            ],
-            "answer": 0,
+            "options": ["Painting a classroom","Starting a sports team","Planting a garden","Building a library"],
+            "answer": 2,
             "explain": "Zeina asked Nancy what if they planted a garden. (p. 20)"
         },
         {
@@ -4394,13 +3099,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Story Time: The School Garden Project - Chapter One",
             "text": "Why was Zeina unsure that people would listen to her idea?",
-            "options": [
-                "She was a new student",
-                "She had no friends",
-                "The playground was too small",
-                "She disliked gardening"
-            ],
-            "answer": 0,
+            "options": ["She disliked gardening","She had no friends","The playground was too small","She was a new student"],
+            "answer": 3,
             "explain": "The text says she did not know whether anyone would listen to a new student. (p. 20)"
         },
         {
@@ -4409,12 +3109,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Story Time: The School Garden Project - Chapter One",
             "text": "How did Nancy describe the playground area?",
-            "options": [
-                "A little depressing",
-                "Very colorful",
-                "Too crowded",
-                "Already beautiful"
-            ],
+            "options": ["A little depressing","Too crowded","Already beautiful","Very colorful"],
             "answer": 0,
             "explain": "Nancy said the area was a little depressing. (p. 20)"
         },
@@ -4424,13 +3119,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Story Time: The School Garden Project - Chapter One",
             "text": "What did Zeina say the garden project would need?",
-            "options": [
-                "Time, hard work, help, and perhaps money",
-                "Only seeds",
-                "A new school building",
-                "No planning or effort"
-            ],
-            "answer": 0,
+            "options": ["Only seeds","Time, hard work, help, and perhaps money","No planning or effort","A new school building"],
+            "answer": 1,
             "explain": "Zeina understood the idea would need time, hard work, help, and maybe money. (p. 20)"
         },
         {
@@ -4439,13 +3129,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "Which tense does the book recommend for describing experiences that shape identity?",
-            "options": [
-                "Present perfect active",
-                "Past continuous",
-                "Future simple passive",
-                "Past perfect"
-            ],
-            "answer": 0,
+            "options": ["Future simple passive","Past continuous","Present perfect active","Past perfect"],
+            "answer": 2,
             "explain": "The writing guidance uses the present perfect active for actions and experiences shaping identity. (p. 24)"
         },
         {
@@ -4454,13 +3139,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "Which form does the book give for describing actions received by the subject?",
-            "options": [
-                "Present perfect passive",
-                "Present simple active",
-                "Future continuous",
-                "Past simple passive"
-            ],
-            "answer": 0,
+            "options": ["Past simple passive","Future continuous","Present simple active","Present perfect passive"],
+            "answer": 3,
             "explain": "The writing guidance recommends present perfect passive for actions received by the subject. (p. 24)"
         },
         {
@@ -4469,12 +3149,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "Which set contains linking words recommended in the paragraph guidance?",
-            "options": [
-                "and, because, so, also",
-                "first, next, finally, then",
-                "although, unless, until, while",
-                "who, which, where, whose"
-            ],
+            "options": ["and, because, so, also","although, unless, until, while","who, which, where, whose","first, next, finally, then"],
             "answer": 0,
             "explain": "The book lists and, because, so, and also as linking words for the paragraph. (p. 24)"
         },
@@ -4484,13 +3159,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "Which sentence is the topic sentence in the model paragraph “What I Stand For”?",
-            "options": [
-                "I stand for kindness, honesty, and responsibility, and these values have shaped my personal identity.",
-                "I have helped my classmates with their work.",
-                "I have shared my notes with friends.",
-                "Many experiences have taught me to be brave."
-            ],
-            "answer": 0,
+            "options": ["I have helped my classmates with their work.","I stand for kindness, honesty, and responsibility, and these values have shaped my personal identity.","I have shared my notes with friends.","Many experiences have taught me to be brave."],
+            "answer": 1,
             "explain": "The model identifies the sentence beginning “I stand for kindness, honesty, and responsibility” as its topic sentence. (p. 24)"
         },
         {
@@ -4499,13 +3169,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "Which detail does the model use as evidence of helping classmates?",
-            "options": [
-                "Sharing notes with friends who have been absent",
-                "Joining a sports competition",
-                "Drawing portraits after school",
-                "Planting flowers in a garden"
-            ],
-            "answer": 0,
+            "options": ["Planting flowers in a garden","Drawing portraits after school","Sharing notes with friends who have been absent","Joining a sports competition"],
+            "answer": 2,
             "explain": "The model gives sharing notes with absent friends as an example. (p. 24)"
         },
         {
@@ -4514,13 +3179,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "According to the book, what should the ending sentence do?",
-            "options": [
-                "Refer back to the topic or show what the writer learned",
-                "Introduce a completely new topic",
-                "List unrelated vocabulary",
-                "Ask a question without a conclusion"
-            ],
-            "answer": 0,
+            "options": ["Introduce a completely new topic","Ask a question without a conclusion","List unrelated vocabulary","Refer back to the topic or show what the writer learned"],
+            "answer": 3,
             "explain": "The paragraph guidance says the ending should refer back to the topic or show learning. (p. 24)"
         },
         {
@@ -4529,12 +3189,7 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "Which word is included in the target vocabulary for the descriptive paragraph?",
-            "options": [
-                "self-discovery",
-                "agriculture",
-                "prototype",
-                "distraction"
-            ],
+            "options": ["self-discovery","prototype","agriculture","distraction"],
             "answer": 0,
             "explain": "Self-discovery appears in the paragraph's target vocabulary list. (p. 24)"
         },
@@ -4544,13 +3199,8 @@ export const bank: Bank = {
             "unit": "Unit 1: Personal Identity",
             "lesson": "Writing: This Is Me - Descriptive Paragraph",
             "text": "Which sentence uses the present perfect passive correctly, following the book's example?",
-            "options": [
-                "I have been trusted by my friends.",
-                "I have trusted by my friends.",
-                "I has been trusted by my friends.",
-                "I was been trusted by my friends."
-            ],
-            "answer": 0,
+            "options": ["I was been trusted by my friends.","I have been trusted by my friends.","I has been trusted by my friends.","I have trusted by my friends."],
+            "answer": 1,
             "explain": "The model gives “I have been trusted by my friends” as present perfect passive. (p. 24)"
         },
         {
@@ -4559,13 +3209,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Language: Third Conditional",
             "text": "Choose the correct third conditional: If I had studied hard, I ___ the exam.",
-            "options": [
-                "would have passed",
-                "will pass",
-                "would pass",
-                "passed"
-            ],
-            "answer": 0,
+            "options": ["passed","would pass","would have passed","will pass"],
+            "answer": 2,
             "explain": "The third conditional uses if + past perfect and would have + past participle. (p. 31)"
         },
         {
@@ -4574,13 +3219,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Language: Third Conditional",
             "text": "Complete: If we had left earlier, we ___ the bus.",
-            "options": [
-                "would have caught",
-                "will catch",
-                "would catch",
-                "caught"
-            ],
-            "answer": 0,
+            "options": ["caught","will catch","would catch","would have caught"],
+            "answer": 3,
             "explain": "The third conditional result form is would have + past participle. (p. 31)"
         },
         {
@@ -4589,12 +3229,7 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Language: Third Conditional",
             "text": "Which situation does the third conditional describe?",
-            "options": [
-                "An unreal past situation and a different result that could have happened",
-                "A future plan that is certain",
-                "A repeated present habit",
-                "A general scientific fact"
-            ],
+            "options": ["An unreal past situation and a different result that could have happened","A future plan that is certain","A general scientific fact","A repeated present habit"],
             "answer": 0,
             "explain": "The book explains that the third conditional describes an imaginary past situation and a different possible result. (p. 31)"
         },
@@ -4604,13 +3239,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Story Time: The School Garden Project - Chapter Two",
             "text": "What did Zeina prepare before speaking at the student council meeting?",
-            "options": [
-                "She researched school gardens and wrote a simple proposal",
-                "She built a greenhouse",
-                "She bought seeds for every student",
-                "She asked Nancy to speak for her"
-            ],
-            "answer": 0,
+            "options": ["She bought seeds for every student","She researched school gardens and wrote a simple proposal","She built a greenhouse","She asked Nancy to speak for her"],
+            "answer": 1,
             "explain": "The chapter says Zeina researched school gardens online and wrote a simple proposal. (p. 34)"
         },
         {
@@ -4619,13 +3249,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Story Time: The School Garden Project - Chapter Two",
             "text": "Who helped Zeina speak to different students?",
-            "options": [
-                "Ms. Hoda",
-                "Nader",
-                "Omar",
-                "Leila"
-            ],
-            "answer": 0,
+            "options": ["Leila","Nader","Ms. Hoda","Omar"],
+            "answer": 2,
             "explain": "Ms. Hoda, the biology teacher, helped Zeina speak to different students. (p. 35)"
         },
         {
@@ -4634,13 +3259,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Speaking: Let's Talk - Proper Communication Skills",
             "text": "What caused Naglaa's misunderstanding with Noha?",
-            "options": [
-                "They had a misunderstanding the previous weekend",
-                "They forgot a school project",
-                "They were both late",
-                "They had different teachers"
-            ],
-            "answer": 0,
+            "options": ["They forgot a school project","They were both late","They had different teachers","They had a misunderstanding the previous weekend"],
+            "answer": 3,
             "explain": "Naglaa says she had a misunderstanding with her cousin Noha the previous weekend. (p. 36)"
         },
         {
@@ -4649,12 +3269,7 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Speaking: Let's Talk - Proper Communication Skills",
             "text": "What did Naglaa say could have prevented the argument?",
-            "options": [
-                "Communicating better",
-                "Sending a longer message",
-                "Avoiding her cousin",
-                "Changing schools"
-            ],
+            "options": ["Communicating better","Changing schools","Sending a longer message","Avoiding her cousin"],
             "answer": 0,
             "explain": "Naglaa says that if they had communicated better, they would not have argued. (p. 36)"
         },
@@ -4664,13 +3279,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Speaking: Let's Talk - Proper Communication Skills",
             "text": "According to the conversation tip, what should you do first when there is a problem?",
-            "options": [
-                "Listen carefully before answering",
-                "Speak louder than the other person",
-                "Change the subject",
-                "Send a long message"
-            ],
-            "answer": 0,
+            "options": ["Speak louder than the other person","Listen carefully before answering","Send a long message","Change the subject"],
+            "answer": 1,
             "explain": "The conversation tip says to listen first and talk afterward. (p. 36)"
         },
         {
@@ -4679,13 +3289,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Writing: Staying Close",
             "text": "What kind of paragraph does the book ask students to write for “Staying Close”?",
-            "options": [
-                "An opinion paragraph",
-                "A descriptive paragraph about a person",
-                "A formal email",
-                "A story with a fox"
-            ],
-            "answer": 0,
+            "options": ["A formal email","A story with a fox","An opinion paragraph","A descriptive paragraph about a person"],
+            "answer": 2,
             "explain": "The unit's writing task is an opinion paragraph about communication experiences or views. (pp. 5, 38)"
         },
         {
@@ -4694,13 +3299,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Writing: Staying Close",
             "text": "Which tense pattern does the book's example use to describe a past unreal result?",
-            "options": [
-                "Third conditional",
-                "Present perfect passive",
-                "Future simple passive",
-                "Past continuous"
-            ],
-            "answer": 0,
+            "options": ["Future simple passive","Past continuous","Present perfect passive","Third conditional"],
+            "answer": 3,
             "explain": "The example “If we had talked face to face, we could have avoided…” uses the third conditional. (p. 38)"
         },
         {
@@ -4709,12 +3309,7 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Writing: Staying Close",
             "text": "Which word is among the target vocabulary for this opinion paragraph?",
-            "options": [
-                "supportive",
-                "prototype",
-                "screen",
-                "advanced"
-            ],
+            "options": ["supportive","advanced","screen","prototype"],
             "answer": 0,
             "explain": "Supportive appears in the target vocabulary list for the paragraph. (p. 38)"
         },
@@ -4724,13 +3319,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Writing: Staying Close",
             "text": "Which pair is listed as a way to connect ideas in the paragraph?",
-            "options": [
-                "and, because",
-                "first, finally",
-                "who, whose",
-                "if, unless"
-            ],
-            "answer": 0,
+            "options": ["if, unless","and, because","who, whose","first, finally"],
+            "answer": 1,
             "explain": "The writing task asks students to use linking words to connect ideas; the example uses because and and. (p. 38)"
         },
         {
@@ -4739,13 +3329,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Writing: Staying Close",
             "text": "Which sentence is a suitable example of the third conditional for a past communication problem?",
-            "options": [
-                "If we had talked face to face, we could have avoided a misunderstanding.",
-                "If we talk face to face, we avoid a misunderstanding yesterday.",
-                "If we will talk face to face, we could avoid a misunderstanding.",
-                "If we talked face to face, we have avoided a misunderstanding."
-            ],
-            "answer": 0,
+            "options": ["If we talked face to face, we have avoided a misunderstanding.","If we talk face to face, we avoid a misunderstanding yesterday.","If we had talked face to face, we could have avoided a misunderstanding.","If we will talk face to face, we could avoid a misunderstanding."],
+            "answer": 2,
             "explain": "The model uses if + past perfect and could have + past participle to describe an unreal past alternative. (p. 38)"
         },
         {
@@ -4754,13 +3339,8 @@ export const bank: Bank = {
             "unit": "Unit 2: Communication with Family and Friends",
             "lesson": "Writing: Staying Close",
             "text": "Which word in the target list means “to solve” a problem?",
-            "options": [
-                "resolve",
-                "distant",
-                "awkward",
-                "bond"
-            ],
-            "answer": 0,
+            "options": ["awkward","bond","distant","resolve"],
+            "answer": 3,
             "explain": "Resolve is included in the target vocabulary for the paragraph. (p. 38)"
         },
         {
@@ -4769,13 +3349,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Language: Future Simple Passive",
             "text": "Complete the future passive: The exam papers will ___ by the teacher.",
-            "options": [
-                "check",
-                "be checked",
-                "checked",
-                "be checking"
-            ],
-            "answer": 1,
+            "options": ["be checked","checked","check","be checking"],
+            "answer": 0,
             "explain": "The future simple passive is will + be + past participle. (p. 45)"
         },
         {
@@ -4784,13 +3359,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Language: Future Simple Passive",
             "text": "Change to future simple passive: “Our essays will return next week.”",
-            "options": [
-                "Our essays will be returned next week.",
-                "Our essays will returned next week.",
-                "Our essays are returned next week.",
-                "Our essays have been returned next week."
-            ],
-            "answer": 0,
+            "options": ["Our essays have been returned next week.","Our essays will be returned next week.","Our essays will returned next week.","Our essays are returned next week."],
+            "answer": 1,
             "explain": "The future passive uses will be followed by the past participle returned. (p. 45)"
         },
         {
@@ -4799,13 +3369,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Language: Future Simple Passive",
             "text": "Choose the correct form: Robots ___ by people to keep everyone safe.",
-            "options": [
-                "will be controlled",
-                "will controlled",
-                "are control",
-                "will be control"
-            ],
-            "answer": 0,
+            "options": ["will controlled","will be control","will be controlled","are control"],
+            "answer": 2,
             "explain": "The book's model uses the future passive form will be controlled. (p. 50)"
         },
         {
@@ -4814,13 +3379,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 5: Let's Talk - Talking About AI",
             "text": "What do Eman and Ali think about AI robots in the future?",
-            "options": [
-                "They may do many new things and be customized to help people",
-                "They will never be used in schools",
-                "They will understand every emotion now",
-                "They will replace all teachers immediately"
-            ],
-            "answer": 0,
+            "options": ["They will understand every emotion now","They will never be used in schools","They will replace all teachers immediately","They may do many new things and be customized to help people"],
+            "answer": 3,
             "explain": "Ali says AI robots will be able to do many new things and be customized to help people. (p. 50)"
         },
         {
@@ -4829,12 +3389,7 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 5: Let's Talk - Talking About AI",
             "text": "What limitation of AI does Ali mention?",
-            "options": [
-                "Understanding feelings",
-                "Doing calculations",
-                "Using computers",
-                "Following instructions"
-            ],
+            "options": ["Understanding feelings","Doing calculations","Using computers","Following instructions"],
             "answer": 0,
             "explain": "Ali says AI has limits, including understanding feelings. (p. 50)"
         },
@@ -4844,13 +3399,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 5: Let's Talk - Talking About AI",
             "text": "According to Eman, what may happen to many jobs because of AI?",
-            "options": [
-                "They may be changed",
-                "They will all disappear tomorrow",
-                "They will move to schools",
-                "They will become hobbies"
-            ],
-            "answer": 0,
+            "options": ["They will become hobbies","They may be changed","They will move to schools","They will all disappear tomorrow"],
+            "answer": 1,
             "explain": "Eman says she believes many jobs will be changed by AI. (p. 50)"
         },
         {
@@ -4859,13 +3409,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 5: Let's Talk - Talking About AI",
             "text": "Which places do the speakers mention as settings where AI will be used?",
-            "options": [
-                "Schools, hospitals, and homes",
-                "Only factories",
-                "Only libraries",
-                "Airports and farms only"
-            ],
-            "answer": 0,
+            "options": ["Only libraries","Only factories","Schools, hospitals, and homes","Airports and farms only"],
+            "answer": 2,
             "explain": "Ali says AI will be used in schools, hospitals, and at home. (p. 50)"
         },
         {
@@ -4874,13 +3419,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 5: Let's Talk - Talking About AI",
             "text": "What do the speakers say should control AI to keep everyone safe?",
-            "options": [
-                "Humans",
-                "Robots themselves",
-                "Social media",
-                "Schools"
-            ],
-            "answer": 0,
+            "options": ["Schools","Social media","Robots themselves","Humans"],
+            "answer": 3,
             "explain": "Ali says AI will be controlled by humans to keep everyone safe. (p. 50)"
         },
         {
@@ -4889,12 +3429,7 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 6: Smart Robots - Writing an Email",
             "text": "What subject does Nader's sample email discuss?",
-            "options": [
-                "The future use of AI",
-                "Screen time habits",
-                "A school garden",
-                "A story about a fox"
-            ],
+            "options": ["The future use of AI","A school garden","A story about a fox","Screen time habits"],
             "answer": 0,
             "explain": "The sample email subject is “The Future Use of AI.” (p. 52)"
         },
@@ -4904,13 +3439,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 6: Smart Robots - Writing an Email",
             "text": "Which opening does the email-writing guidance recommend?",
-            "options": [
-                "Hi [friend's name].",
-                "Dear Sir or Madam only.",
-                "To whom it may concern.",
-                "Goodbye [friend's name]."
-            ],
-            "answer": 0,
+            "options": ["Goodbye [friend's name].","Hi [friend's name].","To whom it may concern.","Dear Sir or Madam only."],
+            "answer": 1,
             "explain": "The writing hints say to start the email with “Hi [friend's name].” (p. 52)"
         },
         {
@@ -4919,13 +3449,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 6: Smart Robots - Writing an Email",
             "text": "How does the guidance suggest finishing the email?",
-            "options": [
-                "With a closing phrase such as “Write back” or “Talk to you later”",
-                "With a new subject line",
-                "With an unrelated question",
-                "Without a closing"
-            ],
-            "answer": 0,
+            "options": ["Without a closing","With a new subject line","With a closing phrase such as “Write back” or “Talk to you later”","With an unrelated question"],
+            "answer": 2,
             "explain": "The hints recommend a closing phrase such as “Write back” or “Talk to you later.” (p. 52)"
         },
         {
@@ -4934,13 +3459,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 6: Smart Robots - Writing an Email",
             "text": "In the sample email, what happens to deliveries in the future?",
-            "options": [
-                "They will be made by drones.",
-                "They will be carried by students.",
-                "They will be delivered by teachers.",
-                "They will stop completely."
-            ],
-            "answer": 0,
+            "options": ["They will be delivered by teachers.","They will be carried by students.","They will stop completely.","They will be made by drones."],
+            "answer": 3,
             "explain": "The sample email says deliveries will be made by drones. (p. 52)"
         },
         {
@@ -4949,12 +3469,7 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 6: Smart Robots - Writing an Email",
             "text": "What does the example say will check schoolwork?",
-            "options": [
-                "Teacher robots",
-                "Parents",
-                "Delivery drones",
-                "Classmates"
-            ],
+            "options": ["Teacher robots","Delivery drones","Classmates","Parents"],
             "answer": 0,
             "explain": "The writing example says schoolwork will be checked by teacher robots. (p. 52)"
         },
@@ -4964,13 +3479,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 6: Smart Robots - Writing an Email",
             "text": "What does the email-writing guidance say to do after greeting the recipient?",
-            "options": [
-                "Say why you are writing",
-                "Add a second subject line",
-                "List unrelated words",
-                "End the message immediately"
-            ],
-            "answer": 0,
+            "options": ["End the message immediately","Say why you are writing","Add a second subject line","List unrelated words"],
+            "answer": 1,
             "explain": "The hints say to say why you are writing after the greeting. (p. 52)"
         },
         {
@@ -4979,13 +3489,8 @@ export const bank: Bank = {
             "unit": "Unit 3: Artificial Intelligence",
             "lesson": "Lesson 6: Smart Robots - Writing an Email",
             "text": "Which style does the email guidance recommend?",
-            "options": [
-                "Short and simple sentences",
-                "Long and complex sentences",
-                "Only questions",
-                "No complete sentences"
-            ],
-            "answer": 0,
+            "options": ["No complete sentences","Only questions","Short and simple sentences","Long and complex sentences"],
+            "answer": 2,
             "explain": "The hints recommend using short and simple sentences. (p. 52)"
         },
         {
@@ -4994,13 +3499,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Language: Modal Verbs and Connectors",
             "text": "Choose the modal verb for an obligation: You ___ follow safety rules.",
-            "options": [
-                "must",
-                "can",
-                "can't",
-                "should"
-            ],
-            "answer": 0,
+            "options": ["can't","should","can","must"],
+            "answer": 3,
             "explain": "The grammar tip uses must for obligation. (p. 63)"
         },
         {
@@ -5009,12 +3509,7 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Language: Modal Verbs and Connectors",
             "text": "Choose the correct form: You shouldn't ___ noise.",
-            "options": [
-                "make",
-                "making",
-                "made",
-                "to make"
-            ],
+            "options": ["make","to make","made","making"],
             "answer": 0,
             "explain": "After should/shouldn't, the book's example uses the base form of the verb. (p. 70)"
         },
@@ -5024,13 +3519,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 3: Balancing Screen Time",
             "text": "How much time did the narrator discover they used the phone each day?",
-            "options": [
-                "Almost six hours",
-                "One hour",
-                "Two hours",
-                "Ten hours"
-            ],
-            "answer": 0,
+            "options": ["Two hours","Almost six hours","One hour","Ten hours"],
+            "answer": 1,
             "explain": "The narrator was shocked to see almost six hours of phone use each day. (p. 64)"
         },
         {
@@ -5039,13 +3529,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 3: Balancing Screen Time",
             "text": "What daily phone-use limit did the narrator plan after school?",
-            "options": [
-                "One hour",
-                "Two hours",
-                "Three hours",
-                "Six hours"
-            ],
-            "answer": 0,
+            "options": ["Six hours","Two hours","One hour","Three hours"],
+            "answer": 2,
             "explain": "The narrator planned to use the phone for only one hour after school. (p. 64)"
         },
         {
@@ -5054,13 +3539,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 3: Balancing Screen Time",
             "text": "What did the narrator plan to do before bedtime instead of using the phone?",
-            "options": [
-                "Read a book or write in a journal",
-                "Watch videos",
-                "Play games",
-                "Check social media"
-            ],
-            "answer": 0,
+            "options": ["Check social media","Watch videos","Play games","Read a book or write in a journal"],
+            "answer": 3,
             "explain": "The narrator planned to read a book or write in a journal before bed. (p. 64)"
         },
         {
@@ -5069,12 +3549,7 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 3: Balancing Screen Time",
             "text": "Which action was part of the narrator's plan for reducing phone distractions while studying?",
-            "options": [
-                "Turn off social media notifications",
-                "Keep the phone on the desk",
-                "Use more social media",
-                "Study in bed with the phone"
-            ],
+            "options": ["Turn off social media notifications","Use more social media","Study in bed with the phone","Keep the phone on the desk"],
             "answer": 0,
             "explain": "The plan included turning off social media notifications and keeping the phone away while studying. (p. 64)"
         },
@@ -5084,13 +3559,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
             "text": "What did the mother recommend to balance screen entertainment with other activities?",
-            "options": [
-                "Find a good balance",
-                "Stop all studying",
-                "Use screens during meals",
-                "Avoid taking breaks"
-            ],
-            "answer": 0,
+            "options": ["Avoid taking breaks","Find a good balance","Use screens during meals","Stop all studying"],
+            "answer": 1,
             "explain": "The mother suggests finding a good balance between screen entertainment and other activities. (p. 67)"
         },
         {
@@ -5099,13 +3569,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
             "text": "When did the mother say the son must avoid using screens?",
-            "options": [
-                "During meals or before bedtime",
-                "During all school lessons",
-                "Only on weekends",
-                "After finishing homework"
-            ],
-            "answer": 0,
+            "options": ["During all school lessons","Only on weekends","During meals or before bedtime","After finishing homework"],
+            "answer": 2,
             "explain": "The mother says to avoid screens during meals or before bedtime. (p. 67)"
         },
         {
@@ -5114,13 +3579,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
             "text": "What did the son say might distract him?",
-            "options": [
-                "Notifications",
-                "Printed books",
-                "Outdoor activities",
-                "Family meals"
-            ],
-            "answer": 0,
+            "options": ["Printed books","Family meals","Outdoor activities","Notifications"],
+            "answer": 3,
             "explain": "The son says he should turn off notifications because they might distract him. (p. 67)"
         },
         {
@@ -5129,12 +3589,7 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 5: Let's Talk - Talking About Screen Time",
             "text": "Which polite phrase does the dialogue suggest when giving advice?",
-            "options": [
-                "You should try to find a good balance.",
-                "You are always wrong.",
-                "Stop talking now.",
-                "You must never study."
-            ],
+            "options": ["You should try to find a good balance.","You must never study.","Stop talking now.","You are always wrong."],
             "answer": 0,
             "explain": "The dialogue models advice with the polite phrase “You should try to find a good balance.” (p. 67)"
         },
@@ -5144,13 +3599,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 6: Small Change - Writing a Blog Post",
             "text": "Which modal verb does the writing guidance use to give advice about goals?",
-            "options": [
-                "should",
-                "mustn't",
-                "can't",
-                "would"
-            ],
-            "answer": 0,
+            "options": ["mustn't","should","would","can't"],
+            "answer": 1,
             "explain": "The sample guidance says, “You should try harder to achieve your goals.” (p. 69)"
         },
         {
@@ -5159,13 +3609,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 6: Small Change - Writing a Blog Post",
             "text": "Which modal verb is used in the guidance sentence about focusing on a dream?",
-            "options": [
-                "must",
-                "may",
-                "could",
-                "might"
-            ],
-            "answer": 0,
+            "options": ["might","could","must","may"],
+            "answer": 2,
             "explain": "The example says, “You must focus on your dream to be successful.” (p. 69)"
         },
         {
@@ -5174,13 +3619,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 6: Small Change - Writing a Blog Post",
             "text": "Which set contains only target vocabulary words for the blog post?",
-            "options": [
-                "screen time, scrolling, reduce, control",
-                "prototype, sprint, empathy, define",
-                "identity, values, background, confidence",
-                "moral, conflict, respond, point of view"
-            ],
-            "answer": 0,
+            "options": ["prototype, sprint, empathy, define","moral, conflict, respond, point of view","identity, values, background, confidence","screen time, scrolling, reduce, control"],
+            "answer": 3,
             "explain": "The target vocabulary list includes screen time, scrolling, reduce, and control. (p. 69)"
         },
         {
@@ -5189,12 +3629,7 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 6: Small Change - Writing a Blog Post",
             "text": "What should a blog post begin with, according to the hints?",
-            "options": [
-                "A title that gets people interested",
-                "A list of references",
-                "A closing phrase",
-                "A question to the teacher"
-            ],
+            "options": ["A title that gets people interested","A closing phrase","A list of references","A question to the teacher"],
             "answer": 0,
             "explain": "The writing hints say to start with a title that gets people interested. (p. 69)"
         },
@@ -5204,13 +3639,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 6: Small Change - Writing a Blog Post",
             "text": "What do the hints say to include in the blog post?",
-            "options": [
-                "Details about the topic",
-                "Only a title",
-                "An unrelated story",
-                "A list of modal verbs"
-            ],
-            "answer": 0,
+            "options": ["A list of modal verbs","Details about the topic","An unrelated story","Only a title"],
+            "answer": 1,
             "explain": "The hints instruct students to give details about the topic. (p. 69)"
         },
         {
@@ -5219,13 +3649,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 6: Small Change - Writing a Blog Post",
             "text": "What do the hints recommend using in the blog post?",
-            "options": [
-                "Images related to the topic",
-                "Unrelated images",
-                "Only tables",
-                "No visual material"
-            ],
-            "answer": 0,
+            "options": ["No visual material","Only tables","Images related to the topic","Unrelated images"],
+            "answer": 2,
             "explain": "The guidance recommends using images related to the topic. (p. 69)"
         },
         {
@@ -5234,13 +3659,8 @@ export const bank: Bank = {
             "unit": "Unit 4: Screen Time",
             "lesson": "Lesson 6: Small Change - Writing a Blog Post",
             "text": "How should the blog post end, according to the writing hints?",
-            "options": [
-                "With a call to action",
-                "With a new title",
-                "With a vocabulary list",
-                "With an unrelated joke"
-            ],
-            "answer": 0,
+            "options": ["With a new title","With an unrelated joke","With a vocabulary list","With a call to action"],
+            "answer": 3,
             "explain": "The hints say to end the blog post with a call to action. (p. 69)"
         },
         {
@@ -5249,12 +3669,7 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Language: Sequence Adverbs and Imperatives",
             "text": "What does a positive imperative do?",
-            "options": [
-                "Tells someone to do something",
-                "Asks a yes/no question",
-                "Describes a past event",
-                "Reports someone's words"
-            ],
+            "options": ["Tells someone to do something","Asks a yes/no question","Describes a past event","Reports someone's words"],
             "answer": 0,
             "explain": "The grammar tip defines positive imperatives as telling someone to do something. (p. 76)"
         },
@@ -5264,13 +3679,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Language: Sequence Adverbs and Imperatives",
             "text": "Choose the negative imperative: ___ judge ideas during brainstorming.",
-            "options": [
-                "Don't",
-                "Doesn't",
-                "Isn't",
-                "Haven't"
-            ],
-            "answer": 0,
+            "options": ["Isn't","Don't","Doesn't","Haven't"],
+            "answer": 1,
             "explain": "The book gives “Don't judge ideas during brainstorming” as a negative imperative example. (p. 76)"
         },
         {
@@ -5279,13 +3689,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 3: See through Their Eyes",
             "text": "What challenge did the teacher give the class?",
-            "options": [
-                "How to make life easier for new students at school",
-                "How to build a robot teacher",
-                "How to write a story about a fox",
-                "How to create a school garden"
-            ],
-            "answer": 0,
+            "options": ["How to write a story about a fox","How to build a robot teacher","How to make life easier for new students at school","How to create a school garden"],
+            "answer": 2,
             "explain": "The teacher challenged the class to think about making life easier for new students. (p. 77)"
         },
         {
@@ -5294,13 +3699,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 3: See through Their Eyes",
             "text": "What was the name of the new student Omar observed?",
-            "options": [
-                "Karim",
-                "Nader",
-                "Ahmed",
-                "Magdy"
-            ],
-            "answer": 0,
+            "options": ["Nader","Magdy","Ahmed","Karim"],
+            "answer": 3,
             "explain": "Omar spent a day observing a new student named Karim. (p. 77)"
         },
         {
@@ -5309,12 +3709,7 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 3: See through Their Eyes",
             "text": "How did Karim seem during the break?",
-            "options": [
-                "Confused and nervous",
-                "Angry and loud",
-                "Excited and confident",
-                "Tired and sleepy"
-            ],
+            "options": ["Confused and nervous","Tired and sleepy","Excited and confident","Angry and loud"],
             "answer": 0,
             "explain": "Omar noticed that Karim looked confused and nervous and did not know where to sit or what to do. (p. 77)"
         },
@@ -5324,13 +3719,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 3: See through Their Eyes",
             "text": "What did Omar's group do after observing Karim?",
-            "options": [
-                "They wrote down what they noticed",
-                "They asked Karim to leave",
-                "They ignored the challenge",
-                "They built a new classroom"
-            ],
-            "answer": 0,
+            "options": ["They asked Karim to leave","They wrote down what they noticed","They ignored the challenge","They built a new classroom"],
+            "answer": 1,
             "explain": "The group wrote down everything they noticed about Karim. (p. 78)"
         },
         {
@@ -5339,13 +3729,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 3: See through Their Eyes",
             "text": "What idea did the class focus on to understand new students?",
-            "options": [
-                "See through their eyes",
-                "Make them join a sports team",
-                "Give them more homework",
-                "Ask them to stay quiet"
-            ],
-            "answer": 0,
+            "options": ["Ask them to stay quiet","Give them more homework","See through their eyes","Make them join a sports team"],
+            "answer": 2,
             "explain": "The teacher tells Omar to see through new students' eyes and understand how they feel. (p. 77)"
         },
         {
@@ -5354,13 +3739,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Story Time: The School Garden Project - Chapter Five",
             "text": "What did students become more careful about by the end of the school year?",
-            "options": [
-                "The school and its environment",
-                "Their phone games",
-                "The sports equipment",
-                "The cafeteria menu"
-            ],
-            "answer": 0,
+            "options": ["The sports equipment","The cafeteria menu","Their phone games","The school and its environment"],
+            "answer": 3,
             "explain": "The chapter says students became more careful with the school and more respectful of the environment. (p. 78)"
         },
         {
@@ -5369,12 +3749,7 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Story Time: The School Garden Project - Chapter Five",
             "text": "What did Nancy discover about herself through the garden project?",
-            "options": [
-                "She loved growing food and wanted to study agriculture",
-                "She wanted to become a teacher",
-                "She disliked working outside",
-                "She wanted to leave the school"
-            ],
+            "options": ["She loved growing food and wanted to study agriculture","She disliked working outside","She wanted to leave the school","She wanted to become a teacher"],
             "answer": 0,
             "explain": "The chapter says Nancy discovered a love for growing food and wanted to study agriculture. (p. 78)"
         },
@@ -5384,13 +3759,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
             "text": "What is design thinking, according to Amir?",
-            "options": [
-                "A way to solve problems by doing steps",
-                "A way to memorize facts",
-                "A type of school subject",
-                "A plan for writing stories"
-            ],
-            "answer": 0,
+            "options": ["A way to memorize facts","A way to solve problems by doing steps","A plan for writing stories","A type of school subject"],
+            "answer": 1,
             "explain": "Amir describes design thinking as a way to solve problems by doing steps. (p. 80)"
         },
         {
@@ -5399,13 +3769,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
             "text": "What should designers understand first in the conversation?",
-            "options": [
-                "The users and what they need",
-                "The final colors",
-                "The price of every material",
-                "The title of the project"
-            ],
-            "answer": 0,
+            "options": ["The final colors","The title of the project","The users and what they need","The price of every material"],
+            "answer": 2,
             "explain": "Amir says the first step is to understand the users and what they need. (p. 80)"
         },
         {
@@ -5414,13 +3779,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
             "text": "What should students do after thinking of many ideas?",
-            "options": [
-                "Make a simple model or drawing called a prototype",
-                "Stop working",
-                "Choose a final product without testing",
-                "Write a story"
-            ],
-            "answer": 0,
+            "options": ["Stop working","Choose a final product without testing","Write a story","Make a simple model or drawing called a prototype"],
+            "answer": 3,
             "explain": "Amir explains that the next step is to make a simple model or drawing called a prototype. (p. 80)"
         },
         {
@@ -5429,12 +3789,7 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
             "text": "Is it acceptable if a prototype is not perfect?",
-            "options": [
-                "Yes, the process includes improving it many times",
-                "No, it must be perfect before testing",
-                "Only if the teacher approves",
-                "Only when it is made of metal"
-            ],
+            "options": ["Yes, the process includes improving it many times","Only when it is made of metal","No, it must be perfect before testing","Only if the teacher approves"],
             "answer": 0,
             "explain": "Amir says a prototype need not be perfect because it can be improved many times. (p. 80)"
         },
@@ -5444,13 +3799,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 5: Let's Talk - Learning About Design Thinking",
             "text": "What does brainstorming mean in the lesson dialogue?",
-            "options": [
-                "Coming up with many creative ideas",
-                "Testing the final design",
-                "Writing a report",
-                "Choosing a school subject"
-            ],
-            "answer": 0,
+            "options": ["Choosing a school subject","Coming up with many creative ideas","Testing the final design","Writing a report"],
+            "answer": 1,
             "explain": "The dialogue explains brainstorming as coming up with many creative ideas. (p. 81)"
         },
         {
@@ -5459,13 +3809,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
             "text": "What should the writer explain first in a problem-solving review?",
-            "options": [
-                "The problem or issue the group wants to solve",
-                "The final result only",
-                "A list of unrelated words",
-                "A character's appearance"
-            ],
-            "answer": 0,
+            "options": ["A list of unrelated words","The final result only","The problem or issue the group wants to solve","A character's appearance"],
+            "answer": 2,
             "explain": "The writing tip says to start with the problem and explain the issue the group wants to solve. (p. 82)"
         },
         {
@@ -5474,13 +3819,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
             "text": "Which phrase can introduce the group's solution idea?",
-            "options": [
-                "Our idea is to…",
-                "Once upon a time…",
-                "Dear Sir or Madam…",
-                "I stand for…"
-            ],
-            "answer": 0,
+            "options": ["Dear Sir or Madam…","I stand for…","Once upon a time…","Our idea is to…"],
+            "answer": 3,
             "explain": "The writing guidance suggests phrases such as “Our idea is to…” or “We decided…” (p. 82)"
         },
         {
@@ -5489,12 +3829,7 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
             "text": "What should the writer explain after stating the idea or solution?",
-            "options": [
-                "How the group will test the idea",
-                "A different story ending",
-                "The writer's favorite book",
-                "The title of a blog"
-            ],
+            "options": ["How the group will test the idea","The title of a blog","The writer's favorite book","A different story ending"],
             "answer": 0,
             "explain": "The guidance says to explain how the group will test the idea. (p. 82)"
         },
@@ -5504,13 +3839,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
             "text": "What should the review say about feedback?",
-            "options": [
-                "How the group will collect or use feedback",
-                "Why feedback should be ignored",
-                "How to avoid testing",
-                "How to choose a character"
-            ],
-            "answer": 0,
+            "options": ["How to choose a character","How the group will collect or use feedback","How to avoid testing","Why feedback should be ignored"],
+            "answer": 1,
             "explain": "The writing steps include telling the feedback and describing how the idea will be improved. (p. 82)"
         },
         {
@@ -5519,13 +3849,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
             "text": "Which set consists of target vocabulary for the review?",
-            "options": [
-                "challenge, define, prototype, solution",
-                "screen, future, healthy, focused",
-                "identity, values, background, honest",
-                "moral, conflict, aware, respond"
-            ],
-            "answer": 0,
+            "options": ["identity, values, background, honest","moral, conflict, aware, respond","challenge, define, prototype, solution","screen, future, healthy, focused"],
+            "answer": 2,
             "explain": "The review's target vocabulary includes challenge, define, prototype, and solution. (p. 82)"
         },
         {
@@ -5534,13 +3859,8 @@ export const bank: Bank = {
             "unit": "Unit 5: Design Thinking",
             "lesson": "Lesson 6: Try, Learn, and Improve - Writing a Review",
             "text": "What should the writer do if students do not like the tested idea?",
-            "options": [
-                "Describe how the group can improve or change it",
-                "Ignore the feedback",
-                "Stop the project without explanation",
-                "Remove the testing step"
-            ],
-            "answer": 0,
+            "options": ["Remove the testing step","Stop the project without explanation","Ignore the feedback","Describe how the group can improve or change it"],
+            "answer": 3,
             "explain": "The writing guidance asks students to explain how they will improve the idea if users do not like it. (p. 82)"
         },
         {
@@ -5549,12 +3869,7 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Language: Reported Speech",
             "text": "What do we use when reporting what someone said without quoting the exact words?",
-            "options": [
-                "Reported speech",
-                "Present perfect passive",
-                "Third conditional",
-                "An imperative"
-            ],
+            "options": ["Reported speech","Third conditional","An imperative","Present perfect passive"],
             "answer": 0,
             "explain": "The language tip defines reported speech as reporting what someone said without quoting exact words. (p. 89)"
         },
@@ -5564,13 +3879,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Language: Reported Speech",
             "text": "Change to reported speech: Sara said, “I will visit my grandmother tomorrow.”",
-            "options": [
-                "Sara said that she would visit her grandmother the following day.",
-                "Sara said that I will visit my grandmother tomorrow.",
-                "Sara says she visited her grandmother yesterday.",
-                "Sara said that she visits her grandmother tomorrow."
-            ],
-            "answer": 0,
+            "options": ["Sara said that she visits her grandmother tomorrow.","Sara said that she would visit her grandmother the following day.","Sara said that I will visit my grandmother tomorrow.","Sara says she visited her grandmother yesterday."],
+            "answer": 1,
             "explain": "The book's reported speech guidance changes pronouns, tense, and time expressions; will changes to would and tomorrow to the following day. (p. 89)"
         },
         {
@@ -5579,13 +3889,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Language: Reported Speech",
             "text": "Which time expression can replace “yesterday” in reported speech?",
-            "options": [
-                "the day before",
-                "tomorrow",
-                "today",
-                "next week"
-            ],
-            "answer": 0,
+            "options": ["tomorrow","today","the day before","next week"],
+            "answer": 2,
             "explain": "The language tip gives “the day before” or “the previous day” for yesterday. (p. 89)"
         },
         {
@@ -5594,13 +3899,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 3: Elements of a Story - The Clever Fox",
             "text": "What did the fox see in the crow's beak?",
-            "options": [
-                "A piece of cheese",
-                "A piece of bread",
-                "A red berry",
-                "A fish"
-            ],
-            "answer": 0,
+            "options": ["A fish","A red berry","A piece of bread","A piece of cheese"],
+            "answer": 3,
             "explain": "In the story, the fox sees a piece of cheese in the crow's beak. (p. 90)"
         },
         {
@@ -5609,12 +3909,7 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 3: Elements of a Story - The Clever Fox",
             "text": "Which type of story is a short tale that teaches a moral, often with talking animals?",
-            "options": [
-                "Fable",
-                "Non-fiction",
-                "Historical story",
-                "Adventure story"
-            ],
+            "options": ["Fable","Non-fiction","Historical story","Adventure story"],
             "answer": 0,
             "explain": "The book defines fables as short tales that teach a moral, often with talking animals. (p. 90)"
         },
@@ -5624,13 +3919,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Story Time: The School Garden Project - Chapter Six",
             "text": "What new role did Zeina take on the next year?",
-            "options": [
-                "President of the student council",
-                "Biology teacher",
-                "School gardener",
-                "Class monitor"
-            ],
-            "answer": 0,
+            "options": ["Class monitor","President of the student council","School gardener","Biology teacher"],
+            "answer": 1,
             "explain": "The chapter says Zeina was chosen president of the student council the next year. (p. 92)"
         },
         {
@@ -5639,13 +3929,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Story Time: The School Garden Project - Chapter Six",
             "text": "How does the chapter describe real leadership?",
-            "options": [
-                "Helping others and being honest when things are hard",
-                "Doing everything alone",
-                "Avoiding difficult choices",
-                "Taking credit for everyone's work"
-            ],
-            "answer": 0,
+            "options": ["Doing everything alone","Avoiding difficult choices","Helping others and being honest when things are hard","Taking credit for everyone's work"],
+            "answer": 2,
             "explain": "Zeina learns that real leadership means helping others and being honest when things are hard. (p. 92)"
         },
         {
@@ -5654,13 +3939,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Story Time: The School Garden Project - Chapter Six",
             "text": "What did students add to the garden as it continued to grow?",
-            "options": [
-                "More plants, painted benches, and quiet reading spaces",
-                "A swimming pool and a gym",
-                "A new cafeteria and a stage",
-                "A parking lot and a road"
-            ],
-            "answer": 0,
+            "options": ["A parking lot and a road","A new cafeteria and a stage","A swimming pool and a gym","More plants, painted benches, and quiet reading spaces"],
+            "answer": 3,
             "explain": "The chapter says students added more plants, painted benches, and created quiet reading spaces. (p. 92)"
         },
         {
@@ -5669,12 +3949,7 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 5: Let's Talk - The Power of Stories",
             "text": "According to Sarah, what do stories help us see?",
-            "options": [
-                "The world from various points of view",
-                "Only one correct answer",
-                "The future with certainty",
-                "A map of the school"
-            ],
+            "options": ["The world from various points of view","The future with certainty","Only one correct answer","A map of the school"],
             "answer": 0,
             "explain": "Sarah says stories help us see the world from various points of view. (p. 94)"
         },
@@ -5684,13 +3959,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 5: Let's Talk - The Power of Stories",
             "text": "What does Amal say stories often teach?",
-            "options": [
-                "A moral or a life lesson",
-                "A grammar rule only",
-                "A sports skill",
-                "A cooking recipe"
-            ],
-            "answer": 0,
+            "options": ["A cooking recipe","A moral or a life lesson","A sports skill","A grammar rule only"],
+            "answer": 1,
             "explain": "Amal says stories often teach a moral or a life lesson. (p. 94)"
         },
         {
@@ -5699,13 +3969,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 5: Let's Talk - The Power of Stories",
             "text": "What two elements does Sarah's older brother say every good story has?",
-            "options": [
-                "Conflict and a clear solution",
-                "A map and a song",
-                "A joke and a poem",
-                "A lesson and a test"
-            ],
-            "answer": 0,
+            "options": ["A lesson and a test","A joke and a poem","Conflict and a clear solution","A map and a song"],
+            "answer": 2,
             "explain": "Sarah says her brother told her that every good story has conflicts and a clear solution. (p. 94)"
         },
         {
@@ -5714,13 +3979,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 5: Let's Talk - The Power of Stories",
             "text": "How can reading stories help people think, according to Amal?",
-            "options": [
-                "More critically about choices and actions",
-                "Only about grammar",
-                "Less carefully about decisions",
-                "Only about the past"
-            ],
-            "answer": 0,
+            "options": ["Only about grammar","Less carefully about decisions","Only about the past","More critically about choices and actions"],
+            "answer": 3,
             "explain": "Amal says reading stories helps people think more critically about choices and actions. (p. 94)"
         },
         {
@@ -5729,12 +3989,7 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 5: Let's Talk - The Power of Stories",
             "text": "What does a conversation tip recommend when someone shares a story?",
-            "options": [
-                "Listen carefully to understand their point of view",
-                "Interrupt with a new topic",
-                "Ignore their experience",
-                "Repeat the story loudly"
-            ],
+            "options": ["Listen carefully to understand their point of view","Interrupt with a new topic","Repeat the story loudly","Ignore their experience"],
             "answer": 0,
             "explain": "The conversation tip recommends listening carefully to understand the speaker's point of view. (p. 95)"
         },
@@ -5744,13 +3999,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 6: My Own Story - Writing a Narrative",
             "text": "Which elements should the beginning of a story introduce?",
-            "options": [
-                "The setting and characters",
-                "The final moral only",
-                "The vocabulary list",
-                "The reviewer's opinion"
-            ],
-            "answer": 0,
+            "options": ["The vocabulary list","The setting and characters","The final moral only","The reviewer's opinion"],
+            "answer": 1,
             "explain": "The writing tip says the beginning introduces the setting and characters. (p. 96)"
         },
         {
@@ -5759,13 +4009,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 6: My Own Story - Writing a Narrative",
             "text": "What should the middle of a story show?",
-            "options": [
-                "The problem and more exciting events",
-                "Only the title",
-                "The final solution before the problem",
-                "A list of characters"
-            ],
-            "answer": 0,
+            "options": ["Only the title","The final solution before the problem","The problem and more exciting events","A list of characters"],
+            "answer": 2,
             "explain": "The book says the middle should show the problem and more exciting events. (p. 96)"
         },
         {
@@ -5774,13 +4019,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 6: My Own Story - Writing a Narrative",
             "text": "What should the ending of a story do?",
-            "options": [
-                "Solve the problem and give a clear ending",
-                "Introduce a new problem without conclusion",
-                "Repeat the title only",
-                "List the setting details"
-            ],
-            "answer": 0,
+            "options": ["List the setting details","Introduce a new problem without conclusion","Repeat the title only","Solve the problem and give a clear ending"],
+            "answer": 3,
             "explain": "The writing tip says to solve the problem and give a clear ending. (p. 96)"
         },
         {
@@ -5789,12 +4029,7 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 6: My Own Story - Writing a Narrative",
             "text": "Which sequence words does the guidance suggest using to show order?",
-            "options": [
-                "First, then, after that, finally",
-                "Because, although, unless, while",
-                "Who, which, where, whose",
-                "Must, should, can, can't"
-            ],
+            "options": ["First, then, after that, finally","Who, which, where, whose","Must, should, can, can't","Because, although, unless, while"],
             "answer": 0,
             "explain": "The writing tip suggests sequence words such as first, then, after that, and finally. (p. 96)"
         },
@@ -5804,13 +4039,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 6: My Own Story - Writing a Narrative",
             "text": "Which pair of words appears in the target vocabulary for the narrative?",
-            "options": [
-                "conflict and point of view",
-                "prototype and sprint",
-                "screen time and scrolling",
-                "identity and background"
-            ],
-            "answer": 0,
+            "options": ["identity and background","conflict and point of view","screen time and scrolling","prototype and sprint"],
+            "answer": 1,
             "explain": "Conflict and point of view are included in the narrative target vocabulary. (p. 96)"
         },
         {
@@ -5819,13 +4049,8 @@ export const bank: Bank = {
             "unit": "Unit 6: Why Do We Like Stories?",
             "lesson": "Lesson 6: My Own Story - Writing a Narrative",
             "text": "What should a writer check when revising the story?",
-            "options": [
-                "Spelling, grammar, and whether events make sense",
-                "Only the number of characters",
-                "The price of the book",
-                "The color of each sentence"
-            ],
-            "answer": 0,
+            "options": ["Only the number of characters","The price of the book","Spelling, grammar, and whether events make sense","The color of each sentence"],
+            "answer": 2,
             "explain": "The writing tip says to check spelling, grammar, and whether the events make sense. (p. 96)"
         },
         {
@@ -5835,13 +4060,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to the text, what has shaped Ahmed's character?",
-            "options": [
-                "the beliefs of a family that values hard work and kindness",
-                "the number of friends he has at school",
-                "the clothes he wears to school",
-                "his marks in the final exams"
-            ],
-            "answer": 0,
+            "options": ["the number of friends he has at school","his marks in the final exams","the clothes he wears to school","the beliefs of a family that values hard work and kindness"],
+            "answer": 3,
             "explain": "أحمد يقول إن عائلته تقدّر العمل الجاد واللطف، وهذه المعتقدات هي التي تشكّل شخصيته (ص١٤).",
             "page": "14"
         },
@@ -5852,13 +4072,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Ahmed remind himself when social media pressure makes him feel stressed?",
-            "options": [
-                "that he should copy the loudest students",
-                "that he must change the way he dresses",
-                "that he should stop using his phone for ever",
-                "that being real is more important than being popular"
-            ],
-            "answer": 3,
+            "options": ["that being real is more important than being popular","that he must change the way he dresses","that he should stop using his phone for ever","that he should copy the loudest students"],
+            "answer": 0,
             "explain": "عندما يشعر أحمد بالضغط من السوشيال ميديا يذكّر نفسه أن يكون حقيقيًا أهم من أن يكون مشهورًا (ص١٤).",
             "page": "14"
         },
@@ -5869,13 +4084,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose the correct form: The museum ______ by many tourists.",
-            "options": [
-                "have been visited",
-                "is visiting",
-                "has been visited",
-                "has visited"
-            ],
-            "answer": 2,
+            "options": ["has visited","has been visited","is visiting","have been visited"],
+            "answer": 1,
             "explain": "المبني للمجهول في المضارع التام: has/have been + التصريف الثالث، والمفعول به هو المتحف (ص١٧).",
             "page": "17"
         },
@@ -5886,13 +4096,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose the correct form: They ______ to Alexandria.",
-            "options": [
-                "have never be",
-                "have never been",
-                "has never been",
-                "were never"
-            ],
-            "answer": 1,
+            "options": ["has never been","have never be","have never been","were never"],
+            "answer": 2,
             "explain": "مع they نستخدم have، ومع never نستخدم التصريف الثالث been (ص١٧).",
             "page": "17"
         },
@@ -5903,13 +4108,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete with the present perfect: My sister ______ her phone again!",
-            "options": [
-                "has broken",
-                "have broken",
-                "has broke",
-                "is breaking"
-            ],
-            "answer": 0,
+            "options": ["has broke","is breaking","have broken","has broken"],
+            "answer": 3,
             "explain": "الفاعل مفرد غائب (my sister) فيأخذ has، والتصريف الثالث للفعل break هو broken (ص١٧).",
             "page": "17"
         },
@@ -5920,13 +4120,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "سهل",
             "text": "We use (for) with:",
-            "options": [
-                "a point of time",
-                "a future plan",
-                "a past habit",
-                "a period of time"
-            ],
-            "answer": 3,
+            "options": ["a period of time","a past habit","a point of time","a future plan"],
+            "answer": 0,
             "explain": "for تُستخدم مع مدة زمنية مثل for 20 years، أما since فمع نقطة زمنية (ص١٧).",
             "page": "17"
         },
@@ -5937,13 +4132,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose the correct question form: ______ you ever eaten falafel?",
-            "options": [
-                "Are",
-                "Did",
-                "Have",
-                "Has"
-            ],
-            "answer": 2,
+            "options": ["Has","Have","Did","Are"],
+            "answer": 1,
             "explain": "السؤال في المضارع التام يبدأ بـ Have مع you، ويأتي الفعل في التصريف الثالث eaten (ص١٧).",
             "page": "17"
         },
@@ -5954,13 +4144,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Where did Nour find comfort at school?",
-            "options": [
-                "in the sports hall",
-                "in her sketchbook",
-                "in the school garden",
-                "in the library"
-            ],
-            "answer": 1,
+            "options": ["in the school garden","in the library","in her sketchbook","in the sports hall"],
+            "answer": 2,
             "explain": "نور كانت تنطوي على نفسها وتجد راحتها في دفتر رسمها فقط (ص١٨).",
             "page": "18"
         },
@@ -5971,13 +4156,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (adjusting) means:",
-            "options": [
-                "changing something a little to make it better",
-                "refusing to change anything",
-                "drawing a picture of something",
-                "feeling sure about your abilities"
-            ],
-            "answer": 0,
+            "options": ["refusing to change anything","feeling sure about your abilities","drawing a picture of something","changing something a little to make it better"],
+            "answer": 3,
             "explain": "adjusting تعني تعديل الشيء قليلًا ليكون أفضل، ومنها نور تعدّل جاكتها أمام المرآة (ص١٨-١٩).",
             "page": "18"
         },
@@ -5988,13 +4168,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (curious) means:",
-            "options": [
-                "feeling sad about the past",
-                "sure about your own abilities",
-                "proud of other people's work",
-                "interested in discovering new things"
-            ],
-            "answer": 3,
+            "options": ["interested in discovering new things","proud of other people's work","feeling sad about the past","sure about your own abilities"],
+            "answer": 0,
             "explain": "curious تعني مهتمًا باكتشاف أشياء جديدة، وهي من مفردات الدرس (ص١٩).",
             "page": "18"
         },
@@ -6005,13 +4180,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: New students should ______ to their new school quickly.",
-            "options": [
-                "be adjusted",
-                "have adjusted",
-                "adjust",
-                "adjusting"
-            ],
-            "answer": 2,
+            "options": ["have adjusted","adjust","adjusting","be adjusted"],
+            "answer": 1,
             "explain": "بعد should يأتي الفعل في المصدر، فالصواب adjust (ص١٩).",
             "page": "18"
         },
@@ -6022,13 +4192,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does the text say Nour saw where other people did not?",
-            "options": [
-                "fame",
-                "beauty",
-                "mistakes",
-                "money"
-            ],
-            "answer": 1,
+            "options": ["fame","money","beauty","mistakes"],
+            "answer": 2,
             "explain": "الكتاب يقول إن نور كانت ترى الجمال حيث لا يراه الآخرون (ص١٨).",
             "page": "18"
         },
@@ -6039,13 +4204,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (honest) means:",
-            "options": [
-                "always telling the truth",
-                "feeling good about success",
-                "something that makes you feel sad",
-                "good enough to deserve the time and effort"
-            ],
-            "answer": 0,
+            "options": ["good enough to deserve the time and effort","something that makes you feel sad","feeling good about success","always telling the truth"],
+            "answer": 3,
             "explain": "honest تعني صادقًا يقول الحقيقة دائمًا، وهي من مفردات القصة (ص٢١).",
             "page": "20"
         },
@@ -6056,13 +4216,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (depressing) means:",
-            "options": [
-                "always telling the truth",
-                "feeling proud of success",
-                "worth the time and money",
-                "something that makes you feel sad"
-            ],
-            "answer": 3,
+            "options": ["something that makes you feel sad","worth the time and money","feeling proud of success","always telling the truth"],
+            "answer": 0,
             "explain": "depressing تعني شيئًا يجعل الإنسان حزينًا، وبه وصفت نانسي ساحة المدرسة (ص٢١).",
             "page": "20"
         },
@@ -6073,13 +4228,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "The word (worth) means:",
-            "options": [
-                "feeling good about success",
-                "making someone feel sad",
-                "good enough to deserve the time, effort or money",
-                "always telling the truth"
-            ],
-            "answer": 2,
+            "options": ["always telling the truth","good enough to deserve the time, effort or money","making someone feel sad","feeling good about success"],
+            "answer": 1,
             "explain": "worth تعني مستحقًا للوقت أو الجهد أو المال، وقالتها زينة عن فكرة الحديقة (ص٢١).",
             "page": "20"
         },
@@ -6090,13 +4240,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Zeina felt that the school playground was full of life.",
-            "options": [
-                "False, she never looked at the playground",
-                "False, she found it large but empty and gray",
-                "True, it was crowded with students",
-                "True, it was full of flowers"
-            ],
-            "answer": 1,
+            "options": ["True, it was full of flowers","True, it was crowded with students","False, she found it large but empty and gray","False, she never looked at the playground"],
+            "answer": 2,
             "explain": "زينة رأت الساحة كبيرة وفارغة ورمادية، وليست مليئة بالحياة (ص٢٠-٢١).",
             "page": "20"
         },
@@ -6107,13 +4252,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Zeina imagine students doing among the flowers and plants?",
-            "options": [
-                "eating lunch there",
-                "playing football there",
-                "studying for exams there",
-                "sleeping there"
-            ],
-            "answer": 0,
+            "options": ["studying for exams there","playing football there","sleeping there","eating lunch there"],
+            "answer": 3,
             "explain": "تخيّلت زينة الطلاب يأكلون الغداء بين الزهور والنباتات وربما الخضروات (ص٢٠).",
             "page": "20"
         },
@@ -6124,13 +4264,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "How many words should the descriptive paragraph be?",
-            "options": [
-                "about 40 words",
-                "about 200 words",
-                "about 300 words",
-                "about 110 words"
-            ],
-            "answer": 3,
+            "options": ["about 110 words","about 300 words","about 200 words","about 40 words"],
+            "answer": 0,
             "explain": "المهمة الكتابية في نهاية الوحدة تطلب فقرة وصفية من ١١٠ كلمات تقريبًا (ص٢٤).",
             "page": "24"
         },
@@ -6141,13 +4276,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "According to the tip box, what does the explanation part of the paragraph do?",
-            "options": [
-                "it refers back to the topic or shows feelings",
-                "it lists the target vocabulary words",
-                "it gives more details about the topic to help the reader understand",
-                "it introduces the topic in one clear sentence"
-            ],
-            "answer": 2,
+            "options": ["it introduces the topic in one clear sentence","it gives more details about the topic to help the reader understand","it refers back to the topic or shows feelings","it lists the target vocabulary words"],
+            "answer": 1,
             "explain": "الشرح يعطي تفاصيل أكثر عن الموضوع كي يفهم القارئ، أما الجملة الافتتاحية فتقدّم الموضوع (ص٢٤).",
             "page": "24"
         },
@@ -6158,13 +4288,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "According to the tip box, the evidence part should use:",
-            "options": [
-                "a list of linking words only",
-                "adjectives and the senses to describe and give examples",
-                "only numbers and dates",
-                "direct speech from the writer"
-            ],
-            "answer": 1,
+            "options": ["direct speech from the writer","a list of linking words only","adjectives and the senses to describe and give examples","only numbers and dates"],
+            "answer": 2,
             "explain": "جزء الشاهد/المثال يستخدم الصفات والحواس للوصف وإعطاء أمثلة (ص٢٤).",
             "page": "24"
         },
@@ -6175,13 +4300,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "How many of the target vocabulary words should the paragraph include at least?",
-            "options": [
-                "six",
-                "two",
-                "ten",
-                "all of them"
-            ],
-            "answer": 0,
+            "options": ["all of them","ten","two","six"],
+            "answer": 3,
             "explain": "تعليمات الكتاب تطلب استخدام ٦ كلمات على الأقل من مفردات الوحدة المستهدفة (ص٢٤).",
             "page": "24"
         },
@@ -6192,13 +4312,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "Which pair of words from the target vocabulary is about telling the truth?",
-            "options": [
-                "popular and confident",
-                "background and value",
-                "strong and unique",
-                "honesty and honest"
-            ],
-            "answer": 3,
+            "options": ["honesty and honest","background and value","popular and confident","strong and unique"],
+            "answer": 0,
             "explain": "من قائمة المفردات المستهدفة: honesty وhonest، وكلتاهما عن الصدق (ص٢٤).",
             "page": "24"
         },
@@ -6209,13 +4324,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to the passage, what can even a simple smile or a text message show someone?",
-            "options": [
-                "that you care",
-                "that you are busy",
-                "that you are clever",
-                "that you are tired"
-            ],
-            "answer": 0,
+            "options": ["that you are tired","that you care","that you are clever","that you are busy"],
+            "answer": 1,
             "explain": "النص يقول إن حتى الابتسامة البسيطة أو الرسالة النصية تستطيع أن تُظهر للشخص أنك تهتم به (ص٢٨).",
             "page": "28"
         },
@@ -6226,13 +4336,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the passage, what can help when you feel stressed or upset?",
-            "options": [
-                "keeping your feelings inside",
-                "spending more time on social media",
-                "arguing until the other person agrees",
-                "talking to a friend or a family member"
-            ],
-            "answer": 3,
+            "options": ["keeping your feelings inside","spending more time on social media","talking to a friend or a family member","arguing until the other person agrees"],
+            "answer": 2,
             "explain": "النص ينصح بأن التحدث مع صديق أو فرد من الأسرة يساعد عند الشعور بالتوتر أو الضيق (ص٢٨).",
             "page": "28"
         },
@@ -6243,13 +4348,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (communicate) means:",
-            "options": [
-                "to disagree with someone",
-                "to forget a conversation",
-                "to share thoughts, feelings or ideas",
-                "to keep silent about feelings"
-            ],
-            "answer": 2,
+            "options": ["to disagree with someone","to forget a conversation","to keep silent about feelings","to share thoughts, feelings or ideas"],
+            "answer": 3,
             "explain": "communicate تعني مشاركة الأفكار والمشاعر والأفكار مع الآخرين، وهي من مفردات الدرس (ص٢٩).",
             "page": "28"
         },
@@ -6260,13 +4360,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose: If he had driven carefully, he ______ the accident.",
-            "options": [
-                "will avoid",
-                "would have avoided",
-                "would avoid",
-                "had avoided"
-            ],
-            "answer": 1,
+            "options": ["would have avoided","will avoid","would avoid","had avoided"],
+            "answer": 0,
             "explain": "الثالث الشرطي: If + past perfect، والجواب would have + التصريف الثالث، فالصواب would have avoided (ص٣١).",
             "page": "31"
         },
@@ -6277,13 +4372,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose: If we had gone to the museum, we ______ the new exhibition.",
-            "options": [
-                "would have seen",
-                "would see",
-                "saw",
-                "see"
-            ],
-            "answer": 0,
+            "options": ["would see","would have seen","saw","see"],
+            "answer": 1,
             "explain": "بعد had gone في الشرط يأتي الجواب would have seen (ص٣١).",
             "page": "31"
         },
@@ -6294,13 +4384,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: If she ______ the instructions, she wouldn't have done it incorrectly.",
-            "options": [
-                "hadn't done",
-                "reads",
-                "read",
-                "had read"
-            ],
-            "answer": 3,
+            "options": ["read","reads","had read","hadn't done"],
+            "answer": 2,
             "explain": "الشرط في الثالث الشرطي يكون في الماضي التام: had read (ص٣١).",
             "page": "31"
         },
@@ -6311,13 +4396,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "سهل",
             "text": "According to the tip box, the third conditional can also be used to express:",
-            "options": [
-                "habits in the present",
-                "polite requests",
-                "regret, missed chances or excuses",
-                "future plans and promises"
-            ],
-            "answer": 2,
+            "options": ["habits in the present","polite requests","future plans and promises","regret, missed chances or excuses"],
+            "answer": 3,
             "explain": "صندوق التلميح يقول إن الثالث الشرطي يعبّر عن الندم والفرص الفائتة والأعذار (ص٣١).",
             "page": "31"
         },
@@ -6328,13 +4408,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: If it had rained, we ______ out.",
-            "options": [
-                "won't go",
-                "wouldn't have gone",
-                "wouldn't go",
-                "didn't go"
-            ],
-            "answer": 1,
+            "options": ["wouldn't have gone","wouldn't go","won't go","didn't go"],
+            "answer": 0,
             "explain": "الجواب في الثالث الشرطي: would have + التصريف الثالث، والنفي wouldn't have gone (ص٣١).",
             "page": "31"
         },
@@ -6345,13 +4420,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What was the room filled with during Omar's dinner?",
-            "options": [
-                "a strange, heavy silence that made everything feel awkward",
-                "loud laughter and music",
-                "the sound of the television",
-                "angry shouting"
-            ],
-            "answer": 0,
+            "options": ["angry shouting","a strange, heavy silence that made everything feel awkward","the sound of the television","loud laughter and music"],
+            "answer": 1,
             "explain": "الغرفة كانت مليئة بصمت غريب ثقيل جعل كل شيء يبدو محرجًا (ص٣٢).",
             "page": "32"
         },
@@ -6362,13 +4432,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Omar say he missed?",
-            "options": [
-                "his old school",
-                "eating with his friends",
-                "watching television at dinner",
-                "how the family used to talk"
-            ],
-            "answer": 3,
+            "options": ["watching television at dinner","his old school","how the family used to talk","eating with his friends"],
+            "answer": 2,
             "explain": "عمر قال: أفتقد الطريقة التي كنا نتحدث بها (ص٣٢).",
             "page": "32"
         },
@@ -6379,13 +4444,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Omar's mother say when he spoke?",
-            "options": [
-                "We should eat faster.",
-                "We never talk because of your phone.",
-                "We have all been too busy or tired to talk.",
-                "You are wrong about everything."
-            ],
-            "answer": 2,
+            "options": ["We never talk because of your phone.","You are wrong about everything.","We should eat faster.","We have all been too busy or tired to talk."],
+            "answer": 3,
             "explain": "أمه قالت بهدوء إنهم جميعًا كانوا مشغولين أو متعبين جدًا للحديث (ص٣٢).",
             "page": "32"
         },
@@ -6396,13 +4456,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Omar's father say after the mother spoke?",
-            "options": [
-                "We will talk tomorrow.",
-                "Let's fix that.",
-                "Let's leave the table.",
-                "It is not important."
-            ],
-            "answer": 1,
+            "options": ["Let's fix that.","Let's leave the table.","We will talk tomorrow.","It is not important."],
+            "answer": 0,
             "explain": "الأب أومأ برأسه وقال: لنصلح ذلك (ص٣٢).",
             "page": "32"
         },
@@ -6413,13 +4468,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "متوسط",
             "text": "In the passage, (awkward) describes:",
-            "options": [
-                "an uncomfortable feeling during the silence",
-                "a loud and happy sound",
-                "a kind of food on the table",
-                "a long conversation"
-            ],
-            "answer": 0,
+            "options": ["a long conversation","an uncomfortable feeling during the silence","a loud and happy sound","a kind of food on the table"],
+            "answer": 1,
             "explain": "awkward تصف الشعور بعدم الارتياح بسبب الصمت الثقيل على مائدة العشاء (ص٣٢).",
             "page": "32"
         },
@@ -6430,13 +4480,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (research) means:",
-            "options": [
-                "writing a long letter",
-                "asking for money",
-                "giving a speech",
-                "looking for information about something"
-            ],
-            "answer": 3,
+            "options": ["giving a speech","writing a long letter","looking for information about something","asking for money"],
+            "answer": 2,
             "explain": "research تعني البحث عن معلومات حول شيء ما، ومنها بحث زينة عن حدائق المدارس (ص٣٤-٣٥).",
             "page": "34"
         },
@@ -6447,13 +4492,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (talent) means:",
-            "options": [
-                "the absence of sound",
-                "a feeling of anger",
-                "a natural ability to do something well",
-                "a plan written for others"
-            ],
-            "answer": 2,
+            "options": ["a feeling of anger","the absence of sound","a plan written for others","a natural ability to do something well"],
+            "answer": 3,
             "explain": "talent تعني قدرة طبيعية على عمل شيء ما ببراعة (ص٣٥).",
             "page": "34"
         },
@@ -6464,13 +4504,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (shared) means:",
-            "options": [
-                "borrowed for a short time",
-                "given or used by more than one person",
-                "kept hidden from everyone",
-                "written by one student only"
-            ],
-            "answer": 1,
+            "options": ["given or used by more than one person","borrowed for a short time","written by one student only","kept hidden from everyone"],
+            "answer": 0,
             "explain": "shared تعني مشتركًا بين أكثر من شخص، وحديقة المدرسة أصبحت مشروعًا مشتركًا (ص٣٥).",
             "page": "34"
         },
@@ -6481,13 +4516,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which talent did Amal bring to the project?",
-            "options": [
-                "she was strong",
-                "she was good with tools",
-                "she loved painting",
-                "she was very organized"
-            ],
-            "answer": 0,
+            "options": ["she was very organized","she was strong","she was good with tools","she loved painting"],
+            "answer": 1,
             "explain": "الكتاب يذكر أن نانسي جيدة في الأدوات، ونوحاء تحب الرسم، وأمل قوية، وسارة منظمة جدًا (ص٣٥).",
             "page": "34"
         },
@@ -6498,13 +4528,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Zeina say everyone deserves?",
-            "options": [
-                "a new classroom",
-                "a bigger cafeteria",
-                "a longer break",
-                "a nice place to learn and enjoy breaks"
-            ],
-            "answer": 3,
+            "options": ["a new classroom","a bigger cafeteria","a nice place to learn and enjoy breaks","a longer break"],
+            "answer": 2,
             "explain": "زينة قالت إن هذه مدرستها أيضًا وإن الجميع يستحق مكانًا جميلًا للتعلم والاستمتاع بالفسحة (ص٣٤).",
             "page": "34"
         },
@@ -6515,13 +4540,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "سهل",
             "text": "The phrase (Absolutely) means:",
-            "options": [
-                "please repeat",
-                "I am sorry",
-                "yes, I agree",
-                "I do not know"
-            ],
-            "answer": 2,
+            "options": ["I am sorry","please repeat","I do not know","yes, I agree"],
+            "answer": 3,
             "explain": "من جدول العبارات: Absolutely تعني نعم أو أوافق (ص٣٧).",
             "page": "36"
         },
@@ -6532,13 +4552,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "According to the conversation tip, what happens when people feel you listen to them?",
-            "options": [
-                "they will forget the problem",
-                "they will talk more",
-                "they will stop talking",
-                "they will leave the room"
-            ],
-            "answer": 1,
+            "options": ["they will talk more","they will stop talking","they will forget the problem","they will leave the room"],
+            "answer": 0,
             "explain": "تلميح المحادثة يقول إن الناس يتحدثون أكثر عندما يشعرون أنك تسمعهم (ص٣٦).",
             "page": "36"
         },
@@ -6549,13 +4564,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "In the conversation, how does Naglaa say she feels now?",
-            "options": [
-                "like they have finally reconnected",
-                "like she should stop talking to her cousin",
-                "like the problem is bigger than before",
-                "like she needs new friends"
-            ],
-            "answer": 0,
+            "options": ["like the problem is bigger than before","like they have finally reconnected","like she should stop talking to her cousin","like she needs new friends"],
+            "answer": 1,
             "explain": "نجلاء تقول إنها تشعر أنهم عادوا للتواصل أخيرًا (ص٣٦).",
             "page": "36"
         },
@@ -6566,13 +4576,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Mona find amazing?",
-            "options": [
-                "how quickly people forget their cousins",
-                "how difficult it is to apologise",
-                "how often families argue",
-                "how much better things go when we say what we are feeling"
-            ],
-            "answer": 3,
+            "options": ["how often families argue","how difficult it is to apologise","how much better things go when we say what we are feeling","how quickly people forget their cousins"],
+            "answer": 2,
             "explain": "منى تقول: كم تتحسن الأمور عندما نقول فقط ما نشعر به (ص٣٦).",
             "page": "36"
         },
@@ -6583,13 +4588,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to Mona, once people talk openly it is easier to:",
-            "options": [
-                "hide their feelings",
-                "avoid each other",
-                "rebuild the bond",
-                "forget the conversation"
-            ],
-            "answer": 2,
+            "options": ["forget the conversation","avoid each other","hide their feelings","rebuild the bond"],
+            "answer": 3,
             "explain": "منى تقول إنه عندما يتحدث الناس بصراحة يصبح إعادة بناء الرابطة أسهل (ص٣٦).",
             "page": "36"
         },
@@ -6600,13 +4600,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "How long should the opinion paragraph be?",
-            "options": [
-                "about 400 words",
-                "about 110 words",
-                "about 50 words",
-                "about 250 words"
-            ],
-            "answer": 1,
+            "options": ["about 110 words","about 250 words","about 50 words","about 400 words"],
+            "answer": 0,
             "explain": "المهمة تطلب فقرة رأي من ١١٠ كلمات تقريبًا عن أهمية التواصل (ص٣٨).",
             "page": "38"
         },
@@ -6617,13 +4612,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "According to the helpful hints, which part shares how you felt during the experience?",
-            "options": [
-                "personal feelings and thoughts",
-                "the closing sentence",
-                "the lesson learned",
-                "the introduction"
-            ],
-            "answer": 0,
+            "options": ["the lesson learned","personal feelings and thoughts","the introduction","the closing sentence"],
+            "answer": 1,
             "explain": "من أجزاء الفقرة: المشاعر والأفكار الشخصية، وفيها يشارك الكاتب ما شعر به أثناء التجربة (ص٣٨).",
             "page": "38"
         },
@@ -6634,13 +4624,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "How many parts does the learning-from-experience paragraph have according to the helpful hints?",
-            "options": [
-                "two",
-                "three",
-                "six",
-                "four"
-            ],
-            "answer": 3,
+            "options": ["six","two","four","three"],
+            "answer": 2,
             "explain": "الأجزاء الأربعة كما وردت في التلميحات: الافتتاحية (مع شرح ما حدث)، والمشاعر والأفكار الشخصية، والدرس المستفاد، والجملة الختامية (ص٣٨).",
             "page": "38"
         },
@@ -6651,13 +4636,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "The words you must use in the opinion paragraph are taken from:",
-            "options": [
-                "the story vocabulary list only",
-                "any words you choose",
-                "the target vocabulary box of the lesson",
-                "the grammar box of Unit 1"
-            ],
-            "answer": 2,
+            "options": ["any words you choose","the grammar box of Unit 1","the story vocabulary list only","the target vocabulary box of the lesson"],
+            "answer": 3,
             "explain": "الكتاب يطلب استخدام ٦ كلمات على الأقل من صندوق المفردات المستهدفة في الدرس (ص٣٨).",
             "page": "38"
         },
@@ -6668,13 +4648,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "Which target vocabulary word means a strong link between people?",
-            "options": [
-                "calm",
-                "connection",
-                "courage",
-                "distant"
-            ],
-            "answer": 1,
+            "options": ["connection","courage","calm","distant"],
+            "answer": 0,
             "explain": "connection تعني الرابط القوي بين الناس، وهي من قائمة المفردات المستهدفة للفقرة (ص٣٨).",
             "page": "38"
         },
@@ -6685,13 +4660,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which statement is correct according to the text?",
-            "options": [
-                "Not all AI is in robots, and not all robots are smart.",
-                "Every robot in the world is smart.",
-                "All AI must be inside a robot.",
-                "All robots can understand emotions."
-            ],
-            "answer": 0,
+            "options": ["Every robot in the world is smart.","Not all AI is in robots, and not all robots are smart.","All robots can understand emotions.","All AI must be inside a robot."],
+            "answer": 1,
             "explain": "النص يختم بأنه من المهم معرفة أن ليس كل الذكاء الاصطناعي داخل روبوتات، وليس كل روبوت ذكيًا (ص٤٢).",
             "page": "42"
         },
@@ -6702,13 +4672,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "In schools, what can robots help students do?",
-            "options": [
-                "choose their friends",
-                "correct the teacher's mistakes",
-                "write the school timetable",
-                "learn new languages or solve maths problems"
-            ],
-            "answer": 3,
+            "options": ["choose their friends","write the school timetable","learn new languages or solve maths problems","correct the teacher's mistakes"],
+            "answer": 2,
             "explain": "النص يذكر أن الروبوتات في المدارس تساعد الطلاب على تعلم لغات جديدة أو حل مسائل الرياضيات (ص٤٢).",
             "page": "42"
         },
@@ -6719,13 +4684,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What can a robot do without AI?",
-            "options": [
-                "make its own decisions",
-                "learn from its actions",
-                "only follow basic orders",
-                "understand feelings"
-            ],
-            "answer": 2,
+            "options": ["make its own decisions","understand feelings","learn from its actions","only follow basic orders"],
+            "answer": 3,
             "explain": "النص يقول إن الروبوت بدون ذكاء اصطناعي لا يستطيع إلا اتباع الأوامر الأساسية (ص٤٢).",
             "page": "42"
         },
@@ -6736,13 +4696,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (humans) means:",
-            "options": [
-                "very modern tools",
-                "people; men, women and children",
-                "machines that move",
-                "special computer programs"
-            ],
-            "answer": 1,
+            "options": ["people; men, women and children","very modern tools","machines that move","special computer programs"],
+            "answer": 0,
             "explain": "humans تعني البشر: الرجال والنساء والأطفال، وهي من مفردات الدرس (ص٤٣).",
             "page": "42"
         },
@@ -6753,13 +4708,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does the text say about making smart robots?",
-            "options": [
-                "it can be very expensive",
-                "it is always cheap",
-                "it takes one day",
-                "it needs no programs"
-            ],
-            "answer": 0,
+            "options": ["it needs no programs","it can be very expensive","it is always cheap","it takes one day"],
+            "answer": 1,
             "explain": "من حدود الروبوتات أن صناعة الروبوتات الذكية قد تكون مكلفة جدًا (ص٤٢).",
             "page": "42"
         },
@@ -6770,13 +4720,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose the correct sentence built from these words: room / be cleaned / my sister.",
-            "options": [
-                "The room will cleaned by my sister.",
-                "The room will be clean by my sister.",
-                "The room will cleaning by my sister.",
-                "The room will be cleaned by my sister."
-            ],
-            "answer": 3,
+            "options": ["The room will cleaning by my sister.","The room will cleaned by my sister.","The room will be cleaned by my sister.","The room will be clean by my sister."],
+            "answer": 2,
             "explain": "الصيغة الصحيحة: will be + التصريف الثالث، أي will be cleaned (ص٤٥).",
             "page": "45"
         },
@@ -6787,13 +4732,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "What is wrong in the sentence: The report will be preparing by the manager?",
-            "options": [
-                "will should be would",
-                "by should be with",
-                "preparing should be prepared",
-                "be should be deleted"
-            ],
-            "answer": 2,
+            "options": ["be should be deleted","will should be would","by should be with","preparing should be prepared"],
+            "answer": 3,
             "explain": "الفعل في المبني للمجهول يأتي بالتصريف الثالث، فالصواب will be prepared (ص٤٥).",
             "page": "45"
         },
@@ -6804,13 +4744,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "In the listening activity, the word (compose) means:",
-            "options": [
-                "repeat a lesson",
-                "create or produce",
-                "write down a rule",
-                "repair a machine"
-            ],
-            "answer": 1,
+            "options": ["create or produce","repair a machine","write down a rule","repeat a lesson"],
+            "answer": 0,
             "explain": "من جدول المفردات: compose تعني ينشئ أو ينتج (ص٤٤).",
             "page": "45"
         },
@@ -6821,13 +4756,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the audio activity, one benefit of AI is that it:",
-            "options": [
-                "reduces human errors",
-                "gets tired quickly",
-                "works only at night",
-                "replaces students at school"
-            ],
-            "answer": 0,
+            "options": ["replaces students at school","reduces human errors","gets tired quickly","works only at night"],
+            "answer": 1,
             "explain": "من نشاط الاستماع: من فوائد الذكاء الاصطناعي أنه يقلل الأخطاء البشرية (ص٤٤).",
             "page": "45"
         },
@@ -6838,13 +4768,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to the audio activity, where is AI used today?",
-            "options": [
-                "in schools only",
-                "in games only",
-                "in factories only",
-                "in many fields like medicine, transportation and education"
-            ],
-            "answer": 3,
+            "options": ["in schools only","in games only","in many fields like medicine, transportation and education","in factories only"],
+            "answer": 2,
             "explain": "النشاط يذكر أن الذكاء الاصطناعي يُستخدم اليوم في مجالات كثيرة مثل الطب والنقل والتعليم (ص٤٤).",
             "page": "45"
         },
@@ -6855,13 +4780,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What was the weather like on the morning the story began?",
-            "options": [
-                "very hot",
-                "windy",
-                "rainy",
-                "snowy"
-            ],
-            "answer": 2,
+            "options": ["very hot","snowy","windy","rainy"],
+            "answer": 3,
             "explain": "بدأت القصة في صباح ممطر عندما دخلت سارة فصلها (ص٤٦).",
             "page": "46"
         },
@@ -6872,13 +4792,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "For how long did the robot say it would be the students' AI teacher?",
-            "options": [
-                "for the whole year",
-                "for a week",
-                "for one day",
-                "for a month"
-            ],
-            "answer": 1,
+            "options": ["for a week","for a month","for one day","for the whole year"],
+            "answer": 0,
             "explain": "الروبوت قال: سأكون معلمكم بالذكاء الاصطناعي هذا الأسبوع (ص٤٦).",
             "page": "46"
         },
@@ -6889,13 +4804,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What happened by the time the human teacher returned?",
-            "options": [
-                "everyone had improved",
-                "the students had forgotten the lessons",
-                "the robot had left the school",
-                "the class had stopped studying"
-            ],
-            "answer": 0,
+            "options": ["the robot had left the school","everyone had improved","the class had stopped studying","the students had forgotten the lessons"],
+            "answer": 1,
             "explain": "عندما عادت المعلمة الحقيقية كان الجميع قد تحسنوا، لكنهم تعلموا أيضًا درسًا مهمًا (ص٤٦).",
             "page": "46"
         },
@@ -6906,13 +4816,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does the text say about the future of AI in classrooms?",
-            "options": [
-                "it will replace all teachers",
-                "it will be stopped in schools",
-                "it will only teach maths",
-                "it will be used in many classrooms but will not replace real teachers completely"
-            ],
-            "answer": 3,
+            "options": ["it will replace all teachers","it will be stopped in schools","it will be used in many classrooms but will not replace real teachers completely","it will only teach maths"],
+            "answer": 2,
             "explain": "النص يقول إن الذكاء الاصطناعي سيُستخدم في كثير من الفصول لكنه لن يحل محل المعلمين الحقيقيين تمامًا (ص٤٦).",
             "page": "46"
         },
@@ -6923,13 +4828,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (connection) means:",
-            "options": [
-                "a short lesson",
-                "a loud sound",
-                "a link between people, things or ideas",
-                "a kind of robot"
-            ],
-            "answer": 2,
+            "options": ["a loud sound","a short lesson","a kind of robot","a link between people, things or ideas"],
+            "answer": 3,
             "explain": "connection تعني رابطًا بين الناس أو الأشياء أو الأفكار، ومنها ارتباط المعلم الحقيقي بطلابه (ص٤٧).",
             "page": "46"
         },
@@ -6940,13 +4840,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did Zeina show that the donations would be used well?",
-            "options": [
-                "she spent it on new clothes",
-                "she was always honest about how the money would be used",
-                "she kept the money at home",
-                "she gave the money to Amal"
-            ],
-            "answer": 1,
+            "options": ["she was always honest about how the money would be used","she gave the money to Amal","she kept the money at home","she spent it on new clothes"],
+            "answer": 0,
             "explain": "زينة كانت دائمًا صادقة في توضيح الطريقة التي سيُستخدم بها المال (ص٤٨).",
             "page": "48"
         },
@@ -6957,13 +4852,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Zeina tell Amal when Amal wanted to quit?",
-            "options": [
-                "that they were doing something good for the school and could not stop",
-                "that the garden was a waste of time",
-                "that someone else would finish the work",
-                "that they should wait for the rain"
-            ],
-            "answer": 0,
+            "options": ["that they should wait for the rain","that they were doing something good for the school and could not stop","that someone else would finish the work","that the garden was a waste of time"],
+            "answer": 1,
             "explain": "زينة قالت إنها تفهم إحباطها، لكنهم يفعلون شيئًا جيدًا للمدرسة ولا يمكنهم التوقف (ص٤٨).",
             "page": "48"
         },
@@ -6974,13 +4864,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What did the team decide to change?",
-            "options": [
-                "their school",
-                "their team members",
-                "their classroom",
-                "their plan"
-            ],
-            "answer": 3,
+            "options": ["their classroom","their school","their plan","their team members"],
+            "answer": 2,
             "explain": "الفريق قرر تغيير خطتهم بعد موت النباتات (ص٤٨).",
             "page": "48"
         },
@@ -6991,13 +4876,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Besides a better watering system, what else did the team learn?",
-            "options": [
-                "how to build a greenhouse",
-                "how to draw the garden",
-                "how to care for different kinds of plants",
-                "how to sell vegetables"
-            ],
-            "answer": 2,
+            "options": ["how to build a greenhouse","how to draw the garden","how to sell vegetables","how to care for different kinds of plants"],
+            "answer": 3,
             "explain": "الفريق بنى نظام ري أفضل وتعلم كيفية العناية بأنواع مختلفة من النباتات (ص٤٨).",
             "page": "48"
         },
@@ -7008,13 +4888,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "How did the team feel at the end of the chapter?",
-            "options": [
-                "afraid of the rain",
-                "proud because they had solved the problems together",
-                "angry with the school",
-                "sorry for starting the project"
-            ],
-            "answer": 1,
+            "options": ["proud because they had solved the problems together","afraid of the rain","angry with the school","sorry for starting the project"],
+            "answer": 0,
             "explain": "في النهاية شعر الفريق بالفخر لأنهم حلوا المشكلات معًا (ص٤٨).",
             "page": "48"
         },
@@ -7025,13 +4900,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Eman hope people will always remember?",
-            "options": [
-                "to use AI carefully and not forget its limits",
-                "to buy robots for every home",
-                "to stop using computers",
-                "to let robots make all decisions"
-            ],
-            "answer": 0,
+            "options": ["to stop using computers","to use AI carefully and not forget its limits","to buy robots for every home","to let robots make all decisions"],
+            "answer": 1,
             "explain": "إيمان تقول إنها تتمنى أن يتذكر الناس دائمًا استخدام الذكاء الاصطناعي بحذر وألا ينسوا حدوده (ص٥٠).",
             "page": "50"
         },
@@ -7042,13 +4912,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Eman say at the end of the conversation?",
-            "options": [
-                "she wants to stop talking about AI",
-                "she thinks robots are useless",
-                "she will buy a robot tomorrow",
-                "she can't wait to see what kind of robots will be created next"
-            ],
-            "answer": 3,
+            "options": ["she will buy a robot tomorrow","she wants to stop talking about AI","she can't wait to see what kind of robots will be created next","she thinks robots are useless"],
+            "answer": 2,
             "explain": "إيمان تقول في نهاية الحوار إنها لا تستطيع الانتظار لترى نوع الروبوتات التي ستُصنع بعد ذلك (ص٥٠).",
             "page": "50"
         },
@@ -7059,13 +4924,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "In the role-play, complete: AI ______ (be) more advanced soon.",
-            "options": [
-                "be will",
-                "is will",
-                "will be",
-                "will is"
-            ],
-            "answer": 2,
+            "options": ["be will","is will","will is","will be"],
+            "answer": 3,
             "explain": "من الحوار: AI will be more advanced soon (ص٥١).",
             "page": "50"
         },
@@ -7076,13 +4936,8 @@ export const bank: Bank = {
             "topic": "Speaking",
             "level": "متوسط",
             "text": "According to the Real-Talk-Tip, accuracy means focusing on:",
-            "options": [
-                "changing the topic",
-                "correct grammar, vocabulary and sentence structure",
-                "speaking very fast",
-                "using long words"
-            ],
-            "answer": 1,
+            "options": ["correct grammar, vocabulary and sentence structure","using long words","changing the topic","speaking very fast"],
+            "answer": 0,
             "explain": "التلميح يفرق بين الطلاقة (Fluency) والدقة (Accuracy)، والدقة تركيز على صحة القواعد والمفردات وبنية الجملة (ص٥١).",
             "page": "50"
         },
@@ -7093,13 +4948,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What risk does the speaker in the picture mention about AI?",
-            "options": [
-                "AI making decisions instead of humans",
-                "AI learning too slowly",
-                "AI costing too much money",
-                "AI refusing to work in schools"
-            ],
-            "answer": 0,
+            "options": ["AI refusing to work in schools","AI making decisions instead of humans","AI costing too much money","AI learning too slowly"],
+            "answer": 1,
             "explain": "أحد المتحدثين في الصورة يسأل عن مخاطر أن يتخذ الذكاء الاصطناعي قرارات بدلًا من البشر (ص٥١).",
             "page": "50"
         },
@@ -7110,13 +4960,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "In Nader's email, what will protect information?",
-            "options": [
-                "teacher robots",
-                "the government",
-                "drones",
-                "special programs"
-            ],
-            "answer": 3,
+            "options": ["drones","teacher robots","special programs","the government"],
+            "answer": 2,
             "explain": "الإيميل يقول إن المعلومات ستُحمى ببرامج خاصة (special programs) (ص٥٢).",
             "page": "52"
         },
@@ -7127,13 +4972,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to the email, why will rules be created?",
-            "options": [
-                "so drones fly faster",
-                "so computers cost less",
-                "so AI is used safely",
-                "so robots can go to school"
-            ],
-            "answer": 2,
+            "options": ["so robots can go to school","so drones fly faster","so computers cost less","so AI is used safely"],
+            "answer": 3,
             "explain": "الإيميل يقول إن القواعد ستُنشأ حتى يُستخدم الذكاء الاصطناعي بأمان (ص٥٢).",
             "page": "52"
         },
@@ -7144,13 +4984,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Who is Nader writing his email to?",
-            "options": [
-                "Ms. Hoda",
-                "Sandy",
-                "Zeina",
-                "Sara"
-            ],
-            "answer": 1,
+            "options": ["Sandy","Sara","Ms. Hoda","Zeina"],
+            "answer": 0,
             "explain": "خانة To في الإيميل النموذجي مكتوب فيها Sandy (ص٥٢).",
             "page": "52"
         },
@@ -7161,13 +4996,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the email, what will cars be driven by in the future?",
-            "options": [
-                "computers",
-                "robots on foot",
-                "students",
-                "drones"
-            ],
-            "answer": 0,
+            "options": ["robots on foot","computers","drones","students"],
+            "answer": 1,
             "explain": "الإيميل يقول إن السيارات ستُقاد بواسطة الحواسيب (cars will be driven by computers) (ص٥٢).",
             "page": "52"
         },
@@ -7178,13 +5008,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What are some people worried about according to the email?",
-            "options": [
-                "that robots will stop working",
-                "that drones will be too slow",
-                "that schools will close",
-                "that mistakes will be made if humans are not involved"
-            ],
-            "answer": 3,
+            "options": ["that robots will stop working","that schools will close","that mistakes will be made if humans are not involved","that drones will be too slow"],
+            "answer": 2,
             "explain": "الإيميل يذكر أن بعض الناس قلقون من حدوث أخطاء إذا لم يكن البشر مشاركين (ص٥٢).",
             "page": "52"
         },
@@ -7195,13 +5020,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Which of these is NOT listed in the text as a screen?",
-            "options": [
-                "a radio",
-                "a phone",
-                "a tablet",
-                "a TV"
-            ],
-            "answer": 0,
+            "options": ["a phone","a tablet","a TV","a radio"],
+            "answer": 3,
             "explain": "النص يذكر الهواتف والحواسيب والأجهزة اللوحية وأجهزة التلفاز، وليس الراديو (ص٦٠).",
             "page": "60"
         },
@@ -7212,13 +5032,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What do teenagers do on social media according to the text?",
-            "options": [
-                "they sell their homework",
-                "they write long letters",
-                "they watch the news only",
-                "they scroll through social media"
-            ],
-            "answer": 3,
+            "options": ["they scroll through social media","they write long letters","they watch the news only","they sell their homework"],
+            "answer": 0,
             "explain": "النص يقول إن المراهقين يتصفحون (scroll) وسائل التواصل الاجتماعي (ص٦٠).",
             "page": "60"
         },
@@ -7229,13 +5044,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What do families do at the weekend according to the text?",
-            "options": [
-                "they buy new tablets",
-                "they do their homework",
-                "they watch movies on the weekend",
-                "they go to the library"
-            ],
-            "answer": 2,
+            "options": ["they go to the library","they watch movies on the weekend","they do their homework","they buy new tablets"],
+            "answer": 1,
             "explain": "النص يذكر أن الأسر تشاهد الأفلام في عطلة نهاية الأسبوع (ص٦٠).",
             "page": "60"
         },
@@ -7246,13 +5056,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Besides health problems, what else can too much screen time do?",
-            "options": [
-                "make you more active",
-                "make it harder to focus and make you stressed",
-                "make you taller",
-                "improve your sleep"
-            ],
-            "answer": 1,
+            "options": ["make you taller","make you more active","make it harder to focus and make you stressed","improve your sleep"],
+            "answer": 2,
             "explain": "النص يقول إن الإفراط في وقت الشاشة قد يجعل التركيز أصعب وقد يسبب التوتر (ص٦٠).",
             "page": "60"
         },
@@ -7263,13 +5068,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (useful) means:",
-            "options": [
-                "helpful for learning or work",
-                "very expensive",
-                "hard to understand",
-                "full of noise"
-            ],
-            "answer": 0,
+            "options": ["full of noise","hard to understand","very expensive","helpful for learning or work"],
+            "answer": 3,
             "explain": "useful تعني مفيدًا للتعلم أو العمل، وهي من مفردات الدرس (ص٦١).",
             "page": "60"
         },
@@ -7280,13 +5080,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: She ______ use her laptop at school.",
-            "options": [
-                "mustn't",
-                "shouldn't",
-                "can't",
-                "can"
-            ],
-            "answer": 3,
+            "options": ["can","shouldn't","can't","mustn't"],
+            "answer": 0,
             "explain": "السماح يُعبَّر عنه بـ can: يمكنها استخدام حاسوبها في المدرسة (ص٦٣).",
             "page": "63"
         },
@@ -7297,13 +5092,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: We ______ help elderly people.",
-            "options": [
-                "can't",
-                "shouldn't",
-                "should",
-                "mustn't"
-            ],
-            "answer": 2,
+            "options": ["can't","should","mustn't","shouldn't"],
+            "answer": 1,
             "explain": "النصيحة تُعبَّر عنها بـ should: ينبغي أن نساعد كبار السن (ص٦٣).",
             "page": "63"
         },
@@ -7314,13 +5104,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: ______, technology helps us. On the other hand, it causes distractions.",
-            "options": [
-                "Although",
-                "On one hand",
-                "Even though",
-                "While"
-            ],
-            "answer": 1,
+            "options": ["While","Even though","On one hand","Although"],
+            "answer": 2,
             "explain": "التوازن بين الجانبين يكون بـ On one hand ... on the other hand (ص٦٣).",
             "page": "63"
         },
@@ -7331,13 +5116,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: ______ it is useful, it sometimes has lots of disadvantages.",
-            "options": [
-                "Although",
-                "So",
-                "Because",
-                "On one hand"
-            ],
-            "answer": 0,
+            "options": ["Because","On one hand","So","Although"],
+            "answer": 3,
             "explain": "التناقض يُعبَّر عنه بـ Although: على الرغم من أنه مفيد، إلا أن له عيوبًا كثيرة (ص٦٣).",
             "page": "63"
         },
@@ -7348,13 +5128,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Make a sentence with (even though): he / tired / finished / his homework.",
-            "options": [
-                "Even though he was tired, but he finished his homework.",
-                "He was tired even though finished his homework.",
-                "Even though he tired, he finished his homework.",
-                "Even though he was tired, he finished his homework."
-            ],
-            "answer": 3,
+            "options": ["Even though he was tired, he finished his homework.","Even though he was tired, but he finished his homework.","Even though he tired, he finished his homework.","He was tired even though finished his homework."],
+            "answer": 0,
             "explain": "even though تأتي مع جملة كاملة: Even though he was tired, he finished his homework (ص٦٣).",
             "page": "63"
         },
@@ -7365,13 +5140,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the screen time report, what had the writer not realized?",
-            "options": [
-                "how long the battery lasted",
-                "how many apps they had",
-                "how often they picked up the phone",
-                "how expensive the phone was"
-            ],
-            "answer": 2,
+            "options": ["how many apps they had","how often they picked up the phone","how long the battery lasted","how expensive the phone was"],
+            "answer": 1,
             "explain": "الكاتب يقول إنه لم يدرك كم مرة كان يلتقط هاتفه (ص٦٤).",
             "page": "64"
         },
@@ -7382,13 +5152,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (realize) means:",
-            "options": [
-                "to plan a holiday",
-                "to become aware of something",
-                "to forget something quickly",
-                "to turn something off"
-            ],
-            "answer": 1,
+            "options": ["to turn something off","to forget something quickly","to become aware of something","to plan a holiday"],
+            "answer": 2,
             "explain": "realize تعني أن تدرك أو تصبح واعيًا بشيء، وقد أدرك الكاتب حجم استخدامه للهاتف (ص٦٤).",
             "page": "64"
         },
@@ -7399,13 +5164,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What does the writer want to feel more in control of?",
-            "options": [
-                "their time",
-                "their money",
-                "their school marks",
-                "their friends"
-            ],
-            "answer": 0,
+            "options": ["their school marks","their friends","their money","their time"],
+            "answer": 3,
             "explain": "الكاتب يريد أن يشعر بمزيد من التحكم في وقته (ص٦٤).",
             "page": "64"
         },
@@ -7416,13 +5176,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does the writer believe about improving?",
-            "options": [
-                "they will never improve",
-                "improvement needs no plan",
-                "only experts can improve",
-                "little by little, they can improve"
-            ],
-            "answer": 3,
+            "options": ["little by little, they can improve","improvement needs no plan","they will never improve","only experts can improve"],
+            "answer": 0,
             "explain": "الكاتب يقول: شيئًا فشيئًا أعتقد أنني أستطيع أن أتحسن (ص٦٤).",
             "page": "64"
         },
@@ -7433,13 +5188,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Besides spending more time outside, what will the writer do?",
-            "options": [
-                "stop reading books",
-                "study at night",
-                "meet friends in person",
-                "buy a new phone"
-            ],
-            "answer": 2,
+            "options": ["study at night","meet friends in person","buy a new phone","stop reading books"],
+            "answer": 1,
             "explain": "الخطة تشمل قضاء وقت أكثر في الخارج ومقابلة الأصدقاء وجهًا لوجه (ص٦٤).",
             "page": "64"
         },
@@ -7450,13 +5200,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Which vegetables does the text mention growing in the garden?",
-            "options": [
-                "rice and wheat",
-                "fresh tomatoes and lettuce",
-                "potatoes and onions",
-                "carrots and beans"
-            ],
-            "answer": 1,
+            "options": ["carrots and beans","rice and wheat","fresh tomatoes and lettuce","potatoes and onions"],
+            "answer": 2,
             "explain": "النص يذكر الطماطم الطازجة والخس والزهور الملونة (ص٦٥).",
             "page": "65"
         },
@@ -7467,13 +5212,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the students use instead of harmful chemicals?",
-            "options": [
-                "natural fertilizers",
-                "sea water",
-                "plastic bags",
-                "new tools"
-            ],
-            "answer": 0,
+            "options": ["new tools","sea water","plastic bags","natural fertilizers"],
+            "answer": 3,
             "explain": "الطلاب استخدموا طرقًا صديقة للبيئة: لا مواد كيميائية ضارة، بل أسمدة طبيعية فقط (ص٦٥).",
             "page": "65"
         },
@@ -7484,13 +5224,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the eco-friendly methods help with?",
-            "options": [
-                "they made the garden bigger",
-                "they brought more money",
-                "they made the plants grow faster than usual",
-                "they helped the soil and reduced trash"
-            ],
-            "answer": 3,
+            "options": ["they helped the soil and reduced trash","they brought more money","they made the plants grow faster than usual","they made the garden bigger"],
+            "answer": 0,
             "explain": "الطرق الصديقة للبيئة ساعدت التربة وقللت النفايات (ص٦٥).",
             "page": "65"
         },
@@ -7501,13 +5236,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (natural fertilizers) means:",
-            "options": [
-                "chemicals that harm the soil",
-                "tools for cutting plants",
-                "materials used to help plants grow",
-                "machines that water the garden"
-            ],
-            "answer": 2,
+            "options": ["chemicals that harm the soil","materials used to help plants grow","machines that water the garden","tools for cutting plants"],
+            "answer": 1,
             "explain": "natural fertilizers هي مواد تُستخدم لمساعدة النباتات على النمو، وهي من مفردات الفصل (ص٦٦).",
             "page": "65"
         },
@@ -7518,13 +5248,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How did the garden change the students?",
-            "options": [
-                "they started competing with each other",
-                "they were no longer just classmates but a team with a shared purpose",
-                "they stopped going to school",
-                "they became gardeners only"
-            ],
-            "answer": 1,
+            "options": ["they became gardeners only","they started competing with each other","they were no longer just classmates but a team with a shared purpose","they stopped going to school"],
+            "answer": 2,
             "explain": "النص يقول إنهم لم يعودوا مجرد زملاء في الفصل بل فريقًا له هدف مشترك (ص٦٥).",
             "page": "65"
         },
@@ -7535,13 +5260,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does the mother say screens can be if you are not careful?",
-            "options": [
-                "a big distraction",
-                "the best teacher",
-                "a cheap hobby",
-                "a kind of exercise"
-            ],
-            "answer": 0,
+            "options": ["a cheap hobby","the best teacher","a kind of exercise","a big distraction"],
+            "answer": 3,
             "explain": "الأم تقول إن الشاشات قد تكون تشتيتًا كبيرًا إذا لم تكن حريصًا (ص٦٧).",
             "page": "67"
         },
@@ -7552,13 +5272,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What does the mother suggest the son set?",
-            "options": [
-                "a new password",
-                "a bigger screen",
-                "a weekly plan for games only",
-                "specific times for studying and breaks"
-            ],
-            "answer": 3,
+            "options": ["specific times for studying and breaks","a weekly plan for games only","a bigger screen","a new password"],
+            "answer": 0,
             "explain": "الأم تقترح تحديد أوقات محددة للدراسة والراحة (ص٦٧).",
             "page": "67"
         },
@@ -7569,13 +5284,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the mother, what will the son enjoy more if he follows the advice?",
-            "options": [
-                "his meals",
-                "his sleep only",
-                "his entertainment time, without feeling tired or distracted",
-                "his homework"
-            ],
-            "answer": 2,
+            "options": ["his meals","his entertainment time, without feeling tired or distracted","his homework","his sleep only"],
+            "answer": 1,
             "explain": "الأم تقول إنه سيستمتع بوقت الترفيه أكثر دون الشعور بالتعب أو التشتت (ص٦٧).",
             "page": "67"
         },
@@ -7586,13 +5296,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: My mobile distracts me, ______ I can't control my time on it.",
-            "options": [
-                "although",
-                "so",
-                "because",
-                "but"
-            ],
-            "answer": 1,
+            "options": ["but","because","so","although"],
+            "answer": 2,
             "explain": "النتيجة تُعبَّر عنها بـ so: الهاتف يشتتني، لذلك لا أستطيع التحكم في وقتي (ص٦٨).",
             "page": "67"
         },
@@ -7603,13 +5308,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Complete: I bought a good jacket. I picked it ______ from a famous website.",
-            "options": [
-                "up",
-                "off",
-                "away",
-                "on"
-            ],
-            "answer": 0,
+            "options": ["off","away","on","up"],
+            "answer": 3,
             "explain": "picked it up تعني حصلت عليه أو اشتريته من الموقع (ص٦٨).",
             "page": "67"
         },
@@ -7620,13 +5320,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "What does the writing task ask you to write about?",
-            "options": [
-                "how to build a school garden",
-                "the life of an Egyptian king",
-                "why games are better than books",
-                "how you can improve your screen time habits"
-            ],
-            "answer": 3,
+            "options": ["how you can improve your screen time habits","the life of an Egyptian king","how to build a school garden","why games are better than books"],
+            "answer": 0,
             "explain": "المهمة تطلب تدوينة عن: How can you improve your screen time habits? (ص٦٩).",
             "page": "69"
         },
@@ -7637,13 +5332,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "According to your task, the blog post should be about:",
-            "options": [
-                "250 words",
-                "500 words",
-                "110 words",
-                "40 words"
-            ],
-            "answer": 2,
+            "options": ["40 words","110 words","250 words","500 words"],
+            "answer": 1,
             "explain": "المهمة تطلب تدوينة من ١١٠ كلمات تقريبًا (ص٦٩).",
             "page": "69"
         },
@@ -7654,13 +5344,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "In the model blog post, which museum did the writer learn about?",
-            "options": [
-                "the Nubian Museum",
-                "the Grand Egyptian Museum",
-                "the British Museum",
-                "the Luxor Museum"
-            ],
-            "answer": 1,
+            "options": ["the British Museum","the Nubian Museum","the Grand Egyptian Museum","the Luxor Museum"],
+            "answer": 2,
             "explain": "التدوينة النموذجية تبدأ بالحديث عن المتحف المصري الكبير (ص٦٩).",
             "page": "69"
         },
@@ -7671,13 +5356,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What is the writer's new goal in the model blog post?",
-            "options": [
-                "to reduce screen time and use some of it to explore Egyptian history",
-                "to buy a bigger tablet",
-                "to stop reading about history",
-                "to visit museums every week"
-            ],
-            "answer": 0,
+            "options": ["to stop reading about history","to visit museums every week","to buy a bigger tablet","to reduce screen time and use some of it to explore Egyptian history"],
+            "answer": 3,
             "explain": "الهدف الجديد هو تقليل وقت الشاشة واستخدام جزء منه لاستكشاف التاريخ المصري والمتاحف (ص٦٩).",
             "page": "69"
         },
@@ -7688,13 +5368,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does the writer say learning about the past can make young people feel?",
-            "options": [
-                "more tired at school",
-                "less interested in museums",
-                "more worried about the future",
-                "more connected to their country"
-            ],
-            "answer": 3,
+            "options": ["more connected to their country","more worried about the future","less interested in museums","more tired at school"],
+            "answer": 0,
             "explain": "الكاتب يقول إن معرفة الماضي تساعد الشباب على الشعور بمزيد من الارتباط ببلدهم (ص٦٩).",
             "page": "69"
         },
@@ -7705,13 +5380,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What kinds of things do designers create according to the text?",
-            "options": [
-                "things that are useful, easy to understand and fun to use",
-                "things that are expensive and rare",
-                "things that are hard to use",
-                "things that are only for schools"
-            ],
-            "answer": 0,
+            "options": ["things that are hard to use","things that are useful, easy to understand and fun to use","things that are expensive and rare","things that are only for schools"],
+            "answer": 1,
             "explain": "النص يقول إن المصممين يبتكرون أشياء مفيدة وسهلة الفهم وممتعة في الاستخدام (ص٧٣).",
             "page": "73"
         },
@@ -7722,13 +5392,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does design thinking mean?",
-            "options": [
-                "drawing pictures of buildings only",
-                "selling products quickly",
-                "copying famous designs",
-                "caring about people and imagining better solutions"
-            ],
-            "answer": 3,
+            "options": ["copying famous designs","drawing pictures of buildings only","caring about people and imagining better solutions","selling products quickly"],
+            "answer": 2,
             "explain": "التفكير التصميمي يعني الاهتمام بالناس وتخيّل حلول أفضل (ص٧٣).",
             "page": "73"
         },
@@ -7739,13 +5404,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the text, who can be a designer?",
-            "options": [
-                "only engineers and architects",
-                "only adults with experience",
-                "anyone with a creative mind and a need to improve the world",
-                "only people who study art"
-            ],
-            "answer": 2,
+            "options": ["only engineers and architects","only adults with experience","only people who study art","anyone with a creative mind and a need to improve the world"],
+            "answer": 3,
             "explain": "النص يقول إن أي شخص يمكن أن يكون مصممًا إذا كان لديه عقل مبدع ورغبة في تحسين العالم من حوله (ص٧٣).",
             "page": "73"
         },
@@ -7756,13 +5416,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Complete: I value a strong ______ with my family.",
-            "options": [
-                "comfort",
-                "relationship",
-                "schedule",
-                "prototype"
-            ],
-            "answer": 1,
+            "options": ["relationship","schedule","comfort","prototype"],
+            "answer": 0,
             "explain": "relationship تعني علاقة قوية، وهي من مفردات الدرس (ص٧٤).",
             "page": "73"
         },
@@ -7773,13 +5428,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "Complete: The old chair offered surprising ______.",
-            "options": [
-                "comfort",
-                "solution",
-                "creativity",
-                "style"
-            ],
-            "answer": 0,
+            "options": ["style","comfort","creativity","solution"],
+            "answer": 1,
             "explain": "comfort تعني الراحة، والكرسي القديم وفّر راحة مفاجئة (ص٧٤).",
             "page": "73"
         },
@@ -7790,13 +5440,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "We use (Never) instead of (Don't) to mean:",
-            "options": [
-                "a polite request",
-                "a piece of advice",
-                "an obligation",
-                "a powerful form of prohibition"
-            ],
-            "answer": 3,
+            "options": ["a piece of advice","an obligation","a powerful form of prohibition","a polite request"],
+            "answer": 2,
             "explain": "التلميح (Tip 2) يقول إن Never تُستخدم بدل Don't للتعبير عن نهي قوي (ص٧٦).",
             "page": "76"
         },
@@ -7807,13 +5452,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Find the mistake: (In end, hard work leads to true success.)",
-            "options": [
-                "At end, hard work leads to true success.",
-                "On end, hard work leads to true success.",
-                "In the end, hard work leads to true success.",
-                "In the ending, hard work leads to true success."
-            ],
-            "answer": 2,
+            "options": ["At end, hard work leads to true success.","In the ending, hard work leads to true success.","On end, hard work leads to true success.","In the end, hard work leads to true success."],
+            "answer": 3,
             "explain": "الصيغة الصحيحة للعبارة هي In the end وليس In end (ص٧٦).",
             "page": "76"
         },
@@ -7824,13 +5464,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Find the mistake: (Didn't explore ideas from only one person or point of view.)",
-            "options": [
-                "Don't exploring ideas from only one person.",
-                "Don't explore ideas from only one person or point of view.",
-                "Didn't explored ideas from only one person.",
-                "Not explore ideas from only one person."
-            ],
-            "answer": 1,
+            "options": ["Don't explore ideas from only one person or point of view.","Don't exploring ideas from only one person.","Didn't explored ideas from only one person.","Not explore ideas from only one person."],
+            "answer": 0,
             "explain": "النهي الصحيح يبدأ بـ Don't مع الفعل في المصدر (ص٧٦).",
             "page": "76"
         },
@@ -7841,13 +5476,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "The sequence adverbs (Finally / Lastly / In conclusion) are used to:",
-            "options": [
-                "end a process",
-                "begin a process",
-                "give a warning",
-                "ask a question"
-            ],
-            "answer": 0,
+            "options": ["ask a question","end a process","give a warning","begin a process"],
+            "answer": 1,
             "explain": "التلميح (Tip 1) يوضح أن Finally وLastly وIn conclusion تُستخدم لإنهاء العملية (ص٧٥).",
             "page": "76"
         },
@@ -7858,13 +5488,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Which step comes last in the design thinking steps?",
-            "options": [
-                "identify the problem by talking to users",
-                "brainstorm many different solutions",
-                "build a simple prototype",
-                "test the prototype with real users"
-            ],
-            "answer": 3,
+            "options": ["build a simple prototype","identify the problem by talking to users","test the prototype with real users","brainstorm many different solutions"],
+            "answer": 2,
             "explain": "الخطوات مرتبة: تحديد المشكلة، توليد الحلول، تعريف المشكلة، بناء النموذج، ثم اختبار النموذج مع المستخدمين (ص٧٦).",
             "page": "76"
         },
@@ -7875,13 +5500,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did the teacher tell Omar to do first?",
-            "options": [
-                "to ask the head teacher for money",
-                "to write a report about the school",
-                "to see through the new students' eyes and understand how they feel",
-                "to draw a map of the school"
-            ],
-            "answer": 2,
+            "options": ["to draw a map of the school","to ask the head teacher for money","to write a report about the school","to see through the new students' eyes and understand how they feel"],
+            "answer": 3,
             "explain": "المعلمة قالت له أولًا: انظر من خلال أعينهم، افهم كيف يشعرون (ص٧٧).",
             "page": "77"
         },
@@ -7892,13 +5512,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What happened when Omar and his group tested their idea?",
-            "options": [
-                "nothing changed at school",
-                "the new students smiled and felt more relaxed",
-                "the new students refused the map",
-                "the teachers cancelled the break"
-            ],
-            "answer": 1,
+            "options": ["the new students smiled and felt more relaxed","nothing changed at school","the new students refused the map","the teachers cancelled the break"],
+            "answer": 0,
             "explain": "عندما اختبروا الفكرة، ابتسم الطلاب الجدد وشعروا بمزيد من الاسترخاء (ص٧٧).",
             "page": "77"
         },
@@ -7909,13 +5524,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What helped Omar understand how Karim felt?",
-            "options": [
-                "he remembered how hard it was when he was new",
-                "he asked his teacher for a book",
-                "he read a story about a fox",
-                "he watched a film about schools"
-            ],
-            "answer": 0,
+            "options": ["he read a story about a fox","he remembered how hard it was when he was new","he asked his teacher for a book","he watched a film about schools"],
+            "answer": 1,
             "explain": "عمر تذكّر كم كان الأمر صعبًا عندما كان هو جديدًا (ص٧٧).",
             "page": "77"
         },
@@ -7926,13 +5536,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Omar loved:",
-            "options": [
-                "playing football",
-                "writing poems",
-                "cooking food",
-                "designing things"
-            ],
-            "answer": 3,
+            "options": ["playing football","cooking food","designing things","writing poems"],
+            "answer": 2,
             "explain": "النص يبدأ بقول: كان عمر يحب تصميم الأشياء (ص٧٧).",
             "page": "77"
         },
@@ -7943,13 +5548,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which of the group's three creations is a plan to help newcomers?",
-            "options": [
-                "the break-time corner",
-                "the homework chart",
-                "the Welcome Buddy plan",
-                "the school map"
-            ],
-            "answer": 2,
+            "options": ["the break-time corner","the homework chart","the school map","the Welcome Buddy plan"],
+            "answer": 3,
             "explain": "من أفكارهم الثلاث: خطة Welcome Buddy، وخريطة للمدرسة، وركن للراحة (ص٧٧).",
             "page": "77"
         },
@@ -7960,13 +5560,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Noha's signs and drawings do?",
-            "options": [
-                "they stopped students throwing trash",
-                "they made the garden beautiful and inspired others to add art around the school",
-                "they helped the plants grow faster",
-                "they brought money to the school"
-            ],
-            "answer": 1,
+            "options": ["they made the garden beautiful and inspired others to add art around the school","they stopped students throwing trash","they helped the plants grow faster","they brought money to the school"],
+            "answer": 0,
             "explain": "لوحات نوهة ورسمها جمّلت الحديقة وألهمت الآخرين لإضافة فن حول المدرسة (ص٧٨).",
             "page": "78"
         },
@@ -7977,13 +5572,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Zeina always talk about that made her a better leader?",
-            "options": [
-                "her limits, and she did not pretend to be perfect",
-                "her marks in science",
-                "her plans to leave the school",
-                "her friends in the council"
-            ],
-            "answer": 0,
+            "options": ["her friends in the council","her limits, and she did not pretend to be perfect","her plans to leave the school","her marks in science"],
+            "answer": 1,
             "explain": "زينة كانت تتحدث دائمًا عن حدودها ولم تدّعِ الكمال، وهذا جعلها قائدة أفضل (ص٧٨).",
             "page": "78"
         },
@@ -7994,13 +5584,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What is the title of chapter five of the story?",
-            "options": [
-                "Growing Success",
-                "The New Team",
-                "A Garden of Ideas",
-                "The Impact of Growth"
-            ],
-            "answer": 3,
+            "options": ["The New Team","Growing Success","The Impact of Growth","A Garden of Ideas"],
+            "answer": 2,
             "explain": "عنوان الفصل الخامس هو The Impact of Growth (ص٧٨).",
             "page": "78"
         },
@@ -8011,13 +5596,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What had Amal almost done before she became one of the most dedicated gardeners?",
-            "options": [
-                "changed school",
-                "stopped eating vegetables",
-                "quit",
-                "travelled abroad"
-            ],
-            "answer": 2,
+            "options": ["changed school","travelled abroad","stopped eating vegetables","quit"],
+            "answer": 3,
             "explain": "أمل كانت قد كادت تنسحب (quit) ثم أصبحت من أكثر البستانيين تفانيًا (ص٧٨).",
             "page": "78"
         },
@@ -8028,13 +5608,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Which statement about the end of the school year is correct?",
-            "options": [
-                "Nothing had changed since the beginning",
-                "The biggest change was in the students, not in the garden",
-                "The garden was the only thing that changed",
-                "The students stopped caring about the school"
-            ],
-            "answer": 1,
+            "options": ["The biggest change was in the students, not in the garden","The students stopped caring about the school","Nothing had changed since the beginning","The garden was the only thing that changed"],
+            "answer": 0,
             "explain": "النص يقول إن أكبر تغيير لم يكن في الحديقة بل في الطلاب أنفسهم (ص٧٨).",
             "page": "78"
         },
@@ -8045,13 +5620,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Who explains design thinking to Magdy in the dialogue?",
-            "options": [
-                "Amir",
-                "Magdy's teacher",
-                "Zeina",
-                "Omar"
-            ],
-            "answer": 0,
+            "options": ["Magdy's teacher","Amir","Zeina","Omar"],
+            "answer": 1,
             "explain": "الحوار بين أمير وماجي، وأمير هو من يشرح التفكير التصميمي (ص٨٠).",
             "page": "80"
         },
@@ -8062,13 +5632,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the Conversation Tip, asking questions like (What's next?) shows:",
-            "options": [
-                "that you are bored",
-                "that you know everything",
-                "that you want to end the talk",
-                "that you are interested and helps you understand better"
-            ],
-            "answer": 3,
+            "options": ["that you know everything","that you are bored","that you are interested and helps you understand better","that you want to end the talk"],
+            "answer": 2,
             "explain": "تلميح الحوار يقول إن الأسئلة مثل What's next? تُظهر الاهتمام وتساعد على الفهم (ص٨٠).",
             "page": "80"
         },
@@ -8079,13 +5644,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Amir say you should keep the prototype?",
-            "options": [
-                "secret and private",
-                "new and perfect",
-                "practical and useful",
-                "large and expensive"
-            ],
-            "answer": 2,
+            "options": ["secret and private","large and expensive","new and perfect","practical and useful"],
+            "answer": 3,
             "explain": "أمير يقول: أصلحه واجعله أفضل، وابقِه عمليًا ومفيدًا (ص٨٠).",
             "page": "80"
         },
@@ -8096,13 +5656,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What does Amir tell Magdy not to worry about while thinking of ideas?",
-            "options": [
-                "asking questions",
-                "being perfect",
-                "being late",
-                "being wrong about the steps"
-            ],
-            "answer": 1,
+            "options": ["being perfect","being late","being wrong about the steps","asking questions"],
+            "answer": 0,
             "explain": "أمير يقول: كن مبدعًا ولا تقلق بشأن أن تكون مثاليًا (ص٨٠).",
             "page": "80"
         },
@@ -8113,13 +5668,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "According to Amir, if you follow these steps you might make something really:",
-            "options": [
-                "great",
-                "cheap",
-                "famous",
-                "easy"
-            ],
-            "answer": 0,
+            "options": ["cheap","great","easy","famous"],
+            "answer": 1,
             "explain": "أمير يختم: إذا فعلت ذلك فقد تصنع شيئًا عظيمًا حقًا (ص٨٠).",
             "page": "80"
         },
@@ -8130,13 +5680,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "In the model review, what is the group's solution to students forgetting their homework?",
-            "options": [
-                "a weekly meeting with parents",
-                "a new homework notebook for teachers",
-                "a school radio message every morning",
-                "a colourful homework reminder chart kept in the students' desks"
-            ],
-            "answer": 3,
+            "options": ["a new homework notebook for teachers","a school radio message every morning","a colourful homework reminder chart kept in the students' desks","a weekly meeting with parents"],
+            "answer": 2,
             "explain": "الحل في النموذج: جدول ملوّن لتذكير الواجب يحتفظ به الطلاب في مقاعدهم (ص٨٢).",
             "page": "82"
         },
@@ -8147,13 +5692,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How will the group test the homework chart?",
-            "options": [
-                "they will give it to the teachers only",
-                "they will put it on the school wall",
-                "they will give it to a group of students to use for one week",
-                "they will sell it to parents"
-            ],
-            "answer": 2,
+            "options": ["they will put it on the school wall","they will sell it to parents","they will give it to the teachers only","they will give it to a group of students to use for one week"],
+            "answer": 3,
             "explain": "الاختبار: إعطاء الجدول لمجموعة من الطلاب لاستخدامه لمدة أسبوع (ص٨٢).",
             "page": "82"
         },
@@ -8164,13 +5704,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "According to the writing tip, how do you describe improving your idea?",
-            "options": [
-                "Only teachers can improve the idea.",
-                "If students like it, we will ... / If they don't like it, we can change ...",
-                "We will never change our idea.",
-                "The idea will be perfect from the start."
-            ],
-            "answer": 1,
+            "options": ["If students like it, we will ... / If they don't like it, we can change ...","We will never change our idea.","Only teachers can improve the idea.","The idea will be perfect from the start."],
+            "answer": 0,
             "explain": "التلميح يقترح صيغة: If students like it, we will ... وإن لم يعجبهم يمكننا تغيير ... (ص٨٢).",
             "page": "82"
         },
@@ -8181,13 +5716,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "The task asks you to write a review of about:",
-            "options": [
-                "110 words",
-                "60 words",
-                "200 words",
-                "350 words"
-            ],
-            "answer": 0,
+            "options": ["350 words","110 words","60 words","200 words"],
+            "answer": 1,
             "explain": "المهمة تطلب مراجعة من نحو ١١٠ كلمات تصف مشروع مجموعتك (ص٨٢).",
             "page": "82"
         },
@@ -8198,13 +5728,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "سهل",
             "text": "What does the model review say the group will do if students like the chart?",
-            "options": [
-                "stop the project",
-                "change the design",
-                "ask parents for notes",
-                "print more charts"
-            ],
-            "answer": 3,
+            "options": ["change the design","stop the project","print more charts","ask parents for notes"],
+            "answer": 2,
             "explain": "النموذج يقول: إذا أعجب الطلاب بالجدول سنطبع المزيد منه (ص٨٢).",
             "page": "82"
         },
@@ -8215,13 +5740,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Which types of problems does the text say stories let us explore?",
-            "options": [
-                "emotional, social or moral problems",
-                "only maths problems",
-                "problems in other countries only",
-                "problems of famous people"
-            ],
-            "answer": 0,
+            "options": ["problems in other countries only","problems of famous people","only maths problems","emotional, social or moral problems"],
+            "answer": 3,
             "explain": "النص يذكر أن القصص تتيح لنا استكشاف مشكلات متنوعة: عاطفية أو اجتماعية أو أخلاقية (ص٨٦).",
             "page": "86"
         },
@@ -8232,13 +5752,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the text, reading stories helps us become:",
-            "options": [
-                "richer and more famous",
-                "quieter and less social",
-                "faster at reading only",
-                "wiser and more aware of the world"
-            ],
-            "answer": 3,
+            "options": ["wiser and more aware of the world","quieter and less social","faster at reading only","richer and more famous"],
+            "answer": 0,
             "explain": "النص يختم بأن القراءة ليست مجرد متعة بل وسيلة قوية لتصبح أكثر حكمة ووعيًا بالعالم (ص٨٦).",
             "page": "86"
         },
@@ -8249,13 +5764,8 @@ export const bank: Bank = {
             "topic": "Vocabulary",
             "level": "سهل",
             "text": "The word (critically) means:",
-            "options": [
-                "in an angry way",
-                "only by teachers",
-                "in a careful and thoughtful way, not just accepting things as they are",
-                "very quickly and without thinking"
-            ],
-            "answer": 2,
+            "options": ["very quickly and without thinking","in a careful and thoughtful way, not just accepting things as they are","in an angry way","only by teachers"],
+            "answer": 1,
             "explain": "الدرس يعرّف critically بأنها التفكير بعناية وتمعن وعدم قبول الأمور كما هي (ص٨٧).",
             "page": "86"
         },
@@ -8266,13 +5776,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Stories help us grow:",
-            "options": [
-                "only in exams",
-                "mentally and emotionally",
-                "only physically",
-                "only in reading speed"
-            ],
-            "answer": 1,
+            "options": ["only in reading speed","only in exams","mentally and emotionally","only physically"],
+            "answer": 2,
             "explain": "النص يقول إن القصص تساعدنا على النمو ذهنيًا وعاطفيًا (ص٨٦).",
             "page": "86"
         },
@@ -8283,13 +5788,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Besides points of view, what do stories introduce us to?",
-            "options": [
-                "different cultures and lifestyles",
-                "new school subjects",
-                "famous football teams",
-                "expensive hobbies"
-            ],
-            "answer": 0,
+            "options": ["new school subjects","expensive hobbies","famous football teams","different cultures and lifestyles"],
+            "answer": 3,
             "explain": "النص يذكر أن القصص تقدّم لنا وجهات نظر وثقافات وأنماط حياة مختلفة (ص٨٦).",
             "page": "86"
         },
@@ -8300,13 +5800,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "In reported speech, the time expression (today) changes to:",
-            "options": [
-                "the day before",
-                "the following day",
-                "then",
-                "that day"
-            ],
-            "answer": 3,
+            "options": ["that day","the day before","then","the following day"],
+            "answer": 0,
             "explain": "التلميح يوضح أن today تتحول إلى that day في الكلام المنقول (ص٨٩).",
             "page": "89"
         },
@@ -8317,13 +5812,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "In reported speech, the word (here) changes to:",
-            "options": [
-                "that",
-                "these",
-                "there",
-                "then"
-            ],
-            "answer": 2,
+            "options": ["then","there","that","these"],
+            "answer": 1,
             "explain": "التلميح يوضح أن here تتحول إلى there (ص٨٩).",
             "page": "89"
         },
@@ -8334,13 +5824,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose: Sama ______ Rody helped her understand the lessons.",
-            "options": [
-                "asks",
-                "told",
-                "said",
-                "says"
-            ],
-            "answer": 1,
+            "options": ["asks","said","told","says"],
+            "answer": 2,
             "explain": "مع وجود المفعول (Rody) نستخدم told وليس said (ص٨٩).",
             "page": "89"
         },
@@ -8351,13 +5836,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Find the mistake: (The students said they will go on a journey to Dahab in Sinai.)",
-            "options": [
-                "The students said they would go on a journey to Dahab in Sinai.",
-                "The students said they will going on a journey.",
-                "The students say they would go on a journey.",
-                "The students told they would go on a journey."
-            ],
-            "answer": 0,
+            "options": ["The students told they would go on a journey.","The students said they will going on a journey.","The students say they would go on a journey.","The students said they would go on a journey to Dahab in Sinai."],
+            "answer": 3,
             "explain": "في الكلام المنقول يتحول will إلى would (ص٨٩).",
             "page": "89"
         },
@@ -8368,13 +5848,8 @@ export const bank: Bank = {
             "topic": "Language",
             "level": "متوسط",
             "text": "Choose: Abdulrahman said his father would buy a bike for ______.",
-            "options": [
-                "he",
-                "his",
-                "himself",
-                "him"
-            ],
-            "answer": 3,
+            "options": ["him","he","himself","his"],
+            "answer": 0,
             "explain": "الضمير بعد for يكون في حالة المفعول: him (ص٨٩).",
             "page": "89"
         },
@@ -8385,13 +5860,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Non-fiction means:",
-            "options": [
-                "short tales with talking animals",
-                "funny stories full of humour",
-                "true stories based on real events and characters",
-                "stories with imaginary characters"
-            ],
-            "answer": 2,
+            "options": ["short tales with talking animals","true stories based on real events and characters","stories with imaginary characters","funny stories full of humour"],
+            "answer": 1,
             "explain": "التلميح يعرّف Non-fiction بأنها قصص حقيقية مبنية على أحداث وشخصيات واقعية (ص٩٠).",
             "page": "90"
         },
@@ -8402,13 +5872,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Adventure stories are:",
-            "options": [
-                "stories that teach a moral",
-                "exciting journeys by brave characters",
-                "traditional stories with lessons",
-                "true stories from the past"
-            ],
-            "answer": 1,
+            "options": ["stories that teach a moral","traditional stories with lessons","exciting journeys by brave characters","true stories from the past"],
+            "answer": 2,
             "explain": "التلميح يعرّف قصص المغامرة بأنها رحلات مثيرة لأبطال شجعان (ص٩٠).",
             "page": "90"
         },
@@ -8419,13 +5884,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Historical stories are:",
-            "options": [
-                "based on real events from the past",
-                "made up with imaginary characters",
-                "short tales with talking animals",
-                "funny stories full of humour"
-            ],
-            "answer": 0,
+            "options": ["short tales with talking animals","made up with imaginary characters","funny stories full of humour","based on real events from the past"],
+            "answer": 3,
             "explain": "التلميح يعرّف القصص التاريخية بأنها مبنية على أحداث حقيقية من الماضي (ص٩٠).",
             "page": "90"
         },
@@ -8436,13 +5896,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Where does (The Clever Fox) take place?",
-            "options": [
-                "in a big city",
-                "on a farm near the sea",
-                "in a school garden",
-                "in a far away forest"
-            ],
-            "answer": 3,
+            "options": ["in a far away forest","on a farm near the sea","in a big city","in a school garden"],
+            "answer": 0,
             "explain": "القصة تبدأ بـ Once upon a time in a far away forest، وهذا هو المكان (ص٩٠).",
             "page": "90"
         },
@@ -8453,13 +5908,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "The characters in a story are:",
-            "options": [
-                "the problem in it",
-                "the lesson it teaches",
-                "the people or animals in it",
-                "the place and time of it"
-            ],
-            "answer": 2,
+            "options": ["the lesson it teaches","the people or animals in it","the problem in it","the place and time of it"],
+            "answer": 1,
             "explain": "التلميح (Tip 2) يعرّف الشخصيات بأنها الناس أو الحيوانات في القصة (ص٩١).",
             "page": "90"
         },
@@ -8470,13 +5920,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What did Zeina tell new students about people?",
-            "options": [
-                "gardens need no help",
-                "everyone has something special to offer",
-                "only leaders can make changes",
-                "marks are the most important thing"
-            ],
-            "answer": 1,
+            "options": ["only leaders can make changes","gardens need no help","everyone has something special to offer","marks are the most important thing"],
+            "answer": 2,
             "explain": "زينة قالت للطلاب الجدد: كل شخص لديه شيء مميز يقدمه (ص٩٢).",
             "page": "92"
         },
@@ -8487,13 +5932,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to Zeina, what do we need to solve any problem?",
-            "options": [
-                "working together with respect and determination",
-                "working alone and quickly",
-                "more money for the school",
-                "a bigger garden"
-            ],
-            "answer": 0,
+            "options": ["a bigger garden","working alone and quickly","more money for the school","working together with respect and determination"],
+            "answer": 3,
             "explain": "زينة تقول: عندما نعمل معًا باحترام وتصميم نستطيع حل أي مشكلة (ص٩٢).",
             "page": "92"
         },
@@ -8504,13 +5944,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Besides plants, where else does growth happen according to Zeina?",
-            "options": [
-                "in buildings",
-                "in books",
-                "in the weather",
-                "in people"
-            ],
-            "answer": 3,
+            "options": ["in people","in the weather","in books","in buildings"],
+            "answer": 0,
             "explain": "زينة تعلمت أن النمو لا يحدث في النباتات فقط بل في الناس أيضًا (ص٩٢).",
             "page": "92"
         },
@@ -8521,13 +5956,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What do people show when things go wrong?",
-            "options": [
-                "a wish to leave",
-                "nothing at all",
-                "strength",
-                "fear only"
-            ],
-            "answer": 2,
+            "options": ["nothing at all","strength","a wish to leave","fear only"],
+            "answer": 1,
             "explain": "النص يقول إن الناس يُظهرون القوة (strength) عندما تسوء الأمور (ص٩٢).",
             "page": "92"
         },
@@ -8538,13 +5968,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What did Zeina say small ideas can do?",
-            "options": [
-                "need a lot of money",
-                "lead to big changes when people believe in them",
-                "stay small forever",
-                "only work in gardens"
-            ],
-            "answer": 1,
+            "options": ["need a lot of money","stay small forever","lead to big changes when people believe in them","only work in gardens"],
+            "answer": 2,
             "explain": "زينة تعلمت أن الأفكار الصغيرة قد تؤدي إلى تغييرات كبيرة عندما يؤمن بها الناس (ص٩٢).",
             "page": "92"
         },
@@ -8555,13 +5980,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "Which game does the lesson use to practise retelling stories?",
-            "options": [
-                "Pass the Microphone",
-                "The Clever Fox Quiz",
-                "Story Map Race",
-                "Guess the Moral"
-            ],
-            "answer": 0,
+            "options": ["The Clever Fox Quiz","Guess the Moral","Story Map Race","Pass the Microphone"],
+            "answer": 3,
             "explain": "الدرس يعرض لعبة Pass the Microphone (ص٩٥).",
             "page": "94"
         },
@@ -8572,13 +5992,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "In the game, what example question does the teacher ask?",
-            "options": [
-                "write the moral of the story",
-                "draw the setting of the story",
-                "change the title of the story",
-                "retell the story using two other animals"
-            ],
-            "answer": 3,
+            "options": ["retell the story using two other animals","write the moral of the story","draw the setting of the story","change the title of the story"],
+            "answer": 0,
             "explain": "مثال السؤال في اللعبة: أعد سرد القصة باستخدام حيوانين آخرين (ص٩٥).",
             "page": "94"
         },
@@ -8589,13 +6004,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "According to the teacher, what can even fun or fictional stories carry?",
-            "options": [
-                "long lists of facts",
-                "the same ending",
-                "deep messages",
-                "no meaning at all"
-            ],
-            "answer": 2,
+            "options": ["no meaning at all","deep messages","the same ending","long lists of facts"],
+            "answer": 1,
             "explain": "المعلمة تقول إن القصص الممتعة أو الخيالية قد تحمل رسائل عميقة (ص٩٤).",
             "page": "94"
         },
@@ -8606,13 +6016,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why does Sarah's teacher say stories are powerful?",
-            "options": [
-                "because they cost nothing",
-                "because they stay with us and help us grow",
-                "because they are short and easy",
-                "because they are all true"
-            ],
-            "answer": 1,
+            "options": ["because they are short and easy","because they cost nothing","because they stay with us and help us grow","because they are all true"],
+            "answer": 2,
             "explain": "المعلمة تشرح أن القصص قوية لأنها تبقى معنا وتساعدنا على النمو (ص٩٤).",
             "page": "94"
         },
@@ -8623,13 +6028,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "How does the Pass the Microphone game work?",
-            "options": [
-                "each student answers in turn and passes the turn to another student",
-                "each student writes the answer in a notebook",
-                "the teacher answers all the questions",
-                "students answer in pairs only"
-            ],
-            "answer": 0,
+            "options": ["the teacher answers all the questions","students answer in pairs only","each student writes the answer in a notebook","each student answers in turn and passes the turn to another student"],
+            "answer": 3,
             "explain": "اللعبة: كل طالب يأخذ دوره في الإجابة ثم يمرر الدور لطالب آخر (ص٩٥).",
             "page": "94"
         },
@@ -8640,13 +6040,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "In (The Dog and his Shadow), where was the dog walking?",
-            "options": [
-                "through a dark forest",
-                "along a busy street",
-                "inside a school garden",
-                "across a wooden bridge over a stream"
-            ],
-            "answer": 3,
+            "options": ["across a wooden bridge over a stream","through a dark forest","along a busy street","inside a school garden"],
+            "answer": 0,
             "explain": "الكلب كان يسير على جسر خشبي فوق جدول ماء (ص٩٦).",
             "page": "96"
         },
@@ -8657,13 +6052,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "Why did the dog want the other bone in the water?",
-            "options": [
-                "his own bone was too heavy",
-                "he wanted to share it",
-                "the bone seemed bigger, and he was greedy",
-                "the other dog offered it to him"
-            ],
-            "answer": 2,
+            "options": ["the other dog offered it to him","the bone seemed bigger, and he was greedy","he wanted to share it","his own bone was too heavy"],
+            "answer": 1,
             "explain": "النص يقول إن الخبز (العظمة) بدا أكبر، وكان الكلب جشعًا (greedy) (ص٩٦).",
             "page": "96"
         },
@@ -8674,13 +6064,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "متوسط",
             "text": "What made the dog's own bone fall into the stream?",
-            "options": [
-                "the other dog took it",
-                "he barked to frighten the other dog",
-                "he jumped into the water",
-                "he dropped it on the bridge"
-            ],
-            "answer": 1,
+            "options": ["he dropped it on the bridge","he jumped into the water","he barked to frighten the other dog","the other dog took it"],
+            "answer": 2,
             "explain": "الكلب نبح (barked) ليخيف الكلب الآخر فسقطت عظمته في الجدول (ص٩٦).",
             "page": "96"
         },
@@ -8691,13 +6076,8 @@ export const bank: Bank = {
             "topic": "Reading",
             "level": "سهل",
             "text": "What did the dog discover at the end of the story?",
-            "options": [
-                "it was himself, not another dog",
-                "the stream was very deep",
-                "the other dog was friendly",
-                "the bone was made of stone"
-            ],
-            "answer": 0,
+            "options": ["the bone was made of stone","the other dog was friendly","the stream was very deep","it was himself, not another dog"],
+            "answer": 3,
             "explain": "في النهاية اكتشف أن ما رآه كان نفسه وليس كلبًا آخر (ص٩٦).",
             "page": "96"
         },
@@ -8708,13 +6088,8 @@ export const bank: Bank = {
             "topic": "Writing",
             "level": "متوسط",
             "text": "According to the writing tip, what should you add to your story besides a clear ending?",
-            "options": [
-                "a list of characters' ages",
-                "long difficult words",
-                "a photo of the place",
-                "a lesson or message"
-            ],
-            "answer": 3,
+            "options": ["a lesson or message","a list of characters' ages","a photo of the place","long difficult words"],
+            "answer": 0,
             "explain": "التلميح يقول: أضف درسًا أو رسالة، فالقصص الجيدة غالبًا تعلّم شيئًا (ص٩٦).",
             "page": "96"
         }

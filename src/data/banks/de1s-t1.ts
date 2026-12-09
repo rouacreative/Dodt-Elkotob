@@ -16,13 +16,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "سهل",
             text: "Was sagt man beim Abschied am Telefon?",
-            options: [
-                "Auf Wiederhören.",
-                "Guten Morgen.",
-                "Freut mich.",
-                "Wie bitte?"
-            ],
-            answer: 0,
+            options: ["Guten Morgen.","Wie bitte?","Auf Wiederhören.","Freut mich."],
+            answer: 2,
             "page": "8",
             explain: "في نهاية المكالمة الهاتفية نستخدم Auf Wiederhören، أما عند الوداع المباشر فـ Auf Wiedersehen."
         },
@@ -33,13 +28,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Ergänze: «Woher ___ du?»",
-            options: [
-                "kommst",
-                "komme",
-                "kommen",
-                "kommt"
-            ],
-            answer: 0,
+            options: ["kommen","kommt","komme","kommst"],
+            answer: 3,
             "page": "8",
             explain: "مع الضمير du يأخذ الفعل kommen الصيغة kommst."
         },
@@ -50,12 +40,7 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "سهل",
             text: "Ergänze: «Ich ___ aus Finnland.»",
-            options: [
-                "komme",
-                "kommst",
-                "kommen",
-                "kommt"
-            ],
+            options: ["komme","kommst","kommt","kommen"],
             answer: 0,
             "page": "8",
             explain: "مع ich تكون الصيغة komme، وحرف الجر aus يعبر عن الأصل: Ich komme aus Finnland."
@@ -67,13 +52,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Ergänze: «Du ___ Timo.» (Verb: heißen)",
-            options: [
-                "heißt",
-                "heiße",
-                "heißen",
-                "heißt du"
-            ],
-            answer: 0,
+            options: ["heiße","heißt","heißt du","heißen"],
+            answer: 1,
             "page": "8",
             explain: "مع du يصبح heißen صيغة heißt، كما في جدول تصريف الأفعال."
         },
@@ -84,13 +64,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Ergänze: «Sie ___ gut Deutsch.» (Verb: sprechen)",
-            options: [
-                "sprechen",
-                "spricht",
-                "sprechst",
-                "spreche"
-            ],
-            answer: 0,
+            options: ["sprechst","spricht","sprechen","spreche"],
+            answer: 2,
             "page": "8",
             explain: "مع Sie (صيغة الاحترام) يبقى الفعل sprechen في صيغة المصدر: Sie sprechen."
         },
@@ -101,13 +76,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Ergänze: «___ ist das?» – «Das ist Frau Huber.»",
-            options: [
-                "Wer",
-                "Wie",
-                "Woher",
-                "Was"
-            ],
-            answer: 0,
+            options: ["Was","Wie","Woher","Wer"],
+            answer: 3,
             "page": "8",
             explain: "السؤال عن شخص يكون بـ Wer، ومعناه من؟."
         },
@@ -118,12 +88,7 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "سهل",
             text: "Ergänze: «Wie ___ Sie?»",
-            options: [
-                "heißen",
-                "heißt",
-                "heiße",
-                "heiß"
-            ],
+            options: ["heißen","heißt","heiße","heiß"],
             answer: 0,
             "page": "8",
             explain: "السؤال عن الاسم مع صيغة الاحترام: Wie heißen Sie؟"
@@ -135,13 +100,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Welche Form des Verbs «sein» gehört zu «du»?",
-            options: [
-                "bist",
-                "bin",
-                "sind",
-                "ist"
-            ],
-            answer: 0,
+            options: ["ist","bist","bin","sind"],
+            answer: 1,
             "page": "8",
             explain: "تصريف sein: ich bin, du bist, Sie sind."
         },
@@ -152,13 +112,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "سهل",
             text: "Was sagt man am Morgen?",
-            options: [
-                "Guten Morgen.",
-                "Guten Abend.",
-                "Gute Nacht.",
-                "Auf Wiedersehen."
-            ],
-            answer: 0,
+            options: ["Guten Abend.","Gute Nacht.","Guten Morgen.","Auf Wiedersehen."],
+            answer: 2,
             "page": "8",
             explain: "تحية الصباح هي Guten Morgen، أما Guten Abend فتحية المساء وGute Nacht عند النوم."
         },
@@ -169,13 +124,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Welche Wendung benutzt man, um sich zu entschuldigen?",
-            options: [
-                "Entschuldigung.",
-                "Freut mich.",
-                "Vielen Dank.",
-                "Auf Wiederhören."
-            ],
-            answer: 0,
+            options: ["Vielen Dank.","Auf Wiederhören.","Freut mich.","Entschuldigung."],
+            answer: 3,
             "page": "8",
             explain: "Entschuldigung تعني عذرًا أو المعذرة، ومعها Tut mir leid أي أنا آسف."
         },
@@ -186,12 +136,7 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Ergänze: «Ich komme ___ Deutschland.»",
-            options: [
-                "aus",
-                "in",
-                "bei",
-                "von"
-            ],
+            options: ["aus","in","bei","von"],
             answer: 0,
             "page": "8",
             explain: "حرف الجر aus يُستخدم لذكر بلد الأصل: Ich komme aus Deutschland."
@@ -203,13 +148,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "سهل",
             text: "Ergänze: «Das ist ___ Mutter.»",
-            options: [
-                "meine",
-                "mein",
-                "meinen",
-                "meiner"
-            ],
-            answer: 0,
+            options: ["meinen","meine","meiner","mein"],
+            answer: 1,
             "page": "18",
             explain: "مع الاسم المؤنث Mutter نستخدم meine، أما المذكر والمحايد فـ mein."
         },
@@ -220,13 +160,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Das sind ___ Eltern.»",
-            options: [
-                "meine",
-                "mein",
-                "meiner",
-                "meines"
-            ],
-            answer: 0,
+            options: ["meiner","mein","meine","meines"],
+            answer: 2,
             "page": "18",
             explain: "في الجمع نستخدم meine مع كل الأسماء: meine Eltern."
         },
@@ -237,13 +172,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "سهل",
             text: "Ergänze: «Das ist ___ Vater.»",
-            options: [
-                "mein",
-                "meine",
-                "meiner",
-                "meinen"
-            ],
-            answer: 0,
+            options: ["meiner","meine","meinen","mein"],
+            answer: 3,
             "page": "18",
             explain: "Vater اسم مذكر، فيأخذ mein في حالة الرفع."
         },
@@ -254,12 +184,7 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Ich ___ in Zürich.» (Verb: leben)",
-            options: [
-                "lebe",
-                "lebst",
-                "lebt",
-                "leben"
-            ],
+            options: ["lebe","lebst","lebt","leben"],
             answer: 0,
             "page": "18",
             explain: "تصريف leben مع ich هو lebe، ومع er/sie lebt."
@@ -271,13 +196,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Er ___ in Berlin.» (Verb: leben)",
-            options: [
-                "lebt",
-                "lebe",
-                "lebst",
-                "leben"
-            ],
-            answer: 0,
+            options: ["lebst","lebt","leben","lebe"],
+            answer: 1,
             "page": "18",
             explain: "مع er/sie يكون الفعل lebt."
         },
@@ -288,13 +208,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Du ___ ein Kind.» (Verb: haben)",
-            options: [
-                "hast",
-                "habe",
-                "hat",
-                "habt"
-            ],
-            answer: 0,
+            options: ["habt","hat","hast","habe"],
+            answer: 2,
             "page": "18",
             explain: "تصريف haben: ich habe, du hast, er hat, ihr habt."
         },
@@ -305,13 +220,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Ihr ___ zwei Kinder.» (Verb: haben)",
-            options: [
-                "habt",
-                "hast",
-                "haben",
-                "hat"
-            ],
-            answer: 0,
+            options: ["haben","hast","hat","habt"],
+            answer: 3,
             "page": "18",
             explain: "مع الضمير ihr تكون الصيغة habt."
         },
@@ -322,12 +232,7 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Wie fragt man eine erwachsene Person formell nach dem Befinden?",
-            options: [
-                "Wie geht es Ihnen?",
-                "Wie geht's?",
-                "Wie geht es dir?",
-                "Wie heißt du?"
-            ],
+            options: ["Wie geht es Ihnen?","Wie heißt du?","Wie geht es dir?","Wie geht's?"],
             answer: 0,
             "page": "18",
             explain: "الصيغة الرسمية هي Wie geht es Ihnen، أما Wie geht's أو Wie geht es dir فللأصدقاء."
@@ -339,13 +244,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Ich bin nicht verheiratet, ich bin ___.»",
-            options: [
-                "ledig",
-                "verheiratet",
-                "geschieden",
-                "verwitwet"
-            ],
-            answer: 0,
+            options: ["geschieden","ledig","verheiratet","verwitwet"],
+            answer: 1,
             "page": "18",
             explain: "من حالات الزواج في الدرس: verheiratet وledig وgeschieden وverwitwet، وغير المتزوج هو ledig."
         },
@@ -356,13 +256,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "سهل",
             text: "Ergänze: «___ wohnen Sie?»",
-            options: [
-                "Wo",
-                "Wer",
-                "Was",
-                "Wie"
-            ],
-            answer: 0,
+            options: ["Was","Wie","Wo","Wer"],
+            answer: 2,
             "page": "18",
             explain: "السؤال عن المكان يكون بـ Wo، مثل Wo wohnen Sie؟"
         },
@@ -373,13 +268,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Haben Sie Kinder?» – «Nein, ich habe ___ Kinder.»",
-            options: [
-                "keine",
-                "kein",
-                "nicht",
-                "eine"
-            ],
-            answer: 0,
+            options: ["kein","nicht","eine","keine"],
+            answer: 3,
             "page": "18",
             explain: "النفي مع الأسماء الجمع يكون بـ keine: ich habe keine Kinder."
         },
@@ -390,12 +280,7 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "سهل",
             text: "Ergänze: «Das ist ___ Apfel.»",
-            options: [
-                "ein",
-                "eine",
-                "einen",
-                "der"
-            ],
+            options: ["ein","eine","der","einen"],
             answer: 0,
             "page": "28",
             explain: "أداة النكرة مع الاسم المذكر Apfel هي ein."
@@ -407,13 +292,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "سهل",
             text: "Ergänze: «Das ist ___ Tomate.»",
-            options: [
-                "eine",
-                "ein",
-                "einen",
-                "kein"
-            ],
-            answer: 0,
+            options: ["einen","eine","kein","ein"],
+            answer: 1,
             "page": "28",
             explain: "أداة النكرة مع الاسم المؤنث Tomate هي eine."
         },
@@ -424,13 +304,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Ergänze die Negation: «Das ist ___ Apfel, das ist eine Birne.»",
-            options: [
-                "kein",
-                "keine",
-                "nicht",
-                "ein"
-            ],
-            answer: 0,
+            options: ["keine","nicht","kein","ein"],
+            answer: 2,
             "page": "28",
             explain: "أداة النفي مع الاسم المذكر هي kein: Das ist kein Apfel."
         },
@@ -441,13 +316,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Ergänze die Negation: «Das sind ___ Tomaten.»",
-            options: [
-                "keine",
-                "kein",
-                "nicht",
-                "eine"
-            ],
-            answer: 0,
+            options: ["eine","kein","nicht","keine"],
+            answer: 3,
             "page": "28",
             explain: "في الجمع تكون أداة النفي keine: Das sind keine Tomaten."
         },
@@ -458,12 +328,7 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Wie lautet der Plural von «der Apfel»?",
-            options: [
-                "die Äpfel",
-                "die Apfeln",
-                "die Apfels",
-                "die Äpfeln"
-            ],
+            options: ["die Äpfel","die Äpfeln","die Apfeln","die Apfels"],
             answer: 0,
             "page": "28",
             explain: "جمع Apfel هو Äpfel مع تغيير حرف العلة إلى Umlaut."
@@ -475,13 +340,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Wie lautet der Plural von «das Ei»?",
-            options: [
-                "die Eier",
-                "die Eis",
-                "die Eien",
-                "die Eies"
-            ],
-            answer: 0,
+            options: ["die Eien","die Eier","die Eis","die Eies"],
+            answer: 1,
             "page": "28",
             explain: "جمع Ei هو Eier، مثل Brot → Brote."
         },
@@ -492,13 +352,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Wie lautet der Plural von «das Brötchen»?",
-            options: [
-                "die Brötchen",
-                "die Brötchens",
-                "die Brötcher",
-                "die Brötche"
-            ],
-            answer: 0,
+            options: ["die Brötcher","die Brötche","die Brötchen","die Brötchens"],
+            answer: 2,
             "page": "28",
             explain: "الأسماء المنتهية بـ -chen لا تتغير في الجمع: das Brötchen → die Brötchen."
         },
@@ -509,13 +364,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Ergänze: «Du ___ gern Fisch.» (Verb: essen)",
-            options: [
-                "isst",
-                "esse",
-                "esst",
-                "essen"
-            ],
-            answer: 0,
+            options: ["esst","essen","esse","isst"],
+            answer: 3,
             "page": "28",
             explain: "تصريف essen: ich esse, du isst, er isst, ihr esst."
         },
@@ -526,12 +376,7 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Ergänze: «Was ___ Sie?» – «Salz, bitte.»",
-            options: [
-                "brauchen",
-                "brauche",
-                "braucht",
-                "brauchen Sie"
-            ],
+            options: ["brauchen","brauche","braucht","brauchen Sie"],
             answer: 0,
             "page": "28",
             explain: "السؤال عن الحاجة يكون: Was brauchen Sie؟ والفعل مع Sie يبقى في صيغة المصدر."
@@ -543,13 +388,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Welcher Satz ist eine Ja-/Nein-Frage?",
-            options: [
-                "Haben Sie Tomaten?",
-                "Was brauchen Sie?",
-                "Wo ist der Markt?",
-                "Wie heißen Sie?"
-            ],
-            answer: 0,
+            options: ["Was brauchen Sie?","Haben Sie Tomaten?","Wie heißen Sie?","Wo ist der Markt?"],
+            answer: 1,
             "page": "28",
             explain: "سؤال نعم/لا يبدأ بالفعل ولا يحتوي أداة استفهام، مثل Haben Sie Tomaten؟"
         },
@@ -560,13 +400,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "سهل",
             text: "Ergänze die Mengenangabe: «Ein ___ Kartoffeln, bitte.»",
-            options: [
-                "Kilo",
-                "Gramm",
-                "Liter",
-                "Stück"
-            ],
-            answer: 0,
+            options: ["Gramm","Stück","Kilo","Liter"],
+            answer: 2,
             "page": "28",
             explain: "من وحدات الكمية في الدرس Kilo وPfund وGramm، ويُقال ein Kilo Kartoffeln."
         },
@@ -577,13 +412,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Küche»?",
-            options: [
-                "die",
-                "der",
-                "das",
-                "den"
-            ],
-            answer: 0,
+            options: ["das","den","der","die"],
+            answer: 3,
             "page": "38",
             explain: "Küche اسم مؤنث فيأخذ الأداة die."
         },
@@ -594,12 +424,7 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Bad»?",
-            options: [
-                "das",
-                "der",
-                "die",
-                "den"
-            ],
+            options: ["das","den","der","die"],
             answer: 0,
             "page": "38",
             explain: "Bad اسم محايد فيأخذ الأداة das."
@@ -611,13 +436,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Balkon»?",
-            options: [
-                "der",
-                "die",
-                "das",
-                "den"
-            ],
-            answer: 0,
+            options: ["den","der","die","das"],
+            answer: 1,
             "page": "38",
             explain: "Balkon اسم مذكر فيأخذ الأداة der."
         },
@@ -628,13 +448,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Ergänze das Pronomen: «Das Bad? ___ ist dort.»",
-            options: [
-                "Es",
-                "Er",
-                "Sie",
-                "Wir"
-            ],
-            answer: 0,
+            options: ["Wir","Er","Es","Sie"],
+            answer: 2,
             "page": "38",
             explain: "ضمير الاسم المحايد das Bad هو es."
         },
@@ -645,13 +460,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Ergänze das Pronomen: «Die Küche? ___ ist dort.»",
-            options: [
-                "Sie",
-                "Er",
-                "Es",
-                "Ihr"
-            ],
-            answer: 0,
+            options: ["Er","Es","Ihr","Sie"],
+            answer: 3,
             "page": "38",
             explain: "ضمير الاسم المؤنث die Küche هو sie."
         },
@@ -662,12 +472,7 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Ergänze das Pronomen: «Der Balkon? ___ ist dort.»",
-            options: [
-                "Er",
-                "Es",
-                "Sie",
-                "Ihr"
-            ],
+            options: ["Er","Sie","Ihr","Es"],
             answer: 0,
             "page": "38",
             explain: "ضمير الاسم المذكر der Balkon هو er."
@@ -679,13 +484,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Ergänze das Pronomen: «Die Kinderzimmer? ___ sind dort.»",
-            options: [
-                "Sie",
-                "Es",
-                "Er",
-                "Ihr"
-            ],
-            answer: 0,
+            options: ["Er","Sie","Ihr","Es"],
+            answer: 1,
             "page": "38",
             explain: "ضمير الجمع die Kinderzimmer هو sie، مع الفعل sind."
         },
@@ -696,13 +496,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Ergänze die Negation: «Das ist doch ___ Stuhl, das ist ein Sofa.»",
-            options: [
-                "kein",
-                "keine",
-                "nicht",
-                "ein"
-            ],
-            answer: 0,
+            options: ["nicht","keine","kein","ein"],
+            answer: 2,
             "page": "38",
             explain: "نفي الاسم المذكر يكون بـ kein: Das ist doch kein Stuhl."
         },
@@ -713,13 +508,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welche Farbe bedeutet «الأبيض»?",
-            options: [
-                "weiß",
-                "schwarz",
-                "rot",
-                "grün"
-            ],
-            answer: 0,
+            options: ["schwarz","grün","rot","weiß"],
+            answer: 3,
             "page": "38",
             explain: "weiß هي البياض، ومن الألوان في الدرس schwarz وrot وgrün وblau وgelb."
         },
@@ -730,12 +520,7 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welches Adverb bedeutet «هنا»?",
-            options: [
-                "hier",
-                "dort",
-                "oben",
-                "links"
-            ],
+            options: ["hier","oben","dort","links"],
             answer: 0,
             "page": "38",
             explain: "hier تعني هنا، وdort تعني هناك، وهما من ظروف المكان في الدرس."
@@ -747,13 +532,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Welche Wohnung hat zwei Zimmer?",
-            options: [
-                "die 2-Zimmer-Wohnung",
-                "die Ferienwohnung",
-                "die Kaution",
-                "die Monatsmiete"
-            ],
-            answer: 0,
+            options: ["die Ferienwohnung","die 2-Zimmer-Wohnung","die Kaution","die Monatsmiete"],
+            answer: 1,
             "page": "38",
             explain: "من مفردات البحث عن شقة: die ٢-Zimmer-Wohnung أي شقة بغرفتين، ومعها die Miete وdie Kaution."
         },
@@ -764,13 +544,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Adresse»?",
-            options: [
-                "die",
-                "der",
-                "das",
-                "den"
-            ],
-            answer: 0,
+            options: ["der","das","die","den"],
+            answer: 2,
             "page": "8",
             explain: "Adresse اسم مؤنث فيأخذ الأداة die، وهو من مفردات البيانات الشخصية في الدرس."
         },
@@ -781,12 +556,7 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Land»?",
-            options: [
-                "der",
-                "die",
-                "den",
-                "das"
-            ],
+            options: ["den","die","der","das"],
             answer: 3,
             "page": "8",
             explain: "Land اسم محايد فيأخذ الأداة das، ومعه في القائمة Telefon وFax."
@@ -798,13 +568,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Welcher Artikel gehört zu «Vorname»?",
-            options: [
-                "das",
-                "den",
-                "der",
-                "die"
-            ],
-            answer: 2,
+            options: ["der","den","die","das"],
+            answer: 0,
             "page": "8",
             explain: "Vorname اسم مذكر فيأخذ der، أما Familienname فهو مذكر أيضًا وAdresse مؤنثة."
         },
@@ -815,12 +580,7 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Welche Frage ist die höfliche (formelle) Form?",
-            options: [
-                "Woher kommst Sie?",
-                "Woher kommen Sie?",
-                "Woher kommst du?",
-                "Woher kommen du?"
-            ],
+            options: ["Woher kommen du?","Woher kommen Sie?","Woher kommst du?","Woher kommst Sie?"],
             answer: 1,
             "page": "8",
             explain: "مع صيغة الاحترام Sie يبقى الفعل في صيغة المصدر: Woher kommen Sie؟ أما مع du فالصيغة kommst."
@@ -832,13 +592,8 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Ergänze: «Ich spreche Russisch und ___ bisschen Polnisch.»",
-            options: [
-                "ein",
-                "eine",
-                "einen",
-                "einem"
-            ],
-            answer: 0,
+            options: ["einem","einen","ein","eine"],
+            answer: 2,
             "page": "8",
             explain: "التعبير الثابت هو ein bisschen بمعنى قليلًا، ويأتي بعده اسم اللغة أو الصفة."
         },
@@ -849,12 +604,7 @@ export const bank: Bank = {
             topic: "Lektion 1",
             level: "متوسط",
             text: "Ergänze: «Was ___ du?» – «Ich spreche Arabisch.»",
-            options: [
-                "sprechen",
-                "spreche",
-                "sprecht",
-                "sprichst"
-            ],
+            options: ["spreche","sprecht","sprechen","sprichst"],
             answer: 3,
             "page": "8",
             explain: "مع du يأخذ sprechen الصيغة sprichst بتغيير حرف العلة، كما في جدول التصريف بالدرس."
@@ -866,13 +616,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Bruder»?",
-            options: [
-                "das",
-                "den",
-                "der",
-                "die"
-            ],
-            answer: 2,
+            options: ["der","das","den","die"],
+            answer: 0,
             "page": "18",
             explain: "Bruder اسم مذكر فيأخذ der، ومعه Vater وSohn، أما Schwester وMutter فمؤنثتان."
         },
@@ -883,12 +628,7 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Schwester»?",
-            options: [
-                "den",
-                "die",
-                "der",
-                "das"
-            ],
+            options: ["den","die","das","der"],
             answer: 1,
             "page": "18",
             explain: "Schwester اسم مؤنث فيأخذ die، وجمعها Schwestern."
@@ -900,13 +640,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Kind»?",
-            options: [
-                "das",
-                "der",
-                "die",
-                "den"
-            ],
-            answer: 0,
+            options: ["den","die","das","der"],
+            answer: 2,
             "page": "18",
             explain: "Kind اسم محايد فيأخذ das، وجمعه Kinder، ومعه Baby."
         },
@@ -917,12 +652,7 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Wie antwortet man, wenn es weder sehr gut noch schlecht geht?",
-            options: [
-                "Sehr gut.",
-                "Danke, gut.",
-                "Guten Tag.",
-                "Es geht."
-            ],
+            options: ["Sehr gut.","Guten Tag.","Danke, gut.","Es geht."],
             answer: 3,
             "page": "18",
             explain: "على سؤال Wie geht's؟ تأتي الإجابة Es geht بمعنى الحال مقبولة، أما sehr gut وgut فتعنيان أن الحال جيدة."
@@ -934,13 +664,8 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Ich wohne ___ der Schweiz.»",
-            options: [
-                "von",
-                "nach",
-                "in",
-                "aus"
-            ],
-            answer: 2,
+            options: ["in","nach","von","aus"],
+            answer: 0,
             "page": "18",
             explain: "للحديث عن مكان الإقامة نستخدم in: ich wohne in der Schweiz، أما aus فللأصل والجنسية."
         },
@@ -951,12 +676,7 @@ export const bank: Bank = {
             topic: "Lektion 2",
             level: "متوسط",
             text: "Ergänze: «Woher kommst du?» – «___ Spanien.»",
-            options: [
-                "Nach",
-                "Aus",
-                "In",
-                "Bei"
-            ],
+            options: ["Bei","Aus","Nach","In"],
             answer: 1,
             "page": "18",
             explain: "السؤال بـ Woher عن الأصل يُجاب بحرف الجر aus: aus Spanien."
@@ -968,13 +688,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Milch»?",
-            options: [
-                "die",
-                "der",
-                "das",
-                "den"
-            ],
-            answer: 0,
+            options: ["das","der","die","den"],
+            answer: 2,
             "page": "28",
             explain: "Milch اسم مؤنث فيأخذ die، ومعه Butter وSahne، أما Käse وKaffee فمذكران."
         },
@@ -985,12 +700,7 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Brot»?",
-            options: [
-                "der",
-                "die",
-                "den",
-                "das"
-            ],
+            options: ["die","den","der","das"],
             answer: 3,
             "page": "28",
             explain: "Brot اسم محايد فيأخذ das، ومعه Brötchen وEi، أما Kuchen فمذكر."
@@ -1002,13 +712,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Käse»?",
-            options: [
-                "das",
-                "den",
-                "der",
-                "die"
-            ],
-            answer: 2,
+            options: ["der","die","das","den"],
+            answer: 0,
             "page": "28",
             explain: "Käse اسم مذكر فيأخذ der، ومعه Saft وReis وZucker في قائمة الأطعمة."
         },
@@ -1019,12 +724,7 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Welcher Artikel gehört zu «Flasche»?",
-            options: [
-                "den",
-                "die",
-                "der",
-                "das"
-            ],
+            options: ["das","die","den","der"],
             answer: 1,
             "page": "28",
             explain: "Flasche اسم مؤنث فيأخذ die، ومعها Dose وPackung، أما Becher فمذكر."
@@ -1036,13 +736,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Welcher Artikel gehört zu «Becher»?",
-            options: [
-                "der",
-                "die",
-                "das",
-                "den"
-            ],
-            answer: 0,
+            options: ["die","den","der","das"],
+            answer: 2,
             "page": "28",
             explain: "Becher اسم مذكر فيأخذ der، وهو من وحدات الكمية في الدرس."
         },
@@ -1053,12 +748,7 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Wie lautet der Plural von «die Tomate»?",
-            options: [
-                "die Tomate",
-                "die Tomäte",
-                "die Tomatens",
-                "die Tomaten"
-            ],
+            options: ["die Tomäte","die Tomatens","die Tomate","die Tomaten"],
             answer: 3,
             "page": "28",
             explain: "جمع Tomate هو Tomaten بزيادة n فقط، ومعه Banane → Bananen وBirne → Birnen."
@@ -1070,13 +760,8 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Ergänze: «Ich trinke ___ Tee.» (أحب الشاي)",
-            options: [
-                "gestern",
-                "gerner",
-                "gern",
-                "gern nicht"
-            ],
-            answer: 2,
+            options: ["gern","gestern","gern nicht","gerner"],
+            answer: 0,
             "page": "28",
             explain: "للتعبير عن التفضيل نستخدم gern بعد الفعل: ich trinke gern Tee، وللنفي nicht gern."
         },
@@ -1087,12 +772,7 @@ export const bank: Bank = {
             topic: "Lektion 3",
             level: "متوسط",
             text: "Ergänze: «Was ___ das?» – «Es kostet zwei Euro.»",
-            options: [
-                "gekostet",
-                "kostet",
-                "kosten",
-                "kost"
-            ],
+            options: ["kost","kostet","kosten","gekostet"],
             answer: 1,
             "page": "28",
             explain: "الفاعل هنا es مفرد، فيأخذ الفعل kosten الصيغة kostet."
@@ -1104,13 +784,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Schrank»?",
-            options: [
-                "der",
-                "die",
-                "das",
-                "den"
-            ],
-            answer: 0,
+            options: ["den","das","der","die"],
+            answer: 2,
             "page": "38",
             explain: "Schrank اسم مذكر فيأخذ der، وجمعه Schränke."
         },
@@ -1121,12 +796,7 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Sofa»?",
-            options: [
-                "der",
-                "die",
-                "den",
-                "das"
-            ],
+            options: ["der","die","den","das"],
             answer: 3,
             "page": "38",
             explain: "Sofa اسم محايد فيأخذ das، ومعه Bett وZimmer."
@@ -1138,13 +808,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "سهل",
             text: "Welcher Artikel gehört zu «Kühlschrank»?",
-            options: [
-                "das",
-                "den",
-                "der",
-                "die"
-            ],
-            answer: 2,
+            options: ["der","den","die","das"],
+            answer: 0,
             "page": "38",
             explain: "Kühlschrank اسم مذكر فيأخذ der، ومعه Herd وFernseher في قائمة الأجهزة."
         },
@@ -1155,12 +820,7 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Welcher Artikel gehört zu «Waschmaschine»?",
-            options: [
-                "den",
-                "die",
-                "der",
-                "das"
-            ],
+            options: ["den","die","der","das"],
             answer: 1,
             "page": "38",
             explain: "Waschmaschine اسم مؤنث فيأخذ die، ومعه في قائمة الأجهزة Lampe وToilette، أما Herd وSchrank فمذكران."
@@ -1172,13 +832,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Ergänze: «Die Wohnung ___ mir sehr gut.»",
-            options: [
-                "gefällt",
-                "gefallen",
-                "gefällst",
-                "gefalle"
-            ],
-            answer: 0,
+            options: ["gefallen","gefällst","gefällt","gefalle"],
+            answer: 2,
             "page": "38",
             explain: "الفعل gefallen مع الفاعل المفرد die Wohnung يأخذ الصيغة gefällt: die Wohnung gefällt mir."
         },
@@ -1189,12 +844,7 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Was ist das Gegenteil von «teuer»?",
-            options: [
-                "hell",
-                "neu",
-                "groß",
-                "billig"
-            ],
+            options: ["groß","hell","neu","billig"],
             answer: 3,
             "page": "38",
             explain: "من صفات الوصف في الدرس: billig رخيص وهي عكس teuer غالي، ومقابل hell هو dunkel."
@@ -1206,13 +856,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Im Text steht: «Ich habe drei Kinder, Sabine ist vier, Klaus fünf und Maria sieben Jahre alt.» Wie viele Töchter hat der Mann?",
-            options: [
-                "eins",
-                "vier",
-                "zwei",
-                "drei"
-            ],
-            answer: 2,
+            options: ["zwei","eins","drei","vier"],
+            answer: 0,
             "page": "38",
             explain: "البنات Sabine وMaria، والابن Klaus، إذن عدد البنات اثنتان من بين ثلاثة أطفال."
         },
@@ -1223,12 +868,7 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Im Text steht: «Das Haus hat zwei Badezimmer mit Toiletten.» Wie viele Badezimmer hat das Haus?",
-            options: [
-                "vier",
-                "zwei",
-                "eins",
-                "drei"
-            ],
+            options: ["drei","zwei","vier","eins"],
             answer: 1,
             "page": "38",
             explain: "الجملة تنص صراحة على وجود حمامين مع مرحاضين، وواحد للوالدين والآخر للأطفال."
@@ -1240,13 +880,8 @@ export const bank: Bank = {
             topic: "Lektion 4",
             level: "متوسط",
             text: "Im Text steht: «Wir essen gern im Wohnzimmer.» Wo isst die Familie gern?",
-            options: [
-                "im Wohnzimmer",
-                "in der Küche",
-                "im Schlafzimmer",
-                "auf dem Balkon"
-            ],
-            answer: 0,
+            options: ["in der Küche","auf dem Balkon","im Wohnzimmer","im Schlafzimmer"],
+            answer: 2,
             "page": "38",
             explain: "النص يقول إن الأسرة تحب الأكل في غرفة المعيشة، والمطبخ صغير وفيه الأجهزة فقط."
         }
