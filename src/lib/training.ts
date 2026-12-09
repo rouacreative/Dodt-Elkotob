@@ -41,6 +41,20 @@ export function gradeTraining(q: Question, value: TrainingAnswerValue | undefine
     return value.length === payload.answer.length && value.every((index, at) => index === payload.answer[at]);
 }
 
+// نص إجابة الطالب في سؤال تدريب (للعرض في المراجعة)
+export function trainingAnswerText(q: Question, value: TrainingAnswerValue | undefined): string {
+    const payload = q.training;
+    if (!payload || value === undefined) return '';
+    if (payload.type === 'tf') return value === true ? 'صح' : 'غلط';
+    if (payload.type === 'fill') return typeof value === 'string' ? value : '';
+    if (payload.type === 'match') {
+        const map = value && typeof value === 'object' && !Array.isArray(value) ? (value as Record<string, string>) : {};
+        return payload.pairs.map((pair) => pair[0] + ' ← ' + (map[pair[0]] || '—')).join(' · ');
+    }
+    if (!Array.isArray(value)) return '';
+    return value.map((index) => payload.items[index]).join(' ← ');
+}
+
 // نص الإجابة الصح للعرض في المراجعة
 export function trainingCorrectText(q: Question): string {
     const payload = q.training;

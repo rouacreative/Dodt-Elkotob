@@ -6,6 +6,9 @@ import { fmt, fmtBlocks, fmtMixed, mixedDir, ar, marksLabel } from '../lib/text'
 import type { QuizQ } from '../lib/quiz';
 import { copyText } from '../lib/routes';
 import { loadDraft, saveDraft } from '../lib/drafts';
+import { TrainingBody } from '../components/TrainingBody';
+import { gradeTraining, trainingCorrectText, type TrainingAnswerValue } from '../lib/training';
+import type { Question } from '../data/types';
 
 // ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
 // رقم الصفحة بيتخزن بصيغ مختلفة («ص٨٣» أو «٣» أو 164)؛ بنظهر الأرقام بس، ولو مفيش رقم مبنظهرش حاجة.
@@ -44,7 +47,7 @@ function sourceLink(source: { url: string; timestampSeconds?: number }) {
     return source.url + (source.url.indexOf('?') >= 0 ? '&' : '?') + 't=' + t + 's';
 }
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope }: {
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, trainingValue, onTrainingAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -54,6 +57,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     onBack: () => void;
     onPrev?: () => void;
     onAnswer: (index: number) => void;
+    // إجابة سؤال التدريب لما نوعه مش اختيار من متعدد
+    trainingValue?: TrainingAnswerValue;
+    onTrainingAnswer?: (value: TrainingAnswerValue) => void;
     onNext: () => void;
     footTitle?: string;
     deadline?: number;
@@ -65,6 +71,8 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     draftScope?: string;
 }) {
     const q = queue[pos];
+    // سؤال تدريب من نوع غير الاختيار من متعدد: بيتعرض ويتصحح بجسمه الخاص
+    const isTraining = !!q.training;
     const docText = documentText;
     void docText;
     // سؤال mrq: الطالب بيختار اختيارين من خمسة، والاختيار بيتخزن كبت-ماسك في نفس الحقل الرقمي.
@@ -80,17 +88,19 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     };
     // سؤال mrq بيفضل مفتوح لحد ما الطالب يختار اختيارين، وبعدها بس بيظهر التصحيح.
     const mrqFull = typeof chosen === 'number' && [0,1,2,3,4,5,6,7].filter((b) => ((chosen >> b) & 1) === 1).length >= 2;
-    const showResult = mode !== 'exam' && picked !== null && (!isMrq || mrqFull);
+    const showResult = isTraining
+        ? mode !== 'exam' && trainingValue !== undefined
+        : mode !== 'exam' && picked !== null && (!isMrq || mrqFull);
     // تصحيح mrq: صح لما الطالب يختار نفس المجموعة الصح بالظبط، مش لما رقمه يساوي رقم الإجابة.
     const mrqChosenBits = [0,1,2,3,4,5,6,7].filter((b) => (((chosen || 0) >> b) & 1) === 1);
     const mrqOk = !!mrqAnswers && mrqFull
         && mrqChosenBits.length === mrqAnswers.length
         && mrqAnswers.every((i) => (((chosen || 0) >> i) & 1) === 1);
-    const isRightAnswer = isMrq ? mrqOk : picked === q.answer;
+    const isRightAnswer = isTraining ? gradeTraining(q as Question, trainingValue) : (isMrq ? mrqOk : picked === q.answer);
     // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
-    const unscored = q.answer < 0 && !(q.answers && q.answers.length > 1);
+    const unscored = !isTraining && q.answer < 0 && !(q.answers && q.answers.length > 1);
     // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
-    const isOpen = q.options.length === 0;
+    const isOpen = !isTraining && q.options.length === 0;
     const [revealed, setRevealed] = useState(false);
     useEffect(() => { setRevealed(false); }, [pos]);
     // إجابة الطالب في السؤال المقالي: بتتحفظ على جهازه هو، ولو التخزين مش متاح بتفضل في الصفحة.
@@ -208,6 +218,10 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                 </div>
                                 : <button type="button" className="ex-next" onClick={() => setRevealed(true)}>شوف الإجابة النموذجية</button>}
                         </div>
+                        : isTraining
+                        ? <div className="ex-opts is-training">
+                            <TrainingBody q={q as Question} value={trainingValue} showResult={showResult} onAnswer={(value) => { if (onTrainingAnswer) onTrainingAnswer(value); }} />
+                        </div>
                         : <div className="ex-opts">
                         {q.options.map((option, index) => {
                             const classes = ['ex-opt'];
@@ -241,7 +255,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                     ? 'السؤال ده مش محسوب في الدرجة'
                                     : isRightAnswer
                                         ? 'إجابة صح'
-                                        : <>غلط · الصح: <span className="ex-fb-ok" dir={dirOf(q.options[q.answer] || '')}>{q.options[q.answer]}</span></>}
+                                        : <>غلط · الصح: <span className="ex-fb-ok" dir={dirOf((isTraining ? trainingCorrectText(q as Question) : q.options[q.answer]) || '')}>{isTraining ? trainingCorrectText(q as Question) : q.options[q.answer]}</span></>}
                             </p>
                             {q.explain ? (mode === 'paper' ? <p className="ex-fb-e" dir={mixedDir(q.explain)}>{fmtMixed(q.explain)}</p> : <p className="ex-fb-e">{fmt(q.explain)}</p>) : null}
                             {q.source && typeof q.source !== 'string' ? <p className="ex-fb-src">
@@ -261,7 +275,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         <button
                             type="button"
                             className="ex-next"
-                            disabled={mode !== 'exam' && !isOpen && picked === null}
+                            disabled={mode !== 'exam' && !isOpen && (isTraining ? trainingValue === undefined : picked === null)}
                             onClick={onNext}
                         >{nextLabel}</button>
                     </div>

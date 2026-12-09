@@ -55,11 +55,14 @@ function lessonIndex(bank) {
 }
 
 const TYPES = new Set(['mcq', 'tf', 'fill', 'match', 'order']);
+// أسماء بديلة بنقبلها ونطبّعها للأسماء الأساسية (الوكلاء بيسمّوها بأشكال مختلفة)
+const TYPE_ALIASES = { true_false: 'tf', truefalse: 'tf', boolean: 'tf', fill_blank: 'fill', fillblank: 'fill', blank: 'fill', matching: 'match', pairs: 'match', ordering: 'order', sort: 'order' };
+const normalizeType = (t) => { const v = String(t || 'mcq').trim().toLowerCase().replace(/[ -]/g, '_'); return TYPE_ALIASES[v] || v; };
 const isFilled = (v) => typeof v === 'string' && v.trim() !== '';
 
 // قواعد كل نوع. بترجع رسالة المشكلة أو null.
 function typeProblem(q) {
-    const type = q.type || 'mcq';
+    const type = normalizeType(q.type);
     if (!TYPES.has(type)) return 'نوع غير معروف: ' + type;
     if (!isFilled(q.text)) return 'نص السؤال فاضي';
     if (type === 'mcq') {
@@ -103,7 +106,7 @@ function typeProblem(q) {
 
 // تحويل سؤال JSON لشكل السؤال الداخلي (mcq بيفضل على الحقول العادية، والباقي في training)
 function toInternal(q) {
-    const type = q.type || 'mcq';
+    const type = normalizeType(q.type);
     const base = {
         id: q.id,
         unit: q.unit,
@@ -161,7 +164,7 @@ for (const file of files) {
             const bankPage = lessons.get(key);
             if (bankPage !== null && q.page !== undefined && String(q.page) !== bankPage) { bad.push(q.id + ': صفحة ' + q.page + ' بدل ' + bankPage); continue; }
             trainingIds.add(q.id);
-            byType[q.type || 'mcq']++;
+            byType[normalizeType(q.type)]++;
             ok++;
         }
         if (bad.length) { problems += bad.length; console.log('✗ ' + file + ' — ' + bankId + ': ' + bad.length + ' مشكلة\n  ' + bad.slice(0, 12).join('\n  ')); }

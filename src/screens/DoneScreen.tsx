@@ -3,6 +3,8 @@ import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
 import { ZoomFig } from '../components/ZoomFig';
 import { fmt, fmtBlocks, fmtMixed, mixedDir, ar } from '../lib/text';
+import { gradeTraining, trainingCorrectText, trainingAnswerText, type TrainingAnswerValue } from '../lib/training';
+import type { Question } from '../data/types';
 import type { QuizQ } from '../lib/quiz';
 import { paperMarks, paperTime, markingLoaded, paperPrintedTotal, paperOpenMarks } from '../lib/quiz';
 import type { ModelPaper } from '../data/types';
@@ -37,7 +39,8 @@ function mrqEarned(q: QuizQ, chosen: number | undefined): number {
     return Math.min(total, per * hits);
 }
 
-function statusOf(q: QuizQ, chosen: number | undefined): Status {
+function statusOf(q: QuizQ, chosen: number | undefined, tValue?: TrainingAnswerValue): Status {
+    if ((q as Question).training) return tValue === undefined ? 'empty' : (gradeTraining(q as Question, tValue) ? 'right' : 'wrong');
     if (q.answer < 0 && mrqMaskOf(q) === null) return 'none';
     const mask = mrqMaskOf(q);
     if (mask !== null) return (chosen || 0) === mask ? 'right' : 'wrong';
@@ -113,17 +116,21 @@ function AnswerLine({ kind, label, text }: { kind: 'right' | 'wrong' | 'none'; l
     </p>;
 }
 
-function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefined; n: number; sec?: string }) {
-    const status = statusOf(q, chosen);
+function ReviewItem({ q, chosen, n, sec, tValue }: { q: QuizQ; chosen: number | undefined; n: number; sec?: string; tValue?: TrainingAnswerValue }) {
+    const status = statusOf(q, chosen, tValue);
     const mask = mrqMaskOf(q);
     // mrq: الاختيارين محفوظين كبت-ماسك في نفس الحقل، فبنفك الماسك ونعرض الاختيارات المختارة.
     const mrqPicked = mask === null ? [] : (((q as unknown as { answers?: number[] | null }).answers) || [])
         .filter((i) => ((chosen || 0) & (1 << i)) !== 0)
         .map((i) => q.options[i]);
-    const chosenText = chosen === undefined ? ''
-        : mask !== null ? mrqPicked.join(' و ')
-            : q.options[chosen];
-    const rightText = q.answer >= 0 ? q.options[q.answer] : (mask !== null ? String(q.modelAnswer || '') : '');
+    const chosenText = (q as Question).training
+        ? trainingAnswerText(q as Question, tValue)
+        : chosen === undefined ? ''
+            : mask !== null ? mrqPicked.join(' و ')
+                : q.options[chosen];
+    const rightText = (q as Question).training
+        ? trainingCorrectText(q as Question)
+        : q.answer >= 0 ? q.options[q.answer] : (mask !== null ? String(q.modelAnswer || '') : '');
     // إجابة الطالب في السؤال المقالي محفوظة على جهازه، وبتتعرض جنب الإجابة النموذجية.
     const draft = q.modelAnswer && mask === null ? loadDraft(q.id) : '';
     return <article className={`ex-ritem is-${status}`}>
@@ -156,10 +163,11 @@ function ReviewItem({ q, chosen, n, sec }: { q: QuizQ; chosen: number | undefine
 }
 
 // قايمة المراجعة: الكل أو الغلط بس، وكل سؤال بإجابته الصح والشرح.
-function ReviewList({ queue, answers }: { queue: QuizQ[]; answers: Record<string, number> }) {
+function ReviewList({ queue, answers, trainingValues }: { queue: QuizQ[]; answers: Record<string, number>; trainingValues?: Record<string, TrainingAnswerValue> }) {
+    const tAt = (id: string) => (trainingValues ? trainingValues[id] : undefined);
     const [filter, setFilter] = useState<'all' | 'wrong'>('all');
     const wrongCount = queue.filter((q) => {
-        const status = statusOf(q, answers[q.id]);
+        const status = statusOf(q, answers[q.id], tAt(q.id));
         return status === 'wrong' || status === 'empty';
     }).length;
     // الأوراق المجمعة بترقّم الأسئلة من جديد داخل كل مادة، فبنعرض رقم الورقة نفسه
@@ -167,7 +175,7 @@ function ReviewList({ queue, answers }: { queue: QuizQ[]; answers: Record<string
     const perSection = new Set(queue.map((q) => q.n)).size < queue.length;
     const shown = filter === 'wrong'
         ? queue.filter((q) => {
-            const status = statusOf(q, answers[q.id]);
+            const status = statusOf(q, answers[q.id], tAt(q.id));
             return status === 'wrong' || status === 'empty';
         })
         : queue;
@@ -194,6 +202,7 @@ function ReviewList({ queue, answers }: { queue: QuizQ[]; answers: Record<string
                     key={q.id}
                     q={q}
                     chosen={answers[q.id]}
+                    tValue={tAt(q.id)}
                     n={perSection && q.n ? q.n : queue.indexOf(q) + 1}
                     sec={perSection ? q.section : undefined}
                 />)}
@@ -356,9 +365,11 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
 }
 
 // نتيجة المذاكرة أو الامتحان على بنك أسئلة المنهج.
-export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, timedOut }: {
+export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, timedOut, trainingValues }: {
     queue: QuizQ[];
     answers: Record<string, number>;
+    // إجابات أسئلة التدريب غير الاختيار من متعدد
+    trainingValues?: Record<string, TrainingAnswerValue>;
     examKey?: string;
     onHome: () => void;
     onBack: () => void;
@@ -366,7 +377,9 @@ export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, t
     // الوقت خلص والطالب لسه في النص: الشاشة لازم تقول كده بدل ما تدّي انطباع إنه سلّم
     timedOut?: boolean;
 }) {
-    const right = queue.filter((q) => answers[q.id] === q.answer).length;
+    const right = queue.filter((q) => ((q as Question).training
+        ? gradeTraining(q as Question, trainingValues ? trainingValues[q.id] : undefined)
+        : answers[q.id] === q.answer)).length;
     const pct = queue.length > 0 ? Math.round((right / queue.length) * 100) : 0;
     const attempt = useAttempt(examKey, pct, right, queue.length, queue);
     const missed = timedOut ? queue.filter((q) => answers[q.id] === undefined) : [];

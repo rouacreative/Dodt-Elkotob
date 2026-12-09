@@ -25,6 +25,8 @@ import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import { Celebration } from './components/ProgressUI';
 import { finishLesson, recordAnswer, type SessionAward } from './lib/progress';
+import { gradeTraining, type TrainingAnswerValue } from './lib/training';
+import type { Question } from './data/types';
 import {
     examAllPath, homePath, keyFromSlug, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
     studyPath, subjectOf, subjectPath, yearPath, booksPath,
@@ -76,6 +78,8 @@ export function App() {
     const [bookId, setBookId] = useState('');
     const [queue, setQueue] = useState<QuizQ[]>([]);
     const [answers, setAnswers] = useState<Record<string, number>>({});
+    // إجابات أسئلة التدريب اللي مش اختيار من متعدد (صح/خطأ، أكمل، مطابقة، ترتيب)
+    const [tAnswers, setTAnswers] = useState<Record<string, TrainingAnswerValue>>({});
     const [pos, setPos] = useState(0);
     const [picked, setPicked] = useState<number | null>(null);
     // نتيجة آخر جلسة درس: النقاط والستريك والشارات اللي بتظهر في لحظة الاحتفال.
@@ -133,6 +137,7 @@ export function App() {
 
     const goHome = () => {
         setAnswers({});
+        setTAnswers({});
         setPicked(null);
         go('home');
     };
@@ -160,6 +165,7 @@ export function App() {
         setSpanMin(span);
         setDeadline(nextMode === 'exam' ? Date.now() + span * 60 * 1000 : undefined);
         setAnswers({});
+        setTAnswers({});
         setPos(0);
         setPicked(null);
         recorded.current = new Set();
@@ -184,6 +190,7 @@ export function App() {
         setSpanMin(10);
         setDeadline(undefined);
         setAnswers({});
+        setTAnswers({});
         setPos(0);
         setPicked(null);
         recorded.current = new Set();
@@ -197,6 +204,7 @@ export function App() {
     const retrySameSet = () => {
         if (!queue.length) return;
         setAnswers({});
+        setTAnswers({});
         setPos(0);
         setPicked(null);
         setDeadline(mode === 'study' ? undefined : Date.now() + spanMin * 60 * 1000);
@@ -221,6 +229,7 @@ export function App() {
         setDeadline(paperClock.minutes > 0 ? Date.now() + paperClock.minutes * 60 * 1000 : 0);
         setTimedOut(false);
         setAnswers({});
+        setTAnswers({});
         setPos(0);
         setPicked(null);
         go('quiz');
@@ -231,6 +240,7 @@ export function App() {
     const applyRoute = async (route: Route) => {
         if (route.kind === 'home') {
             setAnswers({});
+            setTAnswers({});
             setPicked(null);
             go('home');
             return;
@@ -634,6 +644,7 @@ export function App() {
             <DoneScreen
                 queue={queue}
                 answers={answers}
+                trainingValues={tAnswers}
                 examKey={mode === 'exam' ? `${bankId}|${lesson ?? 'all'}` : undefined}
                 timedOut={timedOut}
                 onHome={goHome}
@@ -671,11 +682,15 @@ export function App() {
         if (mode === 'paper') return;
         queue.forEach((item) => {
             const chosenIndex = answers[item.id];
-            if (chosenIndex === undefined || recorded.current.has(item.id)) return;
+            const tValue = tAnswers[item.id];
+            const answered = item.training ? tValue !== undefined : chosenIndex !== undefined;
+            if (!answered || recorded.current.has(item.id)) return;
             recorded.current.add(item.id);
             const list = (item as unknown as { answers?: number[] }).answers;
             const mrq = Array.isArray(list) && list.length > 1;
-            const right = mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
+            const right = item.training
+                ? gradeTraining(item as Question, tValue)
+                : mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
             recordAnswer({ bankId, lessonKey: progressKey(), level: (item as unknown as { level?: string }).level, correct: right });
         });
     };
@@ -684,12 +699,13 @@ export function App() {
     const finishSession = () => {
         recordCurrent();
         if (mode === 'paper') return;
-        const rows = queue.filter((item) => answers[item.id] !== undefined && recorded.current.has(item.id));
+        const rows = queue.filter((item) => (item.training ? tAnswers[item.id] !== undefined : answers[item.id] !== undefined) && recorded.current.has(item.id));
         if (!rows.length) return;
         const correct = rows.filter((item) => {
             const list = (item as unknown as { answers?: number[] }).answers;
             const mrq = Array.isArray(list) && list.length > 1;
             const chosenIndex = answers[item.id];
+            if (item.training) return gradeTraining(item as Question, tAnswers[item.id]);
             return mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
         }).length;
         setAward(finishLesson({ bankId, lessonKey: progressKey(), answered: rows.length, correct, masteryBadge: !trainingMode }));
@@ -724,6 +740,8 @@ export function App() {
         onHome={goHome}
         onBack={() => go('subject')}
         onAnswer={answer}
+        trainingValue={q ? tAnswers[q.id] : undefined}
+        onTrainingAnswer={(value) => { if (q) setTAnswers({ ...tAnswers, [q.id]: value }); }}
         onPrev={prev}
         onNext={next}
         deadline={deadline}
