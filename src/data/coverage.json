@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T08:55:27.675Z",
+  "generatedAt": "2026-12-09T08:57:51.120Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 50972,
     "predictionBanks": 19,
     "trainingBanks": 12,
-    "trainingQuestions": 10264
+    "trainingQuestions": 10321
   },
   "grades": [
     {
@@ -760,13 +760,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 1699,
+      "questions": 1756,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 37,
+      "lessonsWithTraining": 40,
       "missingLessons": [
-        "الشاعر وفكر النص",
-        "المواقف الأربعة والمنهجان",
-        "التعليق الفني: اللغة والصور والبناء",
         "نوع المقال واتجاه الكاتب",
         "أفكار النص",
         "الصور والأسلوب وخصائص الزيات",
