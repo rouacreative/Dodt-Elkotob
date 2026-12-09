@@ -80,6 +80,7 @@ function fuzzyIn(w, text) {
 const RESOLVED = new Set([
     'ar3s-94', 'ar3s-1294', 'ar3s-117', 'ar3s-119', 'ar3s-154', 'ar3s-1279',
     'ar3s-1182', 'ar3s-1184', 'ar3s-1196', 'ar3s-1197', 'ar3s-1198',
+    'ar3s-1216', 'ar3s-191', 'ar3s-1219', 'ar3s-1224', 'ar3s-1229', 'ar3s-966', 'ar3s-967',
 ]);
 
 const bank = load(path.join(root, 'src/data/banks', BANK_ID + '.ts')).bank;
