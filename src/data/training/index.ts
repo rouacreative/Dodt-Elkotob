@@ -7,10 +7,11 @@ import { SETS as sets2 } from './eng3s-t1';
 import { SETS as sets3 } from './eng3s2-t1';
 import { SETS as sets4 } from './history3s-t1';
 import { SETS as sets5 } from './isl3s-t1';
+import { SETS as sets6 } from './psy3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
