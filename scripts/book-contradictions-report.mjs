@@ -1,0 +1,138 @@
+// تقرير تدقيق بنوك المنهج ضد كتاب الطالب — بيكتب docs/book-contradictions.md.
+// الاستخدام: node scripts/book-contradictions-report.mjs
+//
+// القاعدة: الفحص الميكانيكي (اسم/عنوان/رقم في الإجابة الصح مش موجود في صفحة السؤال)
+// ترياج بس، مش حكم. الحكم بيتكتب هنا بعد قراءة الصفحة نفسها.
+// وكتاب متحمّل من الوزارة = دليل مبدئي، مش مرجع: التصحيح بيتم بس لو الكتاب اللي
+// البنك اتبنى منه هو اللي بيأكد، والفرق بين النسختين بيتسجل كملاحظة لوحده.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import ts from 'typescript';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+function load(file) {
+    const js = ts.transpileModule(fs.readFileSync(file, 'utf8'), { compilerOptions: { module: 'commonjs', target: 'es2019' } }).outputText;
+    const m = { exports: {} };
+    new Function('module', 'exports', 'require', js)(m, m.exports, () => ({}));
+    return m.exports;
+}
+
+// حالات القراءة: كل درس اتقرأ لازم يبقى له سطر هنا، وإلا بيتحسب «لسه ما اتقراش».
+// الحالة: { status: 'clean' | 'fixed' | 'open', items: [...] }
+const VERDICTS = {
+    'ar3s-t1': {
+        'المسرحية||اتجاهات المسرحية المصرية الحديثة': {
+            status: 'fixed',
+            note: 'مع دفعة ٢١.',
+            items: [
+                {
+                    id: 'ar3s-545',
+                    text: 'أي المشكلات تناولها محمد تيمور في مسرحيتيه كما يذكر الدرس؟',
+                    before: '«…الإدمان… في «الطاوية»» (الاختيار ١ + الشرح)',
+                    after: '«…الإدمان… في «الهاوية»»',
+                    book: 'ص١٣٣: «مشكلة الإدمان، وما يؤدى إليه من انحلال في الأسر وخراب البيوت في مسرحية «الهاوية»».',
+                    verdict: 'مفتاح غلط',
+                    training: 'بنك التدريب كان صح من الأول (سؤال «أكمل»: مسرحية «الهاوية») — يعني الموقع كان بيقول للطالب حاجتين مختلفين في نفس الدرس، وده اتقفل دلوقتي.',
+                },
+            ],
+        },
+        'التجربة الشعرية والوحدة الفنية||مفهوم التجربة الشعرية وعناصرها': { status: 'clean', note: 'مع دفعة ٢٢.', items: [] },
+        'التجربة الشعرية والوحدة الفنية||الوجدان والفكر والصورة التعبيرية': { status: 'clean', note: 'مع دفعة ٢٢.', items: [] },
+        'التجربة الشعرية والوحدة الفنية||الموسيقى والوحدة الفنية': { status: 'clean', note: 'مع دفعة ٢٢.', items: [] },
+        'قصة الكنيسة نورت لإبراهيم أصلان||مضمون القصة والوحدة الوطنية': {
+            status: 'fixed',
+            note: 'مع دفعة ٢٠.',
+            items: [
+                {
+                    id: 'ar3s-1133',
+                    text: 'أين وُلد إبراهيم أصلان كما يذكر التعريف؟',
+                    before: '«بقرية بشير التابعة لمركز طلخا بمحافظة الغربية» (الاختيار ٢ + الشرح)',
+                    after: '«بقرية شبشير الحصة التابعة لمركز طنطا»',
+                    book: 'ص١٢٤: «قرية شبشير الحصة التابعة لمركز طنطا».',
+                    verdict: 'مفتاح غلط',
+                    training: 'دفعة ٢٠ نفسها هي اللي جابت الاسم الصح، فالبنك القديم كان هو الغلط لوحده.',
+                },
+            ],
+        },
+    },
+};
+
+const ARABIC_DIGITS = (n) => String(n).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d]);
+const STATUS_LABEL = { clean: 'اتقرأ — سليم', fixed: 'اتقرأ — تعارض اتصحح', open: 'اتقرأ — تعارض مفتوح', unread: 'لسه ما اتقراش' };
+
+function lessonsOf(bankId) {
+    const bank = load(path.join(root, 'src/data/banks', bankId + '.ts')).bank;
+    const trainingPath = path.join(root, 'src/data/training', bankId + '.ts');
+    const training = fs.existsSync(trainingPath) ? load(trainingPath).SETS.flatMap((s) => s.questions) : [];
+    const map = new Map();
+    for (const q of bank.questions) {
+        const key = (q.unit || '') + '||' + (q.lesson || '');
+        const row = map.get(key) || { unit: q.unit || '', lesson: q.lesson || '', page: q.page, old: 0, training: 0 };
+        row.old += 1;
+        if (row.page === undefined) row.page = q.page;
+        map.set(key, row);
+    }
+    for (const q of training) {
+        const key = (q.unit || '') + '||' + (q.lesson || '');
+        const row = map.get(key) || { unit: q.unit || '', lesson: q.lesson || '', page: q.page, old: 0, training: 0 };
+        row.training += 1;
+        if (row.page === undefined) row.page = q.page;
+        map.set(key, row);
+    }
+    return map;
+}
+
+const out = [];
+out.push('# تدقيق بنوك المنهج ضد كتاب الطالب');
+out.push('');
+out.push('الملف ده هو سجل التدقيق: كل درس إما اتقرأ ضد صفحته في الكتاب وله حكم، أو لسه ما اتقراش.');
+out.push('');
+out.push('## القواعد');
+out.push('');
+out.push('1. الفحص الميكانيكي (اسم علم، عنوان بين علامات تنصيص، أو رقم في الإجابة الصح مش موجود في الصفحة اللي السؤال بيستشهد بيها) **ترياج مش حكم**. مفيش مفتاح بيتغيّر بسبب غياب ميكانيكي.');
+out.push('2. الحكم بيتكتب بعد قراءة الصفحة نفسها، وبيتسجل في `docs/answer-key-audit.md` لو اتصحح حاجة.');
+out.push('3. الكتاب اللي البنك اتبنى منه هو المرجع. أي نسخة متحمّلة من الوزارة دليل مبدئي بس؛ لو اختلفت مع نسخة الريبو، ده تسجيل لوحده بيتقال لصاحب المشروع، مش تصحيح.');
+out.push('4. لكل تعارض: هل بنك التدريب الجديد فيه النسخة الصح أصلاً؟ لو آه، فالموقع كان بيقول للطالب حاجتين مختلفين في نفس الدرس.');
+out.push('');
+
+for (const bankId of Object.keys(VERDICTS)) {
+    const lessons = lessonsOf(bankId);
+    const verdicts = VERDICTS[bankId];
+    const read = [...lessons.entries()].filter(([key]) => verdicts[key]);
+    const oldTotal = [...lessons.values()].reduce((a, r) => a + r.old, 0);
+    const readOld = read.reduce((a, [, r]) => a + r.old, 0);
+    out.push('## ' + bankId);
+    out.push('');
+    out.push('دروس في البنك: ' + ARABIC_DIGITS(lessons.size) + ' · أسئلة المنهج القديمة: ' + ARABIC_DIGITS(oldTotal)
+        + ' · اتقرأ: ' + ARABIC_DIGITS(read.length) + ' درس (' + ARABIC_DIGITS(readOld) + ' سؤال قديم)');
+    out.push('');
+    const items = read.flatMap(([key, r]) => verdicts[key].items.map((it) => ({ ...it, lesson: r.lesson, page: r.page })));
+    if (items.length) {
+        out.push('### التعارضات اللي اتلقت');
+        out.push('');
+        out.push('| السؤال | الدرس | اللي السؤال بيقوله | اللي الكتاب بيقوله | الحكم | بنك التدريب |');
+        out.push('|---|---|---|---|---|---|');
+        for (const it of items) {
+            out.push('| ' + it.id + ' | ' + it.lesson + ' (ص' + ARABIC_DIGITS(it.page) + ') | ' + it.before + ' | ' + it.book + ' | ' + it.verdict + ' | ' + it.training + ' |');
+        }
+        out.push('');
+    }
+    out.push('### حالة الدروس');
+    out.push('');
+    out.push('| الدرس | الصفحة | أسئلة قديمة | تدريب | الحالة |');
+    out.push('|---|---|---|---|---|');
+    const rows = [...lessons.entries()].sort((a, b) => String(a[1].page).localeCompare(String(b[1].page), 'ar', { numeric: true }));
+    for (const [key, r] of rows) {
+        if (!r.old && !r.training) continue;
+        const v = verdicts[key];
+        const status = v ? STATUS_LABEL[v.status] + (v.note ? ' — ' + v.note : '') : STATUS_LABEL.unread;
+        out.push('| ' + r.lesson + ' | ' + (r.page === undefined ? '—' : ARABIC_DIGITS(r.page)) + ' | ' + ARABIC_DIGITS(r.old) + ' | ' + ARABIC_DIGITS(r.training) + ' | ' + status + ' |');
+    }
+    out.push('');
+}
+
+const file = path.join(root, 'docs/book-contradictions.md');
+fs.writeFileSync(file, out.join('\n'), 'utf8');
+console.log('كتبت docs/book-contradictions.md — ' + out.length + ' سطر');

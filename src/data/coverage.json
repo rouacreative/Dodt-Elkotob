@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:20:00.017Z",
+  "generatedAt": "2026-12-09T09:22:33.963Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 51273,
     "predictionBanks": 21,
     "trainingBanks": 13,
-    "trainingQuestions": 10855
+    "trainingQuestions": 10906
   },
   "grades": [
     {
@@ -750,13 +750,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 2107,
+      "questions": 2158,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 52,
+      "lessonsWithTraining": 55,
       "missingLessons": [
-        "مفهوم التجربة الشعرية وعناصرها",
-        "الوجدان والفكر والصورة التعبيرية",
-        "الموسيقى والوحدة الفنية",
         "همزة الوصل وهمزة القطع",
         "أل الشمسية والقمرية",
         "رسم الهمزة في أول الكلمة",
