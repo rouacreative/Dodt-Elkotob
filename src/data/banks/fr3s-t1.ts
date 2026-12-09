@@ -11,6 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "fr3s-t1-u1-7f4334b0.json-1",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Pronoms compléments",
@@ -27,6 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-2",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Pronoms compléments",
@@ -43,6 +45,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-3",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Pronoms compléments",
@@ -59,6 +62,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-4",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Lexique du CV",
@@ -75,6 +79,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-5",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Passé composé et imparfait",
@@ -91,6 +96,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-6",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -107,6 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-7",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -123,6 +130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-8",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -139,6 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-9",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Lexique de la communication",
@@ -155,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-10",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Lexique de la personnalité",
@@ -171,6 +181,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-11",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -187,6 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-12",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -203,6 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-13",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -219,6 +232,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-14",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Donner son avis",
@@ -235,6 +249,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-15",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Donner son avis",
@@ -251,6 +266,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-16",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Situer dans le temps",
@@ -267,6 +283,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-17",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Maintenir l'attention",
@@ -283,6 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-18",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Compréhension du document",
@@ -299,6 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-19",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Compréhension du document",
@@ -315,6 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-20",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Lexique du sport",
@@ -331,6 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-21",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -347,6 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-22",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -363,6 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-23",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -379,6 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-24",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Compréhension du document",
@@ -395,6 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-25",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Lexique de la vie publique",
@@ -411,6 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-26",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Pronoms en et y",
@@ -427,6 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-27",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Pronoms en et y",
@@ -443,6 +470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-28",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Pronoms en et y",
@@ -459,6 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-29",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Lexique de la nature",
@@ -475,6 +504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-7f4334b0.json-30",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Compréhension du document",
@@ -491,6 +521,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-1",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive",
@@ -507,6 +538,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-2",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive au passé",
@@ -523,6 +555,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-3",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive au futur",
@@ -539,6 +572,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-4",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Accord du participe passé",
@@ -555,6 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-5",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Emploi du passif",
@@ -571,6 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-6",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Forme impersonnelle",
@@ -587,6 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-7",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Expression de l'apparence",
@@ -603,6 +640,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-8",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Pronoms interrogatifs",
@@ -619,6 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-9",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Pronoms démonstratifs",
@@ -635,6 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-10",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Lexique de l'archéologie",
@@ -651,6 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-11",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Expression de la cause",
@@ -667,6 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-12",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Expression de la cause",
@@ -683,6 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-13",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Cause positive",
@@ -699,6 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-14",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Verbes de la cause",
@@ -715,6 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-15",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Demander la cause",
@@ -731,6 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-16",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Expression de la conséquence",
@@ -747,6 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-17",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Enchaînement en opposition",
@@ -763,6 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-18",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Emploi de « or »",
@@ -779,6 +827,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-19",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Verbes de conséquence",
@@ -795,6 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-20",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Présenter deux idées",
@@ -811,6 +861,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-21",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Expression du but",
@@ -827,6 +878,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-22",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Expression du but",
@@ -843,6 +895,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-23",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Mode après « pour que »",
@@ -859,6 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-24",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Compréhension du document",
@@ -875,6 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-25",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Lexique de la consommation",
@@ -891,6 +946,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-26",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Opinion et subjonctif",
@@ -907,6 +963,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-27",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Opinion et mode",
@@ -923,6 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-28",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "La lettre de réclamation",
@@ -939,6 +997,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-29",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Lexique administratif",
@@ -955,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-u2-73902758.json-30",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Lexique administratif",
@@ -971,6 +1031,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-1",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Pronoms relatifs",
@@ -987,6 +1048,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-2",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Pronoms relatifs",
@@ -1003,6 +1065,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-3",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Pronoms relatifs",
@@ -1019,6 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-4",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Pronoms relatifs",
@@ -1035,6 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-5",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Lexique",
@@ -1051,6 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-6",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Participe présent",
@@ -1067,6 +1133,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-7",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Gérondif",
@@ -1083,6 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-8",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Plus-que-parfait",
@@ -1099,6 +1167,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-9",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Gérondif",
@@ -1115,6 +1184,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-10",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Participe composé",
@@ -1131,6 +1201,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-11",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Suffixes",
@@ -1147,6 +1218,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-12",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Suffixes",
@@ -1163,6 +1235,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-13",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Lexique de l'école",
@@ -1179,6 +1252,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-14",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Lexique de l'école",
@@ -1195,6 +1269,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-15",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Lexique de l'école",
@@ -1211,6 +1286,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-16",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Futur antérieur",
@@ -1227,6 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-17",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Futur antérieur",
@@ -1243,6 +1320,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-18",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Futur antérieur",
@@ -1259,6 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-19",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Futur antérieur",
@@ -1275,6 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-20",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Lexique de l'immobilier",
@@ -1291,6 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-21",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Mise en relief",
@@ -1307,6 +1388,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-22",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Mise en relief",
@@ -1323,6 +1405,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-23",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -1339,6 +1422,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-24",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -1355,6 +1439,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-25",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Lexique",
@@ -1371,6 +1456,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-26",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression de la condition",
@@ -1387,6 +1473,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-27",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression de la condition",
@@ -1403,6 +1490,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-28",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression de la restriction",
@@ -1419,6 +1507,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-29",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Excuser et accuser",
@@ -1435,6 +1524,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-u3-4f8ed8eb.json-30",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Accuser",
@@ -1451,6 +1541,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-1",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Compréhension du document",
@@ -1467,6 +1558,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-2",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Compréhension du document",
@@ -1483,6 +1575,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-3",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Compréhension du document",
@@ -1499,6 +1592,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-4",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Compréhension du document",
@@ -1515,6 +1609,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-5",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Lexique du CV",
@@ -1531,6 +1626,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-6",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Pronoms compléments",
@@ -1547,6 +1643,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-7",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Pronoms compléments",
@@ -1563,6 +1660,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-8",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Pronoms compléments",
@@ -1579,6 +1677,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-9",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Pronoms compléments",
@@ -1595,6 +1694,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-10",
+            "page": "4",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 1 : Se présenter — les pronoms compléments",
             "topic": "Passé composé et imparfait",
@@ -1611,6 +1711,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-11",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -1627,6 +1728,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-12",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -1643,6 +1745,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-13",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -1659,6 +1762,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-14",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -1675,6 +1779,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-15",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Discours indirect",
@@ -1691,6 +1796,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-16",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Lexique de la communication",
@@ -1707,6 +1813,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-17",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Lexique de la communication",
@@ -1723,6 +1830,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-18",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Lexique de la communication",
@@ -1739,6 +1847,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-19",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Compréhension du test",
@@ -1755,6 +1864,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-20",
+            "page": "8",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 2 : Rapporter des paroles — le discours indirect",
             "topic": "Compréhension du test",
@@ -1771,6 +1881,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-21",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -1787,6 +1898,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-22",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -1803,6 +1915,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-23",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -1819,6 +1932,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-24",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -1835,6 +1949,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-25",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Conditionnel présent",
@@ -1851,6 +1966,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-26",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Emplois du conditionnel",
@@ -1867,6 +1983,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-27",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Emplois du conditionnel",
@@ -1883,6 +2000,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-28",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Compréhension du dialogue",
@@ -1899,6 +2017,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-29",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Compréhension du dialogue",
@@ -1915,6 +2034,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-1286d197.json-30",
+            "page": "12",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 3 : Faire des suppositions — le conditionnel présent",
             "topic": "Donner son avis",
@@ -1931,6 +2051,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-1",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Compréhension du document",
@@ -1947,6 +2068,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-2",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Compréhension du document",
@@ -1963,6 +2085,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-3",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Compréhension du document",
@@ -1979,6 +2102,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-4",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Compréhension du dialogue",
@@ -1995,6 +2119,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-5",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Situer dans le temps",
@@ -2011,6 +2136,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-6",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Prendre la parole",
@@ -2027,6 +2153,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-7",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Prendre la parole",
@@ -2043,6 +2170,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-8",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Compréhension du document",
@@ -2059,6 +2187,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-9",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Lexique",
@@ -2075,6 +2204,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-10",
+            "page": "16",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 4 : Raconter une anecdote — situer dans le temps",
             "topic": "Lexique",
@@ -2091,6 +2221,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-11",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -2107,6 +2238,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-12",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -2123,6 +2255,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-13",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -2139,6 +2272,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-14",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -2155,6 +2289,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-15",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -2171,6 +2306,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-16",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Subjonctif présent",
@@ -2187,6 +2323,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-17",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Compréhension du document",
@@ -2203,6 +2340,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-18",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Compréhension du document",
@@ -2219,6 +2357,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-19",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Lexique de l'environnement",
@@ -2235,6 +2374,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-20",
+            "page": "20",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 5 : Exprimer l'obligation — le subjonctif présent",
             "topic": "Lexique de l'environnement",
@@ -2251,6 +2391,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-21",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Compréhension du document",
@@ -2267,6 +2408,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-22",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Compréhension du document",
@@ -2283,6 +2425,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-23",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Compréhension du document",
@@ -2299,6 +2442,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-24",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Compréhension du document",
@@ -2315,6 +2459,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-25",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Pronoms en et y",
@@ -2331,6 +2476,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-26",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Pronoms en et y",
@@ -2347,6 +2493,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-27",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Pronoms en et y",
@@ -2363,6 +2510,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-28",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Pronoms en et y",
@@ -2379,6 +2527,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-29",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Compréhension du document",
@@ -2395,6 +2544,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u1-d238eb70.json-30",
+            "page": "24",
             "unit": "Unité 1 : Leçons 1 à 6",
             "lesson": "Leçon 6 : Protéger la nature — les pronoms « en » et « y »",
             "topic": "Lexique",
@@ -2411,6 +2561,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-1",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive",
@@ -2427,6 +2578,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-2",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive",
@@ -2443,6 +2595,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-3",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive",
@@ -2459,6 +2612,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-4",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive",
@@ -2475,6 +2629,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-5",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive",
@@ -2491,6 +2646,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-6",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Voix passive",
@@ -2507,6 +2663,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-7",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Accord du participe passé",
@@ -2523,6 +2680,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-8",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Lexique",
@@ -2539,6 +2697,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-9",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Lexique",
@@ -2555,6 +2714,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-10",
+            "page": "30",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 7 : La voix passive",
             "topic": "Accord du participe passé",
@@ -2571,6 +2731,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-11",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Pronoms démonstratifs",
@@ -2587,6 +2748,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-12",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Pronoms démonstratifs",
@@ -2603,6 +2765,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-13",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Pronoms démonstratifs",
@@ -2619,6 +2782,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-14",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Compréhension du document",
@@ -2635,6 +2799,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-15",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Compréhension du document",
@@ -2651,6 +2816,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-16",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Compréhension du document",
@@ -2667,6 +2833,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-17",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Formes impersonnelles",
@@ -2683,6 +2850,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-18",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Lexique",
@@ -2699,6 +2867,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-19",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Lexique",
@@ -2715,6 +2884,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-20",
+            "page": "34",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 8 : L'apparence et le doute — les pronoms interrogatifs",
             "topic": "Compréhension du document",
@@ -2731,6 +2901,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-21",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Expression de la cause",
@@ -2747,6 +2918,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-22",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Expression de la cause",
@@ -2763,6 +2935,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-23",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Expression de la cause",
@@ -2779,6 +2952,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-24",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Expression de la cause",
@@ -2795,6 +2969,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-25",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Expression de la cause",
@@ -2811,6 +2986,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-26",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Compréhension du document",
@@ -2827,6 +3003,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-27",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Compréhension du document",
@@ -2843,6 +3020,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-28",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Compréhension du document",
@@ -2859,6 +3037,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-29",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Lexique",
@@ -2875,6 +3054,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-1775d94c.json-30",
+            "page": "38",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 9 : Exprimer la cause",
             "topic": "Lexique",
@@ -2891,6 +3071,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-1",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Expression de la conséquence",
@@ -2907,6 +3088,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-2",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Expression de la conséquence",
@@ -2923,6 +3105,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-3",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Expression de la conséquence",
@@ -2939,6 +3122,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-4",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Enchaîner les idées",
@@ -2955,6 +3139,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-5",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Enchaîner les idées",
@@ -2971,6 +3156,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-6",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Enchaîner les idées",
@@ -2987,6 +3173,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-7",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Compréhension du document",
@@ -3003,6 +3190,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-8",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Compréhension du document",
@@ -3019,6 +3207,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-9",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Compréhension du document",
@@ -3035,6 +3224,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-10",
+            "page": "42",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 10 : Exprimer la conséquence et enchaîner les idées",
             "topic": "Compréhension du document",
@@ -3051,6 +3241,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-11",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Expression du but",
@@ -3067,6 +3258,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-12",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Expression du but",
@@ -3083,6 +3275,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-13",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Compréhension du document",
@@ -3099,6 +3292,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-14",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Compréhension du document",
@@ -3115,6 +3309,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-15",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Compréhension du document",
@@ -3131,6 +3326,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-16",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Lexique",
@@ -3147,6 +3343,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-17",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Lexique",
@@ -3163,6 +3360,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-18",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Lexique",
@@ -3179,6 +3377,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-19",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Lexique",
@@ -3195,6 +3394,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-20",
+            "page": "46",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 11 : Exprimer le but",
             "topic": "Expression du but",
@@ -3211,6 +3411,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-21",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Subjonctif après négation",
@@ -3227,6 +3428,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-22",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Subjonctif après négation",
@@ -3243,6 +3445,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-23",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "La lettre de réclamation",
@@ -3259,6 +3462,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-24",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Lexique de la correspondance",
@@ -3275,6 +3479,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-25",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Lexique de la correspondance",
@@ -3291,6 +3496,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-26",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Compréhension du document",
@@ -3307,6 +3513,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-27",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Lexique de la correspondance",
@@ -3323,6 +3530,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-28",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Compréhension du document",
@@ -3339,6 +3547,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-29",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Compréhension du document",
@@ -3355,6 +3564,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u2-a93267a3.json-30",
+            "page": "50",
             "unit": "Unité 2 : Leçons 7 à 12",
             "lesson": "Leçon 12 : Donner son opinion — la lettre de réclamation",
             "topic": "Compréhension du document",
@@ -3371,6 +3581,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-1",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Constructions relatives",
@@ -3387,6 +3598,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-2",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Constructions relatives",
@@ -3403,6 +3615,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-3",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Constructions relatives",
@@ -3419,6 +3632,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-4",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Constructions relatives",
@@ -3435,6 +3649,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-5",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Constructions relatives",
@@ -3451,6 +3666,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-6",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Compréhension du document",
@@ -3467,6 +3683,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-7",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Compréhension du document",
@@ -3483,6 +3700,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-8",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Lexique",
@@ -3499,6 +3717,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-9",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Constructions relatives",
@@ -3515,6 +3734,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-10",
+            "page": "56",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 13 : Un objet témoin — les constructions relatives",
             "topic": "Constructions relatives",
@@ -3531,6 +3751,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-11",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Participe présent",
@@ -3547,6 +3768,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-12",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Participe présent",
@@ -3563,6 +3785,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-13",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Participe présent",
@@ -3579,6 +3802,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-14",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Gérondif",
@@ -3595,6 +3819,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-15",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Gérondif",
@@ -3611,6 +3836,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-16",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Gérondif",
@@ -3627,6 +3853,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-17",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Participe présent",
@@ -3643,6 +3870,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-18",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Participe présent",
@@ -3659,6 +3887,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-19",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Compréhension du document",
@@ -3675,6 +3904,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-20",
+            "page": "60",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 14 : Un chercheur — le participe présent et le gérondif",
             "topic": "Compréhension du document",
@@ -3691,6 +3921,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-21",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Préfixes et suffixes",
@@ -3707,6 +3938,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-22",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Préfixes et suffixes",
@@ -3723,6 +3955,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-23",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Préfixes et suffixes",
@@ -3739,6 +3972,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-24",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Préfixes et suffixes",
@@ -3755,6 +3989,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-25",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Préfixes et suffixes",
@@ -3771,6 +4006,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-26",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Préfixes et suffixes",
@@ -3787,6 +4023,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-27",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Préfixes et suffixes",
@@ -3803,6 +4040,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-28",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Compréhension du document",
@@ -3819,6 +4057,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-29",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Lexique",
@@ -3835,6 +4074,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-52c2c25a.json-30",
+            "page": "64",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 15 : L'école — les préfixes et les suffixes",
             "topic": "Compréhension du document",
@@ -3851,6 +4091,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-1",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Futur antérieur",
@@ -3867,6 +4108,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-2",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Futur antérieur",
@@ -3883,6 +4125,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-3",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Expression du futur",
@@ -3899,6 +4142,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-4",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Expression du futur",
@@ -3915,6 +4159,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-5",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Expression du futur",
@@ -3931,6 +4176,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-6",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Compréhension du document",
@@ -3947,6 +4193,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-7",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Compréhension du document",
@@ -3963,6 +4210,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-8",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Compréhension du document",
@@ -3979,6 +4227,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-9",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Compréhension du document",
@@ -3995,6 +4244,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-10",
+            "page": "68",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 16 : Les villes du futur — le futur antérieur",
             "topic": "Compréhension du document",
@@ -4011,6 +4261,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-11",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Mise en relief",
@@ -4027,6 +4278,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-12",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Mise en relief",
@@ -4043,6 +4295,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-13",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -4059,6 +4312,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-14",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -4075,6 +4329,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-15",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -4091,6 +4346,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-16",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -4107,6 +4363,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-17",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -4123,6 +4380,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-18",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Lexique",
@@ -4139,6 +4397,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-19",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Lexique",
@@ -4155,6 +4414,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-20",
+            "page": "72",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 17 : Le climat — la mise en relief",
             "topic": "Compréhension du document",
@@ -4171,6 +4431,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-21",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression des conditions",
@@ -4187,6 +4448,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-22",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression des conditions",
@@ -4203,6 +4465,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-23",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression des conditions",
@@ -4219,6 +4482,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-24",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression de la confiance",
@@ -4235,6 +4499,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-25",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Expression de la confiance",
@@ -4251,6 +4516,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-26",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Compréhension du document",
@@ -4267,6 +4533,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-27",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Compréhension du document",
@@ -4283,6 +4550,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-28",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Compréhension du document",
@@ -4299,6 +4567,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-29",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Compréhension du document",
@@ -4315,6 +4584,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s-t1-u3-66da09f8.json-30",
+            "page": "76",
             "unit": "Unité 3 : Leçons 13 à 18",
             "lesson": "Leçon 18 : Deux générations — conditions, confiance et excuses",
             "topic": "Lexique",
