@@ -11,6 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "math2-t1-concepts-u1-u1-concepts-1",
+            "page": "7",
             "unit": "الفصل الأول: الرسوم البيانية والجداول",
             "lesson": "الرسوم البيانية والجداول",
             "topic": "الجدول",
@@ -27,6 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-2",
+            "page": "7",
             "unit": "الفصل الأول: الرسوم البيانية والجداول",
             "lesson": "الرسوم البيانية والجداول",
             "topic": "الرسم البياني",
@@ -43,6 +45,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-3",
+            "page": "7",
             "unit": "الفصل الأول: الرسوم البيانية والجداول",
             "lesson": "الرسوم البيانية والجداول",
             "topic": "الجدول",
@@ -59,6 +62,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-4",
+            "page": "7",
             "unit": "الفصل الأول: الرسوم البيانية والجداول",
             "lesson": "الرسوم البيانية والجداول",
             "topic": "إعداد الرسم البياني",
@@ -75,6 +79,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-5",
+            "page": "7",
             "unit": "الفصل الأول: الرسوم البيانية والجداول",
             "lesson": "الرسوم البيانية والجداول",
             "topic": "قراءة الجدول",
@@ -91,6 +96,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-6",
+            "page": "7",
             "unit": "الفصل الأول: الرسوم البيانية والجداول",
             "lesson": "الرسوم البيانية والجداول",
             "topic": "قراءة الجدول",
@@ -107,6 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-7",
+            "page": "7",
             "unit": "الفصل الأول: الرسوم البيانية والجداول",
             "lesson": "الرسوم البيانية والجداول",
             "topic": "فائدة الرسم البياني",
@@ -123,6 +130,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-1",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "الجمع الرأسي",
@@ -139,6 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-2",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "الجمع الرأسي",
@@ -155,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-3",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "مسائل جمع",
@@ -171,6 +181,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-4",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "مسائل جمع",
@@ -187,6 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-5",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "جمع رأسي",
@@ -203,6 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-6",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "جمع رأسي",
@@ -219,6 +232,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-7",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "مسألة جمع",
@@ -235,6 +249,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-8",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "مسألة جمع",
@@ -251,6 +266,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-9",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "مسألة جمع",
@@ -267,6 +283,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-10",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "مسألة جمع",
@@ -283,6 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-11",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "خطوات الجمع",
@@ -299,6 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-12",
+            "page": "19",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الأول)",
             "topic": "مسائل الجمع",
@@ -315,6 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-13",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "تبديل العددين",
@@ -331,6 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-14",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "تبديل العددين",
@@ -347,6 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-15",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "تبديل العددين",
@@ -363,6 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-16",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "مسألة جمع",
@@ -379,6 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-17",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "مسألة جمع",
@@ -395,6 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-18",
+            "page": "29",
             "unit": "الفصل الثاني: الجمع الرأسي",
             "lesson": "الجمع الرأسي (الجزء الخامس)",
             "topic": "مسألة جمع",
@@ -411,6 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-1",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "الطرح الرأسي",
@@ -427,6 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-2",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "الطرح الرأسي",
@@ -443,6 +470,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-3",
+            "page": "47",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "العلاقة بين الطرح والجمع",
             "topic": "مسائل طرح",
@@ -459,6 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-4",
+            "page": "47",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "العلاقة بين الطرح والجمع",
             "topic": "مسائل طرح",
@@ -475,6 +504,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-5",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "طرح رأسي",
@@ -491,6 +521,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-6",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "طرح رأسي",
@@ -507,6 +538,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-7",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "مسألة طرح",
@@ -523,6 +555,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-8",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "مسائل الطرح",
@@ -539,6 +572,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-9",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "مسألة طرح",
@@ -555,6 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-10",
+            "page": "33",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "الطرح الرأسي (الجزء الأول)",
             "topic": "مسألة طرح",
@@ -571,6 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-11",
+            "page": "47",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "العلاقة بين الطرح والجمع",
             "topic": "الفرق والمطروح",
@@ -587,6 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-12",
+            "page": "47",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "العلاقة بين الطرح والجمع",
             "topic": "أسماء الأعداد",
@@ -603,6 +640,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-13",
+            "page": "47",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "العلاقة بين الطرح والجمع",
             "topic": "أسماء الأعداد",
@@ -619,6 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-14",
+            "page": "47",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "العلاقة بين الطرح والجمع",
             "topic": "التحقق بالجمع",
@@ -635,6 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-15",
+            "page": "47",
             "unit": "الفصل الثالث: الطرح الرأسي",
             "lesson": "العلاقة بين الطرح والجمع",
             "topic": "مسألة وتحقق",
@@ -651,6 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-1",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "الوقت",
@@ -667,6 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-2",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "الوقت",
@@ -683,6 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-3",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "الوقت",
@@ -699,6 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-4",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "عقرب الدقائق",
@@ -715,6 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-5",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "المدة الزمنية",
@@ -731,6 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-6",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "المدة الزمنية",
@@ -747,6 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-7",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "تحويل الوقت",
@@ -763,6 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-8",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "تحويل الوقت",
@@ -779,6 +827,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-9",
+            "page": "51",
             "unit": "الفصل الرابع: الوقت والمدة الزمنية",
             "lesson": "الوقت والمدة الزمنية (الجزء الأول)",
             "topic": "تحويل الوقت",
@@ -795,6 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-1",
+            "page": "59",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "وحدات الطول (الجزء الأول)",
             "topic": "الطول",
@@ -811,6 +861,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-2",
+            "page": "59",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "وحدات الطول (الجزء الأول)",
             "topic": "التعبير عن الطول",
@@ -827,6 +878,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-3",
+            "page": "59",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "وحدات الطول (الجزء الأول)",
             "topic": "القياس بالمسطرة",
@@ -843,6 +895,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-4",
+            "page": "59",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "وحدات الطول (الجزء الأول)",
             "topic": "مقارنة الأطوال",
@@ -859,6 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-5",
+            "page": "59",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "وحدات الطول (الجزء الأول)",
             "topic": "العد من علامة غير الصفر",
@@ -875,6 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-1",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "المئات والعشرات والآحاد",
@@ -891,6 +946,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-2",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "المئات والعشرات والآحاد",
@@ -907,6 +963,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-3",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "المقارنة",
@@ -923,6 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-4",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "المقارنة",
@@ -939,6 +997,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-5",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "مسألة كلامية",
@@ -955,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-6",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "مسمى العدد",
@@ -971,6 +1031,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-7",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "قيمة الخانة",
@@ -987,6 +1048,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-8",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "كتابة العدد",
@@ -1003,6 +1065,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-9",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "كتابة العدد",
@@ -1019,6 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-10",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "قراءة العدد",
@@ -1035,6 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-11",
+            "page": "71",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء الأول)",
             "topic": "كتابة العدد بالأرقام",
@@ -1051,6 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-12",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "علامتا المقارنة",
@@ -1067,6 +1133,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-13",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "المقارنة",
@@ -1083,6 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-14",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "المقارنة",
@@ -1099,6 +1167,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-15",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "المقارنة",
@@ -1115,6 +1184,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-16",
+            "page": "99",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "أعداد أكبر من ١٠٠ (الجزء العاشر)",
             "topic": "مسألة مقارنة",
@@ -1131,6 +1201,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-1",
+            "page": "101",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "الديسيلتر (دل) والسعة",
             "topic": "السعة",
@@ -1147,6 +1218,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-2",
+            "page": "101",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "الديسيلتر (دل) والسعة",
             "topic": "السعة",
@@ -1163,6 +1235,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-3",
+            "page": "101",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "الديسيلتر (دل) والسعة",
             "topic": "وحدة السعة",
@@ -1179,6 +1252,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-4",
+            "page": "101",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "الديسيلتر (دل) والسعة",
             "topic": "كوب القياس",
@@ -1195,6 +1269,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-5",
+            "page": "101",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "الديسيلتر (دل) والسعة",
             "topic": "مقارنة السعة",
@@ -1211,6 +1286,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-6",
+            "page": "101",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "الديسيلتر (دل) والسعة",
             "topic": "قياس السعة",
@@ -1227,6 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-1",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "مسائل",
@@ -1243,6 +1320,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-2",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "مسائل",
@@ -1259,6 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-3",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الجمع الرأسي",
@@ -1275,6 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-4",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الطرح الرأسي",
@@ -1291,6 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-5",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الجمع الرأسي",
@@ -1307,6 +1388,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-6",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الطرح الرأسي",
@@ -1323,6 +1405,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-7",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "ترتيب الأرقام",
@@ -1339,6 +1422,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-8",
+            "page": "115",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "خطوات الحساب",
@@ -1355,6 +1439,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-1",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "الأقواس",
@@ -1371,6 +1456,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-2",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "تغيير الترتيب",
@@ -1387,6 +1473,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-3",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "الجمع الذهني",
@@ -1403,6 +1490,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-4",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "الأقواس",
@@ -1419,6 +1507,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-5",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "تغيير الترتيب",
@@ -1435,6 +1524,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-6",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "تغيير الترتيب",
@@ -1451,6 +1541,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-7",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "تغيير الترتيب",
@@ -1467,6 +1558,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-8",
+            "page": "121",
             "unit": "الفصل التاسع: طرق الحساب الذهني",
             "lesson": "طرق الحساب الذهني (الجزء ١)",
             "topic": "مسألة بالأقواس",
@@ -3383,7 +3475,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ + ٣ = ٩ حيوانات، وهو ما يظهر في الكتاب بالنظر إلى الرسم والجدول.",
-            "page": "10"
+            "page": "7"
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-11",
@@ -3399,7 +3491,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السحلفاة عددها ٢، وهو أصغر عدد في الجدول.",
-            "page": "10"
+            "page": "7"
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-12",
@@ -3415,7 +3507,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١٠ − ٤ = ٦ تلاميذ.",
-            "page": "11"
+            "page": "7"
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-13",
@@ -3431,7 +3523,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "البنفسجي عدده ٢، وهو أقل عدد في الجدول.",
-            "page": "11"
+            "page": "7"
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-14",
@@ -3447,7 +3539,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: بمقارنة رسمين بيانيين يمكننا دراسة الفروق بينهما، مثل الفرق في عدد البنين والبنات بين فصلين.",
-            "page": "14"
+            "page": "7"
         },
         {
             "id": "math2-t1-concepts-u1-u1-concepts-15",
@@ -3463,7 +3555,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التفاح: ٨ − ٨ = ٠، والموز: ١٠ − ٥ = ٥، فأكبر فرق هو للموز.",
-            "page": "15"
+            "page": "7"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-6",
@@ -3479,7 +3571,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: نعبر عن الطول بعدد السنتيمترات، فنعد من علامة الصفر حتى علامة ٩ فيكون الطول ٩ سم.",
-            "page": "58"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-7",
@@ -3495,7 +3587,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: أ تساوي ٩ مم، وب تساوي ٤ سم و٧ مم أي ٤٧ مم، وج تساوي ٩ سم و٣ مم أي ٩٣ مم، فالترتيب أ ثم ب ثم ج.",
-            "page": "60"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-8",
@@ -3511,7 +3603,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: ١ سم = ١٠ مم، لأن كل جزء واحد من أجزاء السنتيمتر يسمى ١ مليمتر.",
-            "page": "60"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-9",
@@ -3527,7 +3619,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ سم = ٣٠ مم، و٣٠ + ٩ = ٣٩ مم.",
-            "page": "60"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-10",
@@ -3543,7 +3635,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٤٥ مم = ٤٠ مم + ٥ مم = ٤ سم و٥ مم.",
-            "page": "62"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-11",
@@ -3559,7 +3651,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نجمع المليمترات معًا: ٥ + ٤ = ٩ مم، فيكون الناتج ٣ سم و٩ مم.",
-            "page": "66"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-12",
@@ -3575,7 +3667,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: نرسم نقطة البداية، ونضع علامة على المسطرة عند نقطة البداية، ثم علامة أخرى عند ٥ سم، ثم نمسك المسطرة جيدًا ونصل بين النقطتين.",
-            "page": "64"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-13",
@@ -3591,7 +3683,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نجمع السنتيمترات معًا: ٤ + ٣ = ٧ سم، ويبقى ٨ مم، فالناتج ٧ سم و٨ مم.",
-            "page": "67"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-14",
@@ -3607,7 +3699,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نطرح المليمترات: ٥ − ٢ = ٣ مم، فيبقى ٦ سم و٣ مم.",
-            "page": "67"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u5-u5-concepts-15",
@@ -3623,7 +3715,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نطرح السنتيمترات: ٢١ − ٧ = ١٤ سم، ويبقى ٥ مم، فالناتج ١٤ سم و٥ مم.",
-            "page": "68"
+            "page": "59"
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-7",
@@ -3639,7 +3731,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: الديسيلتر نختصره (دل) وهو وحدة قياس السعة.",
-            "page": "100"
+            "page": "101"
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-8",
@@ -3655,7 +3747,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ − ٦ = ٢ ديسيلتر.",
-            "page": "100"
+            "page": "101"
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-9",
@@ -3671,7 +3763,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كل كوب سعته ١ ديسيلتر، فنحتاج ١٠ أكواب لنملأ ١٠ ديسيلتر.",
-            "page": "100"
+            "page": "101"
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-10",
@@ -3719,7 +3811,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: ١ لتر = ١٠ ديسيلتر، فكوب القياس ١ لتر يتسع لنفس ماء ١٠ أكواب سعة ١ ديسيلتر.",
-            "page": "102"
+            "page": "101"
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-13",
@@ -3735,7 +3827,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ لتر = ٥٠ ديسيلتر، و٥٠ + ٨ = ٥٨ ديسيلتر.",
-            "page": "103"
+            "page": "101"
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-14",
@@ -3751,7 +3843,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٢٣ ديسيلتر = ٢٠ ديسيلتر + ٣ ديسيلتر = ٢ لتر و٣ ديسيلتر.",
-            "page": "103"
+            "page": "101"
         },
         {
             "id": "math2-t1-concepts-u7-u7-concepts-15",
@@ -3767,7 +3859,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ لترات = ٨٠ ديسيلترًا، و٨٨ ديسيلترًا أكبر من ٨٠ ديسيلترًا.",
-            "page": "103"
+            "page": "101"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-16",
@@ -3783,7 +3875,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: نكتب الأعداد فوق بعضها بحيث تكون القيم المكانية متكافئة، ثم نبدأ بخانة الآحاد.",
-            "page": "32"
+            "page": "33"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-17",
@@ -3799,7 +3891,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ − ٤ = ٤ في خانة الآحاد، و٢ − ١ = ١ في خانة العشرات، فالناتج ١٤.",
-            "page": "34"
+            "page": "33"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-18",
@@ -3815,7 +3907,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٩ − ٧ = ٢، و٤ − ٢ = ٢، فالناتج ٢٢.",
-            "page": "34"
+            "page": "33"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-19",
@@ -3831,7 +3923,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٩ − ٨ = ١، و٥ − ١ = ٤، فالناتج ٤١.",
-            "page": "35"
+            "page": "33"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-20",
@@ -3847,7 +3939,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ − ٦ = ٢، و٩ − ٧ = ٢، فالناتج ٢٢.",
-            "page": "35"
+            "page": "33"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-21",
@@ -3863,7 +3955,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥٧ − ١٤ = ٤٣ صدفة.",
-            "page": "35"
+            "page": "33"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-22",
@@ -3879,7 +3971,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ − ٥ = ١، و٨ − ٦ = ٢، فالناتج ٢١.",
-            "page": "35"
+            "page": "33"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-23",
@@ -3895,7 +3987,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "خاصية العلاقة بين الطرح والجمع: الفرق + المطروح = المطروح منه، ف٢٤ + ٢٦ = ٥٠.",
-            "page": "41"
+            "page": "47"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-24",
@@ -3911,7 +4003,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: يمكننا استخدام هذه الخاصية للتحقق من إجابة الطرح باستخدام الجمع.",
-            "page": "41"
+            "page": "47"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-25",
@@ -3927,7 +4019,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نجمع الفرق ٧١ على المطروح ٩ فنحصل على المطروح منه ٨٠.",
-            "page": "41"
+            "page": "47"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-26",
@@ -3943,7 +4035,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطروح هو العدد الذي نطرحه، وهو ٢٦.",
-            "page": "41"
+            "page": "47"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-27",
@@ -3959,7 +4051,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفرق ٣٠ + المطروح ١٥ = المطروح منه ٤٥.",
-            "page": "41"
+            "page": "47"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-28",
@@ -3975,7 +4067,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الحساب: ٤١ − ١٣ = ٢٨، والتحقق: ٢٨ + ١٣ = ٤١.",
-            "page": "42"
+            "page": "47"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-29",
@@ -3991,7 +4083,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المطروح منه هو العدد الذي نطرح منه، وهو ٨٠.",
-            "page": "42"
+            "page": "47"
         },
         {
             "id": "math2-t1-concepts-u3-u3-concepts-30",
@@ -4007,7 +4099,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "إذا جمعنا الفرق والمطروح نحصل على المطروح منه.",
-            "page": "41"
+            "page": "47"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-117",
@@ -4151,7 +4243,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تبديل ترتيب العددين في الجمع لا يغير الناتج.",
-            "page": "28"
+            "page": "29"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-20",
@@ -4167,7 +4259,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الخاصية: ترتيب العددين لا يغير الناتج، ف٥٤ + ٩ لها نفس الناتج.",
-            "page": "28"
+            "page": "29"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-21",
@@ -4183,7 +4275,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣٢ + ٤٨ هي نفس عملية الجمع بترتيب مبدل، فناتجها ٨٠.",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-22",
@@ -4199,7 +4291,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الناتج نفسه لأن تبديل ترتيب العددين لا يغيره.",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-23",
@@ -4215,7 +4307,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكتاب: في الجمع، حتى لو بدلت ترتيب العددين يكون الناتج نفسه، ويمكنك استخدام هذه الخاصية للتحقق من إجابتك.",
-            "page": "28"
+            "page": "29"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-24",
@@ -4231,7 +4323,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥٢ + ٣٩ = ٩١ كتابًا.",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-25",
@@ -4247,7 +4339,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تبديل ترتيب العددين في الجمع يعطي الناتج نفسه.",
-            "page": "28"
+            "page": "29"
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-10",
@@ -4263,7 +4355,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نضيف ٣٠ دقيقة إلى ٨:٠٠ فتكون الساعة ٨:٣٠.",
-            "page": "50"
+            "page": "51"
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-11",
@@ -4279,7 +4371,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نطرح ١٥ دقيقة من ٨:٠٠ فتكون الساعة ٧:٤٥.",
-            "page": "50"
+            "page": "51"
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-12",
@@ -4295,7 +4387,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ ساعة = ٦٠ دقيقة، و٦٠ + ٢ = ٦٢ دقيقة.",
-            "page": "50"
+            "page": "51"
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-13",
@@ -4327,7 +4419,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١٠٠ − ٦٠ = ٤٠، ف١٠٠ دقيقة = ساعة و٤٠ دقيقة.",
-            "page": "53"
+            "page": "51"
         },
         {
             "id": "math2-t1-concepts-u4-u4-concepts-15",
@@ -4343,7 +4435,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦٠ + ٤٥ = ١٠٥ دقيقة.",
-            "page": "53"
+            "page": "51"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-17",
@@ -4391,7 +4483,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ مئة و٩ عشرات و٨ آحاد، فيُقرأ مائة وثمانية وتسعون.",
-            "page": "72"
+            "page": "71"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-20",
@@ -4407,7 +4499,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ مئات و٥ عشرات و٠ آحاد، فالعدد ٣٥٠.",
-            "page": "73"
+            "page": "71"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-21",
@@ -4423,7 +4515,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧ مئات و١ عشرة و٧ آحاد، فالعدد ٧١٧.",
-            "page": "73"
+            "page": "71"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-22",
@@ -4439,7 +4531,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ مئات و٣ عشرات و٣ آحاد، فيُقرأ ثلاثمائة وثلاثة وثلاثون.",
-            "page": "72"
+            "page": "71"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-23",
@@ -4455,7 +4547,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "لا توجد عشرات، فنكتب ٠ في خانة العشرات ويكون العدد ٢٠٤ أي مائتان وأربعة.",
-            "page": "74"
+            "page": "71"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-24",
@@ -4471,7 +4563,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣٠٠ + ٩٠ = ٣٩٠، و٤٠٠ أكبر من ٣٩٠، فنضع >.",
-            "page": "98"
+            "page": "99"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-25",
@@ -4487,7 +4579,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦٠ + ٤٠ = ١٠٠، فنتيجة العملية تساوي العدد، ونستخدم =.",
-            "page": "98"
+            "page": "99"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-26",
@@ -4503,7 +4595,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٢٠٠ + ٢٥٠ = ٤٥٠، و٥٠٠ أكبر منها، فنضع >.",
-            "page": "98"
+            "page": "99"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-27",
@@ -4519,7 +4611,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التكلفة = ١٢٠ + ٦٠ = ١٨٠ جنيهًا، و٢٠٠ أكبر من ١٨٠، فالمبلغ يكفي.",
-            "page": "98"
+            "page": "99"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-28",
@@ -4535,7 +4627,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣٠٠ + ٥٠ = ٣٥٠، فالجانبان متساويان ونستخدم =.",
-            "page": "98"
+            "page": "99"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-29",
@@ -4551,7 +4643,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٢٠٠ + ٦٠ = ٢٦٠، و٢٥٠ أصغر من ٢٦٠، فالجملة الصحيحة ٢٥٠ < ٢٠٠ + ٦٠.",
-            "page": "98"
+            "page": "99"
         },
         {
             "id": "math2-t1-concepts-u6-u١٠٠-concepts-30",
@@ -4567,7 +4659,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "علامة = تعني أن الطرفين متساويان، أي أن نتيجة العملية مساوية للعدد.",
-            "page": "98"
+            "page": "99"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-9",
@@ -4583,7 +4675,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ + ٤ = ١٢ نكتب ٢ ونحمل ١، و٥ + ٣ + ١ = ٩، و٨ تبقى ٨، فالناتج ٨٩٢.",
-            "page": "117"
+            "page": "115"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-10",
@@ -4599,7 +4691,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ أصغر من ٥ فنستلف من العشرات: ١٣ − ٥ = ٨، و٣ − ٧ لا يمكن فنستلف من المئات، فيكون الناتج ٦٨.",
-            "page": "117"
+            "page": "115"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-11",
@@ -4615,7 +4707,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٩ + ٤ = ١٣ نكتب ٣ ونحمل ١، و٣ + ١ + ١ = ٥، فالناتج ٤٥٣.",
-            "page": "118"
+            "page": "115"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-12",
@@ -4631,7 +4723,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٢ أصغر من ٧ فنستلف من العشرات: ١٢ − ٧ = ٥، والعشرات تصبح ٥، فالناتج ٥٥٥.",
-            "page": "118"
+            "page": "115"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-13",
@@ -4647,7 +4739,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٤ + ٨ = ١٢ نكتب ٢ ونحمل ١، و٥ + ٣ + ١ = ٩، فالناتج ٢٩٢ كتابًا.",
-            "page": "119"
+            "page": "115"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-14",
@@ -4663,7 +4755,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ أصغر من ٦ فنستلف من العشرات، فيكون ١١ − ٦ = ٥ والعشرات تصبح ٠، فالناتج ٩٠٥.",
-            "page": "119"
+            "page": "115"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-15",
@@ -4679,7 +4771,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ + ٩ = ١٠ نكتب ٠ ونحمل ١، و٠ + ٢ + ١ = ٣، فالناتج ٤٣٠.",
-            "page": "119"
+            "page": "115"
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-9",
@@ -4695,7 +4787,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ترتيب الأعداد في الجمع لا يغير الناتج، فيبقى ٤٨.",
-            "page": "120"
+            "page": "121"
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-10",
@@ -4711,7 +4803,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نجمع ما بين الأقواس أولًا: ١٤ + ٩ = ٢٣، ثم ٦ + ٢٣ = ٢٩.",
-            "page": "120"
+            "page": "121"
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-11",
@@ -4775,7 +4867,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "خاصية الجمع: تغيير ترتيب الأعداد لا يغير الناتج، مثل ٥ + ٣٤ = ٣٤ + ٥.",
-            "page": "120"
+            "page": "121"
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-15",
@@ -4791,7 +4883,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الأقواس تدل على أعداد يسهل حسابها أولًا، و١٢ + ٨ = ٢٠ ثم ٤ + ٢٠ = ٢٤.",
-            "page": "120"
+            "page": "121"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-26",
@@ -4807,7 +4899,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ + ٣ = ٩ في خانة الآحاد، و٣ + ٢ = ٥ في خانة العشرات، فالناتج ٥٩.",
-            "page": "20"
+            "page": "19"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-27",
@@ -4823,7 +4915,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ + ٨ = ٩، و٤ + ٢ = ٦، فالناتج ٦٩.",
-            "page": "20"
+            "page": "19"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-28",
@@ -4839,7 +4931,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ + ٣ = ٦ في الآحاد، و٥ + ٣ = ٨ في العشرات، فالناتج ٨٦.",
-            "page": "21"
+            "page": "19"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-29",
@@ -4855,7 +4947,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٠ + ٣ = ٣، و٧ + ٣ = ١٠ في خانة العشرات، فيصبح الناتج ١٠٣.",
-            "page": "21"
+            "page": "19"
         },
         {
             "id": "math2-t1-concepts-u2-u2-concepts-30",
@@ -4871,7 +4963,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ + ٠ = ٨، و٣ + ٥ = ٨، فالإجمالي ٨٨ كتابًا.",
-            "page": "21"
+            "page": "19"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-125",
