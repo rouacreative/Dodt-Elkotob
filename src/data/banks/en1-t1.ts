@@ -364,7 +364,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تقول مايا: I have ٢ sisters. أي لها أختان ص٤٣.",
-            "page": "43"
+            "page": "44"
         },
         {
             "id": "en1-922",
@@ -415,7 +415,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "قال علي في الحوار: There are ٣ books. أي ثلاثة كتب ص٥٢.",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-925",
@@ -449,7 +449,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "قال عمر: I have ٥ apples. أي خمس تفاحات ص٥٢.",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-927",
@@ -806,7 +806,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مفردات درس الغابة: lion, tiger, monkey, elephant, giraffe, snake (ص١٠٥).",
-            "page": "4"
+            "page": "104"
         },
         {
             "id": "en1-949",
@@ -823,7 +823,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "duck من درس المزرعة مش من مفردات الغابة (ص١٠٥).",
-            "page": "4"
+            "page": "104"
         },
         {
             "id": "en1-950",
@@ -840,7 +840,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المفردات ستة: lion, tiger, monkey, elephant, giraffe, snake (ص١٠٥).",
-            "page": "4"
+            "page": "104"
         },
         {
             "id": "en1-952",
@@ -1095,7 +1095,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كلمة play معناها يلعب، وهي من مفردات الدرس (ص٩ و١١).",
-            "page": "11"
+            "page": "8"
         },
         {
             "id": "en1-967",
@@ -1163,7 +1163,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٨ يعرض tomato ويكتب الحرف الأول t (ص١٥).",
-            "page": "15"
+            "page": "12"
         },
         {
             "id": "en1-971",
@@ -1180,7 +1180,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٨ فيه أربع كلمات: tomato, tiger, table, tree (ص١٥).",
-            "page": "15"
+            "page": "12"
         },
         {
             "id": "en1-972",
@@ -1231,7 +1231,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص١٤ فيها Tt مع صورة النمر وكلمة tiger (ص١٤).",
-            "page": "14"
+            "page": "12"
         },
         {
             "id": "en1-975",
@@ -1282,7 +1282,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٢ ص١٨ فيه: open your books.",
-            "page": "3"
+            "page": "17"
         },
         {
             "id": "en1-978",
@@ -1367,7 +1367,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "chair من أدوات الفصل، أما lion وtree وcow فليست في الفصل (ص١٧ و١٩).",
-            "page": "19"
+            "page": "17"
         },
         {
             "id": "en1-983",
@@ -1486,7 +1486,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٨ يطلب صورة تبدأ بـ Ii وأخرى تبدأ بـ Tt، وصورة الحشرة تبدأ بـ Ii (ص٢٤).",
-            "page": "24"
+            "page": "21"
         },
         {
             "id": "en1-990",
@@ -1622,7 +1622,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٣ ص٢٨ يطلب دائرة صور الحديقة، والفراشة منها.",
-            "page": "28"
+            "page": "26"
         },
         {
             "id": "en1-998",
@@ -1741,7 +1741,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١٠ يطلب كتابة الحرف الأول: nake ← snake (ص٣٣).",
-            "page": "33"
+            "page": "30"
         },
         {
             "id": "en1-1005",
@@ -1758,7 +1758,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الكلمات الأربع كلها تبدأ بحرف s: star, snake, spoon, spider (ص٣٣).",
-            "page": "33"
+            "page": "30"
         },
         {
             "id": "en1-1006",
@@ -1826,7 +1826,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٣٦ فيها: This is a circle.",
-            "page": "36"
+            "page": "34"
         },
         {
             "id": "en1-1010",
@@ -1860,7 +1860,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدائرة هي الشكل المستدير من أشكال الدرس (ص٣٦ و٣٧).",
-            "page": "37"
+            "page": "34"
         },
         {
             "id": "en1-1012",
@@ -1996,7 +1996,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٨ يطلب كتابة الحرف الأول: pple ← apple (ص٤١).",
-            "page": "41"
+            "page": "38"
         },
         {
             "id": "en1-1020",
@@ -2030,7 +2030,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٤٠ فيها الحرف A وتحته كلمة ant للتتبع.",
-            "page": "40"
+            "page": "38"
         },
         {
             "id": "en1-1022",
@@ -2047,7 +2047,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٩ يعرض كلمات ويطلب دائرة الحرف الأول، وant تبدأ بـ Aa (ص٤١).",
-            "page": "41"
+            "page": "38"
         },
         {
             "id": "en1-1023",
@@ -2081,7 +2081,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تقول مايا: I will show you pictures of my whole family (ص٤٣).",
-            "page": "43"
+            "page": "44"
         },
         {
             "id": "en1-1025",
@@ -2149,7 +2149,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "sister معناها الأخت، وهي الكلمة المؤنثة في الاختيارين (ص٤٥).",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "en1-1029",
@@ -2302,7 +2302,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥١ فيها صورة الأنف مع الحرف Nn، وnose من كلمات درس Nn.",
-            "page": "51"
+            "page": "47"
         },
         {
             "id": "en1-1038",
@@ -2319,7 +2319,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يقول علي: There is 1 sun (ص٥٢).",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-1039",
@@ -2353,7 +2353,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٣ فيها: There are 4 books.",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-1041",
@@ -2370,7 +2370,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٣ فيها: There is 1 butterfly.",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-1042",
@@ -2387,7 +2387,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٣ فيها: I see 5 birds.",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-1043",
@@ -2404,7 +2404,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٥ فيها صورة النجوم والاختيار بين ٣ و٥، والعدد خمسة.",
-            "page": "55"
+            "page": "52"
         },
         {
             "id": "en1-1044",
@@ -2421,7 +2421,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "عنوان الدرس Numbers From 1 to 5، والدرس يعرض الأعداد ١ إلى ٥ (ص٥٢ و٥٣).",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-1045",
@@ -2540,7 +2540,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٩ يطلب تتبع الحرف الأول: rum ← drum (ص٦٠).",
-            "page": "60"
+            "page": "56"
         },
         {
             "id": "en1-1052",
@@ -2557,7 +2557,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٩ فيها الحرف Dd وتحته كلمة dog للتتبع.",
-            "page": "59"
+            "page": "56"
         },
         {
             "id": "en1-1053",
@@ -2591,7 +2591,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "robot معناها الروبوت، وهي من كلمات درس Rr (ص٧٠).",
-            "page": "126"
+            "page": "70"
         },
         {
             "id": "en1-1055",
@@ -2727,7 +2727,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١١ يطلب تتبع الحرف الأول: nter ← enter (ص٧٤).",
-            "page": "74"
+            "page": "70"
         },
         {
             "id": "en1-1063",
@@ -2880,7 +2880,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٣ ص٧٧: I can hear with my ears.",
-            "page": "77"
+            "page": "75"
         },
         {
             "id": "en1-1072",
@@ -2897,7 +2897,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٤ ص٧٧: I can taste with my tongue.",
-            "page": "77"
+            "page": "75"
         },
         {
             "id": "en1-1073",
@@ -3101,7 +3101,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "البقرة والحصان هما الكبيران في الدرس، والبقرة من الصور الكبيرة (ص٨٦ و٨٨).",
-            "page": "88"
+            "page": "85"
         },
         {
             "id": "en1-1085",
@@ -3118,7 +3118,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "جملتان فيهما big: The cow is big وThe horse is big (ص٨٦).",
-            "page": "86"
+            "page": "85"
         },
         {
             "id": "en1-1086",
@@ -3203,7 +3203,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "grapes معناها العنب، وهي من كلمات درس Gg (ص٩٣).",
-            "page": "126"
+            "page": "89"
         },
         {
             "id": "en1-1091",
@@ -3237,7 +3237,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١٠ يطلب كتابة الحرف الناقص: ango ← mango (ص٩٣).",
-            "page": "93"
+            "page": "89"
         },
         {
             "id": "en1-1093",
@@ -3254,7 +3254,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١٠: rapes ← grapes (ص٩٣).",
-            "page": "93"
+            "page": "89"
         },
         {
             "id": "en1-1094",
@@ -3322,7 +3322,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يقول تامر بعد العد: There are 9 ducks (ص٩٤).",
-            "page": "95"
+            "page": "94"
         },
         {
             "id": "en1-1098",
@@ -3339,7 +3339,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٩٦ فيها: I can see 6 ducks.",
-            "page": "96"
+            "page": "94"
         },
         {
             "id": "en1-1099",
@@ -3356,7 +3356,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٩٦ فيها: I can see 10 stars.",
-            "page": "96"
+            "page": "94"
         },
         {
             "id": "en1-1100",
@@ -3373,7 +3373,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٩٦ فيها: I can see 7 birds.",
-            "page": "96"
+            "page": "94"
         },
         {
             "id": "en1-1101",
@@ -3390,7 +3390,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٩٦ فيها: I can see 8 pens.",
-            "page": "96"
+            "page": "94"
         },
         {
             "id": "en1-1102",
@@ -3407,7 +3407,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "عنوان الدرس Numbers From 6 to 10 (ص٩٤).",
-            "page": "95"
+            "page": "94"
         },
         {
             "id": "en1-1103",
@@ -3424,7 +3424,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٣ ص٩٥ يعرض الأعداد ٦ إلى ١٠.",
-            "page": "95"
+            "page": "94"
         },
         {
             "id": "en1-1104",
@@ -3441,7 +3441,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يعد من ٦ إلى ١٠، وبعد ٩ يجي ١٠ (ص٩٥).",
-            "page": "95"
+            "page": "94"
         },
         {
             "id": "en1-1105",
@@ -3458,7 +3458,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "خمسة أعداد: ٦ و٧ و٨ و٩ و١٠ (ص٩٥).",
-            "page": "95"
+            "page": "94"
         },
         {
             "id": "en1-1106",
@@ -3509,7 +3509,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "olive معناها الزيتونة، وهي من كلمات درس Oo (ص٩٨).",
-            "page": "126"
+            "page": "98"
         },
         {
             "id": "en1-1109",
@@ -3611,7 +3611,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١٠ ص١٠٢: ostrich تبدأ بحرف o.",
-            "page": "102"
+            "page": "98"
         },
         {
             "id": "en1-1115",
@@ -3696,7 +3696,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفيل له أربع أرجل، والقرد له اثنتان كما في الدرس (ص١٠٤ و١٠٧).",
-            "page": "107"
+            "page": "104"
         },
         {
             "id": "en1-1120",
@@ -3747,7 +3747,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ball معناها الكرة، وهي من كلمات درس Bb (ص١٠٨).",
-            "page": "126"
+            "page": "108"
         },
         {
             "id": "en1-1123",
@@ -3866,7 +3866,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١٠ يطلب تتبع الحرف الأول: ike ← bike (ص١١٢).",
-            "page": "112"
+            "page": "108"
         },
         {
             "id": "en1-1130",
@@ -4053,7 +4053,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ١٠ يطلب كتابة الحرف الناقص: nlock ← unlock (ص١٢١).",
-            "page": "121"
+            "page": "117"
         },
         {
             "id": "en1-1141",
@@ -4155,7 +4155,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الحروف a-s-t تكوّن كلمة sun من درس الحرف Ss (ص٣٠ و٦٣).",
-            "page": "63"
+            "page": "61"
         },
         {
             "id": "en1-1147",
@@ -4172,7 +4172,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "tomato تبدأ بحرف Tt (ص١٢ و٦٣).",
-            "page": "63"
+            "page": "61"
         },
         {
             "id": "en1-1148",
@@ -4189,7 +4189,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "pizza تبدأ بحرف Pp (ص٤٩ و٦٣).",
-            "page": "63"
+            "page": "61"
         },
         {
             "id": "en1-1149",
@@ -4206,7 +4206,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "البقرة حيوان مزرعة وليست من أدوات الفصل (ص١٧ و٦٤).",
-            "page": "64"
+            "page": "61"
         },
         {
             "id": "en1-1150",
@@ -4223,7 +4223,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الزهرة من مفردات الحديقة في الوحدة الثانية (ص٢٧ و٦٤).",
-            "page": "64"
+            "page": "61"
         },
         {
             "id": "en1-1151",
@@ -4308,7 +4308,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "I can hear with my ears (ص٧٦ و١٢٣).",
-            "page": "123"
+            "page": "122"
         },
         {
             "id": "en1-1156",
@@ -4325,7 +4325,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الوحدة الخامسة: The cow gives us milk (ص٨٤ و١٢٣).",
-            "page": "123"
+            "page": "122"
         },
         {
             "id": "en1-1157",
@@ -4359,7 +4359,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٦ ص١٢٤ فيه الأعداد ٨ و٦ و١٠.",
-            "page": "124"
+            "page": "122"
         },
         {
             "id": "en1-1159",
@@ -4376,7 +4376,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٩ يطلب كتابة الحرف الأول: oat ← goat (ص١٢٥).",
-            "page": "125"
+            "page": "122"
         },
         {
             "id": "en1-1160",
@@ -4393,7 +4393,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٩: ocket ← rocket (ص١٢٥).",
-            "page": "125"
+            "page": "122"
         },
         {
             "id": "en1-1161",
@@ -4425,7 +4425,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٣ ص١٠: Trace the following lines، أي تتبّع الخطوط بالقلم. (ص١٠)",
-            "page": "10"
+            "page": "8"
         },
         {
             "id": "en1-1163",
@@ -4441,7 +4441,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "كلمات نشاط ٥ ص١١ خمس: friends, goodbye, play, shake hands, hello. (ص١١)",
-            "page": "11"
+            "page": "8"
         },
         {
             "id": "en1-1164",
@@ -4473,7 +4473,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "صندوق المفردات ص٩ فيه: My name is Hana. وهي الجملة التي تعرّف بها هنا بنفسها. (ص٩)",
-            "page": "9"
+            "page": "8"
         },
         {
             "id": "en1-1166",
@@ -4521,7 +4521,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نشاط ٤ ص١٩ يميّز بين التعليمة والصورة، والتعليمة open your books معناها افتحوا كتبكم. (ص١٩)",
-            "page": "19"
+            "page": "17"
         },
         {
             "id": "en1-1169",
@@ -4553,7 +4553,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٥ ص٢٠ يطلب التأشير على الصورة المطابقة، والقلم pencil هو ما نكتب به. (ص٢٠)",
-            "page": "20"
+            "page": "17"
         },
         {
             "id": "en1-1171",
@@ -4601,7 +4601,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٢٧ فيها: The butterfly is flying، وفي الحوار: flying near the tree. (ص٢٧)",
-            "page": "27"
+            "page": "26"
         },
         {
             "id": "en1-1174",
@@ -4617,7 +4617,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الحديقة فيها grass, tree, butterfly, flower, bird, sky، أما desk فمن أدوات الفصل. (ص٢٨)",
-            "page": "28"
+            "page": "26"
         },
         {
             "id": "en1-1175",
@@ -4681,7 +4681,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٣٦ فيها: What color is the square? والجواب: The square is blue. (ص٣٦)",
-            "page": "37"
+            "page": "34"
         },
         {
             "id": "en1-1179",
@@ -4697,7 +4697,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نشاط ٤ ص٣٧ يعرض الكلمات: square, rectangle, triangle, circle مع الصور. (ص٣٧)",
-            "page": "37"
+            "page": "34"
         },
         {
             "id": "en1-1180",
@@ -4729,7 +4729,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تقول سارة: This is my father، ثم This is my mother، فالأب أولًا. (ص٤٣)",
-            "page": "43"
+            "page": "44"
         },
         {
             "id": "en1-1182",
@@ -4745,7 +4745,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في الحوار: I have 1 brother، أي أخ واحد. (ص٤٣)",
-            "page": "43"
+            "page": "44"
         },
         {
             "id": "en1-1183",
@@ -4761,7 +4761,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تقول سارة: Can you show me their pictures? فتوافق مايا وتعرض صور عائلتها كلها. (ص٤٣)",
-            "page": "43"
+            "page": "44"
         },
         {
             "id": "en1-1184",
@@ -4793,7 +4793,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٤ ص٤٥ يقارن (sister - brother)، والصورة التي تظهر بنتًا نختار لها sister. (ص٤٥)",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "en1-1186",
@@ -4857,7 +4857,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٣ فيها: There is 1 butterfly، أي فراشة واحدة. (ص٥٣)",
-            "page": "53"
+            "page": "52"
         },
         {
             "id": "en1-1190",
@@ -4873,7 +4873,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٦ ص٥٥: Trace the numbers (1 - 5). (ص٥٥)",
-            "page": "55"
+            "page": "52"
         },
         {
             "id": "en1-1191",
@@ -4953,7 +4953,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٥ ص٦٩: Draw the missing parts of the face، أي ارسم أجزاء الوجه الناقصة. (ص٦٩)",
-            "page": "69"
+            "page": "66"
         },
         {
             "id": "en1-1196",
@@ -5001,7 +5001,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٧٦ فيها: I can taste with my tongue، أي نتذوق باللسان. (ص٧٦)",
-            "page": "76"
+            "page": "75"
         },
         {
             "id": "en1-1199",
@@ -5065,7 +5065,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٨٦ فيها: The cow is big، أي البقرة كبيرة. (ص٨٦)",
-            "page": "86"
+            "page": "85"
         },
         {
             "id": "en1-1203",
@@ -5097,7 +5097,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٥ ص٨٨ يعرض كلمات حيوانات المزرعة: cow, horse, duck, chicken. (ص٨٨)",
-            "page": "88"
+            "page": "85"
         },
         {
             "id": "en1-1205",
@@ -5113,7 +5113,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "حيوانات الحوار أربعة: cow, duck, horse, chicken. (ص٨٥)",
-            "page": "94"
+            "page": "85"
         },
         {
             "id": "en1-1206",
@@ -5161,7 +5161,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٤ ص٩٦ فيه: I can see 10 stars، أي عشر نجوم. (ص٩٦)",
-            "page": "96"
+            "page": "94"
         },
         {
             "id": "en1-1209",
@@ -5193,7 +5193,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نشاط ٣ ص٩٥ يبدأ بالعدد ٦ ثم ٧ ثم ٨ ثم ٩ ثم ١٠. (ص٩٥)",
-            "page": "95"
+            "page": "94"
         },
         {
             "id": "en1-1211",
@@ -5241,7 +5241,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "يقول عمر: I see an elephant and a giraffe too، أي فيلًا وزرافة. (ص١٠٤)",
-            "page": "85"
+            "page": "104"
         },
         {
             "id": "en1-1214",
@@ -5257,7 +5257,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نشاط ٤ ص١٠٦ يعرض كلمات: snake, tiger, giraffe, elephant مع صورها. (ص١٠٦)",
-            "page": "106"
+            "page": "104"
         },
         {
             "id": "en1-1215",
@@ -5289,7 +5289,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في نهاية الحوار تقول هنا: I love pets، أي أنا أحب الحيوانات الأليفة. (ص١١٣)",
-            "page": "113"
+            "page": "114"
         },
         {
             "id": "en1-1217",
@@ -5305,7 +5305,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "يقول علي: The bird is in the cage، أي العصفور داخل القفص. (ص١١٣)",
-            "page": "113"
+            "page": "114"
         },
         {
             "id": "en1-1218",
@@ -5321,7 +5321,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في نهاية الحوار: The turtle is under the table، أي السلحفاة تحت الطاولة. (ص١١٣)",
-            "page": "113"
+            "page": "114"
         },
         {
             "id": "en1-1219",
@@ -5513,7 +5513,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ball تبدأ بحرف Bb من درس الحروف ص١٠٨، ونشاط ٢ ص١٢٢ يطلب كتابة الحرف الأول للصورة. (ص١٢٢)",
-            "page": "125"
+            "page": "122"
         },
         {
             "id": "en1-1231",
@@ -5581,7 +5581,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "tiger وtree تبدأان بحرف Tt، أما sun فتبدأ بحرف Ss وapple بحرف Aa وink بحرف Ii. (ص١٥)",
-            "page": "15"
+            "page": "12"
         },
         {
             "id": "en1-1235",
@@ -5598,7 +5598,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النشاط ٧ ص١٥ يعرض حرفي t وi لكل صورة، وصورة النمر tiger تبدأ بحرف t. (ص١٥)",
-            "page": "15"
+            "page": "12"
         },
         {
             "id": "en1-1236",
@@ -5666,7 +5666,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كل كلمات الدرس تبدأ بحرف Ii: in وill وink وinsect، ومنها ink وill. (ص٢١)",
-            "page": "74"
+            "page": "21"
         },
         {
             "id": "en1-1240",
@@ -5734,7 +5734,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النشاط ٧ ص٣٢ يطلب تلوين الصور التي تبدأ بحرف Ss، وصورة الشمس sun تبدأ بهذا الحرف. (ص٣٢)",
-            "page": "33"
+            "page": "30"
         },
         {
             "id": "en1-1244",
@@ -5751,7 +5751,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "spider وsnake تبدأان بحرف Ss، أما apple فبحرف Aa وtiger بحرف Tt وink بحرف Ii. (ص٣١)",
-            "page": "33"
+            "page": "30"
         },
         {
             "id": "en1-1245",
@@ -5836,7 +5836,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "axe وarrow تبدأان بحرف Aa، أما sun فبحرف Ss وtiger بحرف Tt وink بحرف Ii. (ص٣٨)",
-            "page": "41"
+            "page": "38"
         },
         {
             "id": "en1-1250",
@@ -5853,7 +5853,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النشاط ٩ ص٤١ فيه أربع صور: apple وtiger وaxe وink، والتي تبدأ بحرف Aa صورتان فقط: apple وaxe، فالإجابة ٢. (ص٤١)",
-            "page": "74"
+            "page": "38"
         },
         {
             "id": "en1-1251",
@@ -5921,7 +5921,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "parrot وpencil تبدأان بحرف Pp، أما nose وnet وnail فتبدأ بحرف Nn. (ص٤٩)",
-            "page": "74"
+            "page": "47"
         },
         {
             "id": "en1-1255",
@@ -6006,7 +6006,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "drum وdog تبدأان بحرف Dd، أما hat وhouse وhair فتبدأ بحرف Hh. (ص٥٨)",
-            "page": "60"
+            "page": "56"
         },
         {
             "id": "en1-1260",
@@ -6040,7 +6040,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كلمة elbow تبدأ بحرف e، وهي آخر كلمة في نشاط التتبع ص٧٤. (ص٧٤)",
-            "page": "74"
+            "page": "70"
         },
         {
             "id": "en1-1262",
@@ -6176,7 +6176,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "cat وcup تبدأان بحرف Cc، أما king وkite وkey فتبدأ بحرف Kk. (ص٧٩)",
-            "page": "74"
+            "page": "79"
         },
         {
             "id": "en1-1270",
@@ -6261,7 +6261,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "mango وmilk تبدأان بحرف Mm، أما goat وgirl وguitar فتبدأ بحرف Gg. (ص٩٠)",
-            "page": "93"
+            "page": "89"
         },
         {
             "id": "en1-1275",
@@ -6346,7 +6346,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "fish وfork تبدأان بحرف Ff، أما olive وon وostrich فتبدأ بحرف Oo. (ص١٠٠)",
-            "page": "102"
+            "page": "98"
         },
         {
             "id": "en1-1280",
@@ -6431,7 +6431,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "lamp وleaf تبدأان بحرف Ll، أما ball وbike وboy فتبدأ بحرف Bb. (ص١١٠)",
-            "page": "74"
+            "page": "108"
         },
         {
             "id": "en1-1285",
@@ -6516,7 +6516,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "jar وjacket تبدأان بحرف Jj، أما up وunder وumbrella فتبدأ بحرف Uu. (ص١١٩)",
-            "page": "121"
+            "page": "117"
         },
         {
             "id": "en1-1290",
