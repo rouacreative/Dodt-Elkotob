@@ -59,6 +59,8 @@ const TYPES = new Set(['mcq', 'tf', 'fill', 'match', 'order']);
 const TYPE_ALIASES = { true_false: 'tf', truefalse: 'tf', boolean: 'tf', fill_blank: 'fill', fillblank: 'fill', blank: 'fill', matching: 'match', pairs: 'match', ordering: 'order', sort: 'order' };
 const normalizeType = (t) => { const v = String(t || 'mcq').trim().toLowerCase().replace(/[ -]/g, '_'); return TYPE_ALIASES[v] || v; };
 const isFilled = (v) => typeof v === 'string' && v.trim() !== '';
+// مقارنة أرقام الصفحات بغض النظر عن شكل الأرقام (٤٧ = 47)
+const digitsOf = (v) => String(v === undefined || v === null ? '' : v).replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/[^0-9]/g, '');
 
 // قواعد كل نوع. بترجع رسالة المشكلة أو null.
 function typeProblem(q) {
@@ -73,8 +75,7 @@ function typeProblem(q) {
     }
     if (type === 'tf') {
         if (typeof q.answer !== 'boolean') return 'إجابة صح/خطأ لازم true/false';
-        if (q.fix !== undefined && !isFilled(q.fix)) return 'حقل التصحيح فاضي';
-        if (q.answer === false && !isFilled(q.fix)) return 'جملة غلط من غير تصحيح (fix)';
+        if (q.fix !== undefined && q.fix !== null && !isFilled(q.fix) && q.answer === false) return 'جملة غلط من غير تصحيح (fix)';
         return null;
     }
     if (type === 'fill') {
@@ -105,13 +106,13 @@ function typeProblem(q) {
 }
 
 // تحويل سؤال JSON لشكل السؤال الداخلي (mcq بيفضل على الحقول العادية، والباقي في training)
-function toInternal(q) {
+function toInternal(q, bankPage) {
     const type = normalizeType(q.type);
     const base = {
         id: q.id,
         unit: q.unit,
         lesson: q.lesson,
-        page: q.page,
+        page: bankPage !== null && bankPage !== undefined ? bankPage : q.page,
         level: q.level,
         topic: q.topic,
         text: q.text,
@@ -153,6 +154,7 @@ for (const file of files) {
         let ok = 0;
         const bad = [];
         const byType = { mcq: 0, tf: 0, fill: 0, match: 0, order: 0 };
+        const good = [];
         for (const q of questions) {
             const key = (q.unit || '') + '||' + (q.lesson || '');
             const problem = typeProblem(q);
@@ -162,14 +164,16 @@ for (const file of files) {
             if (bankIds.has(q.id)) { bad.push(q.id + ': id موجود في بنك المنهج'); continue; }
             if (trainingIds.has(q.id)) { bad.push(q.id + ': id مكرر في بنك التدريب'); continue; }
             const bankPage = lessons.get(key);
-            if (bankPage !== null && q.page !== undefined && String(q.page) !== bankPage) { bad.push(q.id + ': صفحة ' + q.page + ' بدل ' + bankPage); continue; }
+            if (bankPage !== null && q.page !== undefined && digitsOf(q.page) !== digitsOf(bankPage)) { bad.push(q.id + ': صفحة ' + q.page + ' بدل ' + bankPage); continue; }
             trainingIds.add(q.id);
             byType[normalizeType(q.type)]++;
+            good.push(q);
             ok++;
         }
-        if (bad.length) { problems += bad.length; console.log('✗ ' + file + ' — ' + bankId + ': ' + bad.length + ' مشكلة\n  ' + bad.slice(0, 12).join('\n  ')); }
+        // ملف فيه أي مشكلة مبيتدمجش خالص — مفيش كتابة نصّية
+        if (bad.length) { problems += bad.length; console.log('✗ ' + file + ' — ' + bankId + ': ' + bad.length + ' مشكلة (الملف اترفض)\n  ' + bad.slice(0, 12).join('\n  ')); continue; }
         if (!perBank.has(bankId)) perBank.set(bankId, []);
-        perBank.get(bankId).push({ bankId, unit: set.unit || '', questions: questions.map(toInternal) });
+        perBank.get(bankId).push({ bankId, unit: set.unit || '', questions: good.map((q) => toInternal(q, lessons.get((q.unit || '') + '||' + (q.lesson || '')))) });
         console.log('• ' + bankId + ' / ' + (set.unit || '—') + ': ' + ok + ' سؤال سليم من ' + questions.length
             + ' (mcq ' + byType.mcq + ' · tf ' + byType.tf + ' · fill ' + byType.fill + ' · match ' + byType.match + ' · order ' + byType.order + ')');
     }

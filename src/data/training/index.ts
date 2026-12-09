@@ -1,11 +1,13 @@
 // بنك التدريب: أسئلة مولّدة من كتاب الطالب، منفصلة تمامًا عن بنوك المنهج.
 // ملف لكل بنك، وده الفهرس اللي بيجمعهم. متعدّلش بإيدك — استخدم scripts/merge-training.mjs.
 import type { Question } from '../types';
-import { SETS as sets0 } from './history3s-t1';
+import { SETS as sets0 } from './chem3s-t1';
+import { SETS as sets1 } from './eng3s-t1';
+import { SETS as sets2 } from './history3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
