@@ -1694,6 +1694,7 @@ export const bank: Bank = {
         },
         {
             "id": "ictp1-1100",
+            "page": "82",
             "unit": "الفصل الأول: البرامج والتطبيقات الرقمية",
             "lesson": "الدرس التاسع: النماذج والاستعلامات (Forms & Queries)",
             "topic": "الدرس التاسع",
@@ -1795,6 +1796,7 @@ export const bank: Bank = {
         },
         {
             "id": "ictp1-1106",
+            "page": "99",
             "unit": "الفصل الأول: البرامج والتطبيقات الرقمية",
             "lesson": "الدرس العاشر: مشروعك الرقمي (Your Digital Project)",
             "topic": "الدرس العاشر",
@@ -1930,6 +1932,7 @@ export const bank: Bank = {
         },
         {
             "id": "ictp1-1114",
+            "page": "99",
             "unit": "الفصل الأول: البرامج والتطبيقات الرقمية",
             "lesson": "الدرس العاشر: مشروعك الرقمي (Your Digital Project)",
             "topic": "الدرس العاشر",
