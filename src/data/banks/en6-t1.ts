@@ -164,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-910",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Present Simple",
@@ -180,6 +181,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-911",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Present Simple",
@@ -264,6 +266,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-916",
+            "page": "٢٦",
             "unit": "Unit 2: Our Nature",
             "lesson": "Language in Use: Present Continuous",
             "topic": "Present Continuous",
@@ -365,6 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-922",
+            "page": "٥٨",
             "unit": "Unit 4: Resources Around Us",
             "lesson": "Let's Use Energy Wisely",
             "topic": "Modal verbs",
@@ -704,6 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-942",
+            "page": "١٦",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "A Day in My School",
             "topic": "مفردات: رسمي وغير رسمي",
@@ -975,6 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-958",
+            "page": "٧٦",
             "unit": "Unit 5: Made in Egypt",
             "lesson": "The Bundle of Sticks",
             "topic": "قراءة: قصة",
@@ -1115,7 +1121,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المعماري (architect) هو اللي بيصمم المباني (ص٣٧).",
-            "id": "en6-t1-966"
+            "id": "en6-t1-966",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1130,7 +1137,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الترزي (tailor) هو اللي بيعمل ويصلح الهدوم (ص٣٧).",
-            "id": "en6-t1-967"
+            "id": "en6-t1-967",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1161,7 +1169,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "عمال النظافة (street cleaners) هما اللي بيحافظوا على نظافة الشوارع وجمال المدينة (ص٣٩).",
-            "id": "en6-t1-969"
+            "id": "en6-t1-969",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1192,7 +1201,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الميكانيكي بيصلح العربيات والمركبات (vehicles) (ص٣٩).",
-            "id": "en6-t1-971"
+            "id": "en6-t1-971",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1447,7 +1457,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الشوك حاد (sharp) وعشان كده مش ممكن نلمسه (ص٤٢).",
-            "id": "en6-t1-987"
+            "id": "en6-t1-987",
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1462,7 +1473,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "التعريف بيقول إن البتلات هي الأجزاء الناعمة الملونة اللي بتحيط بمركز الزهرة (ص٤٢).",
-            "id": "en6-t1-988"
+            "id": "en6-t1-988",
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1477,7 +1489,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "peck بتحصل بمنقار الطاير (ص٤٢).",
-            "id": "en6-t1-989"
+            "id": "en6-t1-989",
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -2090,7 +2103,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "فادي بيقول إن مادته المفضلة هي التربية الرياضية P.E. (ص١٦).",
-            "id": "en6-t1-1028"
+            "id": "en6-t1-1028",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2169,7 +2183,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "فادي بيحب يتعلم استخدام الكمبيوتر في الحصة (ص١٦).",
-            "id": "en6-t1-1033"
+            "id": "en6-t1-1033",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2216,7 +2231,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "typical معناها normal يعني عادي (ص١٧).",
-            "id": "en6-t1-1036"
+            "id": "en6-t1-1036",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2231,7 +2247,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "chat معناها talk يعني يتكلم (ص١٧).",
-            "id": "en6-t1-1037"
+            "id": "en6-t1-1037",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2246,7 +2263,8 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "try my best معناها work hard يعني يبذل مجهود (ص١٧).",
-            "id": "en6-t1-1038"
+            "id": "en6-t1-1038",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2293,7 +2311,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "strength معناها القوة، يعني being strong (ص٧٦).",
-            "id": "en6-t1-1041"
+            "id": "en6-t1-1041",
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2580,7 +2599,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المصريين القدماء بنوا معابد جنب النيل (ص٢٨).",
-            "id": "en6-t1-1059"
+            "id": "en6-t1-1059",
+            "page": "٢٨"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -2659,7 +2679,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النجارين بيعملوا الأثاث في دمياط (ص٨).",
-            "id": "en6-t1-1064"
+            "id": "en6-t1-1064",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2674,7 +2695,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الـ souvenir هي حاجة بتشتريها عشان تفتكر بيها المكان اللي زرته، زي اللي بنشتريه من خان الخليلي (ص٨).",
-            "id": "en6-t1-1065"
+            "id": "en6-t1-1065",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2689,7 +2711,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بناخد صور بالكاميرا، يعني take photos (ص٨).",
-            "id": "en6-t1-1066"
+            "id": "en6-t1-1066",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2736,7 +2759,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "بنقول play music يعني يعزف موسيقى (ص٨).",
-            "id": "en6-t1-1069"
+            "id": "en6-t1-1069",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2767,7 +2791,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جنب الشاطئ في راس محمد في أشجار المانجروف (mangrove trees) (ص١١).",
-            "id": "en6-t1-1071"
+            "id": "en6-t1-1071",
+            "page": "١٠"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2782,7 +2807,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الناس بتروح راس محمد عشان تعوم وتعمل snorkel، يعني تعوم بقناع وأنبوبة وتشوف تحت المية (ص١١).",
-            "id": "en6-t1-1072"
+            "id": "en6-t1-1072",
+            "page": "١٠"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2925,7 +2951,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الجملة الصحيحة بتبني المضارع المستمر من am/is/are + الفعل + ing، يعني She is reading a book now (ص٢٦).",
-            "id": "en6-t1-1081"
+            "id": "en6-t1-1081",
+            "page": "٢٦"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -3084,7 +3111,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد did في السؤال بنستخدم المصدر بدون إضافات، يعني finish مش finished (ص٧٥).",
-            "id": "en6-t1-1091"
+            "id": "en6-t1-1091",
+            "page": "٧٥"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -3114,7 +3142,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد can يأتي الفعل في مصدره: take photos (ص٨).",
-            "id": "en6-t1-1093"
+            "id": "en6-t1-1093",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3143,7 +3172,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من يجعل الأثاث نجار carpenter، والدرس يقول Carpenters make furniture in Damietta (ص٨).",
-            "id": "en6-t1-1095"
+            "id": "en6-t1-1095",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3157,7 +3187,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من أنشطة الدرس: buy souvenirs وmake furniture وplay music وwalk to a small museum وvisit ancient sites وtake photos (ص٨).",
-            "id": "en6-t1-1096"
+            "id": "en6-t1-1096",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3186,7 +3217,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ancient تعني قديم جدًا، والدرس يتحدث عن visit ancient sites أي زيارة المواقع الأثرية القديمة (ص٨).",
-            "id": "en6-t1-1098"
+            "id": "en6-t1-1098",
+            "page": "٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3275,7 +3307,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "يقول فادي: my favorite subject is P.E. (ص١٦).",
-            "id": "en6-t1-1104"
+            "id": "en6-t1-1104",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3349,7 +3382,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: typical = normal أي عادي/معتاد (ص١٧).",
-            "id": "en6-t1-1109"
+            "id": "en6-t1-1109",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3363,7 +3397,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: chat = talk أي يتحدث (ص١٧).",
-            "id": "en6-t1-1110"
+            "id": "en6-t1-1110",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3377,7 +3412,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين المطابقة: try my best = work hard أي أبذل قصارى جهدي (ص١٧).",
-            "id": "en6-t1-1111"
+            "id": "en6-t1-1111",
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3436,7 +3472,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بداية الإيميل: Hi Mark, وهي تحية غير رسمية لصديق (ص١٦).",
-            "id": "en6-t1-1115"
+            "id": "en6-t1-1115",
+            "page": "١٦"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -3660,7 +3697,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النفي بـ can هو can't أو cannot + الفعل في مصدره، فالصواب: She cannot walk to school (ص٤١).",
-            "id": "en6-t1-1130"
+            "id": "en6-t1-1130",
+            "page": "٤١"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3674,7 +3712,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الصيغة الكاملة: am/is/are + able to + الفعل في مصدره (ص٤١).",
-            "id": "en6-t1-1131"
+            "id": "en6-t1-1131",
+            "page": "٤١"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3778,7 +3817,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: architect هو من يصمم المباني (ص٣٧).",
-            "id": "en6-t1-1138"
+            "id": "en6-t1-1138",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3792,7 +3832,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: tailor هو من يصنع الملابس ويصلحها (ص٣٧).",
-            "id": "en6-t1-1139"
+            "id": "en6-t1-1139",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3806,7 +3847,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: delivery person هو من يوصل الطلبات إلى البيوت (ص٣٧).",
-            "id": "en6-t1-1140"
+            "id": "en6-t1-1140",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3850,7 +3892,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: الميكانيكي يصلح السيارات والمحركات (ص٣٧-٣٨).",
-            "id": "en6-t1-1143"
+            "id": "en6-t1-1143",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3864,7 +3907,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من مهن الدرس: ضابط المرور ينظم حركة السير على الطريق (ص٣٧-٣٨).",
-            "id": "en6-t1-1144"
+            "id": "en6-t1-1144",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3878,7 +3922,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مهن الدرس: paramedic وarchitect وwater resources engineer وmechanic وtailor وdelivery person وstreet cleaner وtraffic officer، وليس الممثل (ص٣٧-٣٨).",
-            "id": "en6-t1-1145"
+            "id": "en6-t1-1145",
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4163,7 +4208,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من صور الدرس، الـ paramedic هو اللي بيساعد المصابين وينقلهم في الإسعاف (ص٣٧).",
-            "id": "en6-t1-1164"
+            "id": "en6-t1-1164",
+            "page": "٣٧"
         },
         {
             "id": "en6-t1-1165",
