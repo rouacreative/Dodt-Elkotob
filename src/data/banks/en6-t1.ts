@@ -62,7 +62,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-904",
-            "page": "١١",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Reading",
@@ -79,7 +79,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-905",
-            "page": "١١",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Reading",
@@ -96,7 +96,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-906",
-            "page": "١١",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Reading",
@@ -113,7 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-907",
-            "page": "١١",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Reading",
@@ -130,7 +130,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-908",
-            "page": "١٣",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Present Simple",
@@ -147,7 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-909",
-            "page": "١١",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Present Simple",
@@ -198,7 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-912",
-            "page": "١٣",
+            "page": "١٠",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "Lesson 2: Ras Mohamed National Park",
             "topic": "Present Simple",
@@ -232,7 +232,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-914",
-            "page": "٢٤",
+            "page": "٢٦",
             "unit": "Unit 2: Our Nature",
             "lesson": "Language in Use: Present Continuous",
             "topic": "Present Continuous",
@@ -351,7 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-921",
-            "page": "٦٠",
+            "page": "٥٨",
             "unit": "Unit 4: Resources Around Us",
             "lesson": "Let's Use Energy Wisely",
             "topic": "Modal verbs",
@@ -385,7 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-923",
-            "page": "٦٠",
+            "page": "٥٨",
             "unit": "Unit 4: Resources Around Us",
             "lesson": "Let's Use Energy Wisely",
             "topic": "Modal verbs",
@@ -402,7 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-924",
-            "page": "٦٠",
+            "page": "٥٨",
             "unit": "Unit 4: Resources Around Us",
             "lesson": "Let's Use Energy Wisely",
             "topic": "Modal verbs",
@@ -419,7 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-925",
-            "page": "٦٠",
+            "page": "٥٨",
             "unit": "Unit 4: Resources Around Us",
             "lesson": "Let's Use Energy Wisely",
             "topic": "Modal verbs",
@@ -436,7 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-926",
-            "page": "٥٩",
+            "page": "٥٨",
             "unit": "Unit 4: Resources Around Us",
             "lesson": "Let's Use Energy Wisely",
             "topic": "Vocabulary",
@@ -453,7 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-927",
-            "page": "٥٩",
+            "page": "٥٨",
             "unit": "Unit 4: Resources Around Us",
             "lesson": "Let's Use Energy Wisely",
             "topic": "Vocabulary",
@@ -674,7 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-940",
-            "page": "١٧",
+            "page": "١٦",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "A Day in My School",
             "topic": "قراءة: بريد إلكتروني",
@@ -691,7 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-941",
-            "page": "١٧",
+            "page": "١٦",
             "unit": "Unit 1: Amazing places in Egypt",
             "lesson": "A Day in My School",
             "topic": "قراءة: بريد إلكتروني",
@@ -725,7 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-943",
-            "page": "٢٩",
+            "page": "٢٧",
             "unit": "Unit 2: Our Nature",
             "lesson": "The Wonderful Nile River",
             "topic": "قراءة: معلومات",
@@ -742,7 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-944",
-            "page": "٢٨",
+            "page": "٢٧",
             "unit": "Unit 2: Our Nature",
             "lesson": "The Wonderful Nile River",
             "topic": "قراءة: معلومات",
@@ -759,7 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-945",
-            "page": "٢٩",
+            "page": "٢٧",
             "unit": "Unit 2: Our Nature",
             "lesson": "The Wonderful Nile River",
             "topic": "قراءة: معلومات",
@@ -776,7 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-946",
-            "page": "٢٨",
+            "page": "٢٧",
             "unit": "Unit 2: Our Nature",
             "lesson": "The Wonderful Nile River",
             "topic": "قراءة: معلومات",
@@ -810,7 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-948",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Community Builders",
             "lesson": "Jobs that Help the Community",
             "topic": "استماع/قراءة: حوار",
@@ -827,7 +827,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-949",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Community Builders",
             "lesson": "Jobs that Help the Community",
             "topic": "استماع/قراءة: حوار",
@@ -844,7 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-950",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Community Builders",
             "lesson": "Jobs that Help the Community",
             "topic": "استماع/قراءة: حوار",
@@ -912,7 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-954",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "Unit 3: Community Builders",
             "lesson": "The Proud Rose",
             "topic": "قراءة: قصة",
@@ -963,7 +963,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-957",
-            "page": "٧٧",
+            "page": "٧٦",
             "unit": "Unit 5: Made in Egypt",
             "lesson": "The Bundle of Sticks",
             "topic": "قراءة: قصة",
@@ -1155,7 +1155,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "موظف التوصيل (delivery person) هو اللي بيوصل الأكل والطرود (ص٣٧–٣٩).",
             "id": "en6-t1-968",
-            "page": "٣٩"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1187,7 +1187,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "مهندسو الموارد المائية (water resources engineers) بيتأكدوا إن الناس بتوصلها مياه نظيفة (ص٣٩).",
             "id": "en6-t1-970",
-            "page": "٣٩"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1219,7 +1219,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "شرطي المرور بيساعد الناس تعدي الشارع (ص٣٩).",
             "id": "en6-t1-972",
-            "page": "٣٩"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1235,7 +1235,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الترزي هو اللي صلح الفستان القديم (ص٣٩).",
             "id": "en6-t1-973",
-            "page": "٣٩"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1251,7 +1251,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "المسعف (paramedic) بيساعد الناس في الحالات الطارئة (emergency) (ص٣٩).",
             "id": "en6-t1-974",
-            "page": "٣٩"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1267,7 +1267,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "عمال النظافة بيساعدوا المدينة تفضل جميلة (ص٣٩).",
             "id": "en6-t1-975",
-            "page": "٣٩"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1283,7 +1283,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "الدرس بيقول إن كل وظيفة مهمة (important) وليها قيمة (ص٣٩).",
             "id": "en6-t1-976",
-            "page": "٣٩"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1443,7 +1443,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "تمرين ص٤٢ بيقول إن الصبار بينمو في الصحراء (ص٤٢).",
             "id": "en6-t1-986",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1523,7 +1523,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "القصة بتقول إن الوردة كانت فخورة بشكلها وافتكرت إنها أهم نبتة في الصحراء (ص٤٣).",
             "id": "en6-t1-991",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1539,7 +1539,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "القصة بتوصف الصبار إنه قديم وخشن ومغطى بشوك طويل حاد ومفيهوش زهور (ص٤٣).",
             "id": "en6-t1-992",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1555,7 +1555,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الوردة كانت بتتريق على الصبار وتقوله إنه قبيح (ص٤٣).",
             "id": "en6-t1-993",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1571,7 +1571,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "القصة بتقول إن الصبار عمره ما رد عليها بكلام وحش (ص٤٣).",
             "id": "en6-t1-994",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1587,7 +1587,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "القصة بتقول إن صيف جه كان أحر من العادة والشمس قوية والصحراء بقت أنشف (ص٤٣).",
             "id": "en6-t1-995",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1603,7 +1603,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الوردة بدأت تفقد لونها وبتلاتها بقت ناشفة وضعيفة (ص٤٣).",
             "id": "en6-t1-996",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1619,7 +1619,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الطاير نقر الصبار وشرب مية من جواه ورجع refreshed (ص٤٣).",
             "id": "en6-t1-997",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1635,7 +1635,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "الوردة اتحرجت لما عرفت إن الصبار اللي كانت بتتريق عليه هو اللي قوي وساعدها (ص٤٣).",
             "id": "en6-t1-998",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -1651,7 +1651,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "في النهاية الوردة اتعلمت إنها ما تحكمش على حد بشكله (ص٤٣).",
             "id": "en6-t1-999",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -2211,7 +2211,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "التمرين بيقول إن الطلبة بيغنوا النشيد الوطني، يعني national anthem (ص١٧).",
             "id": "en6-t1-1034",
-            "page": "١٧"
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2227,7 +2227,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "فادي بيحس إنه تعبان شوية بعد المدرسة بس مبسوط (ص١٧).",
             "id": "en6-t1-1035",
-            "page": "١٧"
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2291,7 +2291,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "التيب بتقول استخدم الـ present simple عشان تتكلم عن الروتين أو يوم عادي (ص١٧).",
             "id": "en6-t1-1039",
-            "page": "١٧"
+            "page": "١٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2435,7 +2435,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الأب كان قلقان (worried) على ولاده (ص٧٧).",
             "id": "en6-t1-1048",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2451,7 +2451,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "حزمة العصي كانت صعبة (hard) إنها تتكسر (ص٧٧).",
             "id": "en6-t1-1049",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2467,7 +2467,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الأب استخدم حزمة العصي عشان يعلّم ولاده إنهم لما يتحدوا يبقوا أقوى (ص٧٧).",
             "id": "en6-t1-1050",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2483,7 +2483,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الـ setting بتاع القصة: قرية صغيرة جنب النيل من زمان (ص٧٧).",
             "id": "en6-t1-1051",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2499,7 +2499,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الولاد كانوا دايمًا بيتخانقوا ومش بيشتغلوا مع بعض (ص٧٧).",
             "id": "en6-t1-1052",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2515,7 +2515,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "لما الأب إداهم عصي فردية كسروها بسهولة (ص٧٧).",
             "id": "en6-t1-1053",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2531,7 +2531,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "في النهاية الولاد فهموا الدرس وبدأوا يشتغلوا مع بعض (ص٧٧).",
             "id": "en6-t1-1054",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 5: Made in Egypt",
@@ -2547,7 +2547,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "شخصيات القصة هم الراجل العجوز وولاده التلاتة (ص٧٧).",
             "id": "en6-t1-1055",
-            "page": "٧٧"
+            "page": "٧٦"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -2563,7 +2563,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الفلاحين بيستخدموا الطمي اللي النيل بيجيبه عشان يزرعوا حاجات زي القمح والخضار (ص٢٨).",
             "id": "en6-t1-1056",
-            "page": "٢٨"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -2579,7 +2579,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "النص بيقول إن في سمك كبير زي النيل برش والتيلابيا بيعيش في النيل (ص٢٨).",
             "id": "en6-t1-1057",
-            "page": "٢٩"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -2595,7 +2595,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "من الطيور اللي بتتشاهد جنب النيل الـ kingfishers والبلشون والبط (ص٢٨).",
             "id": "en6-t1-1058",
-            "page": "٢٩"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -2627,7 +2627,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الناس كمان بيستخدموا النيل إنهم يسافروا بالقوارب (ص٢٨).",
             "id": "en6-t1-1060",
-            "page": "٢٨"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -2643,7 +2643,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "طيور كتير بتيجي على النيل عشان تشرب وتلاقي أكل (ص٢٨).",
             "id": "en6-t1-1061",
-            "page": "٢٨"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -2659,7 +2659,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "النيل بيمر في الصحرا وبيجيب الحياة للبلد (ص٢٨).",
             "id": "en6-t1-1062",
-            "page": "٢٨"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2787,7 +2787,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الحديقة موطن لحيوانات كتير زي السلاحف البحرية والدلافين وأنواع كتير من الطيور (ص١١).",
             "id": "en6-t1-1070",
-            "page": "١١"
+            "page": "١٠"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -2835,7 +2835,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الزوار بيتعلموا عن الطبيعة والحياة البحرية وإزاي يحموا البيئة (ص١١).",
             "id": "en6-t1-1073",
-            "page": "١١"
+            "page": "١٠"
         },
         {
             "unit": "Unit 4: Resources Around Us",
@@ -2851,7 +2851,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "النص بيقول إننا في مصر بنستخدم الكهرباء والغاز والطاقة الشمسية (ص٥٨).",
             "id": "en6-t1-1074",
-            "page": "٥٩"
+            "page": "٥٨"
         },
         {
             "unit": "Unit 4: Resources Around Us",
@@ -2867,7 +2867,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "بنطفي النور والمراوح لما مش محتاجينها عشان نوفر الطاقة (ص٥٩).",
             "id": "en6-t1-1075",
-            "page": "٥٩"
+            "page": "٥٨"
         },
         {
             "unit": "Unit 4: Resources Around Us",
@@ -2883,7 +2883,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "المشي أو ركوب العجلة بيوفر طاقة وكمان بيخلينا أصح (ص٥٨).",
             "id": "en6-t1-1076",
-            "page": "٥٩"
+            "page": "٥٨"
         },
         {
             "unit": "Unit 4: Resources Around Us",
@@ -2899,7 +2899,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "climate معناها الطقس المعتاد في مكان على مدى فترة طويلة (ص٥٩).",
             "id": "en6-t1-1077",
-            "page": "٥٦"
+            "page": "٥٨"
         },
         {
             "unit": "Unit 4: Resources Around Us",
@@ -3259,7 +3259,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الفاعل مفرد (The Red Sea) فنستخدم contains مع المضارع البسيط (ص١٣).",
             "id": "en6-t1-1100",
-            "page": "١٢"
+            "page": "١٠"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3379,7 +3379,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "من التمرين ٣: students sing the national anthem أي النشيد الوطني (ص١٧).",
             "id": "en6-t1-1108",
-            "page": "١٧"
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3439,7 +3439,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "نصيحة الدرس: استخدم المضارع البسيط للحديث عن روتينك أو يومك المعتاد (ص١٧).",
             "id": "en6-t1-1112",
-            "page": "١٧"
+            "page": "١٦"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
@@ -3559,7 +3559,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النص: Big fish like Nile perch and tilapia swim in the water (ص٢٨).",
             "id": "en6-t1-1120",
-            "page": "٢٨"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -3574,7 +3574,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النص يذكر kingfishers وherons وducks قرب النيل (ص٢٨).",
             "id": "en6-t1-1121",
-            "page": "٢٩"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -3589,7 +3589,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النص: It goes through the desert and brings life to the country (ص٢٨).",
             "id": "en6-t1-1122",
-            "page": "٢٨"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -3604,7 +3604,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النص: in the past the river flooded and brought good soil، واستخدمها الفلاحون لزراعة القمح والخضروات (ص٢٨).",
             "id": "en6-t1-1123",
-            "page": "٢٩"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -3619,7 +3619,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النص: They built temples near the river (ص٢٨).",
             "id": "en6-t1-1124",
-            "page": "٢٩"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 2: Our Nature",
@@ -3634,7 +3634,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النص: many people still depend on the Nile for their jobs and food (ص٢٨).",
             "id": "en6-t1-1125",
-            "page": "٢٨"
+            "page": "٢٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3874,7 +3874,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "من مهن الدرس: الـ paramedic يساعد الناس في حالات الطوارئ وينقلهم للمستشفى (ص٣٧-٣٨).",
             "id": "en6-t1-1141",
-            "page": "٣٨"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3889,7 +3889,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "من مهن الدرس: مهندس الموارد المائية يعمل على توفير المياه النظيفة (ص٣٨).",
             "id": "en6-t1-1142",
-            "page": "٣٨"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3949,7 +3949,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "العنوان في ص٣٨: talking about different jobs in their community.",
             "id": "en6-t1-1146",
-            "page": "٣٨"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3964,7 +3964,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "فكرة الدرس: كل هذه المهن تخدم الناس وتساعد المجتمع (ص٣٧-٣٨).",
             "id": "en6-t1-1147",
-            "page": "٣٨"
+            "page": "٣٧"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -3994,7 +3994,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "نصيحة الدرس: moral هي الدرس أو الرسالة التي نتعلمها من القصة (ص٤٢).",
             "id": "en6-t1-1149",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4039,7 +4039,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "من نص القصة: Every creature in the desert admired her beauty (ص٤٣).",
             "id": "en6-t1-1152",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4054,7 +4054,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة تقول: She was very proud of how she looked، ومنها عنوان الدرس The Proud Rose (ص٤٣).",
             "id": "en6-t1-1153",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4069,7 +4069,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: an old, rough cactus covered in long, sharp thorns without any flowers (ص٤٣).",
             "id": "en6-t1-1154",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4084,7 +4084,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: one year the summer was much hotter than usual and the desert grew even drier (ص٤٣).",
             "id": "en6-t1-1155",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4099,7 +4099,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: the beautiful rose started to lose her color، and her petals became dry and weak (ص٤٣).",
             "id": "en6-t1-1156",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4114,7 +4114,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: the rose saw a small bird fly down and gently peck at the cactus (ص٤٣).",
             "id": "en6-t1-1157",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4129,7 +4129,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: The bird drank some water from inside the cactus and flew away happy and refreshed (ص٤٣).",
             "id": "en6-t1-1158",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4144,7 +4144,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: The rose was surprised. She did not know the cactus had water inside (ص٤٣).",
             "id": "en6-t1-1159",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4159,7 +4159,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: I am sorry for the way I treated you، وقالت إنه قوي ومفيد (ص٤٣).",
             "id": "en6-t1-1160",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4174,7 +4174,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: The kind cactus smiled and shared his water with the rose (ص٤٣).",
             "id": "en6-t1-1161",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4189,7 +4189,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة: Slowly, the rose came back to life (ص٤٣).",
             "id": "en6-t1-1162",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4204,7 +4204,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "نهاية القصة: from that day on, she never judged anyone by how they looked again (ص٤٣).",
             "id": "en6-t1-1163",
-            "page": "٤٤"
+            "page": "٤٢"
         },
         {
             "unit": "Unit 3: Community Builders",
@@ -4271,7 +4271,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "walkway هي الممر اللي بيمشي فيه الناس، والمية في القصة عملت برك جنبه (ص٨٨).",
-            "page": "88"
+            "page": "٨٧"
         },
         {
             "id": "en6-t1-1168",
@@ -4288,7 +4288,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "bullying هي التعامل القاسي مع حد عشان يتحس إنه أقل، وده اللي حصل مع نور وأصحابها (ص٨٩).",
-            "page": "89"
+            "page": "٨٧"
         },
         {
             "id": "en6-t1-1169",
@@ -4305,7 +4305,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "teamwork هي الشغل الجماعي، والقصة بتقول إن teamwork والأفعال الصغيرة بيعملوا فرق كبير (ص٩٢).",
-            "page": "92"
+            "page": "٨٧"
         },
         {
             "id": "en6-t1-1170",
@@ -4373,7 +4373,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص١٢ بتقول إن الناس بتستمتع بالـ landscapes الهادية والجميلة في راس محمد، والكلمة دي معناها المناظر الطبيعية (ص١٢).",
-            "page": "12"
+            "page": "١٠"
         },
         {
             "id": "en6-t1-1174",
@@ -4390,7 +4390,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٩ بتعرّف careful بأنك تهتم بالحاجة عشان متغلطش ومتسببش ضرر (ص٥٩).",
-            "page": "59"
+            "page": "٥٨"
         }
     ]
 };
