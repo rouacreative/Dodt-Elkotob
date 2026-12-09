@@ -662,6 +662,10 @@ const RAW: ModelPaper[] = [
     p508,
     p509,
     p510,
+    p511,
+    p512,
+    p513,
+    p514,
 ];
 
 import { paper as p257 } from './prep-3--arabic--spec-paper-2';
@@ -798,6 +802,10 @@ import { paper as p507 } from './sec-2--applied-math--spec-paper-3';
 import { paper as p508 } from './sec-2--chemistry--spec-paper-3';
 import { paper as p509 } from './sec-2--physics--spec-paper-3';
 import { paper as p510 } from './sec-2--pure-math--spec-paper-3';
+import { paper as p511 } from './sec-2--arabic--spec-paper-3';
+import { paper as p512 } from './sec-2--christian-education--spec-paper-3';
+import { paper as p513 } from './sec-2--islamic-education--spec-paper-3';
+import { paper as p514 } from './sec-2--citizenship--spec-paper-2';
 export const MODEL_IMAGES: Record<string, string> = {
     ...i0,
     ...i1,
