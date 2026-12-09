@@ -1112,7 +1112,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يوضح أن الاسم المؤنث المفرد ينتهي بـ -a أو -e، وجمعه ينتهي بـ -e أو -i، مثل borsa/borse و classe/classi. (ص٩)",
-            "page": "٩"
+            "page": "9"
         },
         {
             "id": "it1s-2033",
@@ -1129,7 +1129,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول فعل essere في الدرس: io sono، tu sei، lui/lei è، noi siamo، voi siete، loro sono. (ص١١)",
-            "page": "١١"
+            "page": "11"
         },
         {
             "id": "it1s-2034",
@@ -1146,7 +1146,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يوضح أن «s» تُنطق صوتًا مجهورًا في casa و frase، بينما تُنطق في sport و sedia صوتًا مهموسًا، وفي osservate و espresso تأتي مشددة. (ص١٢)",
-            "page": "١٢"
+            "page": "12"
         },
         {
             "id": "it1s-2035",
@@ -1163,7 +1163,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "جدول أدوات التعريف في الدرس: il مع ragazzo، وlo مع studente و zio، وl' مع albero، وla مع ragazza، وجمعها i و gli و le. (ص١٣)",
-            "page": "١٣"
+            "page": "13"
         },
         {
             "id": "it1s-2036",
@@ -1180,7 +1180,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يذكر أن جمع lo studente هو gli studenti، وجمع il ragazzo هو i ragazzi، وجمع la ragazza هو le ragazze. (ص١٣)",
-            "page": "١٣"
+            "page": "13"
         },
         {
             "id": "it1s-2037",
@@ -1197,7 +1197,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول فعل avere في الدرس: io ho، tu hai، lui/lei ha، noi abbiamo، voi avete، loro hanno. (ص١٥)",
-            "page": "١٥"
+            "page": "15"
         },
         {
             "id": "it1s-2038",
@@ -1214,7 +1214,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من عبارات الفصل في الدرس: Che significa «esercizio»؟ للسؤال عن المعنى، وA quale pagina siamo؟ للسؤال عن الصفحة، وCome si scrive؟ للسؤال عن الكتابة. (ص١٧)",
-            "page": "١٧"
+            "page": "17"
         },
         {
             "id": "it1s-2039",
@@ -1231,7 +1231,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "جدول أداة النكرة في الدرس: un مع libro و amico، وuno مع studente و zaino، وuna مع ragazza و studentessa، وun' مع amica و aula. (ص٢٣)",
-            "page": "٢٣"
+            "page": "23"
         },
         {
             "id": "it1s-2040",
@@ -1248,7 +1248,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يوضح أن الاسم المؤنث الذي يبدأ بحرف متحرك يأخذ أداة النكرة un' مثل un'amica و un'aula. (ص٢٣)",
-            "page": "٢٣"
+            "page": "23"
         },
         {
             "id": "it1s-2041",
@@ -1265,7 +1265,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول التحيات في الدرس: Buongiorno صباحًا، Buonasera مساءً، Buonanotte قبل النوم، A domani للقاء في الغد. (ص٢٤)",
-            "page": "٢٤"
+            "page": "24"
         },
         {
             "id": "it1s-2042",
@@ -1282,7 +1282,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يضع Buonanotte للتحية في التليفون قبل الذهاب إلى النوم، وA dopo للقاء بعد قليل. (ص٢٤)",
-            "page": "٢٤"
+            "page": "24"
         },
         {
             "id": "it1s-2043",
@@ -1299,7 +1299,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يوضح أن Ciao و Ci vediamo تحيات غير رسمية، بينما Arrivederci تحية الوداع الرسمية. (ص٢٤)",
-            "page": "٢٤"
+            "page": "24"
         },
         {
             "id": "it1s-2044",
@@ -1316,7 +1316,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يقسم أفعال المجموعة الثالثة -ire إلى نوعين: tipo dormire (dormo) ونوع preferire (preferisco، preferisci، preferisce، preferiamo، preferite، preferiscono). (ص٢٦)",
-            "page": "٢٦"
+            "page": "26"
         },
         {
             "id": "it1s-2045",
@@ -1333,7 +1333,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس يذكر أن أفعالًا مثل finire و capire و spedire و pulire تُصرَّف مثل preferire، بينما aprire و offrire و partire و sentire تُصرَّف مثل dormire. (ص٢٦)",
-            "page": "٢٦"
+            "page": "26"
         },
         {
             "id": "it1s-2046",
@@ -1350,7 +1350,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "في حوار الدرس تسأل كيارا الأستاذ بصيغة الاحترام: «E quale materia insegna?»، ويجيب: «Insegno matematica». (ص٢٧)",
-            "page": "٢٧"
+            "page": "27"
         },
         {
             "id": "it1s-2047",
@@ -1367,7 +1367,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يوضح أن الصفات المنتهية بـ -e مثل interessante تأخذ في الجمع -i للمذكر والمؤنث معًا: ragazzi interessanti / ragazze interessanti. (ص٢٨)",
-            "page": "٢٨"
+            "page": "28"
         },
         {
             "id": "it1s-2048",
@@ -1384,7 +1384,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يقابل بين gentile و scortese، وبين allegro و triste، وبين simpatico و antipatico. (ص٢٨)",
-            "page": "٢٨"
+            "page": "28"
         },
         {
             "id": "it1s-2049",
@@ -1401,7 +1401,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول فعل fare في الدرس: io faccio، tu fai، lui/lei fa، noi facciamo، voi fate، loro fanno. (ص٣٦)",
-            "page": "٣٦"
+            "page": "36"
         },
         {
             "id": "it1s-2050",
@@ -1418,7 +1418,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "جدول فعل uscire في الدرس: io esco، tu esci، lui/lei esce، noi usciamo، voi uscite، loro escono. (ص٣٦)",
-            "page": "٣٦"
+            "page": "36"
         },
         {
             "id": "it1s-2051",
@@ -1435,7 +1435,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "جدول فعل andare في الدرس: io vado، tu vai، lui/lei va، noi andiamo، voi andate، loro vanno. (ص٣٦)",
-            "page": "٣٦"
+            "page": "36"
         },
         {
             "id": "it1s-2052",
@@ -1452,7 +1452,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "جدول فعل venire في الدرس: io vengo، tu vieni، lui/lei viene، noi veniamo، voi venite، loro vengono. (ص٣٦)",
-            "page": "٣٦"
+            "page": "36"
         },
         {
             "id": "it1s-2053",
@@ -1469,7 +1469,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس يعرض أيام الأسبوع بهذا الترتيب: lunedì، martedì، mercoledì، giovedì، venerdì، sabato، domenica. (ص٣٧)",
-            "page": "٣٧"
+            "page": "37"
         },
         {
             "id": "it1s-2054",
@@ -1486,7 +1486,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "جدول الأفعال الناقصة في الدرس: dovere (devo، devi، deve، dobbiamo، dovete، devono) وpotere وvolere، وتأتي هذه الأفعال متبوعة بمصدر. (ص٤٠)",
-            "page": "٤٠"
+            "page": "40"
         },
         {
             "id": "it1s-2055",
@@ -1503,7 +1503,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يعرض صيغ الوقت ومنها «Sono le venti e trenta» و«È mezzanotte e mezzo/a (trenta)». (ص٤٣)",
-            "page": "٤٣"
+            "page": "43"
         },
         {
             "id": "it1s-2056",
@@ -1520,7 +1520,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "جدول حروف الجر في الدرس: a مع a piedi وa casa وa teatro، وin مع in autobus وin macchina، وda مع da un amico، وper مع per Firenze. (ص٤٢)",
-            "page": "٤٢"
+            "page": "42"
         },
         {
             "id": "it1s-2057",
@@ -1537,7 +1537,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس يذكر ملاحظة أن الأعداد الترتيبية من 11 فصاعدًا تنتهي كلها بـ -esimo، مثل undicesimo. (ص٤١)",
-            "page": "٤١"
+            "page": "41"
         }
     ]
 };
