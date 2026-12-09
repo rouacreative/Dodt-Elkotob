@@ -1,0 +1,893 @@
+{
+  "generatedAt": "2026-12-09T08:55:27.675Z",
+  "totals": {
+    "curriculumBanks": 147,
+    "curriculumQuestions": 50972,
+    "predictionBanks": 19,
+    "trainingBanks": 12,
+    "trainingQuestions": 10264
+  },
+  "grades": [
+    {
+      "grade": "الصف الأول الابتدائي",
+      "banks": 5,
+      "withPredictions": 0,
+      "questions": 2121,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar1-t1",
+          "questions": 500
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "en1-t1",
+          "questions": 388
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math1-t1",
+          "questions": 600
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "rc1-t1",
+          "questions": 271
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "rel1-t1",
+          "questions": 362
+        }
+      ],
+      "missingCount": 5
+    },
+    {
+      "grade": "الصف الثاني الابتدائي",
+      "banks": 5,
+      "withPredictions": 0,
+      "questions": 1283,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar2-t1",
+          "questions": 228
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christian2-t1",
+          "questions": 271
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "en2-t1",
+          "questions": 130
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "islamic2-t1",
+          "questions": 332
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math2-t1",
+          "questions": 322
+        }
+      ],
+      "missingCount": 5
+    },
+    {
+      "grade": "الصف الثالث الابتدائي",
+      "banks": 5,
+      "withPredictions": 0,
+      "questions": 2042,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar3-t1",
+          "questions": 189
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christian3-t1",
+          "questions": 294
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "en3-t1",
+          "questions": 574
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "islamic3-t1",
+          "questions": 275
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math3-t1",
+          "questions": 710
+        }
+      ],
+      "missingCount": 5
+    },
+    {
+      "grade": "الصف الثالث الإعدادي",
+      "banks": 13,
+      "withPredictions": 5,
+      "questions": 3613,
+      "missing": [
+        {
+          "subject": "التربية الفنية",
+          "bankId": "art3p-t1",
+          "questions": 81
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christian3p-t1",
+          "questions": 274
+        },
+        {
+          "subject": "اللغة الإنجليزية (لغة ثانية)",
+          "bankId": "esl3p-t1",
+          "questions": 210
+        },
+        {
+          "subject": "اللغة الفرنسية (لغة ثانية)",
+          "bankId": "fr3p-t1",
+          "questions": 105
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict3p-t1",
+          "questions": 142
+        },
+        {
+          "subject": "الإعلام التربوي",
+          "bankId": "media3p-t1",
+          "questions": 165
+        },
+        {
+          "subject": "الدراسات الاجتماعية",
+          "bankId": "soc3p-t1",
+          "questions": 260
+        },
+        {
+          "subject": "التربية المسرحية",
+          "bankId": "thr3p-t1",
+          "questions": 150
+        }
+      ],
+      "missingCount": 8
+    },
+    {
+      "grade": "الصف الثالث الثانوي",
+      "banks": 21,
+      "withPredictions": 10,
+      "questions": 12809,
+      "missing": [
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christ3s-t1",
+          "questions": 196
+        },
+        {
+          "subject": "اللغة الألمانية (لغة ثانية)",
+          "bankId": "de3s-t1",
+          "questions": 147
+        },
+        {
+          "subject": "اللغة الإنجليزية (لغة ثانية)",
+          "bankId": "eng3s2-t1",
+          "questions": 180
+        },
+        {
+          "subject": "اللغة الإسبانية (لغة ثانية)",
+          "bankId": "es3s-t1",
+          "questions": 135
+        },
+        {
+          "subject": "اللغة الفرنسية",
+          "bankId": "fr3s-t1",
+          "questions": 270
+        },
+        {
+          "subject": "اللغة الفرنسية (لغة ثانية)",
+          "bankId": "fr3s2-t1",
+          "questions": 240
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict3s-t1",
+          "questions": 124
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "isl3s-t1",
+          "questions": 270
+        },
+        {
+          "subject": "اللغة الإيطالية (لغة ثانية)",
+          "bankId": "it3s-t1",
+          "questions": 164
+        },
+        {
+          "subject": "التربية الوطنية",
+          "bankId": "nat3s-t1",
+          "questions": 474
+        },
+        {
+          "subject": "علم النفس والاجتماع",
+          "bankId": "psy3s-t1",
+          "questions": 317
+        }
+      ],
+      "missingCount": 11
+    },
+    {
+      "grade": "الصف السادس الابتدائي",
+      "banks": 12,
+      "withPredictions": 1,
+      "questions": 2690,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar6-t1",
+          "questions": 98
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christ6-t1",
+          "questions": 270
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "en6-t1",
+          "questions": 274
+        },
+        {
+          "subject": "مهارات إدارة الأسرة وريادة الأعمال",
+          "bankId": "fam6-t1",
+          "questions": 90
+        },
+        {
+          "subject": "مهارات الزراعة وريادة الأعمال",
+          "bankId": "farm6-t1",
+          "questions": 90
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict6-t1",
+          "questions": 192
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "is6-t1",
+          "questions": 304
+        },
+        {
+          "subject": "المكتبات ومهارات البحث",
+          "bankId": "lib6-t1",
+          "questions": 182
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math6-t1",
+          "questions": 495
+        },
+        {
+          "subject": "الإعلام التربوي",
+          "bankId": "media6-t1",
+          "questions": 185
+        },
+        {
+          "subject": "الدراسات الاجتماعية",
+          "bankId": "soc6-t1",
+          "questions": 180
+        }
+      ],
+      "missingCount": 11
+    },
+    {
+      "grade": "الصف الرابع الابتدائي",
+      "banks": 12,
+      "withPredictions": 0,
+      "questions": 3333,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar4-t1-u1",
+          "questions": 165
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "chr4-t1",
+          "questions": 270
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "en4-t1",
+          "questions": 380
+        },
+        {
+          "subject": "مهارات إدارة الأسرة وريادة الأعمال",
+          "bankId": "fam4-t1",
+          "questions": 90
+        },
+        {
+          "subject": "مهارات الزراعة وريادة الأعمال",
+          "bankId": "farm4-t1",
+          "questions": 90
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict4-t1",
+          "questions": 188
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "isl4-t1",
+          "questions": 315
+        },
+        {
+          "subject": "المكتبات ومهارات البحث",
+          "bankId": "lib4-t1",
+          "questions": 180
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "mt4-t1",
+          "questions": 750
+        },
+        {
+          "subject": "العلوم",
+          "bankId": "science4-t1",
+          "questions": 390
+        },
+        {
+          "subject": "الدراسات الاجتماعية",
+          "bankId": "soc4-t1",
+          "questions": 214
+        },
+        {
+          "subject": "التربية المسرحية",
+          "bankId": "thr4-t1",
+          "questions": 301
+        }
+      ],
+      "missingCount": 12
+    },
+    {
+      "grade": "الصف الخامس الابتدائي",
+      "banks": 12,
+      "withPredictions": 0,
+      "questions": 3100,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar5-t1",
+          "questions": 135
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "ch5-t1",
+          "questions": 318
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "en5-t1",
+          "questions": 323
+        },
+        {
+          "subject": "مهارات إدارة الأسرة وريادة الأعمال",
+          "bankId": "fam5-t1",
+          "questions": 90
+        },
+        {
+          "subject": "مهارات الزراعة وريادة الأعمال",
+          "bankId": "farm5-t1",
+          "questions": 90
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict5-t1",
+          "questions": 178
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "islamic5-t1",
+          "questions": 302
+        },
+        {
+          "subject": "المكتبات ومهارات البحث",
+          "bankId": "lib5-t1",
+          "questions": 189
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "ma5-t1",
+          "questions": 690
+        },
+        {
+          "subject": "العلوم",
+          "bankId": "sc5-t1",
+          "questions": 361
+        },
+        {
+          "subject": "الدراسات الاجتماعية",
+          "bankId": "so5-t1",
+          "questions": 244
+        },
+        {
+          "subject": "التربية المسرحية",
+          "bankId": "th5-t1",
+          "questions": 180
+        }
+      ],
+      "missingCount": 12
+    },
+    {
+      "grade": "الصف الثاني الإعدادي",
+      "banks": 13,
+      "withPredictions": 0,
+      "questions": 4571,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "arabic2p-t1",
+          "questions": 181
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christ2p-t1",
+          "questions": 299
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "eng2p-t1",
+          "questions": 631
+        },
+        {
+          "subject": "اللغة الإنجليزية (لغة ثانية)",
+          "bankId": "esl2p-t1",
+          "questions": 299
+        },
+        {
+          "subject": "مهارات الزراعة وريادة الأعمال",
+          "bankId": "farm2p-t1",
+          "questions": 135
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict2p-t1",
+          "questions": 120
+        },
+        {
+          "subject": "مهارات الصناعة وريادة الأعمال",
+          "bankId": "ind2p-t1",
+          "questions": 99
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "isl2p-t1",
+          "questions": 339
+        },
+        {
+          "subject": "اللغة الإيطالية (لغة ثانية)",
+          "bankId": "ita2p-t1",
+          "questions": 120
+        },
+        {
+          "subject": "المكتبات ومهارات البحث",
+          "bankId": "lib2p-t1",
+          "questions": 283
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math2p-t1",
+          "questions": 967
+        },
+        {
+          "subject": "العلوم",
+          "bankId": "sci2p-t1",
+          "questions": 550
+        },
+        {
+          "subject": "الدراسات الاجتماعية",
+          "bankId": "soc2p-t1",
+          "questions": 548
+        }
+      ],
+      "missingCount": 13
+    },
+    {
+      "grade": "الصف الأول الثانوي",
+      "banks": 15,
+      "withPredictions": 1,
+      "questions": 4716,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar1s-t1",
+          "questions": 319
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christ1s-t1",
+          "questions": 150
+        },
+        {
+          "subject": "اللغة الألمانية (لغة ثانية)",
+          "bankId": "de1s-t1",
+          "questions": 73
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "eng1s-t1",
+          "questions": 360
+        },
+        {
+          "subject": "اللغة الإسبانية (لغة ثانية)",
+          "bankId": "es1s-t1",
+          "questions": 90
+        },
+        {
+          "subject": "اللغة الإنجليزية (لغة ثانية)",
+          "bankId": "esl1s-t1",
+          "questions": 180
+        },
+        {
+          "subject": "اللغة الفرنسية",
+          "bankId": "fr1s-t1",
+          "questions": 300
+        },
+        {
+          "subject": "اللغة الفرنسية (لغة ثانية)",
+          "bankId": "fsl1s-t1",
+          "questions": 180
+        },
+        {
+          "subject": "التاريخ",
+          "bankId": "history1s-t1",
+          "questions": 694
+        },
+        {
+          "subject": "البرمجة والذكاء الاصطناعي",
+          "bankId": "ict1s-t1",
+          "questions": 935
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "isl1s-t1",
+          "questions": 135
+        },
+        {
+          "subject": "اللغة الإيطالية (لغة ثانية)",
+          "bankId": "it1s-t1",
+          "questions": 90
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math1s-t1",
+          "questions": 482
+        },
+        {
+          "subject": "العلوم المتكاملة",
+          "bankId": "sci1s-t1",
+          "questions": 601
+        }
+      ],
+      "missingCount": 14
+    },
+    {
+      "grade": "الصف الأول الإعدادي",
+      "banks": 14,
+      "withPredictions": 0,
+      "questions": 3478,
+      "missing": [
+        {
+          "subject": "اللغة العربية",
+          "bankId": "arp1-t1",
+          "questions": 180
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "chr1p-t1",
+          "questions": 270
+        },
+        {
+          "subject": "الإعلام التربوي",
+          "bankId": "edm1p-t1",
+          "questions": 151
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "eng1p-t1",
+          "questions": 180
+        },
+        {
+          "subject": "اللغة الإنجليزية (لغة ثانية)",
+          "bankId": "esl1p-t1",
+          "questions": 60
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict1p-t1",
+          "questions": 150
+        },
+        {
+          "subject": "مهارات الصناعة وريادة الأعمال",
+          "bankId": "ind1p-t1",
+          "questions": 77
+        },
+        {
+          "subject": "التربية الدينية الإسلامية",
+          "bankId": "isl1p-t1",
+          "questions": 315
+        },
+        {
+          "subject": "اللغة اليابانية (لغة ثانية)",
+          "bankId": "jpn1p-t1",
+          "questions": 75
+        },
+        {
+          "subject": "المكتبات ومهارات البحث",
+          "bankId": "lib1p-t1",
+          "questions": 153
+        },
+        {
+          "subject": "الرياضيات",
+          "bankId": "math1p-t1",
+          "questions": 682
+        },
+        {
+          "subject": "العلوم",
+          "bankId": "sci1p-t1",
+          "questions": 679
+        },
+        {
+          "subject": "الدراسات الاجتماعية",
+          "bankId": "soc1p-t1",
+          "questions": 351
+        },
+        {
+          "subject": "التربية المسرحية",
+          "bankId": "thr1p-t1",
+          "questions": 155
+        }
+      ],
+      "missingCount": 14
+    },
+    {
+      "grade": "الصف الثاني الثانوي",
+      "banks": 20,
+      "withPredictions": 2,
+      "questions": 7216,
+      "missing": [
+        {
+          "subject": "تطبيقات الرياضيات",
+          "bankId": "am2s-t1",
+          "questions": 148
+        },
+        {
+          "subject": "اللغة العربية",
+          "bankId": "ar2s-t1",
+          "questions": 135
+        },
+        {
+          "subject": "الكيمياء",
+          "bankId": "chem2s-t1",
+          "questions": 291
+        },
+        {
+          "subject": "التربية الدينية المسيحية",
+          "bankId": "christ2s-t1",
+          "questions": 135
+        },
+        {
+          "subject": "المواطنة وحقوق الإنسان",
+          "bankId": "citizenship2s-t1",
+          "questions": 517
+        },
+        {
+          "subject": "اللغة الألمانية (لغة ثانية)",
+          "bankId": "de2s-t1",
+          "questions": 68
+        },
+        {
+          "subject": "اللغة الإنجليزية",
+          "bankId": "eng2s-t1",
+          "questions": 716
+        },
+        {
+          "subject": "اللغة الإسبانية (لغة ثانية)",
+          "bankId": "es2s-t1",
+          "questions": 90
+        },
+        {
+          "subject": "اللغة الإنجليزية (لغة ثانية)",
+          "bankId": "esl2s-t1",
+          "questions": 180
+        },
+        {
+          "subject": "اللغة الفرنسية",
+          "bankId": "fr2s-t1",
+          "questions": 1139
+        },
+        {
+          "subject": "اللغة الفرنسية (لغة ثانية)",
+          "bankId": "fsl2s-t1",
+          "questions": 180
+        },
+        {
+          "subject": "جغرافيا التنمية",
+          "bankId": "geodev2s-t1",
+          "questions": 617
+        },
+        {
+          "subject": "الرياضيات العامة",
+          "bankId": "gm2s-t1",
+          "questions": 255
+        },
+        {
+          "subject": "التاريخ",
+          "bankId": "history2s-t1",
+          "questions": 808
+        },
+        {
+          "subject": "تكنولوجيا المعلومات والاتصالات",
+          "bankId": "ict2s-t1",
+          "questions": 285
+        },
+        {
+          "subject": "اللغة الإيطالية (لغة ثانية)",
+          "bankId": "it2s-t1",
+          "questions": 90
+        },
+        {
+          "subject": "الفيزياء",
+          "bankId": "phy2s-t1",
+          "questions": 407
+        },
+        {
+          "subject": "الرياضيات البحتة",
+          "bankId": "pm2s-t1",
+          "questions": 503
+        }
+      ],
+      "missingCount": 18
+    }
+  ],
+  "training": [
+    {
+      "bankId": "ar3s-t1",
+      "questions": 1699,
+      "lessonsInBank": 78,
+      "lessonsWithTraining": 37,
+      "missingLessons": [
+        "الشاعر وفكر النص",
+        "المواقف الأربعة والمنهجان",
+        "التعليق الفني: اللغة والصور والبناء",
+        "نوع المقال واتجاه الكاتب",
+        "أفكار النص",
+        "الصور والأسلوب وخصائص الزيات",
+        "تعريف الرواية ومحاكاة الواقع",
+        "القصة القصيرة وبناؤها الفني",
+        "نشأة الفن في الأدب العربي ورواده",
+        "مضمون القصة والوحدة الوطنية",
+        "مشاهد إمبابة والمدفع والكنيسة",
+        "المفارقة بين الماضي والحاضر",
+        "تعريف المسرحية ووحدتها",
+        "هيكل المسرحية وأسس بنائها",
+        "اتجاهات المسرحية المصرية الحديثة",
+        "مفهوم التجربة الشعرية وعناصرها",
+        "الوجدان والفكر والصورة التعبيرية",
+        "الموسيقى والوحدة الفنية",
+        "همزة الوصل وهمزة القطع",
+        "أل الشمسية والقمرية",
+        "رسم الهمزة في أول الكلمة",
+        "اسم الفاعل وصيغ المبالغة",
+        "اسم المفعول واسم الزمان والمكان والمصدر",
+        "اسم المرة واسم الهيئة",
+        "تثنية المقصور والمنقوص والممدود وجمعها",
+        "كان وأخواتها",
+        "إنّ وأخواتها وعملها",
+        "مواضع كسر همزة إنّ وفتحها",
+        "لا النافية للجنس",
+        "التقديم والتأخير وربط الإعراب بالمعنى",
+        "المنصوبات وتركيب الاستفهام",
+        "كلا وكلتا",
+        "بناء الفعل الماضي والمضارع",
+        "نصب المضارع وجزمه",
+        "الأفعال الخمسة وفعل الأمر",
+        "كم الاستفهامية وكم الخبرية",
+        "حروف الجر الأصلية والزائدة",
+        "المنادى وأنواعه",
+        "معنى الممنوع من الصرف وحكمه",
+        "الأعلام الممنوعة من الصرف",
+        "الصفات الممنوعة من الصرف وصيغة منتهى الجموع"
+      ]
+    },
+    {
+      "bankId": "bio3s-t1",
+      "questions": 397,
+      "lessonsInBank": 53,
+      "lessonsWithTraining": 53,
+      "missingLessons": []
+    },
+    {
+      "bankId": "chem3s-t1",
+      "questions": 1796,
+      "lessonsInBank": 73,
+      "lessonsWithTraining": 72,
+      "missingLessons": [
+        "الكشف عن الشق الحامضي (الأنيونات)"
+      ]
+    },
+    {
+      "bankId": "christ3s-t1",
+      "questions": 1042,
+      "lessonsInBank": 13,
+      "lessonsWithTraining": 13,
+      "missingLessons": []
+    },
+    {
+      "bankId": "eng3s-t1",
+      "questions": 356,
+      "lessonsInBank": 32,
+      "lessonsWithTraining": 30,
+      "missingLessons": [
+        "Review 1: Units 1-3",
+        "Review 2: Units 4-6"
+      ]
+    },
+    {
+      "bankId": "eng3s2-t1",
+      "questions": 264,
+      "lessonsInBank": 12,
+      "lessonsWithTraining": 12,
+      "missingLessons": []
+    },
+    {
+      "bankId": "es3s-t1",
+      "questions": 45,
+      "lessonsInBank": 9,
+      "lessonsWithTraining": 9,
+      "missingLessons": []
+    },
+    {
+      "bankId": "geo3s-t1",
+      "questions": 993,
+      "lessonsInBank": 14,
+      "lessonsWithTraining": 14,
+      "missingLessons": []
+    },
+    {
+      "bankId": "history3s-t1",
+      "questions": 1884,
+      "lessonsInBank": 103,
+      "lessonsWithTraining": 103,
+      "missingLessons": []
+    },
+    {
+      "bankId": "isl3s-t1",
+      "questions": 921,
+      "lessonsInBank": 18,
+      "lessonsWithTraining": 18,
+      "missingLessons": []
+    },
+    {
+      "bankId": "psy3s-t1",
+      "questions": 604,
+      "lessonsInBank": 21,
+      "lessonsWithTraining": 21,
+      "missingLessons": []
+    },
+    {
+      "bankId": "st3s-t1",
+      "questions": 263,
+      "lessonsInBank": 15,
+      "lessonsWithTraining": 15,
+      "missingLessons": []
+    }
+  ]
+}
