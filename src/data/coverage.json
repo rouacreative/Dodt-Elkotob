@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T10:03:24.785Z",
+  "generatedAt": "2026-12-09T10:05:29.640Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 52569,
     "predictionBanks": 26,
     "trainingBanks": 15,
-    "trainingQuestions": 11194
+    "trainingQuestions": 11223
   },
   "grades": [
     {
@@ -725,13 +725,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 2339,
+      "questions": 2368,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 66,
+      "lessonsWithTraining": 69,
       "missingLessons": [
-        "التقديم والتأخير وربط الإعراب بالمعنى",
-        "المنصوبات وتركيب الاستفهام",
-        "كلا وكلتا",
         "بناء الفعل الماضي والمضارع",
         "نصب المضارع وجزمه",
         "الأفعال الخمسة وفعل الأمر",
