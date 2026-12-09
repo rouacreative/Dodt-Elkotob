@@ -6,7 +6,7 @@ export const paper: ModelPaper = {
     "title": "الرياضيات التطبيقية — الصف الثالث الثانوي — ورقة ٣ على جدول المواصفات الرسمي",
     "subject": "الرياضيات التطبيقية",
     "year": "sec-3",
-    "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/paper_test_specs/General_education/General_education/Math_sec_3.pdf",
+    "sourceUrl": "https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026/Secondry/Secondry3/Term1/Guidance_models_2025_2026/Applid_Math_AR_3Secondary_2.pdf",
     "minutes": 120,
     "sections": [
         {
@@ -38,8 +38,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 2,
@@ -55,8 +54,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 3,
@@ -72,8 +70,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 4,
@@ -89,8 +86,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 5,
@@ -106,8 +102,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 6,
@@ -123,8 +118,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 7,
@@ -140,8 +134,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 8,
@@ -157,8 +150,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 9,
@@ -174,8 +166,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 10,
@@ -191,8 +182,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 1,
             "section": "أولاً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجة واحدة»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 11,
@@ -208,8 +198,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 12,
@@ -225,8 +214,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 13,
@@ -242,8 +230,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 14,
@@ -259,8 +246,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 15,
@@ -276,8 +262,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 16,
@@ -293,8 +278,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 17,
@@ -310,8 +294,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 18,
@@ -327,8 +310,7 @@ export const paper: ModelPaper = {
             "type": "mcq",
             "marks": 2,
             "section": "ثانياً: الأسئلة الموضوعية (الاختيار من متعدد) «كل سؤال درجتان»",
-            "scored": true,
-            "level": null
+            "scored": true
         },
         {
             "n": 19,
@@ -340,8 +322,7 @@ export const paper: ModelPaper = {
             "marks": 2,
             "section": "ثالثاً: الأسئلة المقالية (كل سؤال درجتان)",
             "scored": false,
-            "modelAnswer": "العجلة = ق ÷ ك = ١٢ ÷ ٣ = ٤ م/ث². والسرعة = ع₀ + ج ز = ٠ + ٤ × ٤ = ١٦ م/ث.",
-            "level": null
+            "modelAnswer": "العجلة = ق ÷ ك = ١٢ ÷ ٣ = ٤ م/ث². والسرعة = ع₀ + ج ز = ٠ + ٤ × ٤ = ١٦ م/ث."
         },
         {
             "n": 20,
@@ -353,8 +334,7 @@ export const paper: ModelPaper = {
             "marks": 2,
             "section": "ثالثاً: الأسئلة المقالية (كل سؤال درجتان)",
             "scored": false,
-            "modelAnswer": "ح² = ٦² + ٨² + ٢ × ٦ × ٨ × جتا ٦٠° = ٣٦ + ٦٤ + ٤٨ = ١٤٨، فح = √١٤٨ = ٢√٣٧ ≈ ١٢٫١٧ نيوتن.",
-            "level": null
+            "modelAnswer": "ح² = ٦² + ٨² + ٢ × ٦ × ٨ × جتا ٦٠° = ٣٦ + ٦٤ + ٤٨ = ١٤٨، فح = √١٤٨ = ٢√٣٧ ≈ ١٢٫١٧ نيوتن."
         }
     ]
 };

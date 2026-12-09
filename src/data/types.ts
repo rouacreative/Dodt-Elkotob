@@ -127,7 +127,7 @@ export type ModelPaper = {
     title: string;
     subject: string;
     year: string;
-    sourceUrl: string;
+    sourceUrl?: string;
     questions: ModelQuestion[];
     skipped?: string | null;
     // من ترويسة الورقة نفسها، وبتتساب فاضية لما ماتكونش مذكورة
