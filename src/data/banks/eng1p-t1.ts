@@ -28,6 +28,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "engp1-1001",
+            "page": "١٤",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 1: A Day in My Digital Life",
             "topic": "Reading: Tarek's blog",
@@ -78,6 +79,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1004",
+            "page": "١٤",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 1: A Day in My Digital Life",
             "topic": "Language: adverbs of frequency",
@@ -94,6 +96,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1005",
+            "page": "١٤",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 1: A Day in My Digital Life",
             "topic": "Language: present simple",
@@ -144,6 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1008",
+            "page": "١٦",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 2: How We Use Technology",
             "topic": "Vocabulary",
@@ -160,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1009",
+            "page": "١٦",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 2: How We Use Technology",
             "topic": "Parts of speech",
@@ -176,6 +181,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1010",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Learning styles",
@@ -192,6 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1011",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Learning styles",
@@ -208,6 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1012",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Learning styles",
@@ -241,6 +249,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1014",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Language: present continuous",
@@ -291,6 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1017",
+            "page": "٣٠",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 2: Learning Challenges and Solutions",
             "topic": "Reading: study habits",
@@ -307,6 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1018",
+            "page": "٣٠",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 2: Learning Challenges and Solutions",
             "topic": "Language: can / can't",
@@ -374,6 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1022",
+            "page": "٤٢",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 1: An Egyptian Hero",
             "topic": "Reading: Dr. Samira Moussa",
@@ -424,6 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1025",
+            "page": "٤٤",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 2: Heroes and Role Models",
             "topic": "Vocabulary",
@@ -559,6 +572,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1033",
+            "page": "٦٢",
             "unit": "Unit 4: Smart Choices",
             "lesson": "Lesson 2: Decisions and Consequences",
             "topic": "Vocabulary",
@@ -592,6 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1035",
+            "page": "٦٢",
             "unit": "Unit 4: Smart Choices",
             "lesson": "Lesson 2: Decisions and Consequences",
             "topic": "Language: should",
@@ -608,6 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1036",
+            "page": "٧٤",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 1: Discover Your Future!",
             "topic": "Reading: the advertisement",
@@ -641,6 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1038",
+            "page": "٧٤",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 1: Discover Your Future!",
             "topic": "Vocabulary",
@@ -657,6 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1039",
+            "page": "٧٤",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 1: Discover Your Future!",
             "topic": "Vocabulary",
@@ -673,6 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1040",
+            "page": "٧٤",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 1: Discover Your Future!",
             "topic": "Language: going to",
@@ -689,6 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1041",
+            "page": "٧٦",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 2: An Interview with a Scientist",
             "topic": "Vocabulary",
@@ -705,6 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1042",
+            "page": "٧٦",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 2: An Interview with a Scientist",
             "topic": "Vocabulary",
@@ -721,6 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1043",
+            "page": "٧٦",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 2: An Interview with a Scientist",
             "topic": "Reading: career",
@@ -754,6 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1045",
+            "page": "٨٨",
             "unit": "Unit 6: Global Citizens",
             "lesson": "Lesson 1: Being a Global Citizen",
             "topic": "Reading: school handbook",
@@ -770,6 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1046",
+            "page": "٨٨",
             "unit": "Unit 6: Global Citizens",
             "lesson": "Lesson 1: Being a Global Citizen",
             "topic": "Reading: school handbook",
@@ -905,6 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1054",
+            "page": "١٤",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 1: A Day in My Digital Life",
             "topic": "Reading: Tarek's blog",
@@ -921,6 +946,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1055",
+            "page": "١٤",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 1: A Day in My Digital Life",
             "topic": "Reading: Tarek's blog",
@@ -988,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1059",
+            "page": "١٦",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 2: How We Use Technology",
             "topic": "Language: adverbs of frequency",
@@ -1004,6 +1031,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1060",
+            "page": "١٦",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 2: How We Use Technology",
             "topic": "Language: adverbs of frequency",
@@ -1020,6 +1048,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1061",
+            "page": "١٦",
             "unit": "Unit 1: Life in a Digital World",
             "lesson": "Lesson 2: How We Use Technology",
             "topic": "Language: adverbs of frequency",
@@ -1053,6 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1063",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Vocabulary",
@@ -1069,6 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1064",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Learning styles",
@@ -1085,6 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1065",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Learning styles",
@@ -1118,6 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1067",
+            "page": "٢٨",
             "unit": "Unit 2: Learning to Learn",
             "lesson": "Lesson 1: My Learning Journey",
             "topic": "Learning styles",
@@ -1236,6 +1269,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1074",
+            "page": "٤٢",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 1: An Egyptian Hero",
             "topic": "Reading: Dr. Samira Moussa",
@@ -1269,6 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1076",
+            "page": "٤٢",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 1: An Egyptian Hero",
             "topic": "Reading: Dr. Samira Moussa",
@@ -1302,6 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1078",
+            "page": "٤٢",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 1: An Egyptian Hero",
             "topic": "Vocabulary",
@@ -1318,6 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1079",
+            "page": "٤٢",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 1: An Egyptian Hero",
             "topic": "Vocabulary",
@@ -1334,6 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1080",
+            "page": "٤٤",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 2: Heroes and Role Models",
             "topic": "Vocabulary",
@@ -1384,6 +1422,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1083",
+            "page": "٤٤",
             "unit": "Unit 3: Role Models",
             "lesson": "Lesson 2: Heroes and Role Models",
             "topic": "Language: past simple",
@@ -1468,6 +1507,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1088",
+            "page": "٦٠",
             "unit": "Unit 4: Smart Choices",
             "lesson": "Lesson 1: Think Before You Choose",
             "topic": "Vocabulary",
@@ -1484,6 +1524,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1089",
+            "page": "٦٠",
             "unit": "Unit 4: Smart Choices",
             "lesson": "Lesson 1: Think Before You Choose",
             "topic": "Vocabulary",
@@ -1500,6 +1541,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1090",
+            "page": "٦٢",
             "unit": "Unit 4: Smart Choices",
             "lesson": "Lesson 2: Decisions and Consequences",
             "topic": "Vocabulary",
@@ -1516,6 +1558,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1091",
+            "page": "٦٢",
             "unit": "Unit 4: Smart Choices",
             "lesson": "Lesson 2: Decisions and Consequences",
             "topic": "Vocabulary",
@@ -1549,6 +1592,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1093",
+            "page": "٦٢",
             "unit": "Unit 4: Smart Choices",
             "lesson": "Lesson 2: Decisions and Consequences",
             "topic": "Reading: making smart choices",
@@ -1718,6 +1762,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1103",
+            "page": "٧٦",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 2: An Interview with a Scientist",
             "topic": "Vocabulary",
@@ -1785,6 +1830,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1107",
+            "page": "٧٦",
             "unit": "Unit 5: Future Dreams",
             "lesson": "Lesson 2: An Interview with a Scientist",
             "topic": "Language: going to",
@@ -1869,6 +1915,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1112",
+            "page": "٨٨",
             "unit": "Unit 6: Global Citizens",
             "lesson": "Lesson 1: Being a Global Citizen",
             "topic": "Vocabulary",
@@ -1919,6 +1966,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1115",
+            "page": "٩٠",
             "unit": "Unit 6: Global Citizens",
             "lesson": "Lesson 2: Global Citizen Talk",
             "topic": "Vocabulary",
@@ -1969,6 +2017,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1118",
+            "page": "٩٠",
             "unit": "Unit 6: Global Citizens",
             "lesson": "Lesson 2: Global Citizen Talk",
             "topic": "Language: must / mustn't",
@@ -1985,6 +2034,7 @@ export const bank: Bank = {
         },
         {
             "id": "engp1-1119",
+            "page": "٩٠",
             "unit": "Unit 6: Global Citizens",
             "lesson": "Lesson 2: Global Citizen Talk",
             "topic": "Language: must / mustn't",
