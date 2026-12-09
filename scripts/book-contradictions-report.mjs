@@ -38,6 +38,8 @@ const VERDICTS = {
                 },
             ],
         },
+        'المسرحية||تعريف المسرحية ووحدتها': { status: 'clean', note: 'ص١٣٠ اتقريت كاملة.', items: [] },
+        'المسرحية||هيكل المسرحية وأسس بنائها': { status: 'clean', note: 'ص١٣٠–١٣٣ اتقريت كاملة.', items: [] },
         'التجربة الشعرية والوحدة الفنية||مفهوم التجربة الشعرية وعناصرها': { status: 'clean', note: 'مع دفعة ٢٢.', items: [] },
         'التجربة الشعرية والوحدة الفنية||الوجدان والفكر والصورة التعبيرية': { status: 'clean', note: 'مع دفعة ٢٢.', items: [] },
         'التجربة الشعرية والوحدة الفنية||الموسيقى والوحدة الفنية': { status: 'clean', note: 'مع دفعة ٢٢.', items: [] },
@@ -108,7 +110,7 @@ for (const bankId of Object.keys(VERDICTS)) {
     out.push('دروس في البنك: ' + ARABIC_DIGITS(lessons.size) + ' · أسئلة المنهج القديمة: ' + ARABIC_DIGITS(oldTotal)
         + ' · اتقرأ: ' + ARABIC_DIGITS(read.length) + ' درس (' + ARABIC_DIGITS(readOld) + ' سؤال قديم)');
     out.push('');
-    const items = read.flatMap(([key, r]) => verdicts[key].items.map((it) => ({ ...it, lesson: r.lesson, page: r.page })));
+    const items = read.flatMap(([key, r]) => (verdicts[key].items || []).map((it) => ({ ...it, lesson: r.lesson, page: r.page })));
     if (items.length) {
         out.push('### التعارضات اللي اتلقت');
         out.push('');
