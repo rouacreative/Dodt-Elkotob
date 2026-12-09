@@ -1014,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             id: "de3s-1060",
+            "page": "12",
             unit: "الفصل الدراسي الأول",
             lesson: "Lektion 10: Gesundheit",
             topic: "Lektion 10: Gesundheit (Modalverb sollen)",
@@ -1030,6 +1031,7 @@ export const bank: Bank = {
         },
         {
             id: "de3s-1061",
+            "page": "12",
             unit: "الفصل الدراسي الأول",
             lesson: "Lektion 10: Gesundheit",
             topic: "Lektion 10: Gesundheit (Gesundheitstelefon)",
@@ -1046,6 +1048,7 @@ export const bank: Bank = {
         },
         {
             id: "de3s-1062",
+            "page": "13",
             unit: "الفصل الدراسي الأول",
             lesson: "Lektion 10: Gesundheit",
             topic: "Lektion 10: Gesundheit (Eine Anfrage schreiben)",
