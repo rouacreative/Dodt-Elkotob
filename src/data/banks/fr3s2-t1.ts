@@ -11,6 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-1",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Lexique du sport",
@@ -27,6 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-2",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Lexique du sport",
@@ -43,6 +45,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-3",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Lexique du sport",
@@ -59,6 +62,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-4",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Lexique du sport",
@@ -75,6 +79,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-5",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Grammaire : faire ou jouer",
@@ -91,6 +96,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-6",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Grammaire : faire ou jouer",
@@ -107,6 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-7",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Grammaire : faire ou jouer",
@@ -123,6 +130,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-8",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Lexique du sport",
@@ -139,6 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-9",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Lexique du sport",
@@ -155,6 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-10",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Lexique du sport",
@@ -171,6 +181,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-11",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les adjectifs possessifs",
@@ -187,6 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-12",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les adjectifs possessifs",
@@ -203,6 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-13",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les adjectifs possessifs",
@@ -219,6 +232,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-14",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les adjectifs possessifs",
@@ -235,6 +249,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-15",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les adjectifs possessifs",
@@ -251,6 +266,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-16",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les adjectifs possessifs",
@@ -267,6 +283,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-17",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les pronoms compléments",
@@ -283,6 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-18",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les pronoms compléments",
@@ -299,6 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-19",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les pronoms compléments",
@@ -315,6 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-20",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Les pronoms compléments",
@@ -331,6 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-21",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "L'impératif et les pronoms",
@@ -347,6 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-22",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "L'impératif et les pronoms",
@@ -363,6 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-23",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "L'impératif et les pronoms",
@@ -379,6 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-24",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "L'impératif et les pronoms",
@@ -395,6 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-25",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Proposer, accepter, refuser",
@@ -411,6 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-26",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Proposer, accepter, refuser",
@@ -427,6 +453,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-27",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Proposer, accepter, refuser",
@@ -443,6 +470,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-28",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Exprimer l'obligation",
@@ -459,6 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-29",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Le coin de la grammaire",
@@ -475,6 +504,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u1-16b8f41c.json-30",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Le coin du lexique",
@@ -491,6 +521,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-1",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les articles partitifs",
@@ -507,6 +538,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-2",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les articles partitifs",
@@ -523,6 +555,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-3",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les articles partitifs",
@@ -539,6 +572,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-4",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les articles partitifs",
@@ -555,6 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-5",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les articles partitifs",
@@ -571,6 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-6",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les articles partitifs",
@@ -587,6 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-7",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les verbes manger et boire",
@@ -603,6 +640,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-8",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les verbes manger et boire",
@@ -619,6 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-9",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Les verbes manger et boire",
@@ -635,6 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-10",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Lexique des aliments",
@@ -651,6 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-11",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Lexique des aliments",
@@ -667,6 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-12",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Le pronom en",
@@ -683,6 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-13",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Le pronom en",
@@ -699,6 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-14",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Le pronom en",
@@ -715,6 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-15",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Les rayons du supermarché",
@@ -731,6 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-16",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Les quantités et le pronom en",
@@ -747,6 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-17",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Les quantités et le pronom en",
@@ -763,6 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-18",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Les grands nombres",
@@ -779,6 +827,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-19",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Les grands nombres",
@@ -795,6 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-20",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Les quantités imprécises",
@@ -811,6 +861,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-21",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Les quantités imprécises",
@@ -827,6 +878,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-22",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Les quantités imprécises",
@@ -843,6 +895,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-23",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Faire des achats",
@@ -859,6 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-24",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Faire des achats",
@@ -875,6 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-25",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "L'interrogation avec est-ce que",
@@ -891,6 +946,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-26",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "L'interrogation avec est-ce que",
@@ -907,6 +963,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-27",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "L'interrogation avec est-ce que",
@@ -923,6 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-28",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Compréhension du dialogue",
@@ -939,6 +997,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u2-u2-c44a28bf.json-29",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Compréhension du dialogue",
@@ -955,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-1",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Le verbe savoir",
@@ -971,6 +1031,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-2",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Le verbe savoir",
@@ -987,6 +1048,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-3",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Le verbe savoir",
@@ -1003,6 +1065,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-4",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Le verbe savoir",
@@ -1019,6 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-5",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Les animaux de la ferme",
@@ -1035,6 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-6",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Les animaux de la ferme",
@@ -1051,6 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-7",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Les animaux de la ferme",
@@ -1067,6 +1133,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-8",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Les animaux de la ferme",
@@ -1083,6 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-9",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Pourquoi et parce que",
@@ -1099,6 +1167,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-10",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Pourquoi et parce que",
@@ -1115,6 +1184,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-11",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "La négation : ne... plus",
@@ -1131,6 +1201,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-12",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "La négation : ne... personne",
@@ -1147,6 +1218,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-13",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "La négation : ne... rien",
@@ -1163,6 +1235,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-14",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "La négation : ne... jamais",
@@ -1179,6 +1252,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-15",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "La négation",
@@ -1195,6 +1269,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-16",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "La négation",
@@ -1211,6 +1286,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-17",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Le passé composé : auxiliaire",
@@ -1227,6 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-18",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Le passé composé : auxiliaire",
@@ -1243,6 +1320,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-19",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Le participe passé",
@@ -1259,6 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-20",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Le participe passé",
@@ -1275,6 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-21",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Le participe passé",
@@ -1291,6 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-22",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "L'accord du participe passé",
@@ -1307,6 +1388,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-23",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "L'accord du participe passé",
@@ -1323,6 +1405,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-24",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "L'accord du participe passé",
@@ -1339,6 +1422,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-25",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Le passé composé",
@@ -1355,6 +1439,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-26",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Le passé composé",
@@ -1371,6 +1456,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-27",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Compréhension du dialogue",
@@ -1387,6 +1473,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-28",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Compréhension du dialogue",
@@ -1403,6 +1490,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u3-u3-174c02b9.json-29",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Compréhension du dialogue",
@@ -1419,6 +1507,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-1",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les prépositions de transport",
@@ -1435,6 +1524,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-2",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les prépositions de transport",
@@ -1451,6 +1541,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-3",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les prépositions de transport",
@@ -1467,6 +1558,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-4",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Le verbe attendre",
@@ -1483,6 +1575,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-5",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les verbes de déplacement",
@@ -1499,6 +1592,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-6",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les verbes de déplacement",
@@ -1515,6 +1609,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-7",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les verbes de déplacement",
@@ -1531,6 +1626,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-8",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les moyens de transport",
@@ -1547,6 +1643,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-9",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les moyens de transport",
@@ -1563,6 +1660,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-10",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Les verbes de déplacement",
@@ -1579,6 +1677,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-11",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "La préposition chez",
@@ -1595,6 +1694,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-12",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "La préposition chez",
@@ -1611,6 +1711,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-13",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "La préposition chez",
@@ -1627,6 +1728,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-14",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Le pronom y",
@@ -1643,6 +1745,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-15",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Le pronom y",
@@ -1659,6 +1762,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-16",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Les commerces",
@@ -1675,6 +1779,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-17",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Les commerces",
@@ -1691,6 +1796,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-18",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Faire des courses",
@@ -1707,6 +1813,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-19",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Avoir mal à",
@@ -1723,6 +1830,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-20",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Avoir mal à",
@@ -1739,6 +1847,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-21",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Avoir mal à",
@@ -1755,6 +1864,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-22",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Avoir mal à",
@@ -1771,6 +1881,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-23",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Les sensations",
@@ -1787,6 +1898,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-24",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Les sensations",
@@ -1803,6 +1915,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-25",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Compréhension du dialogue",
@@ -1819,6 +1932,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-26",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Compréhension du dialogue",
@@ -1835,6 +1949,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-27",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Le passé composé négatif",
@@ -1851,6 +1966,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-28",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Le passé composé négatif",
@@ -1867,6 +1983,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-29",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Le passé composé négatif",
@@ -1883,6 +2000,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-u4-u4-cf329b55.json-30",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Le passé composé négatif",
@@ -1899,6 +2017,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-1",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Leçon 1 : Dire quel sport on fait",
@@ -1915,6 +2034,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-2",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Leçon 1 : Dire quel sport on fait",
@@ -1931,6 +2051,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-3",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Leçon 1 : Dire quel sport on fait",
@@ -1947,6 +2068,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-4",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Leçon 1 : Dire quel sport on fait",
@@ -1963,6 +2085,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-5",
+            "page": "10",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 1 : Dire quel sport on fait",
             "topic": "Leçon 1 : Dire quel sport on fait",
@@ -1979,6 +2102,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-6",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Leçon 2 : Exprimer la possession et les pronoms compléments",
@@ -1995,6 +2119,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-7",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Leçon 2 : Exprimer la possession et les pronoms compléments",
@@ -2011,6 +2136,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-8",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Leçon 2 : Exprimer la possession et les pronoms compléments",
@@ -2027,6 +2153,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-9",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Leçon 2 : Exprimer la possession et les pronoms compléments",
@@ -2043,6 +2170,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-10",
+            "page": "12",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 2 : Exprimer la possession et les pronoms compléments",
             "topic": "Leçon 2 : Exprimer la possession et les pronoms compléments",
@@ -2059,6 +2187,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-11",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Leçon 3 : Proposer, accepter ou refuser des activités",
@@ -2075,6 +2204,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-12",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Leçon 3 : Proposer, accepter ou refuser des activités",
@@ -2091,6 +2221,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-13",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Leçon 3 : Proposer, accepter ou refuser des activités",
@@ -2107,6 +2238,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-14",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Leçon 3 : Proposer, accepter ou refuser des activités",
@@ -2123,6 +2255,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-15",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Leçon 3 : Proposer, accepter ou refuser des activités",
@@ -2139,6 +2272,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-16",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Leçon 3 : Proposer, accepter ou refuser des activités",
@@ -2155,6 +2289,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-17",
+            "page": "14",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 3 : Proposer, accepter ou refuser des activités",
             "topic": "Leçon 3 : Proposer, accepter ou refuser des activités",
@@ -2171,6 +2306,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-18",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2187,6 +2323,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-19",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2203,6 +2340,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-20",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2219,6 +2357,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-21",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2235,6 +2374,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-22",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2251,6 +2391,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-23",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2267,6 +2408,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-24",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2283,6 +2425,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-25",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2299,6 +2442,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-26",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2315,6 +2459,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-27",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2331,6 +2476,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-28",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2347,6 +2493,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-29",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2363,6 +2510,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-30",
+            "page": "16",
             "unit": "Unité 1 : Le Club des sportifs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -2379,6 +2527,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-31",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Leçon 1 : Parler des aliments et des boissons",
@@ -2395,6 +2544,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-32",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Leçon 1 : Parler des aliments et des boissons",
@@ -2411,6 +2561,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-33",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Leçon 1 : Parler des aliments et des boissons",
@@ -2427,6 +2578,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-34",
+            "page": "24",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 1 : Parler des aliments et des boissons",
             "topic": "Leçon 1 : Parler des aliments et des boissons",
@@ -2443,6 +2595,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-35",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2459,6 +2612,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-36",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2475,6 +2629,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-37",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2491,6 +2646,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-38",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2507,6 +2663,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-39",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2523,6 +2680,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-40",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2539,6 +2697,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-41",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2555,6 +2714,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-42",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2571,6 +2731,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-43",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2587,6 +2748,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-44",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2603,6 +2765,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-45",
+            "page": "26",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
             "topic": "Leçon 2 : Parler de quelque chose sans dire son nom (le pronom en)",
@@ -2619,6 +2782,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-46",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2635,6 +2799,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-47",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2651,6 +2816,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-48",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2667,6 +2833,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-49",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2683,6 +2850,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-50",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2699,6 +2867,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-51",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2715,6 +2884,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-52",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2731,6 +2901,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-53",
+            "page": "28",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 3 : Exprimer des quantités",
             "topic": "Leçon 3 : Exprimer des quantités",
@@ -2747,6 +2918,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-54",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2763,6 +2935,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-55",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2779,6 +2952,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-56",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2795,6 +2969,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-57",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2811,6 +2986,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-58",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2827,6 +3003,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-59",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2843,6 +3020,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-60",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2859,6 +3037,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-61",
+            "page": "29",
             "unit": "Unité 2 : Le Club des gourmands",
             "lesson": "Leçon 4 : Faire des achats et le coin de la grammaire",
             "topic": "Leçon 4 : Faire des achats et le coin de la grammaire",
@@ -2875,6 +3054,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-62",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -2891,6 +3071,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-63",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -2907,6 +3088,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-64",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -2923,6 +3105,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-65",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -2939,6 +3122,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-66",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -2955,6 +3139,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-67",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -2971,6 +3156,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-68",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -2987,6 +3173,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-69",
+            "page": "42",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 1 : Dire ce qu'on sait faire",
             "topic": "Leçon 1 : Dire ce qu'on sait faire",
@@ -3003,6 +3190,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-70",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3019,6 +3207,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-71",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3035,6 +3224,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-72",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3051,6 +3241,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-73",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3067,6 +3258,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-74",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3083,6 +3275,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-75",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3099,6 +3292,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-76",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3115,6 +3309,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-77",
+            "page": "44",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 2 : Demander et donner une explication",
             "topic": "Leçon 2 : Demander et donner une explication",
@@ -3131,6 +3326,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-78",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Leçon 3 : Raconter au passé (le passé composé)",
@@ -3147,6 +3343,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-79",
+            "page": "46",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 3 : Raconter au passé (le passé composé)",
             "topic": "Leçon 3 : Raconter au passé (le passé composé)",
@@ -3163,6 +3360,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-80",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3179,6 +3377,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-81",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3195,6 +3394,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-82",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3211,6 +3411,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-83",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3227,6 +3428,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-84",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3243,6 +3445,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-85",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3259,6 +3462,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-86",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3275,6 +3479,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-87",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3291,6 +3496,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-88",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3307,6 +3513,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-89",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3323,6 +3530,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-90",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3339,6 +3547,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-91",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3355,6 +3564,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-92",
+            "page": "48",
             "unit": "Unité 3 : Le Club des explorateurs",
             "lesson": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
             "topic": "Leçon 4 : Le coin de la grammaire et le coin du lexique",
@@ -3371,6 +3581,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-93",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Leçon 1 : Parler des moyens de transport",
@@ -3387,6 +3598,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-94",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Leçon 1 : Parler des moyens de transport",
@@ -3403,6 +3615,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-95",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Leçon 1 : Parler des moyens de transport",
@@ -3419,6 +3632,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-96",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Leçon 1 : Parler des moyens de transport",
@@ -3435,6 +3649,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-97",
+            "page": "56",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 1 : Parler des moyens de transport",
             "topic": "Leçon 1 : Parler des moyens de transport",
@@ -3451,6 +3666,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-98",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
@@ -3467,6 +3683,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-99",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
@@ -3483,6 +3700,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-100",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
@@ -3499,6 +3717,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-101",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
@@ -3515,6 +3734,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-102",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
@@ -3531,6 +3751,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-103",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
@@ -3547,6 +3768,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-104",
+            "page": "58",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
             "topic": "Leçon 2 : Dire où on est / où on va (chez et le pronom y)",
@@ -3563,6 +3785,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-105",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
@@ -3579,6 +3802,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-106",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
@@ -3595,6 +3819,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-107",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
@@ -3611,6 +3836,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-108",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
@@ -3627,6 +3853,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-109",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
@@ -3643,6 +3870,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-110",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
@@ -3659,6 +3887,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-111",
+            "page": "60",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 3 : Exprimer la douleur physique et les sensations",
             "topic": "Leçon 3 : Exprimer la douleur physique et les sensations",
@@ -3675,6 +3904,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-112",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3691,6 +3921,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-113",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3707,6 +3938,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-114",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3723,6 +3955,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-115",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3739,6 +3972,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-116",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3755,6 +3989,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-117",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3771,6 +4006,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-118",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3787,6 +4023,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-119",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3803,6 +4040,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-120",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3819,6 +4057,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-121",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
@@ -3835,6 +4074,7 @@ export const bank: Bank = {
         },
         {
             "id": "fr3s2-t1-122",
+            "page": "61",
             "unit": "Unité 4 : Le Club des voyageurs",
             "lesson": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
             "topic": "Leçon 4 : Raconter au passé (forme négative) et le coin de la grammaire",
