@@ -9,13 +9,17 @@ export type TrainingAnswerValue =
     | number[] // ترتيب: ترتيب المؤشرات
     | Record<string, string>; // مطابقة: الطرف الأيسر ← الطرف الأيمن
 
-// تطبيع للمقارنة: نشيل التشكيل والتطويل ونظبط المسافات بس.
+// تطبيع للمقارنة: نشيل التشكيل والتطويل ونظبط المسافات، ونشيل الترقيم في آخر الإجابة،
+// واللاتيني يبقى غير حسّاس لحالة الحرف (study = Study = STUDY).
 // الهمزات (أ/إ/آ) والتاء المربوطة/الهاء بتفضل زي ما هي — التسامح فيها بيخلي الغلط يعدي.
 export const normalizeFill = (value: string): string =>
     value
         .replace(/[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '')
         .replace(/\s+/g, ' ')
-        .trim();
+        .trim()
+        .replace(/[.,،؛;:!?؟…"'«»()\[\]]+$/g, '')
+        .trim()
+        .toLowerCase();
 
 export const trainingType = (q: Question): 'mcq' | 'tf' | 'fill' | 'match' | 'order' => (q.training ? q.training.type : 'mcq');
 
