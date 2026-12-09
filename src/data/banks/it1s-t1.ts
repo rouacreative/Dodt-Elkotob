@@ -23,7 +23,7 @@ export const bank: Bank = {
                 "musica"
             ],
             "answer": 0,
-            "page": "8",
+            "page": "7",
             "explain": "حرفا c+i يعطيان صوت «تش» كما في ciao وcinema، أما ca فصوت «ك» كما في casa."
         },
         {
@@ -40,7 +40,7 @@ export const bank: Bank = {
                 "casa"
             ],
             "answer": 0,
-            "page": "8",
+            "page": "7",
             "explain": "المجموعة chi تُنطق «كي» كما في chiavi وChiara."
         },
         {
@@ -57,7 +57,7 @@ export const bank: Bank = {
                 "Ungheria"
             ],
             "answer": 0,
-            "page": "8",
+            "page": "7",
             "explain": "g+e تُنطق «ج» كما في gelato وArgentina، أما ghi فتُنطق «غي»."
         },
         {
@@ -74,7 +74,7 @@ export const bank: Bank = {
                 "giusto"
             ],
             "answer": 1,
-            "page": "8",
+            "page": "7",
             "explain": "المجموعة ghe تُنطق «غيه» كما في margherita وUngheria."
         },
         {
@@ -91,7 +91,7 @@ export const bank: Bank = {
                 "pene"
             ],
             "answer": 1,
-            "page": "9",
+            "page": "7",
             "explain": "الأسماء المؤنثة المنتهية بـ -a تصبح -e في الجمع كما في matita → matite، ومنها penna → penne."
         },
         {
@@ -108,7 +108,7 @@ export const bank: Bank = {
                 "nottie"
             ],
             "answer": 1,
-            "page": "9",
+            "page": "7",
             "explain": "الأسماء المنتهية بـ -e تصبح -i في الجمع كما في studente → studenti، ومنها notte → notti."
         },
         {
@@ -125,7 +125,7 @@ export const bank: Bank = {
                 "pesci"
             ],
             "answer": 3,
-            "page": "9",
+            "page": "7",
             "explain": "الاسم المنتهي بـ -e يصبح -i في الجمع كما في studente → studenti، ومنها pesce → pesci."
         },
         {
@@ -142,7 +142,7 @@ export const bank: Bank = {
                 "treni"
             ],
             "answer": 3,
-            "page": "9",
+            "page": "7",
             "explain": "الأسماء المذكرة المنتهية بـ -o تصبح -i كما في libro → libri، ومنها treno → treni."
         },
         {
@@ -159,7 +159,7 @@ export const bank: Bank = {
                 "ragazzo italiani"
             ],
             "answer": 0,
-            "page": "9",
+            "page": "7",
             "explain": "الاسم والصفة معًا يتغيران في الجمع، والنهاية -o تصبح -i كما في libro → libri: ragazzo italiano → ragazzi italiani."
         },
         {
@@ -176,7 +176,7 @@ export const bank: Bank = {
                 "s, t, u"
             ],
             "answer": 1,
-            "page": "8",
+            "page": "7",
             "explain": "حسب الدرس فإن الحروف j وk وw وx وy تُستخدم في الكلمات ذات الأصل الأجنبي."
         },
         {
@@ -193,7 +193,7 @@ export const bank: Bank = {
                 "rosse"
             ],
             "answer": 0,
-            "page": "14",
+            "page": "7",
             "explain": "الصفة تتبع الاسم المؤنث المفرد: la macchina è rossa."
         },
         {
@@ -210,7 +210,7 @@ export const bank: Bank = {
                 "nuovi"
             ],
             "answer": 3,
-            "page": "14",
+            "page": "7",
             "explain": "الصفة مع الاسم المذكر الجمع تصبح nuovi: i libri sono nuovi."
         },
         {
@@ -227,7 +227,7 @@ export const bank: Bank = {
                 "trenta"
             ],
             "answer": 1,
-            "page": "14",
+            "page": "13",
             "explain": "الأرقام من ١ إلى ١٠ في الدرس: uno, due, tre, quattro, cinque."
         },
         {
@@ -244,7 +244,7 @@ export const bank: Bank = {
                 "nove"
             ],
             "answer": 2,
-            "page": "14",
+            "page": "13",
             "explain": "الرقم ثمانية هو otto، ويأتي بعد sette وقبل nove."
         },
         {
@@ -261,7 +261,7 @@ export const bank: Bank = {
                 "dieci"
             ],
             "answer": 1,
-            "page": "16",
+            "page": "13",
             "explain": "أحد عشر هو undici، ثم dodici وtredici حتى diciannove."
         },
         {
@@ -278,7 +278,7 @@ export const bank: Bank = {
                 "ventiuno"
             ],
             "answer": 2,
-            "page": "16",
+            "page": "13",
             "explain": "واحد وعشرون هو ventuno، وتُحذف الحركة الأخيرة من venti قبل uno."
         },
         {
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "ventitrenta"
             ],
             "answer": 0,
-            "page": "16",
+            "page": "13",
             "explain": "ثلاثة وعشرون هو ventitré مع الأكسنت على الحرف الأخير."
         },
         {
@@ -312,7 +312,7 @@ export const bank: Bank = {
                 "trenta"
             ],
             "answer": 3,
-            "page": "42",
+            "page": "13",
             "explain": "الأرقام من ٣٠ إلى ١٠٠ في الدرس: trenta (٣٠)، trentuno (٣١)، quarantacinque (٤٥)، cinquanta (٥٠)."
         },
         {
@@ -329,7 +329,7 @@ export const bank: Bank = {
                 "quattordici"
             ],
             "answer": 0,
-            "page": "16",
+            "page": "13",
             "explain": "خمسة عشر هو quindici، ويأتي بعد quattordici (١٤) في جدول الأرقام."
         },
         {
@@ -346,7 +346,7 @@ export const bank: Bank = {
                 "la scuola di una persona"
             ],
             "answer": 1,
-            "page": "15",
+            "page": "13",
             "explain": "السؤال Quanti anni hai؟ يسأل عن العمر، والجواب مثل Ho 12 anni."
         },
         {
@@ -363,7 +363,7 @@ export const bank: Bank = {
                 "Di dove sei?"
             ],
             "answer": 2,
-            "page": "17",
+            "page": "13",
             "explain": "من عبارات الفصل في الدرس: Posso andare in bagno؟ أي هل يمكنني الذهاب إلى الحمام؟"
         },
         {
@@ -380,7 +380,7 @@ export const bank: Bank = {
                 "Quanti anni ha?"
             ],
             "answer": 1,
-            "page": "17",
+            "page": "13",
             "explain": "لطلب الإعادة نقول Può ripetere, per favore؟ بصيغة الاحترام."
         },
         {
@@ -397,7 +397,7 @@ export const bank: Bank = {
                 "Quanti anni hai?"
             ],
             "answer": 1,
-            "page": "17",
+            "page": "13",
             "explain": "السؤال Come si scrive؟ يُستخدم لطلب كتابة أو تهجئة كلمة."
         },
         {
@@ -414,7 +414,7 @@ export const bank: Bank = {
                 "lavorano"
             ],
             "answer": 2,
-            "page": "22",
+            "page": "19",
             "explain": "مع الضمير io ينتهي الفعل بـ -o كما في prendo وdormo في جدول التصريف، فيصبح io lavoro."
         },
         {
@@ -431,7 +431,7 @@ export const bank: Bank = {
                 "lavoro"
             ],
             "answer": 2,
-            "page": "22",
+            "page": "19",
             "explain": "مع noi تكون النهاية -iamo: noi lavoriamo."
         },
         {
@@ -448,7 +448,7 @@ export const bank: Bank = {
                 "prendiamo"
             ],
             "answer": 2,
-            "page": "22",
+            "page": "19",
             "explain": "مع loro في الأفعال المنتهية بـ -ere تكون النهاية -ono: prendono."
         },
         {
@@ -465,7 +465,7 @@ export const bank: Bank = {
                 "dormite"
             ],
             "answer": 0,
-            "page": "22",
+            "page": "19",
             "explain": "تصريف dormire: io dormo, tu dormi, lei dorme."
         },
         {
@@ -482,7 +482,7 @@ export const bank: Bank = {
                 "dormono"
             ],
             "answer": 0,
-            "page": "26",
+            "page": "19",
             "explain": "مع lei تكون النهاية -e: lei dorme."
         },
         {
@@ -499,7 +499,7 @@ export const bank: Bank = {
                 "prende"
             ],
             "answer": 2,
-            "page": "22",
+            "page": "19",
             "explain": "مع voi في الأفعال المنتهية بـ -ere تكون النهاية -ete: prendete."
         },
         {
@@ -516,7 +516,7 @@ export const bank: Bank = {
                 "abitare"
             ],
             "answer": 0,
-            "page": "22",
+            "page": "19",
             "explain": "الأفعال المنتهية بـ -ire مثل dormire تنتمي إلى التصريف الثالث."
         },
         {
@@ -533,7 +533,7 @@ export const bank: Bank = {
                 "studiare"
             ],
             "answer": 1,
-            "page": "22",
+            "page": "19",
             "explain": "الأفعال المنتهية بـ -ere مثل prendere تنتمي إلى التصريف الثاني."
         },
         {
@@ -550,7 +550,7 @@ export const bank: Bank = {
                 "-ete"
             ],
             "answer": 1,
-            "page": "22",
+            "page": "19",
             "explain": "في التصريف الأول يأخذ noi النهاية -iamo كما في lavoriamo."
         },
         {
@@ -567,7 +567,7 @@ export const bank: Bank = {
                 "-ate"
             ],
             "answer": 2,
-            "page": "22",
+            "page": "19",
             "explain": "في التصريف الأول يأخذ loro النهاية -ano كما في lavorano، أما -ono فللتصريف الثاني."
         },
         {
@@ -584,7 +584,7 @@ export const bank: Bank = {
                 "Di dove sei?"
             ],
             "answer": 3,
-            "page": "26",
+            "page": "25",
             "explain": "السؤال Di dove sei؟ يسأل عن مكان الأصل، ويُجاب عنه مثل Sono di Bari."
         },
         {
@@ -601,7 +601,7 @@ export const bank: Bank = {
                 "Di dove sei?"
             ],
             "answer": 2,
-            "page": "26",
+            "page": "25",
             "explain": "بصيغة الاحترام نسأل Che lavoro fa؟، ويُجاب عنه مثل È architetto."
         },
         {
@@ -618,7 +618,7 @@ export const bank: Bank = {
                 "Quanti anni ha?"
             ],
             "answer": 2,
-            "page": "26",
+            "page": "25",
             "explain": "السؤال Da quanto tempo...؟ يسأل عن المدة، ويُجاب عنه مثل Siamo qui da due mesi."
         },
         {
@@ -635,7 +635,7 @@ export const bank: Bank = {
                 "Sono di Bari."
             ],
             "answer": 3,
-            "page": "26",
+            "page": "25",
             "explain": "الإجابة عن الأصل تكون بـ Sono di + المدينة، كما في جدول الدرس."
         },
         {
@@ -652,7 +652,7 @@ export const bank: Bank = {
                 "Siamo"
             ],
             "answer": 0,
-            "page": "26",
+            "page": "25",
             "explain": "الإجابة عن المهنة تكون بفعل essere مع صيغة الاحترام: È architetto."
         },
         {
@@ -669,7 +669,7 @@ export const bank: Bank = {
                 "Lei"
             ],
             "answer": 3,
-            "page": "27",
+            "page": "25",
             "explain": "في الإيطالية نستخدم صيغة الاحترام Lei مع الكبار والغرباء، أما tu فللأصدقاء."
         },
         {
@@ -686,7 +686,7 @@ export const bank: Bank = {
                 "sei"
             ],
             "answer": 2,
-            "page": "26",
+            "page": "25",
             "explain": "مع noi يأخذ essere الصيغة siamo، كما في الإجابة Siamo qui da due mesi."
         },
         {
@@ -703,7 +703,7 @@ export const bank: Bank = {
                 "السؤال عن الأصل"
             ],
             "answer": 1,
-            "page": "26",
+            "page": "25",
             "explain": "الفعل abitare يعني يسكن، والسؤال عن مكان السكن، ويُجاب عنه مثل Fuori città."
         },
         {
@@ -720,7 +720,7 @@ export const bank: Bank = {
                 "sei"
             ],
             "answer": 2,
-            "page": "26",
+            "page": "25",
             "explain": "مع voi يأخذ essere الصيغة siete، كما في Tu sei Chiara, vero؟ في صيغة الجمع."
         },
         {
@@ -737,7 +737,7 @@ export const bank: Bank = {
                 "Dove abitate?"
             ],
             "answer": 0,
-            "page": "26",
+            "page": "25",
             "explain": "السؤال Come ti chiami؟ يسأل عن الاسم، ويُجاب عنه مثل Io mi chiamo Paolo."
         },
         {
@@ -754,7 +754,7 @@ export const bank: Bank = {
                 "andiamo"
             ],
             "answer": 0,
-            "page": "36",
+            "page": "33",
             "explain": "الفعل andare فعل شاذ: io vado, tu vai, lui/lei va."
         },
         {
@@ -771,7 +771,7 @@ export const bank: Bank = {
                 "andiamo"
             ],
             "answer": 3,
-            "page": "36",
+            "page": "33",
             "explain": "مع noi يصبح الفعل andare: andiamo، كما في andiamo al cinema."
         },
         {
@@ -788,7 +788,7 @@ export const bank: Bank = {
                 "va"
             ],
             "answer": 2,
-            "page": "36",
+            "page": "33",
             "explain": "مع loro تكون الصيغة vanno، وهي من الصيغ الشاذة في andare."
         },
         {
@@ -805,7 +805,7 @@ export const bank: Bank = {
                 "vengo"
             ],
             "answer": 3,
-            "page": "36",
+            "page": "33",
             "explain": "الفعل venire فعل شاذ: io vengo, tu vieni, lui/lei viene."
         },
         {
@@ -822,7 +822,7 @@ export const bank: Bank = {
                 "viene"
             ],
             "answer": 1,
-            "page": "36",
+            "page": "33",
             "explain": "مع loro تكون الصيغة vengono."
         },
         {
@@ -839,7 +839,7 @@ export const bank: Bank = {
                 "vieni"
             ],
             "answer": 3,
-            "page": "36",
+            "page": "33",
             "explain": "مع tu تكون الصيغة vieni، كما في Vieni con noi؟"
         },
         {
@@ -856,7 +856,7 @@ export const bank: Bank = {
                 "studiare"
             ],
             "answer": 1,
-            "page": "36",
+            "page": "33",
             "explain": "andare وvenire وfare وuscire من الأفعال الشاذة في الوحدة الخامسة."
         },
         {
@@ -873,7 +873,7 @@ export const bank: Bank = {
                 "Con piacere!"
             ],
             "answer": 3,
-            "page": "38",
+            "page": "33",
             "explain": "من عبارات قبول الدعوة: Con piacere وVolentieri وD'accordo، أما Mi dispiace فمن عبارات الرفض."
         },
         {
@@ -890,7 +890,7 @@ export const bank: Bank = {
                 "Mi dispiace, ma non posso."
             ],
             "answer": 3,
-            "page": "38",
+            "page": "33",
             "explain": "الرفض المهذب يكون بـ Mi dispiace, ma non posso أو Purtroppo non posso."
         },
         {
@@ -907,7 +907,7 @@ export const bank: Bank = {
                 "No, grazie."
             ],
             "answer": 0,
-            "page": "38",
+            "page": "33",
             "explain": "من عبارات الدعوة في الدرس: Vieni...؟ وVuoi venire...؟ وPerché non...؟"
         },
         {
@@ -924,7 +924,7 @@ export const bank: Bank = {
                 "terzo"
             ],
             "answer": 2,
-            "page": "41",
+            "page": "39",
             "explain": "الأعداد الترتيبية تبدأ بـ primo ثم secondo وterzo، والأعداد الأصلية uno وdue."
         },
         {
@@ -941,7 +941,7 @@ export const bank: Bank = {
                 "tre"
             ],
             "answer": 1,
-            "page": "41",
+            "page": "39",
             "explain": "الترتيبي الثالث هو terzo، ويأتي بعد secondo وقبل quarto."
         },
         {
@@ -958,7 +958,7 @@ export const bank: Bank = {
                 "quinto"
             ],
             "answer": 3,
-            "page": "41",
+            "page": "39",
             "explain": "الترتيبي الخامس هو quinto، والسادس sesto."
         },
         {
@@ -975,7 +975,7 @@ export const bank: Bank = {
                 "decimoprimo"
             ],
             "answer": 2,
-            "page": "41",
+            "page": "39",
             "explain": "الترتيبي العاشر هو decimo، وبعده undicesimo وdodicesimo."
         },
         {
@@ -992,7 +992,7 @@ export const bank: Bank = {
                 "undicesimo"
             ],
             "answer": 3,
-            "page": "41",
+            "page": "39",
             "explain": "من الرقم ١١ فصاعدًا تنتهي الأعداد الترتيبية بـ -esimo: undicesimo."
         },
         {
@@ -1009,7 +1009,7 @@ export const bank: Bank = {
                 "Sono le nove meno un quarto"
             ],
             "answer": 2,
-            "page": "43",
+            "page": "39",
             "explain": "الربع بعد الساعة يُقال e un quarto كما في Sono le undici e un quarto، وعلى النمط نفسه تُقال ٩:١٥: Sono le nove e un quarto."
         },
         {
@@ -1026,7 +1026,7 @@ export const bank: Bank = {
                 "l'una"
             ],
             "answer": 0,
-            "page": "43",
+            "page": "39",
             "explain": "mezzogiorno تعني منتصف النهار أي الثانية عشرة، أما mezzanotte فمنتصف الليل."
         },
         {
@@ -1043,7 +1043,7 @@ export const bank: Bank = {
                 "Sono le sette meno un quarto"
             ],
             "answer": 0,
-            "page": "43",
+            "page": "39",
             "explain": "عند الاقتراب من الساعة نستخدم meno: Sono le otto meno un quarto أي الثامنة إلا ربعًا."
         },
         {
@@ -1060,7 +1060,7 @@ export const bank: Bank = {
                 "da"
             ],
             "answer": 1,
-            "page": "42",
+            "page": "39",
             "explain": "قبل cinema نستخدم الأداة المركبة al: al cinema، ومثلها al mare وal bar."
         },
         {
@@ -1077,7 +1077,7 @@ export const bank: Bank = {
                 "in"
             ],
             "answer": 3,
-            "page": "42",
+            "page": "39",
             "explain": "قبل أسماء الدول نستخدم in: in Italia وin Spagna."
         },
         {
@@ -1094,7 +1094,7 @@ export const bank: Bank = {
                 "a"
             ],
             "answer": 3,
-            "page": "42",
+            "page": "39",
             "explain": "قبل أسماء المدن نستخدم a: a Roma وa Parigi."
         },
         {
@@ -1112,7 +1112,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يوضح أن الاسم المؤنث المفرد ينتهي بـ -a أو -e، وجمعه ينتهي بـ -e أو -i، مثل borsa/borse و classe/classi. (ص٩)",
-            "page": "9"
+            "page": "7"
         },
         {
             "id": "it1s-2033",
@@ -1129,7 +1129,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول فعل essere في الدرس: io sono، tu sei، lui/lei è، noi siamo، voi siete، loro sono. (ص١١)",
-            "page": "11"
+            "page": "7"
         },
         {
             "id": "it1s-2034",
@@ -1146,7 +1146,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يوضح أن «s» تُنطق صوتًا مجهورًا في casa و frase، بينما تُنطق في sport و sedia صوتًا مهموسًا، وفي osservate و espresso تأتي مشددة. (ص١٢)",
-            "page": "12"
+            "page": "7"
         },
         {
             "id": "it1s-2035",
@@ -1197,7 +1197,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول فعل avere في الدرس: io ho، tu hai، lui/lei ha، noi abbiamo، voi avete، loro hanno. (ص١٥)",
-            "page": "15"
+            "page": "13"
         },
         {
             "id": "it1s-2038",
@@ -1214,7 +1214,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من عبارات الفصل في الدرس: Che significa «esercizio»؟ للسؤال عن المعنى، وA quale pagina siamo؟ للسؤال عن الصفحة، وCome si scrive؟ للسؤال عن الكتابة. (ص١٧)",
-            "page": "17"
+            "page": "13"
         },
         {
             "id": "it1s-2039",
@@ -1231,7 +1231,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "جدول أداة النكرة في الدرس: un مع libro و amico، وuno مع studente و zaino، وuna مع ragazza و studentessa، وun' مع amica و aula. (ص٢٣)",
-            "page": "23"
+            "page": "19"
         },
         {
             "id": "it1s-2040",
@@ -1248,7 +1248,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يوضح أن الاسم المؤنث الذي يبدأ بحرف متحرك يأخذ أداة النكرة un' مثل un'amica و un'aula. (ص٢٣)",
-            "page": "23"
+            "page": "19"
         },
         {
             "id": "it1s-2041",
@@ -1265,7 +1265,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول التحيات في الدرس: Buongiorno صباحًا، Buonasera مساءً، Buonanotte قبل النوم، A domani للقاء في الغد. (ص٢٤)",
-            "page": "24"
+            "page": "19"
         },
         {
             "id": "it1s-2042",
@@ -1282,7 +1282,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يضع Buonanotte للتحية في التليفون قبل الذهاب إلى النوم، وA dopo للقاء بعد قليل. (ص٢٤)",
-            "page": "24"
+            "page": "19"
         },
         {
             "id": "it1s-2043",
@@ -1299,7 +1299,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يوضح أن Ciao و Ci vediamo تحيات غير رسمية، بينما Arrivederci تحية الوداع الرسمية. (ص٢٤)",
-            "page": "24"
+            "page": "19"
         },
         {
             "id": "it1s-2044",
@@ -1316,7 +1316,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يقسم أفعال المجموعة الثالثة -ire إلى نوعين: tipo dormire (dormo) ونوع preferire (preferisco، preferisci، preferisce، preferiamo، preferite، preferiscono). (ص٢٦)",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "it1s-2045",
@@ -1333,7 +1333,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس يذكر أن أفعالًا مثل finire و capire و spedire و pulire تُصرَّف مثل preferire، بينما aprire و offrire و partire و sentire تُصرَّف مثل dormire. (ص٢٦)",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "it1s-2046",
@@ -1350,7 +1350,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "في حوار الدرس تسأل كيارا الأستاذ بصيغة الاحترام: «E quale materia insegna?»، ويجيب: «Insegno matematica». (ص٢٧)",
-            "page": "27"
+            "page": "25"
         },
         {
             "id": "it1s-2047",
@@ -1367,7 +1367,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يوضح أن الصفات المنتهية بـ -e مثل interessante تأخذ في الجمع -i للمذكر والمؤنث معًا: ragazzi interessanti / ragazze interessanti. (ص٢٨)",
-            "page": "28"
+            "page": "25"
         },
         {
             "id": "it1s-2048",
@@ -1384,7 +1384,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يقابل بين gentile و scortese، وبين allegro و triste، وبين simpatico و antipatico. (ص٢٨)",
-            "page": "28"
+            "page": "25"
         },
         {
             "id": "it1s-2049",
@@ -1401,7 +1401,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول فعل fare في الدرس: io faccio، tu fai، lui/lei fa، noi facciamo، voi fate، loro fanno. (ص٣٦)",
-            "page": "36"
+            "page": "33"
         },
         {
             "id": "it1s-2050",
@@ -1418,7 +1418,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "جدول فعل uscire في الدرس: io esco، tu esci، lui/lei esce، noi usciamo، voi uscite، loro escono. (ص٣٦)",
-            "page": "36"
+            "page": "33"
         },
         {
             "id": "it1s-2051",
@@ -1435,7 +1435,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "جدول فعل andare في الدرس: io vado، tu vai، lui/lei va، noi andiamo، voi andate، loro vanno. (ص٣٦)",
-            "page": "36"
+            "page": "33"
         },
         {
             "id": "it1s-2052",
@@ -1452,7 +1452,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "جدول فعل venire في الدرس: io vengo، tu vieni، lui/lei viene، noi veniamo، voi venite، loro vengono. (ص٣٦)",
-            "page": "36"
+            "page": "33"
         },
         {
             "id": "it1s-2053",
@@ -1469,7 +1469,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس يعرض أيام الأسبوع بهذا الترتيب: lunedì، martedì، mercoledì، giovedì، venerdì، sabato، domenica. (ص٣٧)",
-            "page": "37"
+            "page": "33"
         },
         {
             "id": "it1s-2054",
@@ -1486,7 +1486,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "جدول الأفعال الناقصة في الدرس: dovere (devo، devi، deve، dobbiamo، dovete، devono) وpotere وvolere، وتأتي هذه الأفعال متبوعة بمصدر. (ص٤٠)",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "it1s-2055",
@@ -1503,7 +1503,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يعرض صيغ الوقت ومنها «Sono le venti e trenta» و«È mezzanotte e mezzo/a (trenta)». (ص٤٣)",
-            "page": "43"
+            "page": "39"
         },
         {
             "id": "it1s-2056",
@@ -1520,7 +1520,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "جدول حروف الجر في الدرس: a مع a piedi وa casa وa teatro، وin مع in autobus وin macchina، وda مع da un amico، وper مع per Firenze. (ص٤٢)",
-            "page": "42"
+            "page": "39"
         },
         {
             "id": "it1s-2057",
@@ -1537,7 +1537,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس يذكر ملاحظة أن الأعداد الترتيبية من 11 فصاعدًا تنتهي كلها بـ -esimo، مثل undicesimo. (ص٤١)",
-            "page": "41"
+            "page": "39"
         }
     ]
 };

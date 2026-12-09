@@ -23,7 +23,7 @@ export const bank: Bank = {
                 "ai"
             ],
             "answer": 1,
-            "page": "10",
+            "page": "7",
             "explain": "حرف الجر a مع الأداة il يندمجان في al: andiamo al cinema."
         },
         {
@@ -40,7 +40,7 @@ export const bank: Bank = {
                 "negli"
             ],
             "answer": 2,
-            "page": "10",
+            "page": "7",
             "explain": "in مع lo تعطيان nello: nello zaino، ومع il nel ومع la nella."
         },
         {
@@ -57,7 +57,7 @@ export const bank: Bank = {
                 "nella"
             ],
             "answer": 3,
-            "page": "10",
+            "page": "7",
             "explain": "in + la = nella: nella borsa، كما في in + il = nel."
         },
         {
@@ -74,7 +74,7 @@ export const bank: Bank = {
                 "dei"
             ],
             "answer": 1,
-            "page": "10",
+            "page": "7",
             "explain": "di مع l' تصبح dell': dell'amico، ومع il del ومع lo dello."
         },
         {
@@ -91,7 +91,7 @@ export const bank: Bank = {
                 "dalle"
             ],
             "answer": 2,
-            "page": "10",
+            "page": "7",
             "explain": "da + l' = dall': dall'Olanda، ومع la dalla ومع il dal."
         },
         {
@@ -108,7 +108,7 @@ export const bank: Bank = {
                 "sui"
             ],
             "answer": 2,
-            "page": "10",
+            "page": "7",
             "explain": "su + il = sul: sul tavolo، ومع la sulla ومع lo sullo."
         },
         {
@@ -125,7 +125,7 @@ export const bank: Bank = {
                 "A che ora apre?"
             ],
             "answer": 3,
-            "page": "11",
+            "page": "7",
             "explain": "للسؤال عن مواعيد العمل نستخدم a che ora + الفعل، كما في «a che ora aprono e chiudono…؟»"
         },
         {
@@ -142,7 +142,7 @@ export const bank: Bank = {
                 "Sono le nove e mezza"
             ],
             "answer": 0,
-            "page": "11",
+            "page": "7",
             "explain": "للساعة نستخدم Sono le + العدد (Sono le 8)، ونضيف e mezza للنصف كما في «all'una e mezza»."
         },
         {
@@ -159,7 +159,7 @@ export const bank: Bank = {
                 "Non sono sicuro, ma penso..."
             ],
             "answer": 3,
-            "page": "11",
+            "page": "7",
             "explain": "للتعبير عن الشك نقول Non sono sicuro, ma penso... أو Credo..."
         },
         {
@@ -176,7 +176,7 @@ export const bank: Bank = {
                 "dalle"
             ],
             "answer": 3,
-            "page": "11",
+            "page": "7",
             "explain": "لتحديد فترة زمنية نستخدم dalle ... alle: من الرابعة إلى السابعة."
         },
         {
@@ -193,7 +193,7 @@ export const bank: Bank = {
                 "in"
             ],
             "answer": 2,
-            "page": "11",
+            "page": "7",
             "explain": "مع الساعات نستخدم alle: «alle 18.00» و«dalle quattro alle sette e mezzo»."
         },
         {
@@ -210,7 +210,7 @@ export const bank: Bank = {
                 "Dentro"
             ],
             "answer": 0,
-            "page": "14",
+            "page": "13",
             "explain": "من ظروف المكان: accanto a أي بجانب، وsotto أي تحت، وsopra أي فوق."
         },
         {
@@ -227,7 +227,7 @@ export const bank: Bank = {
                 "sopra"
             ],
             "answer": 0,
-            "page": "14",
+            "page": "13",
             "explain": "davanti a تعني أمام، وdietro تعني خلف: davanti alla libreria."
         },
         {
@@ -244,7 +244,7 @@ export const bank: Bank = {
                 "accanto"
             ],
             "answer": 1,
-            "page": "14",
+            "page": "13",
             "explain": "sotto تعني تحت: il cestino è sotto la scrivania."
         },
         {
@@ -278,7 +278,7 @@ export const bank: Bank = {
                 "solo al passato"
             ],
             "answer": 1,
-            "page": "14",
+            "page": "13",
             "explain": "c'è مع المفرد وci sono مع الجمع: dentro l'armadio ci sono i vestiti."
         },
         {
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "ci sono"
             ],
             "answer": 3,
-            "page": "14",
+            "page": "13",
             "explain": "الاسم vestiti جمع، لذا نستخدم ci sono."
         },
         {
@@ -312,7 +312,7 @@ export const bank: Bank = {
                 "tue"
             ],
             "answer": 1,
-            "page": "16",
+            "page": "13",
             "explain": "libro اسم مذكر مفرد، فيأخذ tuo: è il tuo libro؟"
         },
         {
@@ -329,7 +329,7 @@ export const bank: Bank = {
                 "tuoi"
             ],
             "answer": 0,
-            "page": "16",
+            "page": "13",
             "explain": "casa مؤنثة مفردة، فتأخذ tua: la tua casa."
         },
         {
@@ -346,7 +346,7 @@ export const bank: Bank = {
                 "Figurati tu!"
             ],
             "answer": 1,
-            "page": "20",
+            "page": "13",
             "explain": "الرد على الشكر يكون Prego! أو Non c'è di che!"
         },
         {
@@ -363,7 +363,7 @@ export const bank: Bank = {
                 "ci sei?"
             ],
             "answer": 1,
-            "page": "19",
+            "page": "13",
             "explain": "من اختصارات الرسائل: grz = grazie، وpfv = per favore، وcmq = comunque."
         },
         {
@@ -380,7 +380,7 @@ export const bank: Bank = {
                 "più veloce"
             ],
             "answer": 2,
-            "page": "19",
+            "page": "13",
             "explain": "pfv اختصار per favore أي من فضلك، ومنها أيضًا xke = perché."
         },
         {
@@ -414,7 +414,7 @@ export const bank: Bank = {
                 "stare + participio"
             ],
             "answer": 1,
-            "page": "24",
+            "page": "21",
             "explain": "الماضي القريب = مضارع avere أو essere + participio passato: ho mangiato, sono andato."
         },
         {
@@ -431,7 +431,7 @@ export const bank: Bank = {
                 "ho"
             ],
             "answer": 3,
-            "page": "24",
+            "page": "21",
             "explain": "mangiare يأخذ avere: ieri ho mangiato la pizza."
         },
         {
@@ -448,7 +448,7 @@ export const bank: Bank = {
                 "pulita"
             ],
             "answer": 0,
-            "page": "24",
+            "page": "21",
             "explain": "فعل pulire ينتهي بـ -ire، فاسم المفعول pulito على نمط finire = finito."
         },
         {
@@ -465,7 +465,7 @@ export const bank: Bank = {
                 "hanno"
             ],
             "answer": 3,
-            "page": "24",
+            "page": "21",
             "explain": "مع هم نستخدم hanno: hanno studiato per tre ore."
         },
         {
@@ -482,7 +482,7 @@ export const bank: Bank = {
                 "sei"
             ],
             "answer": 1,
-            "page": "24",
+            "page": "21",
             "explain": "أفعال الحركة مثل andare تأخذ essere: sono andato a teatro."
         },
         {
@@ -499,7 +499,7 @@ export const bank: Bank = {
                 "partendo"
             ],
             "answer": 2,
-            "page": "24",
+            "page": "21",
             "explain": "مع essere يتغير اسم المفعول حسب الفاعل: siamo partiti."
         },
         {
@@ -516,7 +516,7 @@ export const bank: Bank = {
                 "uscendo"
             ],
             "answer": 0,
-            "page": "24",
+            "page": "21",
             "explain": "الفاعل Patrizia مؤنث، لذا نقول è uscita di casa."
         },
         {
@@ -533,7 +533,7 @@ export const bank: Bank = {
                 "regalata"
             ],
             "answer": 1,
-            "page": "23",
+            "page": "21",
             "explain": "مع avere يبقى اسم المفعول ثابتًا: hai regalato، كما في «Cosa hai regalato a Giulia؟»."
         },
         {
@@ -550,7 +550,7 @@ export const bank: Bank = {
                 "essere"
             ],
             "answer": 3,
-            "page": "24",
+            "page": "21",
             "explain": "أفعال الحركة والتغير تأخذ essere، مثل sono andato وsiamo partiti."
         },
         {
@@ -567,7 +567,7 @@ export const bank: Bank = {
                 "Sono"
             ],
             "answer": 3,
-            "page": "23",
+            "page": "21",
             "explain": "venire يأخذ essere مع الجمع: sono venuti tutti."
         },
         {
@@ -584,7 +584,7 @@ export const bank: Bank = {
                 "dopo le due"
             ],
             "answer": 1,
-            "page": "26",
+            "page": "21",
             "explain": "لتسلسل السرد: prima, per prima cosa, poi, dopo, alla fine."
         },
         {
@@ -601,7 +601,7 @@ export const bank: Bank = {
                 "Dalla"
             ],
             "answer": 2,
-            "page": "26",
+            "page": "21",
             "explain": "نقول alla fine أي في النهاية، وهي من تعبيرات السرد في الدرس."
         },
         {
@@ -618,7 +618,7 @@ export const bank: Bank = {
                 "già"
             ],
             "answer": 3,
-            "page": "29",
+            "page": "28",
             "explain": "من ظروف الزمن مع الماضي القريب: già أي بالفعل، وappena أي للتو، وancora أي بعد."
         },
         {
@@ -635,7 +635,7 @@ export const bank: Bank = {
                 "ancora"
             ],
             "answer": 2,
-            "page": "29",
+            "page": "28",
             "explain": "appena تعني «للتو»: è appena uscito أي خرج الآن."
         },
         {
@@ -652,7 +652,7 @@ export const bank: Bank = {
                 "mai"
             ],
             "answer": 0,
-            "page": "29",
+            "page": "28",
             "explain": "ancora مع النفي تعني «بعد»: non è ancora arrivata."
         },
         {
@@ -669,7 +669,7 @@ export const bank: Bank = {
                 "potuta"
             ],
             "answer": 1,
-            "page": "31",
+            "page": "28",
             "explain": "الأفعال الناقصة في الماضي القريب تبقى اسم المفعول: non è potuto venire."
         },
         {
@@ -686,7 +686,7 @@ export const bank: Bank = {
                 "dovuta"
             ],
             "answer": 0,
-            "page": "31",
+            "page": "28",
             "explain": "dovere في الماضي القريب: sono dovuto tornare أي اضطررت للعودة."
         },
         {
@@ -703,7 +703,7 @@ export const bank: Bank = {
                 "in"
             ],
             "answer": 2,
-            "page": "30",
+            "page": "28",
             "explain": "مع الشهر والسنة نستخدم nel: nel novembre del millenovecentosettantanove، ومع اليوم il."
         },
         {
@@ -720,7 +720,7 @@ export const bank: Bank = {
                 "di"
             ],
             "answer": 0,
-            "page": "30",
+            "page": "28",
             "explain": "مع التاريخ (اليوم والشهر) نستخدم il: il ventotto aprile."
         },
         {
@@ -737,7 +737,7 @@ export const bank: Bank = {
                 "giugno"
             ],
             "answer": 2,
-            "page": "30",
+            "page": "28",
             "explain": "ترتيب الأشهر: gennaio, febbraio, marzo, aprile, maggio, giugno."
         },
         {
@@ -754,7 +754,7 @@ export const bank: Bank = {
                 "la primavera"
             ],
             "answer": 3,
-            "page": "30",
+            "page": "28",
             "explain": "الفصول: inverno, primavera, estate, autunno."
         },
         {
@@ -771,7 +771,7 @@ export const bank: Bank = {
                 "nascita"
             ],
             "answer": 0,
-            "page": "29",
+            "page": "28",
             "explain": "nascere يأخذ essere: sono nato nel millenovecentosettantanove، وللمؤنث sono nata."
         },
         {
@@ -788,7 +788,7 @@ export const bank: Bank = {
                 "appena"
             ],
             "answer": 1,
-            "page": "29",
+            "page": "28",
             "explain": "mai تعني «أبدًا» في السؤال: hai mai parlato؟ أي هل تحدثت يومًا."
         },
         {
@@ -805,7 +805,7 @@ export const bank: Bank = {
                 "appena"
             ],
             "answer": 2,
-            "page": "29",
+            "page": "28",
             "explain": "anche تعني «أيضًا»: ho anche dormito، ومنها viene anche Alice."
         },
         {
@@ -822,7 +822,7 @@ export const bank: Bank = {
                 "I"
             ],
             "answer": 2,
-            "page": "38",
+            "page": "35",
             "explain": "famiglia مؤنثة مفردة، فنستخدم la nostra family: la nostra famiglia."
         },
         {
@@ -839,7 +839,7 @@ export const bank: Bank = {
                 "il nostro"
             ],
             "answer": 1,
-            "page": "38",
+            "page": "35",
             "explain": "cugine مؤنث جمع، فيأخذ le nostre: le nostre cugine."
         },
         {
@@ -856,7 +856,7 @@ export const bank: Bank = {
                 "suo"
             ],
             "answer": 2,
-            "page": "38",
+            "page": "35",
             "explain": "ضمير الملكية للغائبين loro لا يتغير: la loro casa."
         },
         {
@@ -873,7 +873,7 @@ export const bank: Bank = {
                 "vostro"
             ],
             "answer": 0,
-            "page": "38",
+            "page": "35",
             "explain": "في صيغة الاحترام نكتب Suo بحرف كبير: il Suo cane."
         },
         {
@@ -890,7 +890,7 @@ export const bank: Bank = {
                 "Il suo"
             ],
             "answer": 1,
-            "page": "38",
+            "page": "35",
             "explain": "nonni مذكر جمع يخص Sergio، فنقول i suoi nonni."
         },
         {
@@ -907,7 +907,7 @@ export const bank: Bank = {
                 "le vostre"
             ],
             "answer": 3,
-            "page": "38",
+            "page": "35",
             "explain": "giornate مؤنث جمع مع voi: le vostre giornate."
         },
         {
@@ -924,7 +924,7 @@ export const bank: Bank = {
                 "loro"
             ],
             "answer": 0,
-            "page": "38",
+            "page": "35",
             "explain": "amico مذكر مفرد يعود على Sergio: il suo migliore amico."
         },
         {
@@ -941,7 +941,7 @@ export const bank: Bank = {
                 "i fratelli"
             ],
             "answer": 1,
-            "page": "38",
+            "page": "35",
             "explain": "i nonni هم والدا الأب والأم، أي الأجداد."
         },
         {
@@ -958,7 +958,7 @@ export const bank: Bank = {
                 "i tuoi"
             ],
             "answer": 3,
-            "page": "38",
+            "page": "35",
             "explain": "libri مذكر جمع مع tu: i tuoi libri."
         },
         {
@@ -975,7 +975,7 @@ export const bank: Bank = {
                 "I miei"
             ],
             "answer": 0,
-            "page": "38",
+            "page": "35",
             "explain": "bicicletta مؤنثة مفردة: la mia nuova bicicletta."
         },
         {
@@ -992,7 +992,7 @@ export const bank: Bank = {
                 "tue"
             ],
             "answer": 2,
-            "page": "38",
+            "page": "35",
             "explain": "orologio مذكر مفرد: il tuo orologio."
         },
         {
@@ -1009,7 +1009,7 @@ export const bank: Bank = {
                 "vostri"
             ],
             "answer": 3,
-            "page": "36",
+            "page": "35",
             "explain": "من النص: con i vostri genitori أي مع أولياء أموركم."
         },
         {
@@ -1026,7 +1026,7 @@ export const bank: Bank = {
                 "Mi piaci"
             ],
             "answer": 0,
-            "page": "42",
+            "page": "41",
             "explain": "مع الاسم المفرد نستخدم mi piace: mi piace molto il pesce."
         },
         {
@@ -1043,7 +1043,7 @@ export const bank: Bank = {
                 "Mi piace le"
             ],
             "answer": 2,
-            "page": "42",
+            "page": "41",
             "explain": "مع الجمع نستخدم mi piacciono: mi piacciono le farfalle."
         },
         {
@@ -1060,7 +1060,7 @@ export const bank: Bank = {
                 "piacere"
             ],
             "answer": 0,
-            "page": "42",
+            "page": "41",
             "explain": "carne مفردة، لذا نقول ti piace la carne؟"
         },
         {
@@ -1077,7 +1077,7 @@ export const bank: Bank = {
                 "dei"
             ],
             "answer": 2,
-            "page": "42",
+            "page": "41",
             "explain": "gelato مذكر يبدأ بحرف عادي، فيأخذ un: vorrei un gelato."
         },
         {
@@ -1094,7 +1094,7 @@ export const bank: Bank = {
                 "mettono"
             ],
             "answer": 0,
-            "page": "43",
+            "page": "41",
             "explain": "volerci مع المفرد: ci vuole، ومع الجمع ci vogliono."
         },
         {
@@ -1111,7 +1111,7 @@ export const bank: Bank = {
                 "mette"
             ],
             "answer": 2,
-            "page": "43",
+            "page": "41",
             "explain": "minuti جمع، لذا نستخدم ci vogliono circa otto minuti."
         },
         {
@@ -1128,7 +1128,7 @@ export const bank: Bank = {
                 "metti"
             ],
             "answer": 3,
-            "page": "43",
+            "page": "41",
             "explain": "metterci مع الضمير: quanto ci metti؟ أي كم تستغرق."
         },
         {
@@ -1145,7 +1145,7 @@ export const bank: Bank = {
                 "vogliono"
             ],
             "answer": 2,
-            "page": "43",
+            "page": "41",
             "explain": "الإجابة عن metterci: ci metto un paio d'ore أي أستغرق ساعتين تقريبًا."
         },
         {
@@ -1196,7 +1196,7 @@ export const bank: Bank = {
                 "con la forchetta"
             ],
             "answer": 3,
-            "page": "44",
+            "page": "41",
             "explain": "la forchetta أي الشوكة، وهي أداة المائدة المطبوعة في الصفحة."
         },
         {
@@ -1231,7 +1231,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "جدول حروف الجر المدمجة في الدرس: a+il=al، a+la=alla، a+lo=allo، a+i=ai، a+le=alle، a+gli=agli، a+l'=all'. (ص١٠)",
-            "page": "١٠"
+            "page": "٧"
         },
         {
             "id": "it2s-2038",
@@ -1248,7 +1248,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول الدرس: da+il=dal، da+la=dalla، da+lo=dallo، da+i=dai، da+le=dalle، da+gli=dagli، da+l'=dall'. (ص١٠)",
-            "page": "١٠"
+            "page": "٧"
         },
         {
             "id": "it2s-2039",
@@ -1265,7 +1265,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يعرض رموز الرسائل القصيرة: xke=perché، c6?=ci sei?، grz=grazie، qls=qualcosa، midi=mi dispiace، cmq=comunque، pfv=per favore. (ص١٩)",
-            "page": "١٩"
+            "page": "٧"
         },
         {
             "id": "it2s-2040",
@@ -1282,7 +1282,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يذكر أن المراهقين في الأسرة هم الأكثر تغييرًا للهاتف المحمول: في المتوسط كل تسعة أشهر. (ص١٨)",
-            "page": "١٨"
+            "page": "٧"
         },
         {
             "id": "it2s-2041",
@@ -1299,7 +1299,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من عبارات تحديد المكان في الدرس: «A destra dell'armadio»، أي حرف الجر di مدمجًا مع أداة التعريف l'. (ص١٤)",
-            "page": "١٤"
+            "page": "١٣"
         },
         {
             "id": "it2s-2042",
@@ -1316,7 +1316,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في تمارين تحديد المكان بالدرس: «Cosa c'è sopra il letto? — Un poster». (ص١٤)",
-            "page": "١٤"
+            "page": "١٣"
         },
         {
             "id": "it2s-2043",
@@ -1333,7 +1333,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "جدول صفات الملكية في الدرس: il mio / il tuo / il suo، وla mia / la tua / la sua، والصفة تتبع الاسم في الجنس والعدد. (ص١٦)",
-            "page": "١٦"
+            "page": "١٣"
         },
         {
             "id": "it2s-2044",
@@ -1350,7 +1350,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يوضح أن avere يأتي مع الأفعال المتعدية ومع بعض الأفعال اللازمة مثل dormire وridere وpiangere وcamminare وlavorare. (ص٢٥)",
-            "page": "٢٥"
+            "page": "٢١"
         },
         {
             "id": "it2s-2045",
@@ -1367,7 +1367,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "جدول أسماء المفعول الشاذة في الدرس: prendere → preso، decidere → deciso، chiudere → chiuso، mettere → messo. (ص٢٧)",
-            "page": "٢٧"
+            "page": "٢١"
         },
         {
             "id": "it2s-2046",
@@ -1384,7 +1384,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول أسماء المفعول الشاذة في الدرس: bere → bevuto، spegnere → spento، vincere → vinto، scegliere → scelto. (ص٢٧)",
-            "page": "٢٧"
+            "page": "٢١"
         },
         {
             "id": "it2s-2047",
@@ -1401,7 +1401,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يذكر أن عيد الميلاد الثامن عشر مهم جدًا لشاب إيطالي: في ذلك اليوم يصبح الشخص راشدًا، ويستطيع التصويت واستخراج رخصة القيادة. (ص٣٢)",
-            "page": "٣٢"
+            "page": "٢٨"
         },
         {
             "id": "it2s-2048",
@@ -1418,7 +1418,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الدرس يذكر: festa della mamma في الأحد الثاني من مايو، وfesta della donna في ٨ مارس، وfesta del papà في ١٩ مارس، وSan Valentino في ١٤ فبراير. (ص٣٢)",
-            "page": "٣٢"
+            "page": "٢٨"
         },
         {
             "id": "it2s-2049",
@@ -1435,7 +1435,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يعرض أكثر الألقاب الإيطالية شيوعًا بهذا الترتيب: Rossi، Russo، Ferrari، Esposito، Bianchi. (ص٣٣)",
-            "page": "٣٣"
+            "page": "٢٨"
         },
         {
             "id": "it2s-2050",
@@ -1452,7 +1452,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يوضح أن أسماء القرابة المفردة تأتي بدون أداة تعريف مع ضمير الملكية: mio padre، tua madre، suo nipote، بينما الجمع يأتي بأداة: i miei genitori. (ص٣٩)",
-            "page": "٣٩"
+            "page": "٣٥"
         },
         {
             "id": "it2s-2051",
@@ -1469,7 +1469,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يعرض أطباق المشاهير: Laura Pausini تحب lasagne وtortellini، وCristiano Ronaldo يحب spaghetti al pomodoro، وLewis Hamilton يفضل bistecca ai ferri. (ص٤٠)",
-            "page": "٤٠"
+            "page": "٣٥"
         },
         {
             "id": "it2s-2052",
@@ -1486,7 +1486,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في حوار الدرس تقول المدرسة: «bisogna preparare piatti veri... e niente hamburger e patatine fritte». (ص٣٦)",
-            "page": "٣٦"
+            "page": "٣٥"
         },
         {
             "id": "it2s-2053",
@@ -1503,7 +1503,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الدرس يذكر: «Nel lontano 1292, secondo la leggenda, Marco Polo porta gli spaghetti dalla Cina». (ص٤٦)",
-            "page": "٤٦"
+            "page": "٤١"
         },
         {
             "id": "it2s-2054",
@@ -1520,7 +1520,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يذكر أن نكهة البيتزا أُثرِيَت في القرن الثامن عشر (Settecento) بالطماطم التي وصلت من أمريكا. (ص٤٦)",
-            "page": "٤٦"
+            "page": "٤١"
         },
         {
             "id": "it2s-2055",
@@ -1537,7 +1537,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس يذكر أن «La colazione è il pasto più importante della giornata». (ص٤٣)",
-            "page": "٤٣"
+            "page": "٤١"
         }
     ]
 };

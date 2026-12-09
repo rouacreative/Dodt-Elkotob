@@ -23,7 +23,7 @@ export const bank: Bank = {
                 "Wie bitte?"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "في نهاية المكالمة الهاتفية نستخدم Auf Wiederhören، أما عند الوداع المباشر فـ Auf Wiedersehen."
         },
         {
@@ -40,7 +40,7 @@ export const bank: Bank = {
                 "kommt"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "مع الضمير du يأخذ الفعل kommen الصيغة kommst."
         },
         {
@@ -57,7 +57,7 @@ export const bank: Bank = {
                 "kommt"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "مع ich تكون الصيغة komme، وحرف الجر aus يعبر عن الأصل: Ich komme aus Finnland."
         },
         {
@@ -74,7 +74,7 @@ export const bank: Bank = {
                 "heißt du"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "مع du يصبح heißen صيغة heißt، كما في جدول تصريف الأفعال."
         },
         {
@@ -91,7 +91,7 @@ export const bank: Bank = {
                 "spreche"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "مع Sie (صيغة الاحترام) يبقى الفعل sprechen في صيغة المصدر: Sie sprechen."
         },
         {
@@ -108,7 +108,7 @@ export const bank: Bank = {
                 "Was"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "السؤال عن شخص يكون بـ Wer، ومعناه من؟."
         },
         {
@@ -125,7 +125,7 @@ export const bank: Bank = {
                 "heiß"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "السؤال عن الاسم مع صيغة الاحترام: Wie heißen Sie؟"
         },
         {
@@ -142,7 +142,7 @@ export const bank: Bank = {
                 "ist"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "تصريف sein: ich bin, du bist, Sie sind."
         },
         {
@@ -159,7 +159,7 @@ export const bank: Bank = {
                 "Auf Wiedersehen."
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "تحية الصباح هي Guten Morgen، أما Guten Abend فتحية المساء وGute Nacht عند النوم."
         },
         {
@@ -176,7 +176,7 @@ export const bank: Bank = {
                 "Auf Wiederhören."
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "Entschuldigung تعني عذرًا أو المعذرة، ومعها Tut mir leid أي أنا آسف."
         },
         {
@@ -193,7 +193,7 @@ export const bank: Bank = {
                 "von"
             ],
             answer: 0,
-            page: "9",
+            "page": "8",
             explain: "حرف الجر aus يُستخدم لذكر بلد الأصل: Ich komme aus Deutschland."
         },
         {
@@ -210,7 +210,7 @@ export const bank: Bank = {
                 "meiner"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "مع الاسم المؤنث Mutter نستخدم meine، أما المذكر والمحايد فـ mein."
         },
         {
@@ -227,7 +227,7 @@ export const bank: Bank = {
                 "meines"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "في الجمع نستخدم meine مع كل الأسماء: meine Eltern."
         },
         {
@@ -244,7 +244,7 @@ export const bank: Bank = {
                 "meinen"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "Vater اسم مذكر، فيأخذ mein في حالة الرفع."
         },
         {
@@ -261,7 +261,7 @@ export const bank: Bank = {
                 "leben"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "تصريف leben مع ich هو lebe، ومع er/sie lebt."
         },
         {
@@ -278,7 +278,7 @@ export const bank: Bank = {
                 "leben"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "مع er/sie يكون الفعل lebt."
         },
         {
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "habt"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "تصريف haben: ich habe, du hast, er hat, ihr habt."
         },
         {
@@ -312,7 +312,7 @@ export const bank: Bank = {
                 "hat"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "مع الضمير ihr تكون الصيغة habt."
         },
         {
@@ -329,7 +329,7 @@ export const bank: Bank = {
                 "Wie heißt du?"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "الصيغة الرسمية هي Wie geht es Ihnen، أما Wie geht's أو Wie geht es dir فللأصدقاء."
         },
         {
@@ -346,7 +346,7 @@ export const bank: Bank = {
                 "verwitwet"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "من حالات الزواج في الدرس: verheiratet وledig وgeschieden وverwitwet، وغير المتزوج هو ledig."
         },
         {
@@ -363,7 +363,7 @@ export const bank: Bank = {
                 "Wie"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "السؤال عن المكان يكون بـ Wo، مثل Wo wohnen Sie؟"
         },
         {
@@ -380,7 +380,7 @@ export const bank: Bank = {
                 "eine"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "النفي مع الأسماء الجمع يكون بـ keine: ich habe keine Kinder."
         },
         {
@@ -397,7 +397,7 @@ export const bank: Bank = {
                 "der"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "أداة النكرة مع الاسم المذكر Apfel هي ein."
         },
         {
@@ -414,7 +414,7 @@ export const bank: Bank = {
                 "kein"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "أداة النكرة مع الاسم المؤنث Tomate هي eine."
         },
         {
@@ -431,7 +431,7 @@ export const bank: Bank = {
                 "ein"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "أداة النفي مع الاسم المذكر هي kein: Das ist kein Apfel."
         },
         {
@@ -448,7 +448,7 @@ export const bank: Bank = {
                 "eine"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "في الجمع تكون أداة النفي keine: Das sind keine Tomaten."
         },
         {
@@ -465,7 +465,7 @@ export const bank: Bank = {
                 "die Äpfeln"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "جمع Apfel هو Äpfel مع تغيير حرف العلة إلى Umlaut."
         },
         {
@@ -482,7 +482,7 @@ export const bank: Bank = {
                 "die Eies"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "جمع Ei هو Eier، مثل Brot → Brote."
         },
         {
@@ -499,7 +499,7 @@ export const bank: Bank = {
                 "die Brötche"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "الأسماء المنتهية بـ -chen لا تتغير في الجمع: das Brötchen → die Brötchen."
         },
         {
@@ -516,7 +516,7 @@ export const bank: Bank = {
                 "essen"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "تصريف essen: ich esse, du isst, er isst, ihr esst."
         },
         {
@@ -533,7 +533,7 @@ export const bank: Bank = {
                 "brauchen Sie"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "السؤال عن الحاجة يكون: Was brauchen Sie؟ والفعل مع Sie يبقى في صيغة المصدر."
         },
         {
@@ -550,7 +550,7 @@ export const bank: Bank = {
                 "Wie heißen Sie?"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "سؤال نعم/لا يبدأ بالفعل ولا يحتوي أداة استفهام، مثل Haben Sie Tomaten؟"
         },
         {
@@ -567,7 +567,7 @@ export const bank: Bank = {
                 "Stück"
             ],
             answer: 0,
-            page: "35",
+            "page": "28",
             explain: "من وحدات الكمية في الدرس Kilo وPfund وGramm، ويُقال ein Kilo Kartoffeln."
         },
         {
@@ -584,7 +584,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "Küche اسم مؤنث فيأخذ الأداة die."
         },
         {
@@ -601,7 +601,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "Bad اسم محايد فيأخذ الأداة das."
         },
         {
@@ -618,7 +618,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "Balkon اسم مذكر فيأخذ الأداة der."
         },
         {
@@ -635,7 +635,7 @@ export const bank: Bank = {
                 "Wir"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "ضمير الاسم المحايد das Bad هو es."
         },
         {
@@ -652,7 +652,7 @@ export const bank: Bank = {
                 "Ihr"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "ضمير الاسم المؤنث die Küche هو sie."
         },
         {
@@ -669,7 +669,7 @@ export const bank: Bank = {
                 "Ihr"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "ضمير الاسم المذكر der Balkon هو er."
         },
         {
@@ -686,7 +686,7 @@ export const bank: Bank = {
                 "Ihr"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "ضمير الجمع die Kinderzimmer هو sie، مع الفعل sind."
         },
         {
@@ -703,7 +703,7 @@ export const bank: Bank = {
                 "ein"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "نفي الاسم المذكر يكون بـ kein: Das ist doch kein Stuhl."
         },
         {
@@ -720,7 +720,7 @@ export const bank: Bank = {
                 "grün"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "weiß هي البياض، ومن الألوان في الدرس schwarz وrot وgrün وblau وgelb."
         },
         {
@@ -737,7 +737,7 @@ export const bank: Bank = {
                 "links"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "hier تعني هنا، وdort تعني هناك، وهما من ظروف المكان في الدرس."
         },
         {
@@ -754,7 +754,7 @@ export const bank: Bank = {
                 "die Monatsmiete"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "من مفردات البحث عن شقة: die ٢-Zimmer-Wohnung أي شقة بغرفتين، ومعها die Miete وdie Kaution."
         },
         {
@@ -771,7 +771,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "60",
+            "page": "8",
             explain: "Adresse اسم مؤنث فيأخذ الأداة die، وهو من مفردات البيانات الشخصية في الدرس."
         },
         {
@@ -788,7 +788,7 @@ export const bank: Bank = {
                 "das"
             ],
             answer: 3,
-            page: "60",
+            "page": "8",
             explain: "Land اسم محايد فيأخذ الأداة das، ومعه في القائمة Telefon وFax."
         },
         {
@@ -805,7 +805,7 @@ export const bank: Bank = {
                 "die"
             ],
             answer: 2,
-            page: "60",
+            "page": "8",
             explain: "Vorname اسم مذكر فيأخذ der، أما Familienname فهو مذكر أيضًا وAdresse مؤنثة."
         },
         {
@@ -822,7 +822,7 @@ export const bank: Bank = {
                 "Woher kommen du?"
             ],
             answer: 1,
-            page: "55",
+            "page": "8",
             explain: "مع صيغة الاحترام Sie يبقى الفعل في صيغة المصدر: Woher kommen Sie؟ أما مع du فالصيغة kommst."
         },
         {
@@ -839,7 +839,7 @@ export const bank: Bank = {
                 "einem"
             ],
             answer: 0,
-            page: "55",
+            "page": "8",
             explain: "التعبير الثابت هو ein bisschen بمعنى قليلًا، ويأتي بعده اسم اللغة أو الصفة."
         },
         {
@@ -856,7 +856,7 @@ export const bank: Bank = {
                 "sprichst"
             ],
             answer: 3,
-            page: "56",
+            "page": "8",
             explain: "مع du يأخذ sprechen الصيغة sprichst بتغيير حرف العلة، كما في جدول التصريف بالدرس."
         },
         {
@@ -873,7 +873,7 @@ export const bank: Bank = {
                 "die"
             ],
             answer: 2,
-            page: "70",
+            "page": "18",
             explain: "Bruder اسم مذكر فيأخذ der، ومعه Vater وSohn، أما Schwester وMutter فمؤنثتان."
         },
         {
@@ -890,7 +890,7 @@ export const bank: Bank = {
                 "das"
             ],
             answer: 1,
-            page: "70",
+            "page": "18",
             explain: "Schwester اسم مؤنث فيأخذ die، وجمعها Schwestern."
         },
         {
@@ -907,7 +907,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "70",
+            "page": "18",
             explain: "Kind اسم محايد فيأخذ das، وجمعه Kinder، ومعه Baby."
         },
         {
@@ -924,7 +924,7 @@ export const bank: Bank = {
                 "Es geht."
             ],
             answer: 3,
-            page: "70",
+            "page": "18",
             explain: "على سؤال Wie geht's؟ تأتي الإجابة Es geht بمعنى الحال مقبولة، أما sehr gut وgut فتعنيان أن الحال جيدة."
         },
         {
@@ -941,7 +941,7 @@ export const bank: Bank = {
                 "aus"
             ],
             answer: 2,
-            page: "68",
+            "page": "18",
             explain: "للحديث عن مكان الإقامة نستخدم in: ich wohne in der Schweiz، أما aus فللأصل والجنسية."
         },
         {
@@ -958,7 +958,7 @@ export const bank: Bank = {
                 "Bei"
             ],
             answer: 1,
-            page: "68",
+            "page": "18",
             explain: "السؤال بـ Woher عن الأصل يُجاب بحرف الجر aus: aus Spanien."
         },
         {
@@ -975,7 +975,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "80",
+            "page": "28",
             explain: "Milch اسم مؤنث فيأخذ die، ومعه Butter وSahne، أما Käse وKaffee فمذكران."
         },
         {
@@ -992,7 +992,7 @@ export const bank: Bank = {
                 "das"
             ],
             answer: 3,
-            page: "80",
+            "page": "28",
             explain: "Brot اسم محايد فيأخذ das، ومعه Brötchen وEi، أما Kuchen فمذكر."
         },
         {
@@ -1009,7 +1009,7 @@ export const bank: Bank = {
                 "die"
             ],
             answer: 2,
-            page: "80",
+            "page": "28",
             explain: "Käse اسم مذكر فيأخذ der، ومعه Saft وReis وZucker في قائمة الأطعمة."
         },
         {
@@ -1026,7 +1026,7 @@ export const bank: Bank = {
                 "das"
             ],
             answer: 1,
-            page: "81",
+            "page": "28",
             explain: "Flasche اسم مؤنث فيأخذ die، ومعها Dose وPackung، أما Becher فمذكر."
         },
         {
@@ -1043,7 +1043,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "81",
+            "page": "28",
             explain: "Becher اسم مذكر فيأخذ der، وهو من وحدات الكمية في الدرس."
         },
         {
@@ -1060,7 +1060,7 @@ export const bank: Bank = {
                 "die Tomaten"
             ],
             answer: 3,
-            page: "75",
+            "page": "28",
             explain: "جمع Tomate هو Tomaten بزيادة n فقط، ومعه Banane → Bananen وBirne → Birnen."
         },
         {
@@ -1077,7 +1077,7 @@ export const bank: Bank = {
                 "gern nicht"
             ],
             answer: 2,
-            page: "81",
+            "page": "28",
             explain: "للتعبير عن التفضيل نستخدم gern بعد الفعل: ich trinke gern Tee، وللنفي nicht gern."
         },
         {
@@ -1094,7 +1094,7 @@ export const bank: Bank = {
                 "kost"
             ],
             answer: 1,
-            page: "80",
+            "page": "28",
             explain: "الفاعل هنا es مفرد، فيأخذ الفعل kosten الصيغة kostet."
         },
         {
@@ -1111,7 +1111,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "93",
+            "page": "38",
             explain: "Schrank اسم مذكر فيأخذ der، وجمعه Schränke."
         },
         {
@@ -1128,7 +1128,7 @@ export const bank: Bank = {
                 "das"
             ],
             answer: 3,
-            page: "93",
+            "page": "38",
             explain: "Sofa اسم محايد فيأخذ das، ومعه Bett وZimmer."
         },
         {
@@ -1145,7 +1145,7 @@ export const bank: Bank = {
                 "die"
             ],
             answer: 2,
-            page: "93",
+            "page": "38",
             explain: "Kühlschrank اسم مذكر فيأخذ der، ومعه Herd وFernseher في قائمة الأجهزة."
         },
         {
@@ -1162,7 +1162,7 @@ export const bank: Bank = {
                 "das"
             ],
             answer: 1,
-            page: "93",
+            "page": "38",
             explain: "Waschmaschine اسم مؤنث فيأخذ die، ومعه في قائمة الأجهزة Lampe وToilette، أما Herd وSchrank فمذكران."
         },
         {
@@ -1179,7 +1179,7 @@ export const bank: Bank = {
                 "gefalle"
             ],
             answer: 0,
-            page: "93",
+            "page": "38",
             explain: "الفعل gefallen مع الفاعل المفرد die Wohnung يأخذ الصيغة gefällt: die Wohnung gefällt mir."
         },
         {
@@ -1196,7 +1196,7 @@ export const bank: Bank = {
                 "billig"
             ],
             answer: 3,
-            page: "92",
+            "page": "38",
             explain: "من صفات الوصف في الدرس: billig رخيص وهي عكس teuer غالي، ومقابل hell هو dunkel."
         },
         {
@@ -1213,7 +1213,7 @@ export const bank: Bank = {
                 "drei"
             ],
             answer: 2,
-            page: "89",
+            "page": "38",
             explain: "البنات Sabine وMaria، والابن Klaus، إذن عدد البنات اثنتان من بين ثلاثة أطفال."
         },
         {
@@ -1230,7 +1230,7 @@ export const bank: Bank = {
                 "drei"
             ],
             answer: 1,
-            page: "89",
+            "page": "38",
             explain: "الجملة تنص صراحة على وجود حمامين مع مرحاضين، وواحد للوالدين والآخر للأطفال."
         },
         {
@@ -1247,7 +1247,7 @@ export const bank: Bank = {
                 "auf dem Balkon"
             ],
             answer: 0,
-            page: "89",
+            "page": "38",
             explain: "النص يقول إن الأسرة تحب الأكل في غرفة المعيشة، والمطبخ صغير وفيه الأجهزة فقط."
         }
     ]
