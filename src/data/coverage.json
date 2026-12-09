@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T10:14:48.995Z",
+  "generatedAt": "2026-12-09T10:22:47.822Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 52569,
     "predictionBanks": 31,
     "trainingBanks": 15,
-    "trainingQuestions": 11223
+    "trainingQuestions": 11241
   },
   "grades": [
     {
@@ -700,13 +700,11 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 2368,
+      "questions": 2386,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 69,
+      "lessonsWithTraining": 71,
       "missingLessons": [
         "بناء الفعل الماضي والمضارع",
-        "نصب المضارع وجزمه",
-        "الأفعال الخمسة وفعل الأمر",
         "كم الاستفهامية وكم الخبرية",
         "حروف الجر الأصلية والزائدة",
         "المنادى وأنواعه",
