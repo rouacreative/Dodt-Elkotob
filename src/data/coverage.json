@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T09:49:18.170Z",
+  "generatedAt": "2026-12-09T09:55:00.228Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 51449,
-    "predictionBanks": 21,
+    "predictionBanks": 22,
     "trainingBanks": 14,
     "trainingQuestions": 11163
   },
@@ -660,18 +660,13 @@
     {
       "grade": "الصف الثاني الثانوي",
       "banks": 20,
-      "withPredictions": 4,
+      "withPredictions": 5,
       "questions": 7393,
       "missing": [
         {
           "subject": "تطبيقات الرياضيات",
           "bankId": "am2s-t1",
           "questions": 148
-        },
-        {
-          "subject": "اللغة العربية",
-          "bankId": "ar2s-t1",
-          "questions": 135
         },
         {
           "subject": "التربية الدينية المسيحية",
@@ -744,7 +739,7 @@
           "questions": 503
         }
       ],
-      "missingCount": 16
+      "missingCount": 15
     }
   ],
   "training": [

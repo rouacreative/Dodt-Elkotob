@@ -34,13 +34,23 @@ if (bad.length) {
 }
 
 const first = list[0];
+// لو الملف جاي بقائمة فيديوهات في الهيدر، هي المرجع (فيديو ممكن يغطي أكتر من درس
+// وأسئلته بتتحط على الفيديو الأول). غير كده بنستخرج الفيديوهات من الأسئلة نفسها.
 const sources = [];
 const seen = new Set();
-for (const q of list) {
-  const s = q.source;
-  if (!s || !s.url || seen.has(s.url)) continue;
-  seen.add(s.url);
-  sources.push({ url: s.url, title: s.title || '', channel: s.channel || '', duration: s.videoDuration || '', scope: s.examScope || '' });
+if (Array.isArray(raw.videos) && raw.videos.length) {
+  for (const v of raw.videos) {
+    if (!v || !v.url || seen.has(v.url)) continue;
+    seen.add(v.url);
+    sources.push({ url: v.url, title: v.title || '', channel: v.channel || '', duration: v.duration || '', scope: v.scope || '' });
+  }
+} else {
+  for (const q of list) {
+    const s = q.source;
+    if (!s || !s.url || seen.has(s.url)) continue;
+    seen.add(s.url);
+    sources.push({ url: s.url, title: s.title || '', channel: s.channel || '', duration: s.videoDuration || '', scope: s.examScope || '' });
+  }
 }
 
 const fields = [
