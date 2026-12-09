@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks, loadBank } from './data/banks';
+import { trainingQuestions } from './data/training';
 import { PAPERS, MODEL_IMAGES } from './data/papers';
 import { prepare, paperQuestions, questionsForLesson, paperTime, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE, LESSON_EXAM_MINUTES } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
@@ -155,6 +156,29 @@ export function App() {
         setQueue(prepare(pool, size));
         setSpanMin(span);
         setDeadline(nextMode === 'exam' ? Date.now() + span * 60 * 1000 : undefined);
+        setAnswers({});
+        setPos(0);
+        setPicked(null);
+        recorded.current = new Set();
+        setAward(null);
+        go('quiz');
+    };
+
+    // التدريب: نفس بنك المادة، لكن الأسئلة بتيجي من بنك التدريب المنفصل.
+    const startTraining = async (id: string, key: string | null) => {
+        const meta = banks.filter((b) => b.id === id)[0];
+        if (!meta) return;
+        const target = bank && bank.id === meta.id ? bank : await loadBank(meta.id);
+        if (!target) return;
+        const pool = trainingQuestions(target.id, key);
+        if (!pool.length) return;
+        setBank(target);
+        setBankId(target.id);
+        setLesson(key);
+        setMode('study');
+        setQueue(pool);
+        setSpanMin(10);
+        setDeadline(undefined);
         setAnswers({});
         setPos(0);
         setPicked(null);
@@ -583,6 +607,7 @@ export function App() {
             tab={subjectTab}
             onTab={setSubjectTab}
             onBooks={() => go('books')}
+            onTraining={(key) => subject && subject.bankId ? startTraining(subject.bankId, key) : undefined}
         />;
     }
 

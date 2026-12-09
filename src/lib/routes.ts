@@ -7,7 +7,7 @@ import type { Bank } from '../data/types';
 // مسارات الموقع الحقيقية: /years/sec-3/اللغة-العربية/exams بدل الـhash القديم.
 // الراوت بيتقرأ من location.pathname، والشاشة بتتحوّل لمسار كل ما تتغيّر.
 
-export type Tab = 'lessons' | 'exams' | 'books';
+export type Tab = 'lessons' | 'exams' | 'books' | 'training';
 
 export type Route =
     | { kind: 'home' }
@@ -155,7 +155,7 @@ export function parsePath(pathname: string): Route {
     }
     if (head === 'years' && a && stageOfYear(a)) {
         if (!b) return { kind: 'year', yearId: a };
-        const tab: Tab = c === 'exams' || c === 'books' || c === 'lessons' ? c : 'lessons';
+        const tab: Tab = c === 'exams' || c === 'books' || c === 'training' || c === 'lessons' ? c : 'lessons';
         return { kind: 'subject', yearId: a, subjectId: b, tab };
     }
     if (head === 'books') {
@@ -207,7 +207,7 @@ export function legacyPath(hash: string): string | null {
     }
     if (head === 'year' && parts[1] && stageOfYear(parts[1])) return yearPath(parts[1]);
     if (head === 'subject' && parts[1] && parts[2] && stageOfYear(parts[1])) {
-        const tab: Tab = parts[3] === 'exams' || parts[3] === 'books' ? parts[3] : 'lessons';
+        const tab: Tab = parts[3] === 'exams' || parts[3] === 'books' || parts[3] === 'training' ? parts[3] : 'lessons';
         return subjectPath(parts[1], parts[2], tab);
     }
     if (head === 'books') return booksPath(parts[1] && stageOfYear(parts[1]) ? parts[1] : undefined);

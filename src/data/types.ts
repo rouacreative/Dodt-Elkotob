@@ -2,6 +2,7 @@
 
 // مصدر سؤال التوقعات: الفيديو والتوقيت اللي اتقال فيه السؤال والإجابة.
 export type QuestionSource = {
+    // 'training' = سؤال تدريب مولّد من كتاب الطالب، مش من بنك المنهج
     type: string;
     url: string;
     title?: string;
@@ -40,7 +41,8 @@ export type Question = {
     image?: string;
     // سؤال من بنك توقعات: عليه وسم «توقعات» ومصدره فيديو مش كتاب وزاري
     tag?: string;
-    source?: QuestionSource;
+    // مصدر السؤال: فيديو توقعات، أو علامة 'training' لأسئلة بنك التدريب
+    source?: QuestionSource | 'training';
 };
 
 export type Bank = {

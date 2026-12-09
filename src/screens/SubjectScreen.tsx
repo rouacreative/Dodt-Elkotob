@@ -12,8 +12,9 @@ import type { Bank, ModelPaper } from '../data/types';
 import type { Subject } from '../data/curriculum';
 import { absoluteUrl, copyText, lessonPath } from '../lib/routes';
 import { LessonMeter, SubjectProgressCard } from '../components/ProgressUI';
+import { trainingFor } from '../data/training';
 
-export type SubjectTab = 'lessons' | 'exams' | 'books';
+export type SubjectTab = 'lessons' | 'exams' | 'books' | 'training';
 
 // كارت النموذج: المصدر، العنوان، وتلات أرقام الطالب بيدور عليها (أسئلة / وقت / درجة).
 function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string) => void }) {
@@ -43,7 +44,7 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
     </button>;
 }
 
-export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks }: {
+export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks, onTraining }: {
     subject?: Subject;
     yearId: string;
     yearName?: string;
@@ -58,6 +59,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     onFullExam: () => void;
     onPaper: (id: string) => void;
     onBooks: () => void;
+    onTraining: (lesson: string | null) => void;
 }) {
     const books = subject ? subject.resources.filter((r) => r.kind === 'book') : [];
     const models = subject ? subject.resources.filter((r) => r.kind === 'models') : [];
@@ -79,6 +81,20 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     const readyPapers = subjectPapers.filter((p) => !p.skipped);
     const hasExams = readyPapers.length > 0;
     const hasBooks = books.length > 0 || models.length > 0;
+    // بنك التدريب: أسئلة مولّدة من كتاب الطالب، منفصلة عن بنك المنهج وعن عدّاده.
+    const training = bank ? trainingFor(bank.id) : [];
+    const trainingTotal = training.reduce((n, set) => n + set.questions.length, 0);
+    const trainingLessons = (() => {
+        const map = new Map<string, { unit: string; lesson: string; count: number }>();
+        training.forEach((set) => set.questions.forEach((q) => {
+            const key = `${q.unit || ''}||${q.lesson}`;
+            const row = map.get(key) || { unit: set.unit, lesson: q.lesson, count: 0 };
+            row.count += 1;
+            map.set(key, row);
+        }));
+        return Array.from(map.entries()).map((entry) => ({ key: entry[0], unit: entry[1].unit, lesson: entry[1].lesson, count: entry[1].count }));
+    })();
+    const trainingUnits = Array.from(new Set(trainingLessons.map((item) => item.unit)));
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
         type="button"
         className={tab === id ? 'bwq-tab is-on' : 'bwq-tab'}
@@ -140,6 +156,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
             <nav className="bwq-tabs" aria-label="أقسام المادة">
                 {bank ? tabButton('lessons', 'الدروس', bank.questions.length) : null}
                 {bank && bank.kind === 'predictions' ? null : tabButton('exams', 'نماذج الامتحانات', hasExams ? readyPapers.length : undefined)}
+                {trainingTotal ? tabButton('training', 'تدريب', trainingTotal) : null}
                 {hasBooks ? tabButton('books', 'الكتب') : null}
             </nav>
         </div>
@@ -224,6 +241,35 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                     </section>
                     : null}
             </>
+            : null}
+
+        {tab === 'training'
+            ? <section className="bwq-sec bwq-sec-flush">
+                <div className="bwq-sec-head">
+                    <h2 className="bwq-sec-t">تدريب</h2>
+                    <span className="bwq-sec-n">{ar(trainingTotal)} سؤال</span>
+                </div>
+                <p className="bwq-sec-note">{ar(trainingTotal)} سؤال تدريب مولّدين من كتاب الطالب، في الوحدتين الأولى والتانية. دول زيادة على {ar(bank ? bank.questions.length : 0)} سؤال المنهج، ومش داخلين في عدّادهم.</p>
+                {trainingUnits.map((unit) => <div className="bwq-sec" key={`tr-${unit}`}>
+                    <div className="bwq-sec-head">
+                        <h2 className="bwq-sec-t">{unit}</h2>
+                        <span className="bwq-sec-n">{arLessons(trainingLessons.filter((item) => item.unit === unit).length)}</span>
+                    </div>
+                    <div className="bwq-lessons">
+                        {trainingLessons.filter((item) => item.unit === unit).map((item) => <div className="bwq-lesson" key={item.key}>
+                            <div className="bwq-lesson-name">{item.lesson}</div>
+                            <LessonMeter bankId={bank ? bank.id : ''} lessonKey={item.key} />
+                            <div className="bwq-lesson-row">
+                                <span className="bwq-chipx is-solid">{ar(item.count)} سؤال تدريب</span>
+                                <button type="button" className="bwq-mini" onClick={() => onTraining(item.key)}>ذاكر التدريب</button>
+                            </div>
+                        </div>)}
+                    </div>
+                </div>)}
+                <div className="bwq-actions">
+                    <button type="button" className="bwq-big bwq-big-main" onClick={() => onTraining(null)}>ذاكر كل أسئلة التدريب</button>
+                </div>
+            </section>
             : null}
 
         {tab === 'exams'

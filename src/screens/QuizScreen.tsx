@@ -244,11 +244,11 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                                         : <>غلط · الصح: <span className="ex-fb-ok" dir={dirOf(q.options[q.answer] || '')}>{q.options[q.answer]}</span></>}
                             </p>
                             {q.explain ? (mode === 'paper' ? <p className="ex-fb-e" dir={mixedDir(q.explain)}>{fmtMixed(q.explain)}</p> : <p className="ex-fb-e">{fmt(q.explain)}</p>) : null}
-                            {q.source ? <p className="ex-fb-src">
+                            {q.source && typeof q.source !== 'string' ? <p className="ex-fb-src">
                                 سؤال متوقع من فيديو <a href={sourceLink(q.source)} target="_blank" rel="noreferrer">{q.source.channel || 'يوتيوب'}</a>
                                 {q.source.timestamp ? ' — الدقيقة ' + q.source.timestamp : ''}
                                 {q.source.answerTimestamp ? ' · الإجابة عند ' + q.source.answerTimestamp : ''}
-                            </p> : null}
+                            </p> : q.source === 'training' ? <p className="ex-fb-src">سؤال تدريب من كتاب الطالب</p> : null}
                             {mode === 'paper' ? <p className="ex-fb-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p> : null}
                         </div>
                         : null}
