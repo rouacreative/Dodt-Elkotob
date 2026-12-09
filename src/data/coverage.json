@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:14:45.552Z",
+  "generatedAt": "2026-12-09T09:20:00.017Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 51273,
     "predictionBanks": 21,
     "trainingBanks": 13,
-    "trainingQuestions": 10776
+    "trainingQuestions": 10855
   },
   "grades": [
     {
@@ -750,13 +750,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 2028,
+      "questions": 2107,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 49,
+      "lessonsWithTraining": 52,
       "missingLessons": [
-        "تعريف المسرحية ووحدتها",
-        "هيكل المسرحية وأسس بنائها",
-        "اتجاهات المسرحية المصرية الحديثة",
         "مفهوم التجربة الشعرية وعناصرها",
         "الوجدان والفكر والصورة التعبيرية",
         "الموسيقى والوحدة الفنية",
