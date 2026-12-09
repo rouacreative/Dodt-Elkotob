@@ -30,6 +30,9 @@ function toInput(q) {
     if (t.type === 'match') return { ...base, type: 'match', pairs: t.pairs };
     return { ...base, type: 'order', items: t.items, answer: t.answer };
 }
+// توحيد أسماء الأنواع القديمة على الخمسة الرسمية قبل ما الـvalidator يشوفها.
+// (الـvalidator نفسه بيرفض أي اسم غير رسمي — ده بيوصل البيانات لشكل رسمي وبيبلّغ بالعدد.)
+const TYPE_FIX = { true_false: 'tf', truefalse: 'tf', boolean: 'tf', fill_blank: 'fill', fillblank: 'fill', blank: 'fill', matching: 'match', pairs: 'match', ordering: 'order', sort: 'order' };
 const digitsOf = (v) => String(v ?? '').replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/[^0-9]/g, '');
 const jobs = JSON.parse(process.argv[2]);
 for (const [bankId, files] of Object.entries(jobs)) {
@@ -42,12 +45,14 @@ for (const [bankId, files] of Object.entries(jobs)) {
     const map = new Map();
     for (const q of loadSets(bankId)) map.set(q.id, toInput(q));
     const oldCount = map.size;
-    let added = 0, replaced = 0, pageFixed = 0, noLesson = 0, renamed = 0;
+    let added = 0, replaced = 0, pageFixed = 0, noLesson = 0, renamed = 0, typeFixed = 0;
     const missing = new Set();
     for (const f of files) {
         const raw = JSON.parse(fs.readFileSync(f, 'utf8'));
         const qs = Array.isArray(raw) ? raw : (raw.sets || [raw]).flatMap((s) => s.questions || []);
         for (const q of qs) {
+            const t0 = String(q.type || 'mcq').trim().toLowerCase().replace(/[ -]/g, '_');
+            if (TYPE_FIX[t0]) { q.type = TYPE_FIX[t0]; typeFixed++; }
             if (map.has(q.id)) replaced++; else added++;
             let k = (q.unit || '') + '||' + (q.lesson || '');
             if (!lessons.has(k)) {
@@ -65,7 +70,7 @@ for (const [bankId, files] of Object.entries(jobs)) {
     const questions = [...map.values()];
     const byType = {};
     for (const q of questions) { const t = q.type || 'mcq'; byType[t] = (byType[t] || 0) + 1; }
-    console.log(bankId + ': موجود ' + oldCount + ' · جديد ' + added + ' · محدَّث ' + replaced + ' · إجمالي ' + questions.length + ' · صفحة ' + pageFixed + ' · درس مش موجود ' + noLesson + ' · اسم درس ' + renamed + ' · ' + JSON.stringify(byType));
+    console.log(bankId + ': موجود ' + oldCount + ' · جديد ' + added + ' · محدَّث ' + replaced + ' · إجمالي ' + questions.length + ' · صفحة ' + pageFixed + ' · درس مش موجود ' + noLesson + ' · اسم درس ' + renamed + ' · أسماء أنواع اتوحدت ' + typeFixed + ' · ' + JSON.stringify(byType));
     if (missing.size) console.log('  ناقص: ' + [...missing].join(' ; '));
     fs.writeFileSync('/tmp/combined-' + bankId + '.json', JSON.stringify({ bankId, sets: [{ unit: '', questions }] }, null, 1));
 }
