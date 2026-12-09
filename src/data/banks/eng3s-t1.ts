@@ -58,7 +58,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الكتاب يشرح هذا التعبير بأنه البدء في العمل أو الاستجابة بسرعة، ومثاله أن الفريق sprang into action عند وصول المصاب.",
-            "page": "14"
+            "page": "13"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-4",
@@ -75,7 +75,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "كلمة shift في النص تعني فترة عمل محددة، وخاصة في المستشفيات والمصانع.",
-            "page": "14"
+            "page": "13"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-5",
@@ -92,11 +92,11 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "كلمة chaos تعني حالة من الارتباك والفوضى التامة، كما في وصف قسم الطوارئ المزدحم.",
-            "page": "14"
+            "page": "13"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-6",
-            "page": "١٤",
+            "page": "١٣",
             "unit": "Unit 1: Inside the World of Care",
             "lesson": "Lesson 1: My Day in the Hospital",
             "topic": "Vocabulary",
@@ -126,7 +126,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "heartbreaking تعني الشيء المحزن جدًا أو المؤلم نفسيًا.",
-            "page": "14"
+            "page": "13"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-8",
@@ -143,7 +143,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "administer تعني إعطاء الدواء أو العلاج للمريض.",
-            "page": "14"
+            "page": "13"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-9",
@@ -160,7 +160,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "buzz تعني صوت كثير من الناس أو الآلات معًا، وهو ما يصف جو المستشفى المزدحم.",
-            "page": "14"
+            "page": "13"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-10",
@@ -215,7 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-13",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "Unit 1: Inside the World of Care",
             "lesson": "Lesson 4: Beyond the White Coat",
             "topic": "Reading: Beyond the White Coat",
@@ -262,11 +262,11 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص يصف الممرضة نورا بأنها هادئة تحت الضغط وتعطي تعليمات واضحة وواثقة.",
-            "page": "21"
+            "page": "20"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-16",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "Unit 1: Inside the World of Care",
             "lesson": "Lesson 4: Beyond the White Coat",
             "topic": "Reading: Beyond the White Coat",
@@ -334,7 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-20",
-            "page": "١٩",
+            "page": "٢٠",
             "unit": "Unit 1: Inside the World of Care",
             "lesson": "Lesson 4: Beyond the White Coat",
             "topic": "Reading: Beyond the White Coat",
@@ -381,7 +381,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الكتاب يصحح الجملة باستخدام المضارع التام المستمر، لأنه يريد التأكيد على استمرار الفعل وأثره الظاهر في الحاضر وهو التعب.",
-            "page": "20"
+            "page": "18"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-23",
@@ -398,7 +398,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المبني للمجهول من المضارع التام يكون: المفعول + have/has + been + التصريف الثالث، فتصبح الجملة My bicycle has been stolen.",
-            "page": "20"
+            "page": "18"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-24",
@@ -415,7 +415,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "السؤال عن مدة مستمرة حتى الآن يستخدم المضارع التام المستمر: have you been learning.",
-            "page": "20"
+            "page": "18"
         },
         {
             "id": "eng3s-t1-u1-u1-7ddaaa30.json-25",
@@ -483,7 +483,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "التدوينة تحكي عن نزلة برد فيروسية شديدة، وصفها الكاتب بأنها الزائر غير المرغوب فيه.",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-1",
@@ -538,7 +538,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-4",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: The Power of Machines",
             "lesson": "Lesson 1: Machines in Egypt: Past and Present",
             "topic": "Reading: Machines in Egypt",
@@ -585,7 +585,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "sophisticated تعني معقدًا أو متقدمًا في التصميم والتقنية، وهي صفة لأجهزة العصر الحديث.",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-7",
@@ -602,11 +602,11 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "dynasty تعني أسرة حاكمة تحتفظ بالسلطة لأجيال عدة، وهو ما تشير إليه عبارة early dynasties في النص.",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-8",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: The Power of Machines",
             "lesson": "Lesson 1: Machines in Egypt: Past and Present",
             "topic": "Vocabulary",
@@ -636,7 +636,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "infrastructure تعني الأنظمة والمرافق الأساسية التي يحتاجها بلد أو مؤسسة لتعمل، مثل الطرق والكهرباء.",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-10",
@@ -653,7 +653,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "initiative تعني خطوة أولى مهمة أو خطة للوصول إلى هدف، كما في مبادرات الحكومة المذكورة في النص.",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-11",
@@ -670,7 +670,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "adopt تعني تبنّي فكرة أو أسلوب ودعمه، والنص يقول إن مصر تواصل تبنّي التقنية الحديثة.",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-12",
@@ -687,7 +687,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الكتاب يشرح التعبير بأنه القيام بالتحضيرات اللازمة لنجاح شيء لاحقًا.",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-13",
@@ -704,7 +704,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الكتاب يشرح التعبير بأنه المضي قدمًا بأقصى سرعة وطاقة، كما في تعبير charges full steam ahead.",
-            "page": "26"
+            "page": "25"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-14",
@@ -721,7 +721,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الكلمة drivers في درس الدعم الفني تعني البرامج التي تساعد الأجهزة على العمل.",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-15",
@@ -738,11 +738,11 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "offline تعني غير متصل بالشبكة، وهو ما يظهر أحيانًا في حالة الطابعة.",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-16",
-            "page": "٢٨",
+            "page": "٢٧",
             "unit": "Unit 2: The Power of Machines",
             "lesson": "Lesson 2: Technical Support Call (vocabulary)",
             "topic": "Vocabulary: Technical Support",
@@ -772,7 +772,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "urgency تعني أهمية الأمر بما يستلزم سرعة التصرف، وهو ما يوضحه درس الدعم الفني.",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-18",
@@ -823,7 +823,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الأوامر المنفية تُنقل بـ not to + المصدر، فيقال warned us not to touch.",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-21",
@@ -840,7 +840,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الصيغة الصحيحة في الكلام المنقول للأمر المنفي هي not to + المصدر، أي not to drive.",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-22",
@@ -857,7 +857,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الطلب في الكلام المنقول يُصاغ بـ asked + المفعول + to + المصدر، أي asked me to write.",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-23",
@@ -874,11 +874,11 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الماضي البسيط في الكلام المباشر يتحول إلى الماضي التام في الكلام المنقول، والمبني للمجهول يصبح had been built.",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-24",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: The Power of Machines",
             "lesson": "Lesson 4: Our Machine-Driven World",
             "topic": "Reading: Our Machine-Driven World",
@@ -895,7 +895,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-25",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: The Power of Machines",
             "lesson": "Lesson 4: Our Machine-Driven World",
             "topic": "Reading: Our Machine-Driven World",
@@ -912,7 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u2-u2-9edfd3b8.json-26",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: The Power of Machines",
             "lesson": "Lesson 4: Our Machine-Driven World",
             "topic": "Reading: Our Machine-Driven World",
@@ -980,7 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-1",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Protect Nature, Protect Future",
             "lesson": "Lesson 1: Global Climate Justice and Activism",
             "topic": "Reading: Global Climate Justice",
@@ -1061,7 +1061,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "marginalized communities تعني مجموعات ضعيفة النفوذ والموارد، وهي الأكثر تضررًا من تغير المناخ.",
-            "page": "38"
+            "page": "37"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-6",
@@ -1078,7 +1078,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "equity تعني العدل أو المعاملة المتساوية، وهي جوهر فكرة العدالة المناخية.",
-            "page": "38"
+            "page": "37"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-7",
@@ -1146,7 +1146,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "heat wave تعني موجة حر طويلة وخطيرة، وقد وردت في درس الأرصاد الجوية.",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-11",
@@ -1163,7 +1163,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "meteorologist هو خبير الأرصاد الذي يدرس الطقس ويتوقع حالاته.",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-12",
@@ -1180,7 +1180,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "pessimistic تعني متشائمًا، أي متوقعًا نتيجة سيئة، وهو عكس hopeful.",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-13",
@@ -1231,7 +1231,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "extreme weather تعني الأحوال الجوية العنيفة أو الخطرة، مثل الفيضانات والأعاصير والعواصف الرملية.",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-16",
@@ -1248,7 +1248,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "must + المصدر تفيد يقينًا بنسبة عالية جدًا بأن الأمر صحيح، وهنا الجوع نتيجة واضحة لعدم الأكل.",
-            "page": "43"
+            "page": "41"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-17",
@@ -1265,7 +1265,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "can't + المصدر تفيد يقينًا بأن الأمر غير صحيح، فغياب السيارة دليل على أنه ليس في المنزل.",
-            "page": "43"
+            "page": "41"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-18",
@@ -1282,7 +1282,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في الاستنتاج الماضي نستخدم must have + التصريف الثالث عندما نكون شبه متأكدين من حدوث الشيء، وبلل الحديقة دليل قوي.",
-            "page": "43"
+            "page": "41"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-19",
@@ -1299,7 +1299,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "must have + التصريف الثالث تعني أننا شبه متأكدين من حدوث الفعل في الماضي، واختفاء الحقائب دليل على ذلك.",
-            "page": "43"
+            "page": "41"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-20",
@@ -1316,11 +1316,11 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "عبارة I'm sure تدل على يقين شبه تام، فنستخدم must have been turned off للتعبير عن استنتاج ماضٍ مؤكد.",
-            "page": "43"
+            "page": "41"
         },
         {
             "id": "eng3s-t1-u3-u3-b37ce5a1.json-21",
-            "page": "٤٢",
+            "page": "٤١",
             "unit": "Unit 3: Protect Nature, Protect Future",
             "lesson": "Lesson 3: Coastal Climate Change and Cities (Modal Verbs)",
             "topic": "Grammar: Modals: blame and regret",
@@ -1707,7 +1707,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "non-invasive تعني غير تدخلي، أي دون جرح أو إدخال أدوات داخل الجسم، وهو ما يسمح بدراسة الحيتان دون إزعاجها.",
-            "page": "59"
+            "page": "58"
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-14",
@@ -1775,7 +1775,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الصفة المركبة تُبنى من عدد + اسم مفرد مع شرطة: ten-hour journey، ولا نجمع hour.",
-            "page": "61"
+            "page": "60"
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-18",
@@ -1809,7 +1809,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الصيغة الصحيحة هي open-minded، أي اسم + التصريف الثالث مع شرطة قبل الاسم.",
-            "page": "61"
+            "page": "60"
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-20",
@@ -1826,7 +1826,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصيغة الصحيحة time-consuming أي اسم + اسم الفاعل، ومعناها مستهلك للوقت.",
-            "page": "62"
+            "page": "60"
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-21",
@@ -1843,11 +1843,11 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الصفة المركبة تُبنى من صفة أو حال دون ly غالبًا: slow-moving turtle، لا slowly-moving.",
-            "page": "61"
+            "page": "60"
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-22",
-            "page": "٦٤",
+            "page": "٦٣",
             "unit": "Unit 4: Marine Life",
             "lesson": "Lesson 4: Into the Depth of the Ocean",
             "topic": "Reading: Into the Depth of the Ocean",
@@ -1898,7 +1898,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-25",
-            "page": "٦٤",
+            "page": "٦٣",
             "unit": "Unit 4: Marine Life",
             "lesson": "Lesson 4: Into the Depth of the Ocean",
             "topic": "Reading: Into the Depth of the Ocean",
@@ -1928,7 +1928,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "turn a blind eye تعني التغاضي عن شيء خاطئ والتظاهر بعدم رؤيته، وقد حذر النص من ذلك تجاه ضرر المحيط.",
-            "page": "64"
+            "page": "63"
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-27",
@@ -1945,7 +1945,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "figuratively تعني مجازيًا أو رمزيًا، بينما literally تعني حرفيًا، وقد استخدم النص اللفظين معًا.",
-            "page": "64"
+            "page": "63"
         },
         {
             "id": "eng3s-t1-u4-u4-d115af6e.json-28",
@@ -2000,7 +2000,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-1",
-            "page": "٧٠",
+            "page": "٦٩",
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 1: Discover Your Future!",
             "topic": "Reading: Discover Your Future",
@@ -2064,7 +2064,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "digital literacy تعني القدرة على فهم واستخدام الأدوات الرقمية والتقنية، وهي من متطلبات سوق العمل الحديث.",
-            "page": "70"
+            "page": "69"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-5",
@@ -2081,11 +2081,11 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "repetitive تعني متكررًا بالطريقة نفسها، وهي الأعمال التي تُسند عادة إلى الآلات.",
-            "page": "70"
+            "page": "69"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-6",
-            "page": "٧٠",
+            "page": "٦٩",
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 1: Discover Your Future!",
             "topic": "Vocabulary",
@@ -2115,7 +2115,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "collaboration تعني التعاون مع الآخرين لتحقيق هدف مشترك، وهي مهارة يطلبها أصحاب العمل.",
-            "page": "70"
+            "page": "69"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-8",
@@ -2132,11 +2132,11 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "human insight تعني الفهم والبصيرة المستمدة من خبرة الإنسان، وهو ما لا تستطيع الآلة تقليده.",
-            "page": "70"
+            "page": "69"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-9",
-            "page": "٧٠",
+            "page": "٦٩",
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 1: Discover Your Future!",
             "topic": "Idioms",
@@ -2166,7 +2166,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الكتاب يشرح التعبير بأنه التفكير بطريقة مبتكرة ومختلفة عن المعتاد.",
-            "page": "70"
+            "page": "69"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-11",
@@ -2183,7 +2183,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الكتاب يشرح التعبير بأنه التدرج إلى مناصب أعلى في العمل، ويحتاج إلى عقلية نمو وتعلم مستمر.",
-            "page": "70"
+            "page": "69"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-12",
@@ -2200,7 +2200,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "عقلية النمو تعني الترحيب بالتعلم والتحسن المستمر، وهي ما يحتاجه من يريد التقدم في مساره المهني.",
-            "page": "71"
+            "page": "69"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-13",
@@ -2217,11 +2217,11 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "flexibility تعني المرونة والقدرة على التغيير والتكيف بسهولة، وهي مهارة أساسية لمستقبل العمل.",
-            "page": "73"
+            "page": "72"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-14",
-            "page": "٧٣",
+            "page": "٧٢",
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 2: Skills for the Future (vocabulary)",
             "topic": "Vocabulary: Skills for the Future",
@@ -2268,7 +2268,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الصيغة السببية المبنية للمجهول هي have + المفعول + التصريف الثالث: I had my car fixed.",
-            "page": "75"
+            "page": "74"
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-17",
@@ -2374,7 +2374,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-23",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 4: The Power of Human Connection",
             "topic": "Reading: The Power of Human Connection",
@@ -2391,7 +2391,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-24",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 4: The Power of Human Connection",
             "topic": "Reading: The Power of Human Connection",
@@ -2459,7 +2459,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u5-u5-ea042970.json-28",
-            "page": "٨١",
+            "page": "٨٠",
             "unit": "Unit 5: From Muscles to Mindset",
             "lesson": "Lesson 5: Life in the Year 2050 (narrative writing)",
             "topic": "Writing: Narrative Writing",
@@ -2506,7 +2506,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص يذكر أن الأصدقاء قرروا الخروج للاحتفال بترقية روان في مطعم في وسط المدينة.",
-            "page": "84"
+            "page": "83"
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-2",
@@ -2561,7 +2561,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-5",
-            "page": "٨٤",
+            "page": "٨٣",
             "unit": "Unit 6: Let's Hang Out!",
             "lesson": "Lesson 1: An Embarrassing Moment",
             "topic": "Idioms",
@@ -2591,7 +2591,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الكتاب يشرح التعبير بأنه دعم شخص ما، خصوصًا في الأوقات الصعبة.",
-            "page": "84"
+            "page": "83"
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-7",
@@ -2642,7 +2642,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "disaster تعني كارثة، ومرادفها catastrophe، وقد وردت في وصف ما كان على وشك الحدوث.",
-            "page": "84"
+            "page": "83"
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-10",
@@ -2846,7 +2846,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الصواب أن يأتي الفاعل قبل الفعل في السؤال المنقول، فتصبح where I wanted to eat دون قلب أو علامة استفهام.",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-22",
@@ -2863,11 +2863,11 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص يذكر أن التفاعل الاجتماعي المنتظم يقلل التوتر ويقوي جهاز المناعة ويساعد على العيش أطول.",
-            "page": "91"
+            "page": "90"
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-23",
-            "page": "٩١",
+            "page": "٩٠",
             "unit": "Unit 6: Let's Hang Out!",
             "lesson": "Lesson 4: Why Hanging Out Matters",
             "topic": "Reading: Why Hanging Out Matters",
@@ -2884,7 +2884,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-24",
-            "page": "٩٢",
+            "page": "٩٠",
             "unit": "Unit 6: Let's Hang Out!",
             "lesson": "Lesson 4: Why Hanging Out Matters",
             "topic": "Reading: Why Hanging Out Matters",
@@ -2914,11 +2914,11 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "overwhelming تعني طاغيًا أو أقوى من أن يُتعامل معه بسهولة، ككثرة خيارات الترفيه المتاحة اليوم.",
-            "page": "92"
+            "page": "90"
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-26",
-            "page": "٩٢",
+            "page": "٩٠",
             "unit": "Unit 6: Let's Hang Out!",
             "lesson": "Lesson 4: Why Hanging Out Matters",
             "topic": "Vocabulary",
@@ -2982,11 +2982,11 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المقدمة تعرض المعلومات الأساسية عن العمل أو المكان وتعطي الانطباع العام، مثل عبارة It's a must-see.",
-            "page": "21"
+            "page": "93"
         },
         {
             "id": "eng3s-t1-u6-u6-dc8325f4.json-30",
-            "page": "٩٤",
+            "page": "٩٣",
             "unit": "Unit 6: Let's Hang Out!",
             "lesson": "Lesson 5: Tell the World What You Saw! (review writing)",
             "topic": "Writing: Review",
@@ -3067,7 +3067,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Language in Context توضح أن Present Perfect Continuous يركز على مدة الفعل واستمراره حتى الآن (ص١٩).",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "eng3su1-33",
@@ -3101,7 +3101,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المفعول يصبح مبتدأ، فيصير: A new hospital has been built recently (ص١٩).",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "eng3su1-35",
@@ -3118,7 +3118,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النفي في المبني للمجهول: haven't been + past participle، فيصير Their essays haven't been written yet (ص١٩).",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "eng3su1-36",
@@ -3186,7 +3186,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نستخدم Present Perfect Continuous للتعبير عن فعل بدأ في الماضي ونتيجته ظاهرة الآن (ص١٩).",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "eng3su1-40",
@@ -3203,7 +3203,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "مع since early morning نستخدم Present Perfect Continuous: have been working (ص١٩).",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "eng3su1-41",
@@ -3220,7 +3220,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الخبرة الحياتية تُعبَّر عنها بـ Present Perfect Simple: I have never seen (ص١٩).",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "eng3su1-42",
@@ -3441,7 +3441,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الكاتب يقول: About two weeks ago, I started to feel a little tired (ص٢٣).",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3su1-55",
@@ -3458,7 +3458,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الكاتب يذكر أنه بدأ يشعر بتعب بسيط وكحة خفيفة، ثم ازدادت الأعراض سوءًا (ص٢٣).",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3su1-56",
@@ -3475,7 +3475,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الطبيب فحص حلقه واستمع إلى صدره بالسماعة الطبية stethoscope وقاس حرارته (ص٢٣).",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3su1-57",
@@ -3492,7 +3492,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الطبيب قال إن الكاتب مصاب بنزلة برد فيروسية حادة: a severe viral cold (ص٢٣).",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3su1-58",
@@ -3509,7 +3509,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الطبيب نصحه بالراحة الكثير وشرب سوائل دافئة مثل الشاي، وأعطاه روشتة دواء (ص٢٣).",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3su1-59",
@@ -3526,7 +3526,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الكاتب يقول إنه بعد نحو ثلاثة أو أربعة أيام بدأ يشعر بتحسن كبير (ص٢٣).",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3su1-60",
@@ -3543,7 +3543,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الكاتب يذكر أنه كان يصعب عليه النوم ليلًا بسبب الكحة (ص٢٣).",
-            "page": "23"
+            "page": "22"
         },
         {
             "id": "eng3su2-30",
@@ -3594,7 +3594,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قائمة المفردات تعرّف version بأنها صورة من الشيء تختلف قليلًا عن صوره الأخرى (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-33",
@@ -3611,7 +3611,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المفردات توضح أن right-click تعني الضغط على زر الفأرة الأيمن (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-34",
@@ -3628,7 +3628,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المفردات توضح أن cables هي الأسلاك المستخدمة لتوصيل الأجهزة (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-35",
@@ -3645,7 +3645,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من صندوق الكلمات: urgency، أي بسرعة وبأهمية لأن العميل ينتظر (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-36",
@@ -3662,7 +3662,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "البرامج التعريفية drivers هي التي تجعل الجهاز يعمل، وبدونها لا يعمل الحاسب (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-37",
@@ -3679,7 +3679,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "troubleshoot أي إصلاح المشكلة خطوة بخطوة، وهو ما يفعله فريق الدعم الفني (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-38",
@@ -3696,7 +3696,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "offline أي غير متصل بالشبكة، وهذا حال الموقع أثناء الصيانة (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-39",
@@ -3713,7 +3713,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "updated أي محدَّث إلى أحدث إصدار من البرنامج (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-40",
@@ -3730,7 +3730,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "technician هو الفني الذي نستدعيه لإصلاح الطابعة المعطلة (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-41",
@@ -3764,7 +3764,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مفردات الدرس هي drivers وversion وright-click وtroubleshoot وurgency وcables وoffline، أما stethoscope فمن درس المستشفى (ص٢٨).",
-            "page": "28"
+            "page": "27"
         },
         {
             "id": "eng3su2-43",
@@ -3832,7 +3832,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الطلبات تُنقل بـ asked + مفعول + to + المصدر: asked me to write (ص٣٠).",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3su2-47",
@@ -3849,7 +3849,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الأمر المنفي يُنقل بـ warned + مفعول + not to + المصدر (ص٣٠).",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3su2-48",
@@ -3866,7 +3866,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الأمر يُنقل بـ told + مفعول + to + المصدر، وthis تتحول إلى that (ص٣٠).",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3su2-49",
@@ -3900,7 +3900,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد told + مفعول يأتي to + المصدر: to do (ص٣٠).",
-            "page": "30"
+            "page": "29"
         },
         {
             "id": "eng3su2-51",
@@ -4053,7 +4053,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "automated أي آلي يعمل بأقل تدخل بشري، وهو المناسب لتعبئة المنتجات (ص٣٣).",
-            "page": "33"
+            "page": "32"
         },
         {
             "id": "eng3su2-60",
@@ -4070,7 +4070,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "come to a standstill أي توقف تمامًا، وهو ما حدث بعد انقطاع الكهرباء (ص٣٣).",
-            "page": "33"
+            "page": "32"
         },
         {
             "id": "eng3su2-61",
@@ -4087,7 +4087,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "appliances هي الأجهزة المنزلية مثل الغسالات والثلاجات (ص٣٣).",
-            "page": "33"
+            "page": "32"
         },
         {
             "id": "eng3su2-62",
@@ -4240,7 +4240,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "however تصل بين فكرتين متعارضتين: فائدة الهواتف ثم تحدياتها (ص٣٥).",
-            "page": "35"
+            "page": "34"
         },
         {
             "id": "eng3su2-71",
@@ -4257,7 +4257,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Firstly تبدأ عرض السبب أو النقطة الأولى في المقال (ص٣٥).",
-            "page": "35"
+            "page": "34"
         },
         {
             "id": "eng3su2-72",
@@ -4274,7 +4274,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "because تشرح السبب: الانشغال يحدث لأن الطلاب قد يُغوون باستخدام مواقع التواصل (ص٣٥).",
-            "page": "35"
+            "page": "34"
         },
         {
             "id": "eng3su2-73",
@@ -4291,7 +4291,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المقال النموذجي يذكر: Secondly, they make everyone feel equal, no matter how much money their family has (ص٣٥).",
-            "page": "35"
+            "page": "34"
         },
         {
             "id": "eng3su2-74",
@@ -4308,7 +4308,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الرأي المخالف في المقال: Some people say uniforms limit personal expression (ص٣٥).",
-            "page": "35"
+            "page": "34"
         },
         {
             "id": "eng3su2-75",
@@ -4325,7 +4325,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المقال يرد: However, students can still show personality in other ways, such as through hobbies or how they act (ص٣٥).",
-            "page": "35"
+            "page": "34"
         },
         {
             "id": "eng3su3-31",
@@ -4427,7 +4427,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Tip عن Compound Nouns: اسمان يُستخدمان معًا لتكوين كلمة واحدة، والأول يصف الثاني، مثل greenhouse gas (ص٣٨).",
-            "page": "38"
+            "page": "37"
         },
         {
             "id": "eng3su3-37",
@@ -4529,7 +4529,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "scorching hot تعني حارًّا جدًّا، وهي المناسبة للنصيحة باستخدام واقي الشمس والماء (ص٤٠).",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "eng3su3-43",
@@ -4563,7 +4563,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "قائمة المفردات تعرّف forecast بأنه التنبؤ بأحوال الطقس المستقبلية (ص٤٠).",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "eng3su3-45",
@@ -4580,7 +4580,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "meteorologist هو خبير الأرصاد الذي يتوقع العواصف الرعدية (ص٤٠).",
-            "page": "40"
+            "page": "39"
         },
         {
             "id": "eng3su3-46",
@@ -4597,7 +4597,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "جدول Modal Verbs يوضح أن can't + base verb تعني يقينًا ٩٥-١٠٠٪ بأن الأمر غير صحيح (ص٤٢).",
-            "page": "42"
+            "page": "41"
         },
         {
             "id": "eng3su3-47",
@@ -4614,7 +4614,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "انطفاء الأنوار دليل قاطع على عدم وجودها، فنستخدم can't للاستنتاج المنفي في الحاضر (ص٤٢).",
-            "page": "42"
+            "page": "41"
         },
         {
             "id": "eng3su3-48",
@@ -4631,7 +4631,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "المتحدث متأكد أن المكان ليس هو المطلوب، فيستخدم can't (ص٤٢).",
-            "page": "42"
+            "page": "41"
         },
         {
             "id": "eng3su3-49",
@@ -4648,7 +4648,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "عدم حضورهم دليل على أنهم لم يسمعوا، فنستخدم can't have + التصريف الثالث (ص٤٢).",
-            "page": "42"
+            "page": "41"
         },
         {
             "id": "eng3su3-50",
@@ -4665,7 +4665,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "must have + التصريف الثالث تعني يقينًا بأن الأمر حدث في الماضي (ص٤٢).",
-            "page": "42"
+            "page": "41"
         },
         {
             "id": "eng3su3-51",
@@ -4682,7 +4682,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "اللوم على ما فات في الماضي يُعبَّر عنه بـ should have + التصريف الثالث (ص٤٢).",
-            "page": "42"
+            "page": "41"
         },
         {
             "id": "eng3su3-52",
@@ -4699,7 +4699,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الماضي مع اللوم يستدعي should have + التصريف الثالث: should have taken (ص٤٢).",
-            "page": "42"
+            "page": "41"
         },
         {
             "id": "eng3su3-53",
@@ -4767,7 +4767,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "potential تعني الإمكانية أو القدرة الكامنة على النجاح (ص٤٥).",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "eng3su3-57",
@@ -4784,7 +4784,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "indicates تعني يدل أو يشير إلى شيء، والضوء الأحمر يدل على العطل (ص٤٥).",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "eng3su3-58",
@@ -4801,7 +4801,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "migration هي الهجرة أو الانتقال الجماعي، وهو ما يتوقعه النص بسبب تغير المناخ (ص٤٥).",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "eng3su3-59",
@@ -4818,7 +4818,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "expansion هي التوسع، وهو المناسب لتوظيف مزيد من الموظفين (ص٤٥).",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "eng3su3-60",
@@ -5294,7 +5294,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من مهمة التحدث في الدرس: الأخطار البشرية تشمل plastic pollution وoil spills وship strikes وnoise pollution (ص٥٩).",
-            "page": "59"
+            "page": "58"
         },
         {
             "id": "eng3su4-43",
@@ -5311,7 +5311,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ابيضاض المرجان من أخطار الشعاب المرجانية المذكورة في الدرس، أما البلاستيك والتسرب النفطي واصطدام السفن فهي أخطار بشرية على الحيتان (ص٥٩).",
-            "page": "59"
+            "page": "58"
         },
         {
             "id": "eng3su4-44",
@@ -5328,7 +5328,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الدرس يذكر أن الحيتان تلعب دورًا مهمًّا في نظامنا البيئي، وبقاؤها يضمن محيطات أصح للجميع (ص٥٩).",
-            "page": "59"
+            "page": "58"
         },
         {
             "id": "eng3su4-45",
@@ -5362,7 +5362,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في التركيب Number + Noun يبقى الاسم مفردًا: a ten-hour journey وليس ten-hours (ص٦٠-٦١).",
-            "page": "61"
+            "page": "60"
         },
         {
             "id": "eng3su4-47",
@@ -5379,7 +5379,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الصيغة الصحيحة world-famous أي مشهور عالميًّا، بشرطة واصلة (ص٦١).",
-            "page": "61"
+            "page": "60"
         },
         {
             "id": "eng3su4-48",
@@ -5396,7 +5396,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "التركيب Number + Noun + Adjective يبقى فيه الاسم مفردًا: seventy-year-old (ص٦١).",
-            "page": "61"
+            "page": "60"
         },
         {
             "id": "eng3su4-49",
@@ -5413,7 +5413,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "well-behaved تعني حسن السلوك، وهي المناسبة لوصف أطفال يلتزمون بالقواعد (ص٦٢).",
-            "page": "62"
+            "page": "60"
         },
         {
             "id": "eng3su4-50",
@@ -5430,7 +5430,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "densely-populated تعني كثيف السكان، وهو سبب الزحام الدائم (ص٦٢).",
-            "page": "62"
+            "page": "60"
         },
         {
             "id": "eng3su4-51",
@@ -5447,7 +5447,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "long-lasting تعني طويل الأمد، وهذا سبب عدم الحاجة للشحن المتكرر (ص٦٢).",
-            "page": "62"
+            "page": "60"
         },
         {
             "id": "eng3su4-52",
@@ -5464,7 +5464,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "brand-new تعني جديدًا تمامًا، وهي وصف مناسب للسيارة التي اشتروها (ص٦٢).",
-            "page": "62"
+            "page": "60"
         },
         {
             "id": "eng3su4-53",
@@ -5481,7 +5481,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "old-fashioned تعني قديم الطراز، وهو المناسب لفساتين من عام ١٩٧٠ (ص٦٢).",
-            "page": "62"
+            "page": "60"
         },
         {
             "id": "eng3su4-54",
@@ -5583,7 +5583,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "detect تعني يكتشف، وهو ما يفعله جهاز السونار بحركة تحت الماء (ص٦٥).",
-            "page": "65"
+            "page": "63"
         },
         {
             "id": "eng3su4-60",
@@ -5600,7 +5600,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "conservation تعني الحفاظ على الشعاب المرجانية، وهو مهم للحياة البحرية (ص٦٥).",
-            "page": "65"
+            "page": "63"
         },
         {
             "id": "eng3su4-61",
@@ -5617,7 +5617,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "underestimate تعني التقليل من قيمة الشيء أو أهميته، والنص يحذر من التقليل من قيمة المحيط (ص٦٤).",
-            "page": "64"
+            "page": "63"
         },
         {
             "id": "eng3su4-62",
@@ -5634,7 +5634,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص يستخدم التعبير بمعناه الحرفي والمجازي: الوقوع في مشكلة خطيرة (ص٦٤).",
-            "page": "64"
+            "page": "63"
         },
         {
             "id": "eng3su4-63",
@@ -5736,7 +5736,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "القصة تذكر أن الأسطورة تقول إن امرأة البحر تعيش في أعمق جزء من المحيط (ص٦٧).",
-            "page": "67"
+            "page": "66"
         },
         {
             "id": "eng3su4-69",
@@ -5753,7 +5753,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "القصة: One summer evening, young Elias was out fishing alone (ص٦٧).",
-            "page": "67"
+            "page": "66"
         },
         {
             "id": "eng3su4-70",
@@ -5770,7 +5770,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "القصة تنقل قولها: Go home. The sea is angry tonight (ص٦٧).",
-            "page": "67"
+            "page": "66"
         },
         {
             "id": "eng3su4-71",
@@ -5787,7 +5787,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "القصة: As he sailed away, the storm slowly faded، وبحلول وصوله كان الجو صافيًا (ص٦٧).",
-            "page": "67"
+            "page": "66"
         },
         {
             "id": "eng3su4-72",
@@ -5804,7 +5804,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "القصة: He became a wise sailor, always respectful of the ocean (ص٦٧).",
-            "page": "67"
+            "page": "66"
         },
         {
             "id": "eng3su4-73",
@@ -5821,7 +5821,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "القصة: The next day, no one believed his story (ص٦٧).",
-            "page": "67"
+            "page": "66"
         },
         {
             "id": "eng3su4-74",
@@ -5838,7 +5838,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الخاتمة تذكر أن أغنية امرأة البحر تُذكّر الناس بأن البحر جميل وقوي ومليء بالأسرار (ص٦٧).",
-            "page": "67"
+            "page": "66"
         },
         {
             "id": "eng3su4-75",
@@ -5906,7 +5906,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص يذكر أنهم يوفّرون برامج تدريبية تُعد الطلاب لأدوار لا تستطيع التقنية القيام بها بالكامل (ص٧٠).",
-            "page": "70"
+            "page": "69"
         },
         {
             "id": "eng3su5-33",
@@ -6042,7 +6042,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مهمة Role-Play: اختيار ثلاث مهارات سيحتاجها الناس أكثر للحفاظ على وظائفهم (ص٧٣).",
-            "page": "73"
+            "page": "72"
         },
         {
             "id": "eng3su5-41",
@@ -6059,7 +6059,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "السيناريو في المهمة: في عام ٢٠٣٠ تغيّر نصف الوظائف بسبب التقنية الجديدة (ص٧٣).",
-            "page": "73"
+            "page": "72"
         },
         {
             "id": "eng3su5-42",
@@ -6076,7 +6076,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "مهارات المستقبل في الدرس هي المرونة والذكاء العاطفي والمهارات الرقمية والتواصل، أما القوة البدنية فهي من سمات الماضي (ص٧٢-٧٣).",
-            "page": "73"
+            "page": "72"
         },
         {
             "id": "eng3su5-43",
@@ -6093,7 +6093,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "flexibility هي القدرة على التغيير والتكيف بسهولة، وهي ما يفسر انتقالها بين مجالين (ص٧٣).",
-            "page": "73"
+            "page": "72"
         },
         {
             "id": "eng3su5-44",
@@ -6110,7 +6110,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الذكاء العاطفي هو القدرة على إدارة مشاعر النفس والآخرين، وهو المطلوب لتهدئة عميل غاضب (ص٧٣).",
-            "page": "73"
+            "page": "72"
         },
         {
             "id": "eng3su5-45",
@@ -6178,7 +6178,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع get + شخص نستخدم to + المصدر: got the teacher to explain (ص٧٥).",
-            "page": "75"
+            "page": "74"
         },
         {
             "id": "eng3su5-49",
@@ -6195,7 +6195,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "have + object + past participle: had his phone repaired، لأن الفعل يقع على الهاتف لا على الفاعل (ص٧٥).",
-            "page": "75"
+            "page": "74"
         },
         {
             "id": "eng3su5-50",
@@ -6212,7 +6212,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد have + الشخص يأتي المصدر المجرد: had the electrician fix (ص٧٥).",
-            "page": "75"
+            "page": "74"
         },
         {
             "id": "eng3su5-51",
@@ -6229,7 +6229,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "لأن الإصلاح يقع على اللاب توب نستخدم التصريف الثالث: got her laptop repaired (ص٧٥).",
-            "page": "75"
+            "page": "74"
         },
         {
             "id": "eng3su5-52",
@@ -6246,7 +6246,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "مع have + الشخص لا نستخدم to: will have the gardener water (ص٧٥).",
-            "page": "75"
+            "page": "74"
         },
         {
             "id": "eng3su5-53",
@@ -6263,7 +6263,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الصيغة السببية للمجهول: have + object + past participle → are having their internet installed (ص٧٥).",
-            "page": "75"
+            "page": "74"
         },
         {
             "id": "eng3su5-54",
@@ -6331,7 +6331,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أمينة حكت قصة عن قمر وحيد ويراعة شجاعة (ص٧٨).",
-            "page": "78"
+            "page": "77"
         },
         {
             "id": "eng3su5-58",
@@ -6348,7 +6348,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النظام جمع كل شيء من الاستعارات والمفاجآت والمشاعر، لكنه لم يستطع التقاط لهفات الأطفال وابتساماتهم وعيونهم الواسعة (ص٧٨).",
-            "page": "78"
+            "page": "77"
         },
         {
             "id": "eng3su5-59",
@@ -6365,7 +6365,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "curious تعني فضوليًا ومتشوقًا للمعرفة، وهو ما دفعه لزيارة المقهى (ص٧٨).",
-            "page": "78"
+            "page": "77"
         },
         {
             "id": "eng3su5-60",
@@ -6382,7 +6382,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "warmth تعني الدفء الإنساني، وهو ما يميز المقهى في القصة (ص٧٨).",
-            "page": "78"
+            "page": "77"
         },
         {
             "id": "eng3su5-61",
@@ -6399,7 +6399,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "magic تعني السحر، وهو ما وصف به الآباء حكايات أمينة التي لا يستطيع أي برنامج تقليدها (ص٧٨).",
-            "page": "78"
+            "page": "77"
         },
         {
             "id": "eng3su5-62",
@@ -6569,7 +6569,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الخاصية الثالثة Plot: تسلسل الأحداث ببداية ووسط ونهاية، وغالبًا مع مشكلة وحل (ص٨١).",
-            "page": "81"
+            "page": "80"
         },
         {
             "id": "eng3su5-72",
@@ -6586,7 +6586,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الخاصية السابعة: Emotion and Voice، حيث يشارك الكاتب مشاعره وأفكاره للتواصل مع القارئ (ص٨١).",
-            "page": "81"
+            "page": "80"
         },
         {
             "id": "eng3su5-73",
@@ -6603,7 +6603,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الخاصية الخامسة: Dialog and Description، حوارات وأوصاف تفصيلية تجعل القصة حيّة (ص٨١).",
-            "page": "81"
+            "page": "80"
         },
         {
             "id": "eng3su5-74",
@@ -6654,7 +6654,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "promotion هي الترقية، وهي المناسبة لتوبيخ مدير يهنئ موظفة بمنصب جديد (ص٨٤).",
-            "page": "84"
+            "page": "83"
         },
         {
             "id": "eng3su6-32",
@@ -6671,7 +6671,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "dull تعني مملًّا، وهو سبب نعاس الطلاب (ص٨٥).",
-            "page": "85"
+            "page": "83"
         },
         {
             "id": "eng3su6-33",
@@ -6688,7 +6688,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "clumsy تعني غير متقن الحركة، وهو سبب سقوط الطبق (ص٨٥).",
-            "page": "85"
+            "page": "83"
         },
         {
             "id": "eng3su6-34",
@@ -6705,7 +6705,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "glamorous تعني ساحرًا أو براقًا في المظهر، وهي المناسبة لوصف النجمة في فستانها (ص٨٥).",
-            "page": "85"
+            "page": "83"
         },
         {
             "id": "eng3su6-35",
@@ -6773,7 +6773,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من أسئلة الاستماع: العبارة (كثرة الأصدقاء السطحيين أفضل من قلة الأصدقاء المقربين) خاطئة، فالنوع أهم من الكم (ص٨٦-٨٧).",
-            "page": "87"
+            "page": "86"
         },
         {
             "id": "eng3su6-39",
@@ -6807,7 +6807,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النص يذكر أن الجسم يفرز هرمونات تقلل التوتر عند الاجتماع بالأصدقاء (ص٨٧).",
-            "page": "87"
+            "page": "86"
         },
         {
             "id": "eng3su6-41",
@@ -6824,7 +6824,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الاكتئاب depression والقلق anxiety ينخفض معدلهما عند من لديهم صداقات قوية (ص٨٧).",
-            "page": "87"
+            "page": "86"
         },
         {
             "id": "eng3su6-42",
@@ -6841,7 +6841,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "maintain تعني الحفاظ على الشيء في حالة جيدة، وهو ما ينصح به الأطباء للصحة (ص٨٧).",
-            "page": "87"
+            "page": "86"
         },
         {
             "id": "eng3su6-43",
@@ -6858,7 +6858,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "socializing هي المشاركة في الأنشطة الاجتماعية والاختلاط بالناس (ص٨٧).",
-            "page": "87"
+            "page": "86"
         },
         {
             "id": "eng3su6-44",
@@ -6892,7 +6892,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "السؤال المغلق يُنقل بـ if، والمضارع التام يتحول إلى الماضي التام: asked if I had finished it (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-46",
@@ -6909,7 +6909,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "will تتحول إلى would، والترتيب يصبح: how long I would be (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-47",
@@ -6926,7 +6926,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المضارع يتحول إلى ماضٍ، وnext week تصبح the following week (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-48",
@@ -6943,7 +6943,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في الأسئلة المنقولة نعيد ترتيب الكلمات ولا نستخدم علامة استفهام: what I was doing that night (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-49",
@@ -6960,7 +6960,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "السؤال المغلق يُنقل بـ if مع تحويل الزمن: asked if I wanted to go shopping (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-50",
@@ -6977,7 +6977,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نستخدم if ونحول can إلى could ونعيد ترتيب الكلمات: asked if we could meet earlier (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-51",
@@ -6994,7 +6994,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بعد didn't يأتي المصدر المجرد: why I didn't come (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-52",
@@ -7045,7 +7045,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الفعل is يتحول إلى was، والترتيب يصبح where the party was (ص٨٩).",
-            "page": "89"
+            "page": "88"
         },
         {
             "id": "eng3su6-55",
@@ -7164,7 +7164,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص يقول إن لحظات التواصل مع الأصدقاء هي ما يجعل الحياة ذات معنى (ص٩١).",
-            "page": "91"
+            "page": "90"
         },
         {
             "id": "eng3su6-62",
@@ -7181,7 +7181,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الخاتمة: next time a friend suggests hanging out... you're investing in your health and happiness (ص٩١).",
-            "page": "91"
+            "page": "90"
         },
         {
             "id": "eng3su6-63",
@@ -7198,7 +7198,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص يذكر أننا نحتاج إلى جهد للحفاظ على الصداقات القديمة مع الانفتاح على تكوين صداقات جديدة (ص٩١).",
-            "page": "91"
+            "page": "90"
         },
         {
             "id": "eng3su6-64",
@@ -7283,7 +7283,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الفقرة الثانية (اختيارية) تعرض رأي الكاتب وأسبابه مع أمثلة تدعم النقاط (ص٩٤).",
-            "page": "94"
+            "page": "93"
         },
         {
             "id": "eng3su6-69",
@@ -7300,7 +7300,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الخاتمة تلخص الرأي ثم توصي أو لا توصي، وتحدد لمن تصلح (ص٩٤).",
-            "page": "94"
+            "page": "93"
         },
         {
             "id": "eng3su6-70",
@@ -7317,7 +7317,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من قائمة العبارات: On the one hand تُستخدم لتقديم رأي متوازن (ص٩٥).",
-            "page": "95"
+            "page": "93"
         },
         {
             "id": "eng3su6-71",
@@ -7334,7 +7334,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The best thing about... was... تُبرز نقطة إيجابية محددة (ص٩٥).",
-            "page": "95"
+            "page": "93"
         },
         {
             "id": "eng3su6-72",
@@ -7351,7 +7351,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "عبارات التوصية تشمل I wouldn't recommend it to... كما في قائمة الدرس (ص٩٥).",
-            "page": "95"
+            "page": "93"
         },
         {
             "id": "eng3su6-73",
@@ -7368,7 +7368,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "المراجعة تذكر أن النادل تأخر في الترحيب بهم وأن المشروبات استغرقت أكثر من ٣٠ دقيقة (ص٩٤).",
-            "page": "94"
+            "page": "93"
         },
         {
             "id": "eng3su6-74",
@@ -7385,7 +7385,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المراجعة تبدأ: Last weekend, I visited The Olive Tree, an Italian restaurant in Giza (ص٩٤).",
-            "page": "94"
+            "page": "93"
         },
         {
             "id": "eng3su6-75",
@@ -7402,7 +7402,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من قائمة العبارات: It was a bit disappointing because... تُعبر عن رأي سلبي (ص٩٥).",
-            "page": "95"
+            "page": "93"
         },
         {
             "id": "eng3su1-61",
@@ -7538,7 +7538,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المنقذ يتحقق من النبض pulse قبل بدء الإسعاف الأولي (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3su1-69",
@@ -7555,7 +7555,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "إذا توقف التنفس نبدأ فورًا بالإنعاش القلبي الرئوي CPR (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3su1-70",
@@ -7572,7 +7572,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "grab أي يمسك بسرعة وقوة، وهو ما فعله رجل الإطفاء بذراع الطفلة (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3su1-71",
@@ -7589,7 +7589,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "collapsed أي سقط من الإجهاد والدوار بعد صعود السلالم (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3su1-72",
@@ -7606,7 +7606,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الممرضة تضغط برفق على صدر المريض chest للتحقق من الألم (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3su1-73",
@@ -7623,7 +7623,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المسعفون paramedics هم من يصلون سريعًا لتقديم الإسعاف الأولي (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3su1-74",
@@ -7640,7 +7640,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "مهمة Role-Play تطلب إعادة تمثيل مكالمة 123 (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3su1-75",
@@ -7657,7 +7657,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الملاحظة في مهمة Role-Play: استخدام الأزمنة المضارعة للمعلومات الخلفية عن حالة المريض (ص١٧).",
-            "page": "17"
+            "page": "16"
         },
         {
             "id": "eng3sr1-1",
@@ -7827,7 +7827,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "التعبير الصحيح pay close attention to أي أنتبه جيدًا للتعليمات (ص٤٨).",
-            "page": "48"
+            "page": "47"
         },
         {
             "id": "eng3sr1-11",
@@ -7844,7 +7844,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "chaos تعني الفوضى التامة، وهو ما يسببه الحريق في السوق (ص٤٨).",
-            "page": "48"
+            "page": "47"
         },
         {
             "id": "eng3sr1-12",
@@ -7861,7 +7861,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "CPR هو الإنعاش القلبي الرئوي الذي يُجرى لمن توقف تنفسه (ص٤٨).",
-            "page": "48"
+            "page": "47"
         },
         {
             "id": "eng3sr1-13",
@@ -7878,7 +7878,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "consciousness هي الوعي، وقد فقدته أثناء الجراحة ثم استعادته (ص٤٨).",
-            "page": "48"
+            "page": "47"
         },
         {
             "id": "eng3sr1-14",
@@ -7895,7 +7895,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "infrastructure هي البنية الأساسية من طرق وكباري ومرافق (ص٤٨).",
-            "page": "48"
+            "page": "47"
         },
         {
             "id": "eng3sr1-15",
@@ -7912,7 +7912,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "في الكلام غير المباشر تتحول will إلى would بعد said (ص٤٨).",
-            "page": "48"
+            "page": "47"
         },
         {
             "id": "eng3sr1-16",
@@ -7929,7 +7929,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المضارع المستمر يتحول إلى الماضي المستمر، وnow إلى then في الكلام غير المباشر (ص٤٩).",
-            "page": "49"
+            "page": "47"
         },
         {
             "id": "eng3sr1-17",
@@ -7946,7 +7946,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الضمير we يتحول إلى they، والمضارع البسيط إلى الماضي البسيط: lived (ص٤٩).",
-            "page": "49"
+            "page": "47"
         },
         {
             "id": "eng3sr1-18",
@@ -7963,7 +7963,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الصيغة الصحيحة لنقل النهي: told + مفعول + not to + مصدر، أي He told me not to be late (ص٤٩).",
-            "page": "49"
+            "page": "47"
         },
         {
             "id": "eng3sr1-19",
@@ -7980,7 +7980,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "بعد might يأتي المصدر المجرد بلا to وبلا إضافة s: might know (ص٤٩).",
-            "page": "49"
+            "page": "47"
         },
         {
             "id": "eng3sr1-20",
@@ -7997,7 +7997,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "المقال يقول إن الصداقة الحقيقية أصبحت قيمة نادرة rare في زمن الانشغال (ص٥١).",
-            "page": "51"
+            "page": "47"
         },
         {
             "id": "eng3sr2-1",
@@ -8167,7 +8167,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "underestimate تعني يقلل من قدر الشيء، والجملة تنهى عن التقليل من قدراتها (ص٩٧).",
-            "page": "97"
+            "page": "96"
         },
         {
             "id": "eng3sr2-11",
@@ -8184,7 +8184,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "erosion تعني التآكل، وهو ما يدمر الشواطئ تدريجيًّا (ص٩٧).",
-            "page": "97"
+            "page": "96"
         },
         {
             "id": "eng3sr2-12",
@@ -8201,7 +8201,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "thrive تعني تنمو جيدًا وتزدهر، وهو ما يحدث للنبات مع الماء والشمس (ص٩٧).",
-            "page": "97"
+            "page": "96"
         },
         {
             "id": "eng3sr2-13",
@@ -8218,7 +8218,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "haunting تعني ما يظل عالقًا في الذهن، وهو أثر اللحن الذي بقي أيامًا (ص٩٧).",
-            "page": "97"
+            "page": "96"
         },
         {
             "id": "eng3sr2-14",
@@ -8235,7 +8235,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "non-invasive تعني غير تداخلي لا يتضمن cuts أو أدوات تدخل الجسم، وهو وصف الأشعة التلفزيونية (ص٩٧).",
-            "page": "97"
+            "page": "96"
         },
         {
             "id": "eng3sr2-15",
@@ -8252,7 +8252,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "literally تعني حرفيًّا، وهو ما تؤكده عبارة word for word (ص٩٧).",
-            "page": "97"
+            "page": "96"
         },
         {
             "id": "eng3sr2-16",
@@ -8269,7 +8269,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "في التركيب Number + Noun يبقى الاسم مفردًا وتُستخدم الشرطة الواصلة: ten-hour (ص٩٨).",
-            "page": "98"
+            "page": "96"
         },
         {
             "id": "eng3sr2-17",
@@ -8286,7 +8286,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الصيغة الصحيحة: an eight-year-old boy، فالاسم يبقى مفردًا ونستخدم an قبل الصوت المتحرك (ص٩٩).",
-            "page": "99"
+            "page": "96"
         },
         {
             "id": "eng3sr2-18",
@@ -8303,7 +8303,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الصيغة السببية: get + object + past participle → I got my hair cut (ص١٠٠).",
-            "page": "100"
+            "page": "96"
         },
         {
             "id": "eng3sr2-19",
@@ -8320,7 +8320,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "في السؤال المنقول نعيد ترتيب الكلمات ونحوّل المضارع إلى ماضٍ: where I lived (ص١٠٠).",
-            "page": "100"
+            "page": "96"
         },
         {
             "id": "eng3sr2-20",
@@ -8337,7 +8337,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "السؤال المغلق يُنقل بـ if، والماضي البسيط يتحول إلى الماضي التام، وyesterday إلى the day before (ص١٠٠).",
-            "page": "100"
+            "page": "96"
         }
     ]
 };
