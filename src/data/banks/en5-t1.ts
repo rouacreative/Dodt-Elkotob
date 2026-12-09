@@ -11,7 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "en5-901",
-            "page": "١٠",
+            "page": "٩",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 1: Where Life Flows",
             "topic": "Reading",
@@ -198,7 +198,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-912",
-            "page": "١٤",
+            "page": "١٣",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 3: Story Time",
             "topic": "Reading",
@@ -215,7 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-913",
-            "page": "١٥",
+            "page": "١٣",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 3: Story Time",
             "topic": "Reading",
@@ -317,7 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-919",
-            "page": "٣٠",
+            "page": "٢٨",
             "unit": "Unit 2: My Healthy Body",
             "lesson": "Lesson 2: My Habits: Then and Now",
             "topic": "Grammar: a/an/some/any",
@@ -691,7 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-941",
-            "page": "٤٤",
+            "page": "٤٣",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 1: When Nature Strikes!",
             "topic": "مفردات: كلمات في السياق",
@@ -708,7 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-942",
-            "page": "٥٠",
+            "page": "٤٩",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -776,7 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-946",
-            "page": "٥٠",
+            "page": "٤٩",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -793,7 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-947",
-            "page": "٥٠",
+            "page": "٤٩",
             "unit": "Unit 3: When Nature Changes",
             "lesson": "Lesson 2: The Two Frogs",
             "topic": "قراءة: قصة",
@@ -1267,7 +1267,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "في آخر الحوار دينا اقترحت إنهم يتعلموا أكتر عن إزاي يفضلوا آمنين ويساعدوا الكوكب (ص٤٣).",
             "id": "en5-t1-975",
-            "page": "١٠٢"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1283,7 +1283,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النار اللي بتحرق الأشجار اسمها wildfire (ص٤٤).",
             "id": "en5-t1-976",
-            "page": "٤٤"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1299,7 +1299,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "فترة الجو الحار جدًا اسمها heat wave (ص٤٤).",
             "id": "en5-t1-977",
-            "page": "٤٤"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1315,7 +1315,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الجفاف (drought) بيمنع الفلاحين من زراعة الطعام (ص٤٤).",
             "id": "en5-t1-978",
-            "page": "٤٤"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1331,7 +1331,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "بنسمع الأخبار على الـ news (ص٤٤).",
             "id": "en5-t1-979",
-            "page": "٤٤"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1347,7 +1347,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الفعل spread معناه انتشر، والنار انتشرت بسرعة (ص٤٤).",
             "id": "en5-t1-980",
-            "page": "٤٤"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1363,7 +1363,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "damaged يعني اتضرر، وده اللي حصل لبيت مدحت (ص٤٤).",
             "id": "en5-t1-981",
-            "page": "٤٤"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1379,7 +1379,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الكوكب اللي عايشين عليه اسمه planet (ص٤٤).",
             "id": "en5-t1-982",
-            "page": "٤٤"
+            "page": "٤٣"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1411,7 +1411,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الحقيقة إن البركة كانت بتنشف في الصيف، فمفيش ماء كفاية (ص٥٠).",
             "id": "en5-t1-984",
-            "page": "٥٠"
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1427,7 +1427,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الضفدعان قررا يدوروا على بيت جديد (home) (ص٥٠).",
             "id": "en5-t1-985",
-            "page": "٥٠"
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1475,7 +1475,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "القصة بتقول إن البركة كانت بيتهم وهم بيحبوها جدًا (ص٤٩–٥٠).",
             "id": "en5-t1-988",
-            "page": "٥٠"
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1491,7 +1491,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "كل يوم كانوا بيصطادوا الذباب ويعوموا في الماء ويستريحوا تحت الشمس (ص٤٩).",
             "id": "en5-t1-989",
-            "page": "٥٠"
+            "page": "٤٩"
         },
         {
             "unit": "Unit 3: When Nature Changes",
@@ -1523,7 +1523,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "في النهاية كملوا تنطيط ودوران على بيت آمن (ص٤٩–٥٠).",
             "id": "en5-t1-991",
-            "page": "٥٥"
+            "page": "٤٩"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1539,7 +1539,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "النص بيقول إن النيل واحد من أطول أنهار العالم (ص٨).",
             "id": "en5-t1-992",
-            "page": "٨"
+            "page": "٩"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1619,7 +1619,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "التمرين بيقول إن السمك الصغير بيأكل النباتات المائية water weeds (ص٨).",
             "id": "en5-t1-997",
-            "page": "٨"
+            "page": "٩"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1715,7 +1715,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "قاعدة الدرس: ظرف التكرار بييجي بعد فعل to be، زي Lizards are sometimes dangerous (ص١٢).",
             "id": "en5-t1-1003",
-            "page": "١٢"
+            "page": "١١"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1747,7 +1747,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "لما رجع توم بعد سنين لقى الشجرة حزينة، ورقها مايل وأغصانها ضعيفة لأنه نادرًا ما سقاها (ص١٤).",
             "id": "en5-t1-1005",
-            "page": "١٥"
+            "page": "١٣"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1763,7 +1763,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الملخص بيقول إن توم عرف إنه كان أناني (selfish) (ص١٥).",
             "id": "en5-t1-1006",
-            "page": "١٥"
+            "page": "١٣"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1859,7 +1859,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "الدرس بيقول إن الـ main heading هو العنوان الكبير (ص٢١).",
             "id": "en5-t1-1012",
-            "page": "٢١"
+            "page": "١٧"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1875,7 +1875,7 @@ export const bank: Bank = {
             "answer": 3,
             "explain": "الـ call to action هو دعوة للقارئ إنه يعمل حاجة (ص٢١).",
             "id": "en5-t1-1013",
-            "page": "٢١"
+            "page": "١٧"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1891,7 +1891,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "الـ image على الفلاير هي صورة أو رسم (ص٢١).",
             "id": "en5-t1-1014",
-            "page": "٢١"
+            "page": "١٧"
         },
         {
             "unit": "Unit 1: Food, Nature, and Culture",
@@ -1939,7 +1939,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "آدم بيقول إن وجباته الخفيفة المفضلة التفاح والموز والجزر (ص٢٨).",
             "id": "en5-t1-1017",
-            "page": "٢٩"
+            "page": "٢٨"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1955,7 +1955,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "آدم بيقول إن أسرته بقت تشوي أو تخبز بدل ما كانت تقلي في الماضي (ص٢٨).",
             "id": "en5-t1-1018",
-            "page": "٢٩"
+            "page": "٢٨"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -1971,7 +1971,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "النص بيقول إن الفواكه والخضروات بتدينا فيتامينات مهمة (ص٢٨–٢٩).",
             "id": "en5-t1-1019",
-            "page": "٢٩"
+            "page": "٢٨"
         },
         {
             "unit": "Unit 2: My Healthy Body",
@@ -2259,7 +2259,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "تمرين التصنيف بيحط المطعم والكوفي شوب تحت الأكل والشرب (ص٦٤).",
             "id": "en5-t1-1037",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2291,7 +2291,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "بنتمرن في النادي، وده اللي بيقولته الجملة (ص٦٤).",
             "id": "en5-t1-1039",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2307,7 +2307,7 @@ export const bank: Bank = {
             "answer": 0,
             "explain": "الويتر بيقدم الأكل في المطعم (ص٦٤).",
             "id": "en5-t1-1040",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "unit": "Unit 4: My Community",
@@ -2627,7 +2627,7 @@ export const bank: Bank = {
             "answer": 1,
             "explain": "القصة بتقول إنهم كانوا بيتنططوا (leaped) في الحقول والعشب (ص٤٩).",
             "id": "en5-t1-1060",
-            "page": "٥٠"
+            "page": "٤٩"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2755,7 +2755,7 @@ export const bank: Bank = {
             "answer": 2,
             "explain": "تمرين الكتاب بيقول إن الموارد الطبيعية زي المعادن بتساعد بلدنا على النمو (ص٨٠).",
             "id": "en5-t1-1068",
-            "page": "٨٠"
+            "page": "٧٩"
         },
         {
             "unit": "Unit 5: Our World, Our Resources",
@@ -2935,7 +2935,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "Laila says no animal really hunts them, because they are the kings of the Nile.",
-            "page": "١٠"
+            "page": "٩"
         },
         {
             "id": "en5-965",
@@ -2952,7 +2952,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The river matters for the animals that live in it and for people too, and that is why we must keep it clean and safe.",
-            "page": "١٠"
+            "page": "٩"
         },
         {
             "id": "en5-966",
@@ -3054,7 +3054,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "Adverbs of frequency come before the main verb like eat or play, and after the verb to be like am, is, are.",
-            "page": "١٢"
+            "page": "١١"
         },
         {
             "id": "en5-972",
@@ -3071,7 +3071,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "On the frequency line, often shows about seventy percent, between usually and sometimes.",
-            "page": "١٢"
+            "page": "١١"
         },
         {
             "id": "en5-973",
@@ -3139,7 +3139,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The tree looked sad, its leaves were bent and its branches were weak, because Tom had taken more than he gave.",
-            "page": "١٤"
+            "page": "١٣"
         },
         {
             "id": "en5-977",
@@ -3207,7 +3207,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "Fruits and vegetables are the food that gives us important vitamins.",
-            "page": "٢٩"
+            "page": "٢٨"
         },
         {
             "id": "en5-981",
@@ -3547,7 +3547,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "In the sorting exercise, the theme park and the club are places for play.",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "id": "en5-1001",
@@ -3564,7 +3564,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "The restaurant and the coffee shop are the places for food and drink in the sorting exercise.",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "id": "en5-1002",
@@ -3581,7 +3581,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "A theme park is a place for play, while the restaurant, coffee shop, and bakery are places for food and drink.",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "id": "en5-1003",
@@ -3717,7 +3717,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "A waiter brings meals to the table, so the sentence is about a restaurant.",
-            "page": "٦٤"
+            "page": "٦٣"
         },
         {
             "id": "en5-1011",
@@ -3904,7 +3904,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "The land along the Nile is fertile, which is why crops can grow there.",
-            "page": "٨٠"
+            "page": "٧٩"
         },
         {
             "id": "en5-1022",
@@ -3972,7 +3972,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Oil and natural gas are fossil fuels, and fossil fuel is one of the words listed with sunlight, minerals, and soil in the lesson box.",
-            "page": "٨٠"
+            "page": "٧٩"
         },
         {
             "id": "en5-1026",
@@ -4091,7 +4091,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "Cheap is a short adjective, so its comparative is cheaper than, and copper costs less than gold.",
-            "page": "٨١"
+            "page": "٨٣"
         },
         {
             "id": "en5-t1-1076",
@@ -4176,7 +4176,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كلمة hunt معناها يصطاد أو يطارد حيوان عشان يمسكه، وهي من كلمات الدرس الجديدة.",
-            "page": "١٠"
+            "page": "٩"
         },
         {
             "id": "en5-t1-1081",
@@ -4346,7 +4346,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قائمة المراجعة بتسأل لو الكاتب حط عنوان واضح واستخدم كلمات الترتيب زي first وnext وfinally.",
-            "page": "١٩"
+            "page": "١٧"
         },
         {
             "id": "en5-t1-1091",
@@ -4448,7 +4448,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "كلمة soil معناها التربة، وهي الكلمة اللي بتتكمل بيها الفراغ في تمرين Look and write.",
-            "page": "٨٠"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1097",
@@ -4465,7 +4465,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الوقود الأحفوري مورد طبيعي بنجيبه من الطبيعة زي البترول والغاز.",
-            "page": "٨٠"
+            "page": "٧٩"
         },
         {
             "id": "en5-t1-1098",
@@ -4669,7 +4669,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في تمرين الفرز، الملاهي والنادي اتحطوا تحت Places for Play، أما المطعم والكافيه فتحت Places for Food and Drink.",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "id": "en5-t1-1110",
@@ -4686,7 +4686,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النادي والملاهي أماكن لعب، عشان كده بيتحطوا في خانة Places for Play.",
-            "page": "٦٤"
+            "page": "٦٢"
         },
         {
             "id": "en5-t1-1111",
@@ -4703,7 +4703,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "تامر بيقول إنه بيروح السوبر ماركت مع أسرته وبيختاروا البقالة سوا.",
-            "page": "٦٣"
+            "page": "٦٢"
         },
         {
             "id": "en5-t1-1112",
@@ -4720,7 +4720,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "تامر عايز عيش طازة من الفرن اللي جانب الحديقة، وأدل بيقول إن عيشهم أحسن حاجة.",
-            "page": "٦٣"
+            "page": "٦٢"
         },
         {
             "id": "en5-t1-1113",
@@ -5370,7 +5370,7 @@ export const bank: Bank = {
         },
         {
             "id": "en5-t1-1151",
-            "page": "١٤",
+            "page": "١٣",
             "unit": "Unit 1: Food, Nature, and Culture",
             "lesson": "Lesson 3: Story Time",
             "topic": "Reading",
