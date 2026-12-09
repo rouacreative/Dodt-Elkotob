@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:36:06.654Z",
+  "generatedAt": "2026-12-09T09:45:50.946Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 51449,
     "predictionBanks": 21,
     "trainingBanks": 14,
-    "trainingQuestions": 11034
+    "trainingQuestions": 11120
   },
   "grades": [
     {
@@ -750,14 +750,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 2210,
+      "questions": 2296,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 58,
+      "lessonsWithTraining": 62,
       "missingLessons": [
-        "اسم الفاعل وصيغ المبالغة",
-        "اسم المفعول واسم الزمان والمكان والمصدر",
-        "اسم المرة واسم الهيئة",
-        "تثنية المقصور والمنقوص والممدود وجمعها",
         "كان وأخواتها",
         "إنّ وأخواتها وعملها",
         "مواضع كسر همزة إنّ وفتحها",
