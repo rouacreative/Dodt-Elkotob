@@ -2714,6 +2714,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-915",
+            "page": "٣٦",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثالث: Adjectives vs Adverbs",
             "topic": "Grammar",
@@ -5586,6 +5587,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-952",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5602,6 +5604,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-953",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5618,6 +5621,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-954",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5634,6 +5638,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-955",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5650,6 +5655,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-956",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5666,6 +5672,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-957",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5682,6 +5689,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-958",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5698,6 +5706,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-959",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Vocabulary",
@@ -5833,6 +5842,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-967",
+            "page": "٢٨",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
             "topic": "Writing",
@@ -6767,6 +6777,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-957",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Vocabulary",
@@ -6783,6 +6794,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-958",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Vocabulary",
@@ -6799,6 +6811,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-959",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Vocabulary",
@@ -6815,6 +6828,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-960",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Vocabulary",
@@ -6831,6 +6845,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-961",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Vocabulary",
@@ -7051,6 +7066,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-974",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -7067,6 +7083,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-975",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -10211,6 +10228,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-901",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10227,6 +10245,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-902",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10277,6 +10296,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-905",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10735,6 +10755,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-932",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10802,6 +10823,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-936",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10818,6 +10840,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-937",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10970,6 +10993,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-946",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
