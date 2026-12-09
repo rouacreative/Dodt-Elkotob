@@ -11,7 +11,7 @@ export const bank: Bank = {
     "questions": [
         {
             "id": "eng1s-101",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
             "topic": "ancient contributions",
@@ -28,7 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-102",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
             "topic": "hieroglyphs",
@@ -113,7 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-107",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
             "topic": "main idea",
@@ -147,7 +147,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-109",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 1: Taking Pride in Our Beloved Egypt",
             "topic": "fact and opinion",
@@ -317,7 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-119",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "pride like a tree",
@@ -334,7 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-120",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "pyramids and temples",
@@ -351,7 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-121",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "Egypt's cultural role",
@@ -368,7 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-122",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "key to true pride",
@@ -385,7 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-123",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "vocabulary: monuments",
@@ -402,7 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-124",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "vocabulary: inspire",
@@ -419,7 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-125",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "vocabulary: heritage",
@@ -436,7 +436,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-126",
-            "page": "٢٠",
+            "page": "١٩",
             "unit": "Unit 1: Egypt's Heritage",
             "lesson": "Lesson 4: Where Pride Begins",
             "topic": "word meaning: mighty",
@@ -521,7 +521,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-201",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 1: The Warm Bread",
             "topic": "Sama's problem",
@@ -538,7 +538,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-202",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 1: The Warm Bread",
             "topic": "feeling isolated",
@@ -555,7 +555,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-203",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 1: The Warm Bread",
             "topic": "the gift",
@@ -572,7 +572,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-204",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 1: The Warm Bread",
             "topic": "description of the smell",
@@ -589,7 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-205",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 1: The Warm Bread",
             "topic": "after the visit",
@@ -606,7 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-206",
-            "page": "٢٦",
+            "page": "٢٥",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 1: The Warm Bread",
             "topic": "main message",
@@ -674,7 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-210",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 3: Voluntary work",
             "topic": "modal: prohibition",
@@ -691,7 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-211",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 3: Voluntary work",
             "topic": "modal: advice",
@@ -708,7 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-212",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 3: Voluntary work",
             "topic": "modal: have to",
@@ -725,7 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-213",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 3: Voluntary work",
             "topic": "correcting mistakes",
@@ -742,7 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-214",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 3: Voluntary work",
             "topic": "correcting mistakes",
@@ -759,7 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-215",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 3: Voluntary work",
             "topic": "rewrite: prohibition",
@@ -776,7 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-216",
-            "page": "٣١",
+            "page": "٣٠",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 3: Voluntary work",
             "topic": "rewrite: advice",
@@ -793,7 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-217",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 4: Serving the Community in Times of Danger",
             "topic": "firefighters' work",
@@ -810,7 +810,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-218",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 4: Serving the Community in Times of Danger",
             "topic": "dangers",
@@ -827,7 +827,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-219",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 4: Serving the Community in Times of Danger",
             "topic": "acting quickly",
@@ -844,7 +844,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-220",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 4: Serving the Community in Times of Danger",
             "topic": "main message",
@@ -929,7 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-225",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "Unit 2: Hands Help, Hearts Care",
             "lesson": "Lesson 4: Serving the Community in Times of Danger",
             "topic": "protecting hope",
@@ -1048,7 +1048,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-232",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 1: When Appearances lie",
             "topic": "examples of dishonesty",
@@ -1065,7 +1065,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-233",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 1: When Appearances lie",
             "topic": "online danger",
@@ -1082,7 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-234",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 1: When Appearances lie",
             "topic": "phrase meaning",
@@ -1099,7 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-235",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 1: When Appearances lie",
             "topic": "warning signs",
@@ -1116,7 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-236",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 1: When Appearances lie",
             "topic": "advice",
@@ -1150,7 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-238",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 1: When Appearances lie",
             "topic": "vocabulary: betrayed",
@@ -1286,7 +1286,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-246",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 3: Fake Appearance",
             "topic": "zero conditional verb",
@@ -1303,7 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-247",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "main idea",
@@ -1320,7 +1320,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-248",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "what is damaged",
@@ -1337,7 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-249",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "effect on a person",
@@ -1354,7 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-250",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "best defense",
@@ -1371,7 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-251",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "why lies are hard to fight",
@@ -1388,7 +1388,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-252",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "vocabulary: rumor",
@@ -1422,7 +1422,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-254",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "vocabulary: awareness",
@@ -1439,7 +1439,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-255",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Unit 3: Truth Vs. Lies",
             "lesson": "Lesson 4: The Truth Trap",
             "topic": "why people share",
@@ -1541,7 +1541,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-261",
-            "page": "٥٩",
+            "page": "٥٨",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 1: Go Green",
             "topic": "damage from industry",
@@ -1592,7 +1592,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-264",
-            "page": "٥٩",
+            "page": "٥٨",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 1: Go Green",
             "topic": "negative outcome",
@@ -1609,7 +1609,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-265",
-            "page": "٥٩",
+            "page": "٥٨",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 1: Go Green",
             "topic": "challenge of green practices",
@@ -1626,7 +1626,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-266",
-            "page": "٦٠",
+            "page": "٥٨",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 1: Go Green",
             "topic": "vocabulary: depletion",
@@ -1643,7 +1643,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-267",
-            "page": "٦٠",
+            "page": "٥٨",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 1: Go Green",
             "topic": "vocabulary: renewable",
@@ -1677,7 +1677,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-269",
-            "page": "٦٤",
+            "page": "٦٣",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 3: Small Actions Can Make a Difference",
             "topic": "verb + -ing",
@@ -1711,7 +1711,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-271",
-            "page": "٦٤",
+            "page": "٦٣",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 3: Small Actions Can Make a Difference",
             "topic": "verb + infinitive",
@@ -1728,7 +1728,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-272",
-            "page": "٦٤",
+            "page": "٦٣",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 3: Small Actions Can Make a Difference",
             "topic": "verb + -ing",
@@ -1745,7 +1745,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-273",
-            "page": "٦٤",
+            "page": "٦٣",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 3: Small Actions Can Make a Difference",
             "topic": "verb + -ing",
@@ -1762,7 +1762,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-274",
-            "page": "٦٤",
+            "page": "٦٣",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 3: Small Actions Can Make a Difference",
             "topic": "verb + infinitive",
@@ -1813,7 +1813,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-277",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "the Water Team's mission",
@@ -1830,7 +1830,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-278",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "survey details",
@@ -1847,7 +1847,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-279",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "why leaks matter",
@@ -1864,7 +1864,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-280",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "observation period",
@@ -1881,7 +1881,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-281",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "presentation",
@@ -1898,7 +1898,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-282",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "result of the work",
@@ -1915,7 +1915,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-283",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "problem noticed",
@@ -1932,7 +1932,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-284",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 4: Save and Shine",
             "lesson": "Lesson 4: Helping our community",
             "topic": "message of the story",
@@ -2068,7 +2068,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-292",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
             "topic": "regular practice",
@@ -2085,7 +2085,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-293",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
             "topic": "extra skills",
@@ -2102,7 +2102,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-294",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
             "topic": "vocabulary: fluency",
@@ -2119,7 +2119,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-295",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
             "topic": "vocabulary: tolerance",
@@ -2153,7 +2153,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-297",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
             "topic": "vocabulary: hesitation",
@@ -2170,7 +2170,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-298",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 1: Why Learning a Foreign Language Matters",
             "topic": "multiple languages",
@@ -2238,7 +2238,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-302",
-            "page": "٧٦",
+            "page": "٧٥",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
             "topic": "countable vs uncountable",
@@ -2255,7 +2255,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-303",
-            "page": "٧٦",
+            "page": "٧٥",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
             "topic": "quantifier: much",
@@ -2272,7 +2272,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-304",
-            "page": "٧٦",
+            "page": "٧٥",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
             "topic": "quantifier: many",
@@ -2289,7 +2289,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-305",
-            "page": "٧٦",
+            "page": "٧٥",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
             "topic": "quantifier: how much",
@@ -2306,7 +2306,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-306",
-            "page": "٧٦",
+            "page": "٧٥",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 3: Learning Modern Technology and Foreign Languages",
             "topic": "quantifier: how many",
@@ -2323,7 +2323,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-307",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 4: Ramy's Journey with English",
             "topic": "Ramy's problem",
@@ -2340,7 +2340,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-308",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 4: Ramy's Journey with English",
             "topic": "at the airport",
@@ -2357,7 +2357,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-309",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 4: Ramy's Journey with English",
             "topic": "how he improved",
@@ -2374,7 +2374,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-310",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 4: Ramy's Journey with English",
             "topic": "change in Ramy",
@@ -2391,7 +2391,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-311",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "Unit 5: Using Technology at Schools",
             "lesson": "Lesson 4: Ramy's Journey with English",
             "topic": "enriching experience",
@@ -2629,7 +2629,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-325",
-            "page": "٨٢",
+            "page": "٨١",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 1: The Modern Job Hunt",
             "topic": "positive attitude",
@@ -2663,7 +2663,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-327",
-            "page": "٨٣",
+            "page": "٨١",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 1: The Modern Job Hunt",
             "topic": "vocabulary: polished",
@@ -2680,7 +2680,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-328",
-            "page": "٨٣",
+            "page": "٨١",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 1: The Modern Job Hunt",
             "topic": "vocabulary: digital footprint",
@@ -2697,7 +2697,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-329",
-            "page": "٨٧",
+            "page": "٨٦",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 3: Career Decisions",
             "topic": "article: an",
@@ -2714,7 +2714,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-330",
-            "page": "٨٧",
+            "page": "٨٦",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 3: Career Decisions",
             "topic": "article: a",
@@ -2731,7 +2731,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-331",
-            "page": "٨٧",
+            "page": "٨٦",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 3: Career Decisions",
             "topic": "no article",
@@ -2765,7 +2765,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-333",
-            "page": "٨٧",
+            "page": "٨٦",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 3: Career Decisions",
             "topic": "article: the",
@@ -2782,7 +2782,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-334",
-            "page": "٨٧",
+            "page": "٨٦",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 3: Career Decisions",
             "topic": "article: the with names",
@@ -2833,7 +2833,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-337",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 4: My Resume",
             "topic": "experience",
@@ -2901,7 +2901,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-341",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 4: My Resume",
             "topic": "education",
@@ -2918,7 +2918,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-342",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 4: My Resume",
             "topic": "contact section",
@@ -2935,7 +2935,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-343",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 4: My Resume",
             "topic": "vocabulary: analysis",
@@ -2952,7 +2952,7 @@ export const bank: Bank = {
         },
         {
             "id": "eng1s-344",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "Unit 6: Job Hunting",
             "lesson": "Lesson 4: My Resume",
             "topic": "vocabulary: coordinator",
@@ -3084,7 +3084,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص بيقول إن مكتبة الإسكندرية كانت بتجمع المعرفة من كل العالم، وده اللي خلّى مصر مركز للتعلم. (ص١٣)",
-            "page": "١٣"
+            "page": "١٢"
         },
         {
             "id": "eng1s-402",
@@ -3339,7 +3339,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "النص بيقول إن أعمالهم عكست قيم المجتمع وتقاليده وأثّرت في الناس لأجيال. (ص٢٠)",
-            "page": "٢٠"
+            "page": "١٩"
         },
         {
             "id": "eng1s-417",
@@ -3356,7 +3356,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص بيقول إن دور مصر كبيت للإبداع والتعبير خلّى الأمم التانية تحترمها وتقدّرها. (ص٢٠)",
-            "page": "٢٠"
+            "page": "١٩"
         },
         {
             "id": "eng1s-418",
@@ -3373,7 +3373,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن الفخر الحقيقي مش بس في اللي ورثناه، لكن كمان في اللي بنعمله للأجيال الجاية. (ص٢٠)",
-            "page": "٢٠"
+            "page": "١٩"
         },
         {
             "id": "eng1s-419",
@@ -3390,7 +3390,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من جدول الكلمات في الدرس، civilization معناها الإنجازات العظيمة والباقية للمجتمع. (ص٢٠)",
-            "page": "٢٠"
+            "page": "١٩"
         },
         {
             "id": "eng1s-420",
@@ -3543,7 +3543,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الفقرة b هي المقدمة لأنها بتقدم الموضوع والفكرة الرئيسية عن القراءة، وبعدها فقرات الجسم ثم الخاتمة a. (ص٢٣)",
-            "page": "٢٣"
+            "page": "٢٢"
         },
         {
             "id": "eng1s-429",
@@ -3560,7 +3560,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الفقرة a هي الخاتمة لأنها بتبدأ بـ In conclusion وبتلخص الفكرة. (ص٢٣)",
-            "page": "٢٣"
+            "page": "٢٢"
         },
         {
             "id": "eng1s-430",
@@ -3577,7 +3577,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الفقرة c بتبدأ بـ Another important benefit، وده أسلوب إضافة نقطة تانية في الجسم. (ص٢٣)",
-            "page": "٢٣"
+            "page": "٢٢"
         },
         {
             "id": "eng1s-431",
@@ -3781,7 +3781,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "بعد must بنكتب الفعل بدون to، فالصح: You must wear a uniform at school. (ص٣١)",
-            "page": "٣١"
+            "page": "٣٠"
         },
         {
             "id": "eng1s-443",
@@ -3815,7 +3815,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "اللي مش فكرة كويسة بنعبّر عنه بـ shouldn't (نصيحة)، مش mustn't اللي للمنع. (ص٣١)",
-            "page": "٣١"
+            "page": "٣٠"
         },
         {
             "id": "eng1s-445",
@@ -4019,7 +4019,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ترتيب الفقرة الوصفية بيبدأ بالمشهد الأساسي، وبعدها الحدث المفاجئ ثم المدة ثم النهاية. (ص٣٥)",
-            "page": "٣٥"
+            "page": "٣٤"
         },
         {
             "id": "eng1s-457",
@@ -4036,7 +4036,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "آخر جملة هي اللي بتحكي إن الهدوء رجع تاني بعد العاصفة. (ص٣٥)",
-            "page": "٣٥"
+            "page": "٣٤"
         },
         {
             "id": "eng1s-458",
@@ -4053,7 +4053,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "اللعبة: تختار حاجة عادية وتوصفها بالتفصيل من غير ما تسميها، وزميلك يخمّنها. (ص٣٥)",
-            "page": "٣٥"
+            "page": "٣٤"
         },
         {
             "id": "eng1s-459",
@@ -4070,7 +4070,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "المهمة بتطلب مقال وصفي من ١٢٠ لـ ١٥٠ كلمة. (ص٣٥)",
-            "page": "٣٥"
+            "page": "٣٤"
         },
         {
             "id": "eng1s-460",
@@ -4206,7 +4206,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بينصح إنك توقف قبل ما تتصرف، وتسأل أسئلة دقيقة، وتتأكد من الحقائق من مصادر موثوقة. (ص٣٨)",
-            "page": "٣٨"
+            "page": "٣٧"
         },
         {
             "id": "eng1s-468",
@@ -4291,7 +4291,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "دي حقيقة عامة (شرط صفري)، فبنستخدم المضارع البسيط في الجزئين: comes. (ص٤٣)",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "id": "eng1s-473",
@@ -4325,7 +4325,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الحقائق العلمية بتتكتب بالشرط الصفري: مضارع بسيط في الجزئين. (ص٤٣)",
-            "page": "٤٣"
+            "page": "٤٢"
         },
         {
             "id": "eng1s-475",
@@ -4410,7 +4410,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "النص بينصح نسأل: المصدر إيه؟ هل مدعوم بحقائق؟ ومين المستفيد من إننا نصدقه؟ (ص٤٥)",
-            "page": "٤٥"
+            "page": "٤٤"
         },
         {
             "id": "eng1s-480",
@@ -4546,7 +4546,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الخاتمة بتعيد صياغة الأطروحة: قدرة الكلمات على إحداث ضرر عميق ودائم بتخليها خطر قوي. (ص٤٧)",
-            "page": "٤٧"
+            "page": "٤٦"
         },
         {
             "id": "eng1s-488",
@@ -4563,7 +4563,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "الخاتمة بتنتهي بفكرة تأملية أو دعوة للعمل، زي: لازم نتعلم نستخدم كلماتنا بمسؤولية. (ص٤٧)",
-            "page": "٤٧"
+            "page": "٤٦"
         },
         {
             "id": "eng1s-489",
@@ -4580,7 +4580,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الدرس بيستخدم طريقة \"نجمتين وأمنية\": حاجتين تعجبك وحاجة تقترح تحسينها. (ص٤٧)",
-            "page": "٤٧"
+            "page": "٤٦"
         },
         {
             "id": "eng1s-490",
@@ -4597,7 +4597,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "الأمنية (Wish) هي اقتراح لحاجة ممكن تتحسن، زي وضوح الأطروحة أو تصحيح خطأ إملائي. (ص٤٧)",
-            "page": "٤٧"
+            "page": "٤٦"
         },
         {
             "id": "eng1s-491",
@@ -4682,7 +4682,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من جدول الكلمات في الدرس: eco-friendly يعني غير ضار بالبيئة. (ص٦٠)",
-            "page": "٦٠"
+            "page": "٥٨"
         },
         {
             "id": "eng1s-496",
@@ -4699,7 +4699,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن الاحتباس الحراري بقى موضوع كبير في المحافل الدولية والسوشيال ميديا، وعشان كده مصانع كتير بتحول لمصانع صديقة للبيئة. (ص٥٩)",
-            "page": "٥٩"
+            "page": "٥٨"
         },
         {
             "id": "eng1s-497",
@@ -4767,7 +4767,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "stop + to + infinitive معناها إنه وقف عشان ياخد بريك، أما stop + -ing فمعناها إنه بطل الحاجة نفسها. (ص٦٤)",
-            "page": "٦٤"
+            "page": "٦٣"
         },
         {
             "id": "eng1s-501",
@@ -4784,7 +4784,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "forget + -ing عن ذكرى حصلت فعلًا، فهو مش هينسى إنه شاف البرج أول مرة. (ص٦٤)",
-            "page": "٦٤"
+            "page": "٦٣"
         },
         {
             "id": "eng1s-502",
@@ -4801,7 +4801,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "في تمرين التقسيم: want وplan وhope وpromise وrefuse بيتعبهم to + infinitive، أما enjoy وfinish وavoid وconsider فبيتعبهم -ing. (ص٦٤)",
-            "page": "٦٤"
+            "page": "٦٣"
         },
         {
             "id": "eng1s-503",
@@ -4818,7 +4818,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "avoid من الأفعال اللي بتتعبها صيغة -ing زي avoid eating junk food. (ص٦٤)",
-            "page": "٦٤"
+            "page": "٦٣"
         },
         {
             "id": "eng1s-504",
@@ -4835,7 +4835,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "مع stop الفرق في المعنى: to + infinitive = وقف عشان يعمل حاجة، و-ing = بطل الحاجة نفسها. (ص٦٤)",
-            "page": "٦٤"
+            "page": "٦٣"
         },
         {
             "id": "eng1s-505",
@@ -4903,7 +4903,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من تمرين الكلمات: mission معناها مهمة أو هدف مهم بيتكلف بيه الشخص. (ص٦٦)",
-            "page": "٦٦"
+            "page": "٦٥"
         },
         {
             "id": "eng1s-509",
@@ -4920,7 +4920,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "الفريق عمل مسح (survey) لمصادر المية، يعني فحصها ومراجعتها بدقة. (ص٦٦)",
-            "page": "٦٦"
+            "page": "٦٥"
         },
         {
             "id": "eng1s-510",
@@ -4937,7 +4937,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "مهمة فريق الطاقة كانت يحصوا ويرصدوا كل الأجهزة اللي بتستخدم كهرباء زي اللمبات والمراوح والكمبيوترات والبروجكتورات. (ص٦٧)",
-            "page": "٦٧"
+            "page": "٦٥"
         },
         {
             "id": "eng1s-511",
@@ -5175,7 +5175,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من جدول الكلمات: expanding معناها توسيع حاجة أو تكبيرها. (ص٧١)",
-            "page": "٧١"
+            "page": "٧٠"
         },
         {
             "id": "eng1s-525",
@@ -5192,7 +5192,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "النص بيقول إن تعلم لغة أجنبية مفتاح لإنك تبقى مواطن عالمي وتوسّع آفاقك وتساهم في عالم متصل. (ص٧١)",
-            "page": "٧١"
+            "page": "٧٠"
         },
         {
             "id": "eng1s-526",
@@ -5209,7 +5209,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "النص بيقول إن اللي بيتكلم أكتر من لغة بيلاقي فرص أكتر في التعليم العالي والشغل في شركات عالمية. (ص٧١)",
-            "page": "٧١"
+            "page": "٧٠"
         },
         {
             "id": "eng1s-527",
@@ -5311,7 +5311,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "cars اسم معدود، فبنستخدم many، خصوصًا مع عدد كبير زي ألف عربية. (ص٧٦)",
-            "page": "٧٦"
+            "page": "٧٥"
         },
         {
             "id": "eng1s-533",
@@ -5328,7 +5328,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "friends معدود وعددهم قليل (اتنين)، فبنستخدم a few. (ص٧٦)",
-            "page": "٧٦"
+            "page": "٧٥"
         },
         {
             "id": "eng1s-534",
@@ -5345,7 +5345,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "milk غير معدود، فالسؤال عن الكمية بيكون بـ how much. (ص٧٦)",
-            "page": "٧٦"
+            "page": "٧٥"
         },
         {
             "id": "eng1s-535",
@@ -5702,7 +5702,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من تمرين الكلمات: generic يعني عام أو عادي، مش مخصص لحاجة معينة. (ص٨٣)",
-            "page": "٨٣"
+            "page": "٨١"
         },
         {
             "id": "eng1s-556",
@@ -5736,7 +5736,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من تمرين الكلمات: approach معناها طريقة التعامل مع حاجة أو استراتيجية. (ص٨٣)",
-            "page": "٨٣"
+            "page": "٨١"
         },
         {
             "id": "eng1s-558",
@@ -5906,7 +5906,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "في قسم المهارات مكتوب: إدارة السوشيال ميديا (فيسبوك، إنستجرام، تويتر، لينكدإن). (ص٨٩)",
-            "page": "٨٩"
+            "page": "٨٨"
         },
         {
             "id": "eng1s-568",
@@ -5923,7 +5923,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "من المهارات المذكورة: برامج أدوبي زي Photoshop وIllustrator. (ص٨٩)",
-            "page": "٨٩"
+            "page": "٨٨"
         },
         {
             "id": "eng1s-569",
@@ -5940,7 +5940,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "من تمرين الكلمات: promotional معناها متعلق بالإعلان أو الترويج لحاجة لزيادة المبيعات أو الوعي. (ص٨٩)",
-            "page": "٨٩"
+            "page": "٨٨"
         },
         {
             "id": "eng1s-570",
@@ -6093,7 +6093,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "من تمرين أفعال العمل: collaborated معناها اشتغلت مع الفريق بشكل مشترك. (ص٩١)",
-            "page": "٩١"
+            "page": "٩٠"
         },
         {
             "id": "eng1s-579",
@@ -6110,7 +6110,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من نفس التمرين: analyzed معناها حلّل الميزانية ودرسها. (ص٩١)",
-            "page": "٩١"
+            "page": "٩٠"
         },
         {
             "id": "eng1s-580",
@@ -6127,7 +6127,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "قائمة المراجعة بتقول إن البيانات الشخصية تكون من غير تفاصيل زيادة عن اللزوم. (ص٩١)",
-            "page": "٩١"
+            "page": "٩٠"
         }
     ]
 };
