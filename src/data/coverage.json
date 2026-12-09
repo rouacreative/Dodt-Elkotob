@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:22:33.963Z",
+  "generatedAt": "2026-12-09T09:32:29.510Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 51273,
     "predictionBanks": 21,
     "trainingBanks": 13,
-    "trainingQuestions": 10906
+    "trainingQuestions": 10958
   },
   "grades": [
     {
@@ -750,13 +750,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 2158,
+      "questions": 2210,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 55,
+      "lessonsWithTraining": 58,
       "missingLessons": [
-        "همزة الوصل وهمزة القطع",
-        "أل الشمسية والقمرية",
-        "رسم الهمزة في أول الكلمة",
         "اسم الفاعل وصيغ المبالغة",
         "اسم المفعول واسم الزمان والمكان والمصدر",
         "اسم المرة واسم الهيئة",
