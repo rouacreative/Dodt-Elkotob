@@ -69,6 +69,13 @@
 | اللغة الإيطالية | `it1s-t1` (٩٠) | حالي | `Italiano_language_Sec1_Tr1.pdf`: Unità 1 «A Parole e lettere» — نفس اسم الوحدة في بنكنا |
 | بنوك التوقعات المقابلة | `sci1s/ar1s/history1s/ict1s/phil1s-t1-pred` | حالي | كلها مبنية على دروس البنوك اللي فوق |
 
+## أولى ثانوي — التربية الدينية (من كتب الوزارة ٢٠٢٦/٢٠٢٧)
+
+| المادة | البنك | الحالة | الدليل |
+|---|---|---|---|
+| التربية الدينية الإسلامية | `isl1s-t1` (+pred) | حالي | `deen_islamy_1sec_t1_t2.pdf` (١١٢ ص، صور بلا طبقة نص، قراءة بالعين من صفحة المحتويات ص ٤ «الفصل الدراسي الأول»): الوحدة الأولى إيمان وإحسان — الإيمان بالله الواحد الأحد · النظافة من الإيمان · حكمة الرسول ﷺ ورحمته؛ الوحدة الثانية نظرات حول الزواج في الإسلام — الزواج في الإسلام · الرسول ﷺ زوجًا · الزوجة المجادلة؛ الوحدة الثالثة الإسلام والعمل الصالح — الاستعداد ليوم القيامة بالعمل الصالح · الدعاء ودوام الصلة بالله عز وجل · الرسول ﷺ صاحبًا. نفس الوحدات الثلاث ونفس الدروس التسعة بنفس الأسماء والترتيب |
+| التربية الدينية المسيحية | `christ1s-t1` (+pred) | حالي | `Christian_1sec_t1.pdf` (١٦٠ ص، صور بلا طبقة نص، قراءة بالعين من صفحة المحتويات ص ٤): الوحدة الأولى العقيدة — الله واحد مثلث الأقانيم (٢) · طبيعة السيد المسيح له المجد (١٠) · تدبير الخلاص: التجسد والفداء (٢٠) · سر الإفخارستيا: تأسيس وممارسة في الكنيسة الأولى (٢٩) · الوحي في الكتاب المقدس (٣٦) · القديسة مريم والدة الإله في الكتاب المقدس وتعاليم الآباء (٤٤)؛ الوحدة الثانية العبادة — معالم الطريق الروحي (٥٨) · فاعلية الصلاة والصوم (٦٧) · التوبة والاعتراف والتناول (٧٦) · محفوظات: مزامير وصلوات وأقوال آباء (٨٢). نفس الوحدتين ونفس الدروس العشرة بنفس الأسماء والترتيب |
+
 ## أولى ثانوي — الرياضيات (من كتاب الوزارة ٢٠٢٦/٢٠٢٧)
 
 | المادة | البنك | الحالة | الدليل |
@@ -82,8 +89,8 @@
 | اللغة الفرنسية (لغة أولى) | `fr1s-t1` | حالي | `Premiere_langue_francaise_Sec1_Tr1.pdf` (١٧٠ ص، فيه طبقة نص، «Nouveau Champion 1 — 2026-2027»): TABLEAU DES CONTENUS — Unité 1 Voyager autrement (Voyager autrement, comment ? · Le tourisme : chance ou danger ? · Voyager sans détruire, c'est possible ? · Le voyage de demain ! · Point culture) · Unité 2 Sport et alimentation (Pratiquer un sport · Alimentation et santé · Sport et performance · Équilibre de vie · Point culture) · Unité 3 Mode, identité et consommation (Mode et image de soi · Consommation et argent · Consommer autrement · Choisir son mode de vie) · Unité 4 Art moderne, cinéma et théâtre (L'art moderne et contemporain · Le cinéma · Le théâtre · Créer et diffuser son art) — نفس الوحدات الأربع ونفس الـ٢٠ درس بنفس الأسماء والترتيب |
 | اللغة الفرنسية (لغة ثانية) | `fsl1s-t1` | حالي | `Une_deuxieme_langue_francaise_Sec1_Tr1.pdf` (١٢٦ ص، فيه طبقة نص، «Club@dos plus 1»): Tableau des contenus — Unité 1 Le Club de ma classe (ص ٦–١٩) · 2 Le Club des artistes (٢٠–٣٥) · 3 Le Club des lecteurs (٣٨–٥١) · 4 Le Club des athlètes (٥٢–٦٧)، ونقاط التواصل في كل وحدة هي نفس دروس البنك الاثني عشر (Se présenter · Présenter et identifier ses copains · Parler du caractère · Identifier et décrire des objets · l'âge et la date d'anniversaire · Exprimer ses goûts · Décrire son lycée · l'heure et l'emploi du temps · adjectifs possessifs · Décrire des personnes · la famille · activités et loisirs) |
 | اللغة الألمانية (لغة ثانية) | `de1s-t1` | حالي | `Deutschl_anguage_Sec1_Tr1.pdf` (١١٢ ص، صور بلا طبقة نص، OCR لاتيني من «Inhalt Kursbuch» ص ٥–٦): Lektion 1 Guten Tag. Mein Name ist… · 2 Familie und Freunde · 3 Essen und Trinken · 4 Meine Wohnung — نفس دروس البنك الأربعة بنفس الأسماء والترتيب |
-### لسه ما اتأكدش في أولى ثانوي (٥ بنوك)
-`isl1s-t1` (+pred) · `christ1s-t1` (+pred) · `es1s-t1`.
+### لسه ما اتأكدش في أولى ثانوي (بنك واحد)
+`es1s-t1` (الإسباني): `Espanol_language_Sec1_Tr1.pdf` (٨٠ ص، صور بلا طبقة نص) — محتاج قراءة فهرسه بالعين في الجولة الجاية.
 الكتب اتحملت في `/tmp/s1/` (الدين الإسلامي `deen_islamy_1sec_t1_t2.pdf` ١١٢ ص · المسيحي `Christian_1sec_t1.pdf` ١٦٠ ص · الرياضيات `Mathematics_AR_Tr1_Secondary.pdf` ١٢١ ص · الإسباني `Espanol_language_Sec1_Tr1.pdf` ٨٠ ص) وكلها صور بلا طبقة نص، فبتتقرا بالعين.
 
 ## الثالث الثانوي (٢٧ بنك)
@@ -208,11 +215,11 @@
 
 | الصف | حالي | قديم | مش متأكد | الإجمالي |
 |---|---|---|---|---|
-| الأول الثانوي | ١٨ | ٠ | ٥ | ٢٣ |
+| الأول الثانوي | ٢٢ | ٠ | ١ | ٢٣ |
 | الثاني الثانوي | ١ | ٣ | ٢١ | ٢٥ |
 | الثالث الثانوي | ٢٧ | ٠ | ٠ | ٢٧ |
 | الأول الإعدادي | ١٤ | ٠ | ٠ | ١٤ |
 | الثاني الإعدادي | ١٧ | ٠ | ٠ | ١٧ |
 | الثالث الإعدادي | ١٩ | ٠ | ١ | ٢٠ |
 | باقي الصفوف | ٠ | ٠ | ٥٦ | ٥٦ |
-| **الإجمالي** | **٩٦** | **٣** | **٨٣** | **١٨٢** |
+| **الإجمالي** | **١٠٠** | **٣** | **٧٩** | **١٨٢** |
