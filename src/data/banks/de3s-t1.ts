@@ -23,7 +23,7 @@ export const bank: Bank = {
                 "tuhen"
             ],
             answer: 0,
-            page: "10",
+            "page": "8",
             explain: "مع العضو المفرد نقول Mein Kopf tut weh، ومع الجمع Mein Bein und mein Arm tun weh."
         },
         {
@@ -40,7 +40,7 @@ export const bank: Bank = {
                 "ist"
             ],
             answer: 0,
-            page: "10",
+            "page": "8",
             explain: "مع الأعضاء في الجمع يأتي الفعل tun: Meine Augen tun weh."
         },
         {
@@ -57,7 +57,7 @@ export const bank: Bank = {
                 "Meine"
             ],
             answer: 0,
-            page: "11",
+            "page": "8",
             explain: "Timo مذكر غائب، فيأخذ الضمير الملكي sein: seine Ohren."
         },
         {
@@ -74,7 +74,7 @@ export const bank: Bank = {
                 "Unsere"
             ],
             answer: 0,
-            page: "11",
+            "page": "8",
             explain: "Corinna مؤنث غائب، فيأخذ الضمير الملكي ihr: ihre Augen."
         },
         {
@@ -91,7 +91,7 @@ export const bank: Bank = {
                 "der Hals"
             ],
             answer: 0,
-            page: "10",
+            "page": "8",
             explain: "من أجزاء الجسم في الدرس: der Kopf أي الرأس، وder Bauch البطن، وder Rücken الظهر."
         },
         {
@@ -108,7 +108,7 @@ export const bank: Bank = {
                 "sollt"
             ],
             answer: 0,
-            page: "12",
+            "page": "8",
             explain: "مع Sie (احترامًا أو جمعًا) تكون صيغة sollen هي sollen: Sie sollen zu Hause bleiben."
         },
         {
@@ -125,7 +125,7 @@ export const bank: Bank = {
                 "sollt"
             ],
             answer: 0,
-            page: "12",
+            "page": "8",
             explain: "تصريف sollen: ich soll, du sollst, er/sie soll, wir sollen."
         },
         {
@@ -142,7 +142,7 @@ export const bank: Bank = {
                 "sollt"
             ],
             answer: 0,
-            page: "12",
+            "page": "8",
             explain: "مع du تكون صيغة sollen هي sollst، ويأتي الفعل الأصلي في نهاية الجملة."
         },
         {
@@ -159,7 +159,7 @@ export const bank: Bank = {
                 "eine Speisekarte"
             ],
             answer: 0,
-            page: "12",
+            "page": "8",
             explain: "الطبيب يكتب Rezept أي وصفة، ثم نأخذها إلى الصيدلية Apotheke."
         },
         {
@@ -176,7 +176,7 @@ export const bank: Bank = {
                 "ins Kino"
             ],
             answer: 0,
-            page: "12",
+            "page": "8",
             explain: "بعد الوصفة نذهب إلى الصيدلية: in die Apotheke، وهناك نشتري Medizin."
         },
         {
@@ -193,7 +193,7 @@ export const bank: Bank = {
                 "meiner"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "Medizin مؤنث، فيأخذ الضمير الملكي meine في حالة الرفع."
         },
         {
@@ -210,7 +210,7 @@ export const bank: Bank = {
                 "Unserer"
             ],
             answer: 0,
-            page: "15",
+            "page": "8",
             explain: "Arzt مذكر، ومع wir نستخدم unser: unser Arzt، وللمؤنث unsere."
         },
         {
@@ -227,7 +227,7 @@ export const bank: Bank = {
                 "zurück"
             ],
             answer: 0,
-            page: "20",
+            "page": "18",
             explain: "لوصف الطريق: geradeaus أي إلى الأمام مباشرة، ثم die erste Straße links."
         },
         {
@@ -244,7 +244,7 @@ export const bank: Bank = {
                 "hinten"
             ],
             answer: 0,
-            page: "20",
+            "page": "18",
             explain: "لوصف الاتجاه نستخدم rechts أي يمينًا وlinks أي يسارًا: die dritte Straße rechts."
         },
         {
@@ -261,7 +261,7 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            page: "21",
+            "page": "18",
             explain: "مع السؤال Wo نستخدم حروف الجر المكانية مع الداتيف: vor dem Buchladen."
         },
         {
@@ -278,7 +278,7 @@ export const bank: Bank = {
                 "zu"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "وسيلة النقل تأتي مع mit + Dativ: mit dem Zug, mit dem Auto, mit der U-Bahn."
         },
         {
@@ -295,7 +295,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "U-Bahn مؤنث، وفي الداتيف تصبح die إلى der: mit der U-Bahn."
         },
         {
@@ -312,7 +312,7 @@ export const bank: Bank = {
                 "dem"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "مع السؤال Wohin نستخدم zu: zu + dem = zum، وzu + der = zur."
         },
         {
@@ -329,7 +329,7 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "Post مؤنث، لذا zu + der = zur: zur Post."
         },
         {
@@ -346,7 +346,7 @@ export const bank: Bank = {
                 "bei"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "مع المدن والبلاد (بلا أداة) نستخدم nach: nach Berlin, nach Italien."
         },
         {
@@ -363,7 +363,7 @@ export const bank: Bank = {
                 "an"
             ],
             answer: 0,
-            page: "25",
+            "page": "18",
             explain: "البلاد التي تأخذ أداة تحتاج in + Akkusativ: in die Schweiz, in die Türkei."
         },
         {
@@ -380,7 +380,7 @@ export const bank: Bank = {
                 "nach"
             ],
             answer: 0,
-            page: "22",
+            "page": "18",
             explain: "in + dem = im: Timo ist im Buchladen، لأن السؤال هنا Wo."
         },
         {
@@ -397,7 +397,7 @@ export const bank: Bank = {
                 "im"
             ],
             answer: 0,
-            page: "22",
+            "page": "18",
             explain: "bei + dem = beim: Sie ist beim Arzt، والسؤال Wo يطلب الداتيف."
         },
         {
@@ -414,7 +414,7 @@ export const bank: Bank = {
                 "Wie heißen Sie?"
             ],
             answer: 0,
-            page: "20",
+            "page": "18",
             explain: "للسؤال عن مكان نبدأ بـ Entschuldigung ثم نسأل: gibt es hier ...؟"
         },
         {
@@ -431,7 +431,7 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            page: "30",
+            "page": "28",
             explain: "bei + Dativ تعني «عند»: bei der Arbeit أي في العمل."
         },
         {
@@ -448,7 +448,7 @@ export const bank: Bank = {
                 "Ab"
             ],
             answer: 0,
-            page: "30",
+            "page": "28",
             explain: "nach + Dativ تعني «بعد»: nach dem Mittagessen أي بعد الغداء."
         },
         {
@@ -465,7 +465,7 @@ export const bank: Bank = {
                 "Bis"
             ],
             answer: 0,
-            page: "30",
+            "page": "28",
             explain: "vor + Dativ تعني «قبل»: vor dem Ausflug أي قبل الرحلة."
         },
         {
@@ -482,7 +482,7 @@ export const bank: Bank = {
                 "bei den"
             ],
             answer: 0,
-            page: "30",
+            "page": "28",
             explain: "bei + dem = beim، كما في in + dem = im وan + dem = am."
         },
         {
@@ -499,7 +499,7 @@ export const bank: Bank = {
                 "ein"
             ],
             answer: 0,
-            page: "31",
+            "page": "28",
             explain: "in + Dativ مع الزمن: in einer Stunde أي بعد ساعة."
         },
         {
@@ -516,7 +516,7 @@ export const bank: Bank = {
                 "Vor"
             ],
             answer: 0,
-            page: "31",
+            "page": "28",
             explain: "للسؤال Wie lange نستخدم bis أي حتى: bis morgen."
         },
         {
@@ -533,7 +533,7 @@ export const bank: Bank = {
                 "In"
             ],
             answer: 0,
-            page: "31",
+            "page": "28",
             explain: "للسؤال عن البداية نستخدم ab wann أي من متى، والجواب ab achtzehn Uhr."
         },
         {
@@ -550,7 +550,7 @@ export const bank: Bank = {
                 "Ich brauche eine Brille."
             ],
             answer: 0,
-            page: "32",
+            "page": "28",
             explain: "الصيغة المهذبة تكون بـ Könnten Sie bitte ...؟ أو Würden Sie bitte ...؟"
         },
         {
@@ -567,7 +567,7 @@ export const bank: Bank = {
                 "Werden"
             ],
             answer: 0,
-            page: "32",
+            "page": "28",
             explain: "من صيغ الطلب المهذب: Würden Sie bitte einen Moment warten؟ أي هل تنتظر لحظة."
         },
         {
@@ -584,7 +584,7 @@ export const bank: Bank = {
                 "Lehrerin"
             ],
             answer: 0,
-            page: "30",
+            "page": "28",
             explain: "يذكر الدرس أن Frau Weber تعمل Optikerin أي أخصائية بصريات."
         },
         {
@@ -601,7 +601,7 @@ export const bank: Bank = {
                 "in"
             ],
             answer: 0,
-            page: "31",
+            "page": "28",
             explain: "ab + الوقت تعني «منذ» أو «ابتداءً من»: ab siebzehn Uhr أي من الخامسة مساءً."
         },
         {
@@ -618,7 +618,7 @@ export const bank: Bank = {
                 "gefalle"
             ],
             answer: 0,
-            page: "41",
+            "page": "38",
             explain: "مع الاسم المفرد نستخدم gefällt: Die Hose gefällt mir، ومع الجمع gefallen."
         },
         {
@@ -635,7 +635,7 @@ export const bank: Bank = {
                 "Gefalle"
             ],
             answer: 0,
-            page: "41",
+            "page": "38",
             explain: "Jacken جمع، فيأتي الفعل gefallen: Gefallen Ihnen die Jacken؟"
         },
         {
@@ -652,7 +652,7 @@ export const bank: Bank = {
                 "Welchen"
             ],
             answer: 0,
-            page: "43",
+            "page": "38",
             explain: "Rock مذكر، فأداة السؤال هي welcher: Welcher Rock gefällt dir؟"
         },
         {
@@ -669,7 +669,7 @@ export const bank: Bank = {
                 "Welchen"
             ],
             answer: 0,
-            page: "43",
+            "page": "38",
             explain: "Hemd محايد، فأداة السؤال هي welches."
         },
         {
@@ -686,7 +686,7 @@ export const bank: Bank = {
                 "Welchen"
             ],
             answer: 0,
-            page: "43",
+            "page": "38",
             explain: "Bluse مؤنث، فأداة السؤال هي welche."
         },
         {
@@ -703,7 +703,7 @@ export const bank: Bank = {
                 "der Mantel"
             ],
             answer: 0,
-            page: "40",
+            "page": "38",
             explain: "من الملابس في الدرس: das Hemd أي القميص، وdie Hose البنطال، وder Mantel المعطف."
         },
         {
@@ -720,7 +720,7 @@ export const bank: Bank = {
                 "die Jacke"
             ],
             answer: 0,
-            page: "40",
+            "page": "38",
             explain: "der Mantel هو المعطف، وdie Jacke السترة، وdas Kleid الفستان."
         },
         {
@@ -737,7 +737,7 @@ export const bank: Bank = {
                 "am besten"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "الدرجات: gut – besser – am besten، وكذلك gern – lieber – am liebsten."
         },
         {
@@ -754,7 +754,7 @@ export const bank: Bank = {
                 "gernst"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "gern – lieber – am liebsten: أحب شيء هو am liebsten."
         },
         {
@@ -771,7 +771,7 @@ export const bank: Bank = {
                 "mögen"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "تصريف mögen: ich mag, du magst, er/sie mag, wir mögen."
         },
         {
@@ -788,7 +788,7 @@ export const bank: Bank = {
                 "Diese"
             ],
             answer: 0,
-            page: "45",
+            "page": "38",
             explain: "في حالة النصب مع المذكر نستخدم diesen: Welchen Rock؟ — Diesen da."
         },
         {
@@ -805,7 +805,7 @@ export const bank: Bank = {
                 "das"
             ],
             answer: 0,
-            page: "40",
+            "page": "38",
             explain: "في حالة النصب يتحول der إلى den: Wie findest du den Mantel؟"
         },
         {
@@ -822,7 +822,7 @@ export const bank: Bank = {
                 "der zweiten"
             ],
             answer: 0,
-            page: "55",
+            "page": "48",
             explain: "الأعداد الترتيبية: der erste, der zweite, der dritte, der vierte، وتُستخدم مع التاريخ."
         },
         {
@@ -839,7 +839,7 @@ export const bank: Bank = {
                 "dritten"
             ],
             answer: 0,
-            page: "55",
+            "page": "48",
             explain: "العدد الترتيبي للثالث هو dritte: der dritte Mai، كما في der siebte وder zwanzigste."
         },
         {
@@ -856,7 +856,7 @@ export const bank: Bank = {
                 "dein"
             ],
             answer: 0,
-            page: "51",
+            "page": "48",
             explain: "ضمير المخاطب في حالة النصب هو dich: ich lade dich ein أي أدعوك."
         },
         {
@@ -873,7 +873,7 @@ export const bank: Bank = {
                 "es"
             ],
             answer: 0,
-            page: "51",
+            "page": "48",
             explain: "ضمير الغائب المذكر في حالة النصب هو ihn، ومع المؤنث sie ومع المحايد es."
         },
         {
@@ -890,7 +890,7 @@ export const bank: Bank = {
                 "dein"
             ],
             answer: 0,
-            page: "52",
+            "page": "48",
             explain: "الفعل danken يأخذ الداتيف: ich danke dir أي أشكرك."
         },
         {
@@ -907,7 +907,7 @@ export const bank: Bank = {
                 "aber"
             ],
             answer: 0,
-            page: "55",
+            "page": "48",
             explain: "الرابط denn يصل الجملتين ويأتي بعده الفعل في الموضع الثاني: denn ich habe eine Prüfung."
         },
         {
@@ -924,7 +924,7 @@ export const bank: Bank = {
                 "Geburtstag"
             ],
             answer: 0,
-            page: "54",
+            "page": "48",
             explain: "من الأعياد في الدرس: Silvester أي ليلة رأس السنة، وWeihnachten عيد الميلاد، وOstern عيد الفصح."
         },
         {
@@ -941,7 +941,7 @@ export const bank: Bank = {
                 "Wir gratulieren zur Hochzeit!"
             ],
             answer: 0,
-            page: "54",
+            "page": "48",
             explain: "بطاقات المعايدة: Frohe Ostern لعيد الفصح، وFrohe Weihnachten لعيد الميلاد."
         },
         {
@@ -958,7 +958,7 @@ export const bank: Bank = {
                 "Herzliches"
             ],
             answer: 0,
-            page: "54",
+            "page": "48",
             explain: "التهنئة المعتادة: Herzlichen Glückwunsch zum Geburtstag! أي أطيب التهاني بعيد ميلادك."
         },
         {
@@ -975,7 +975,7 @@ export const bank: Bank = {
                 "wirst"
             ],
             answer: 0,
-            page: "55",
+            "page": "48",
             explain: "تصريف werden: ich werde, du wirst, er/sie wird, wir werden."
         },
         {
@@ -992,7 +992,7 @@ export const bank: Bank = {
                 "werde"
             ],
             answer: 0,
-            page: "55",
+            "page": "48",
             explain: "مع wir تكون صيغة werden هي werden: wir werden zusammen feiern."
         },
         {
@@ -1009,12 +1009,12 @@ export const bank: Bank = {
                 "Guten Appetit!"
             ],
             answer: 0,
-            page: "54",
+            "page": "48",
             explain: "لتهنئة الزفاف نقول Wir gratulieren zur Hochzeit، ولعيد الميلاد Herzlichen Glückwunsch."
         },
         {
             id: "de3s-1060",
-            "page": "12",
+            "page": "8",
             unit: "الفصل الدراسي الأول",
             lesson: "Lektion 10: Gesundheit",
             topic: "Lektion 10: Gesundheit (Modalverb sollen)",
@@ -1031,7 +1031,7 @@ export const bank: Bank = {
         },
         {
             id: "de3s-1061",
-            "page": "12",
+            "page": "8",
             unit: "الفصل الدراسي الأول",
             lesson: "Lektion 10: Gesundheit",
             topic: "Lektion 10: Gesundheit (Gesundheitstelefon)",
@@ -1048,7 +1048,7 @@ export const bank: Bank = {
         },
         {
             id: "de3s-1062",
-            "page": "13",
+            "page": "8",
             unit: "الفصل الدراسي الأول",
             lesson: "Lektion 10: Gesundheit",
             topic: "Lektion 10: Gesundheit (Eine Anfrage schreiben)",
@@ -1077,7 +1077,7 @@ export const bank: Bank = {
                 "tuhen"
             ],
             answer: 0,
-            page: "10",
+            "page": "8",
             explain: "مع الجمع (die Augen) نقول tun: Meine Augen tun weh، ومع المفرد Mein Kopf tut weh."
         },
         {
@@ -1094,7 +1094,7 @@ export const bank: Bank = {
                 "Sein"
             ],
             answer: 3,
-            page: "11",
+            "page": "8",
             explain: "Timo مذكر مفرد، فنستخدم possessivartikel «sein»: Sein Kopf tut weh."
         },
         {
@@ -1111,7 +1111,7 @@ export const bank: Bank = {
                 "Sein"
             ],
             answer: 2,
-            page: "11",
+            "page": "8",
             explain: "Corinna مؤنث مفرد، فنستخدم «ihr» مع الاسم المذكر Hals: Ihr Hals tut weh."
         },
         {
@@ -1128,7 +1128,7 @@ export const bank: Bank = {
                 "deinen"
             ],
             answer: 1,
-            page: "10",
+            "page": "8",
             explain: "مع الاسم المذكر Fuß ومع ضمير du نقول dein Fuß، ومع المؤنث deine Hand."
         },
         {
@@ -1145,7 +1145,7 @@ export const bank: Bank = {
                 "Eure"
             ],
             answer: 0,
-            page: "10",
+            "page": "8",
             explain: "في صيغة الأدب مع Sie نستخدم «Ihr» للمذكر و«Ihre» للمؤنث: Ihre Hand sieht ja schlimm aus."
         },
         {
@@ -1162,7 +1162,7 @@ export const bank: Bank = {
                 "Unsere"
             ],
             answer: 3,
-            page: "11",
+            "page": "8",
             explain: "مع wir: unser للمفرد المذكر والمحايد وunsere للجمع: Unsere Ohren tun sehr weh."
         },
         {
@@ -1179,7 +1179,7 @@ export const bank: Bank = {
                 "Euer"
             ],
             answer: 2,
-            page: "11",
+            "page": "8",
             explain: "مع ضمير المخاطب الجمع ihr: euer للمذكر والمحايد وeure للمؤنث والجمع: Eure Augen sind ganz rot."
         },
         {
@@ -1196,7 +1196,7 @@ export const bank: Bank = {
                 "sollen"
             ],
             answer: 1,
-            page: "12",
+            "page": "8",
             explain: "تصريف sollen: ich soll، du sollst، er/sie soll، wir sollen، ihr sollt، sie/Sie sollen."
         },
         {
@@ -1213,7 +1213,7 @@ export const bank: Bank = {
                 "soll"
             ],
             answer: 0,
-            page: "12",
+            "page": "8",
             explain: "مع wir يأتي الفعل sollen كما هو: wir sollen viel trinken."
         },
         {
@@ -1230,7 +1230,7 @@ export const bank: Bank = {
                 "verschieben"
             ],
             answer: 3,
-            page: "14",
+            "page": "8",
             explain: "من عبارات تحديد المواعيد: Ich möchte den Termin bitte verschieben، أي تأجيل الموعد إلى يوم آخر، أما absagen فهو إلغاء الموعد."
         },
         {
@@ -1247,7 +1247,7 @@ export const bank: Bank = {
                 "Sie sollen zu Hause eine Woche bleiben"
             ],
             answer: 2,
-            page: "12",
+            "page": "8",
             explain: "في الجملة مع الفعل المساعد sollen يأتي الفعل الأصلي bleiben في آخر الجملة: Sie sollen eine Woche zu Hause bleiben."
         },
         {
@@ -1264,7 +1264,7 @@ export const bank: Bank = {
                 "sportlich"
             ],
             answer: 1,
-            page: "11",
+            "page": "8",
             explain: "في نص الوحدة: Timo ist krank، أي أن عكس gesund هو krank."
         },
         {
@@ -1281,7 +1281,7 @@ export const bank: Bank = {
                 "Fieber"
             ],
             answer: 0,
-            page: "9",
+            "page": "8",
             explain: "في إعلان العلاج بالخيول: Ich habe Schlafstörungen. أي أن عدم القدرة على النوم هو Schlafstörungen."
         },
         {
@@ -1298,7 +1298,7 @@ export const bank: Bank = {
                 "der Absender"
             ],
             answer: 3,
-            page: "13",
+            "page": "8",
             explain: "في أجزاء الخطاب: der Absender هو المرسل (Maria Berger وأسفلها العنوان)، وder Empfänger هو المستلم."
         },
         {
@@ -1315,7 +1315,7 @@ export const bank: Bank = {
                 "Gruß"
             ],
             answer: 2,
-            page: "13",
+            "page": "8",
             explain: "عبارة Sehr geehrte Damen und Herren هي die Anrede أي التحية الافتتاحية في الخطاب الرسمي."
         },
         {
@@ -1332,7 +1332,7 @@ export const bank: Bank = {
                 "Anrede"
             ],
             answer: 1,
-            page: "13",
+            "page": "8",
             explain: "في نهاية الخطاب يأتي der Gruß أي التحية الختامية: Mit freundlichen Grüßen، ثم die Unterschrift."
         },
         {
@@ -1349,7 +1349,7 @@ export const bank: Bank = {
                 "Gruß"
             ],
             answer: 0,
-            page: "13",
+            "page": "8",
             explain: "كلمة Reittherapie المكتوبة أعلى نص الخطاب هي der Betreff أي موضوع الخطاب."
         },
         {
@@ -1366,7 +1366,7 @@ export const bank: Bank = {
                 "des"
             ],
             answer: 0,
-            page: "20",
+            "page": "18",
             explain: "حرف الجر mit يأخذ الداتيف: mit dem Bus، mit der U-Bahn، mit dem Zug."
         },
         {
@@ -1383,7 +1383,7 @@ export const bank: Bank = {
                 "der"
             ],
             answer: 3,
-            page: "25",
+            "page": "18",
             explain: "die U-Bahn مؤنث، فمع mit يأتي الداتيف der: mit der U-Bahn."
         },
         {
@@ -1400,7 +1400,7 @@ export const bank: Bank = {
                 "dem"
             ],
             answer: 2,
-            page: "25",
+            "page": "18",
             explain: "في الجمع مع الداتيف تصبح أداة التعريف den: mit den Kindern."
         },
         {
@@ -1417,7 +1417,7 @@ export const bank: Bank = {
                 "den"
             ],
             answer: 1,
-            page: "21",
+            "page": "18",
             explain: "السؤال بـ Wo? يجاب عنه بحرف جر + داتيف: vor dem Buchladen، vor der Bäckerei."
         },
         {
@@ -1434,7 +1434,7 @@ export const bank: Bank = {
                 "die"
             ],
             answer: 0,
-            page: "21",
+            "page": "18",
             explain: "die Bäckerei مؤنث، فمع حرف الجر vor في الداتيف تصبح der: vor der Bäckerei."
         },
         {
@@ -1451,7 +1451,7 @@ export const bank: Bank = {
                 "der"
             ],
             answer: 3,
-            page: "21",
+            "page": "18",
             explain: "في الداتيف: in der Schule، أما in + dem فتصبح im مثل im Bus."
         },
         {
@@ -1468,7 +1468,7 @@ export const bank: Bank = {
                 "im"
             ],
             answer: 2,
-            page: "21",
+            "page": "18",
             explain: "an + dem = am: Wir treffen uns am Bahnhof، وin + dem = im، وbei + dem = beim."
         },
         {
@@ -1485,7 +1485,7 @@ export const bank: Bank = {
                 "am"
             ],
             answer: 1,
-            page: "22",
+            "page": "18",
             explain: "مع السؤال Wohin? نستخدم zu + داتيف: zu + dem = zum Arzt، وzu + der = zur Post."
         },
         {
@@ -1502,7 +1502,7 @@ export const bank: Bank = {
                 "nach"
             ],
             answer: 0,
-            page: "22",
+            "page": "18",
             explain: "zu + der = zur: Sie geht zur Post، أما مع المذكر فنقول zum Buchladen."
         },
         {
@@ -1519,7 +1519,7 @@ export const bank: Bank = {
                 "nach"
             ],
             answer: 3,
-            page: "25",
+            "page": "18",
             explain: "مع أسماء المدن والدول (بدون أداة) نستخدم nach: nach Berlin، nach Wien، nach Österreich."
         },
         {
@@ -1536,7 +1536,7 @@ export const bank: Bank = {
                 "nach"
             ],
             answer: 2,
-            page: "25",
+            "page": "18",
             explain: "بعض الدول مثل die Schweiz وdie Türkei تأخذ in + Akkusativ: in die Schweiz، in die Türkei."
         },
         {
@@ -1553,7 +1553,7 @@ export const bank: Bank = {
                 "hinten"
             ],
             answer: 1,
-            page: "24",
+            "page": "18",
             explain: "من عبارات تحديد المكان: da vorne أي في الأمام، وda drüben أي في الجهة الأخرى، وda hinten أي في الخلف."
         },
         {
@@ -1570,7 +1570,7 @@ export const bank: Bank = {
                 "Anschluss"
             ],
             answer: 0,
-            page: "24",
+            "page": "18",
             explain: "السؤال عن رصيف القطار: Auf welchem Gleis fährt der Zug ab? والجواب: Auf Gleis 17."
         },
         {
@@ -1587,7 +1587,7 @@ export const bank: Bank = {
                 "umsteigen"
             ],
             answer: 3,
-            page: "23",
+            "page": "18",
             explain: "einsteigen الصعود إلى القطار، aussteigen النزول منه، وumsteigen تغيير القطار: Sie müssen in Stuttgart umsteigen."
         },
         {
@@ -1604,7 +1604,7 @@ export const bank: Bank = {
                 "Auskunft"
             ],
             answer: 2,
-            page: "24",
+            "page": "18",
             explain: "تذكرة السفر هي die Fahrkarte، وتُشترى من Fahrkartenautomat أو من الكiosk."
         },
         {
@@ -1621,7 +1621,7 @@ export const bank: Bank = {
                 "aus"
             ],
             answer: 1,
-            page: "25",
+            "page": "18",
             explain: "الفعل ankommen فعل منفصل: Wann kommt der Zug an? أي متى يصل القطار."
         },
         {
@@ -1638,7 +1638,7 @@ export const bank: Bank = {
                 "zurück"
             ],
             answer: 0,
-            page: "20",
+            "page": "18",
             explain: "في وصف الطريق: Gehen Sie einfach hier geradeaus weiter und dann die erste Straße links."
         },
         {
@@ -1655,7 +1655,7 @@ export const bank: Bank = {
                 "In"
             ],
             answer: 0,
-            page: "30",
+            "page": "28",
             explain: "من برنامج الرحلة: Vor dem Frühstück können Sie schwimmen. وحروف vor/nach/bei تأخذ الداتيف."
         },
         {
@@ -1672,7 +1672,7 @@ export const bank: Bank = {
                 "bei"
             ],
             answer: 3,
-            page: "30",
+            "page": "28",
             explain: "bei + Dativ: bei der Arbeit، أي أثناء العمل."
         },
         {
@@ -1689,7 +1689,7 @@ export const bank: Bank = {
                 "Am"
             ],
             answer: 2,
-            page: "30",
+            "page": "28",
             explain: "bei + dem = beim: Beim Mittagessen sprechen wir über den Ausflug."
         },
         {
@@ -1706,7 +1706,7 @@ export const bank: Bank = {
                 "einen"
             ],
             answer: 1,
-            page: "31",
+            "page": "28",
             explain: "in + Dativ: in einer Stunde أي بعد ساعة، وin einem Tag، وin einem Jahr."
         },
         {
@@ -1723,7 +1723,7 @@ export const bank: Bank = {
                 "ein"
             ],
             answer: 0,
-            page: "31",
+            "page": "28",
             explain: "der Tag مذكر، فمع in في الداتيف نقول in einem Tag."
         },
         {
@@ -1740,7 +1740,7 @@ export const bank: Bank = {
                 "Bis"
             ],
             answer: 3,
-            page: "31",
+            "page": "28",
             explain: "السؤال بـ Wie lange? يُجاب عنه بـ bis: bis acht Uhr، أي حتى الثامنة."
         },
         {
@@ -1757,7 +1757,7 @@ export const bank: Bank = {
                 "Bis"
             ],
             answer: 2,
-            page: "31",
+            "page": "28",
             explain: "السؤال بـ Ab wann? يُجاب عنه بـ ab: ab acht Uhr، أي من الثامنة."
         },
         {
@@ -1774,7 +1774,7 @@ export const bank: Bank = {
                 "Kann"
             ],
             answer: 1,
-            page: "32",
+            "page": "28",
             explain: "صيغة الطلب المهذب مع Sie: Könnten Sie bitte ...? أو Würden Sie bitte ...?"
         },
         {
@@ -1791,7 +1791,7 @@ export const bank: Bank = {
                 "Kannst"
             ],
             answer: 0,
-            page: "32",
+            "page": "28",
             explain: "مع الضمير du: Könntest du bitte das Fenster aufmachen? أو Würdest du ...?"
         },
         {
@@ -1808,7 +1808,7 @@ export const bank: Bank = {
                 "das Licht ausmachen"
             ],
             answer: 3,
-            page: "32",
+            "page": "28",
             explain: "من مفردات الغرفة: anmachen أي يُشعل، وعكسها ausmachen أي يُطفئ، أما aufmachen/zumachen فللفتح والإغلاق."
         },
         {
@@ -1825,7 +1825,7 @@ export const bank: Bank = {
                 "Werdet"
             ],
             answer: 2,
-            page: "32",
+            "page": "28",
             explain: "الطلب المهذب في صيغة Konjunktiv II: Würden Sie bitte das Licht anmachen?"
         },
         {
@@ -1842,7 +1842,7 @@ export const bank: Bank = {
                 "repariert"
             ],
             answer: 1,
-            page: "31",
+            "page": "28",
             explain: "في حوار الخدمة: Mein Handy funktioniert nicht mehr، أي أن الهاتف لم يعد يعمل."
         },
         {
@@ -1859,7 +1859,7 @@ export const bank: Bank = {
                 "reparieren"
             ],
             answer: 0,
-            page: "31",
+            "page": "28",
             explain: "السؤال عن مدة الإصلاح: Wie lange brauchen Sie für die Reparatur? والجواب: Bis morgen."
         },
         {
@@ -1876,7 +1876,7 @@ export const bank: Bank = {
                 "reparieren"
             ],
             answer: 3,
-            page: "31",
+            "page": "28",
             explain: "من عبارات الخدمة: Bis wann können Sie das Handy reparieren? أي حتى متى يمكنكم إصلاح الهاتف."
         },
         {
@@ -1893,7 +1893,7 @@ export const bank: Bank = {
                 "Sehr geehrte Damen und Herren"
             ],
             answer: 2,
-            page: "34",
+            "page": "28",
             explain: "من عبارات الرسالة على جهاز الرد الآلي: Hier spricht ... أي أنا المتحدث."
         },
         {
@@ -1910,7 +1910,7 @@ export const bank: Bank = {
                 "auf"
             ],
             answer: 1,
-            page: "34",
+            "page": "28",
             explain: "من عبارات الرسالة: Bitte rufen Sie mich zurück unter der Nummer ... أي على الرقم."
         },
         {
@@ -1927,7 +1927,7 @@ export const bank: Bank = {
                 "blau"
             ],
             answer: 0,
-            page: "33",
+            "page": "28",
             explain: "في نص Call a Bike: Am Fahrradschloss sehen Sie ein Licht. Ist das Licht grün, dann ist das Fahrrad frei."
         },
         {
@@ -1944,7 +1944,7 @@ export const bank: Bank = {
                 "passt"
             ],
             answer: 0,
-            page: "41",
+            "page": "38",
             explain: "الفاعل Die Bluse مفرد، فالفعل gefällt، والضمير في الداتيف mir."
         },
         {
@@ -1961,7 +1961,7 @@ export const bank: Bank = {
                 "gefallen"
             ],
             answer: 3,
-            page: "41",
+            "page": "38",
             explain: "الفاعل جمع Die Jacken، فالفعل gefallen مع الداتيف mir."
         },
         {
@@ -1978,7 +1978,7 @@ export const bank: Bank = {
                 "mich"
             ],
             answer: 2,
-            page: "41",
+            "page": "38",
             explain: "الفعل gehören يأخذ الداتيف: gehört mir، أي يخصني."
         },
         {
@@ -1995,7 +1995,7 @@ export const bank: Bank = {
                 "dein"
             ],
             answer: 1,
-            page: "45",
+            "page": "38",
             explain: "الفعل stehen بمعنى يناسب يأخذ الداتيف: steht dir besser."
         },
         {
@@ -2012,7 +2012,7 @@ export const bank: Bank = {
                 "Des"
             ],
             answer: 0,
-            page: "40",
+            "page": "38",
             explain: "في حالة الرفع مع الاسم المذكر نقول Der Rock ist super."
         },
         {
@@ -2029,7 +2029,7 @@ export const bank: Bank = {
                 "Das"
             ],
             answer: 3,
-            page: "40",
+            "page": "38",
             explain: "في حالة النصب مع das Kleid نقول Das finde ich langweilig."
         },
         {
@@ -2046,7 +2046,7 @@ export const bank: Bank = {
                 "Welcher"
             ],
             answer: 2,
-            page: "43",
+            "page": "38",
             explain: "الكلمة Kleid محايدة، فالسؤال بـ Welches في حالة الرفع."
         },
         {
@@ -2063,7 +2063,7 @@ export const bank: Bank = {
                 "Welches"
             ],
             answer: 1,
-            page: "43",
+            "page": "38",
             explain: "الكلمة Schuhe جمع، فالسؤال بـ Welche في حالة النصب."
         },
         {
@@ -2080,7 +2080,7 @@ export const bank: Bank = {
                 "besser"
             ],
             answer: 0,
-            page: "42",
+            "page": "38",
             explain: "gern – lieber – am liebsten، مثل gut – besser – am besten."
         },
         {
@@ -2097,7 +2097,7 @@ export const bank: Bank = {
                 "am meisten"
             ],
             answer: 3,
-            page: "42",
+            "page": "38",
             explain: "viel – mehr – am meisten."
         },
         {
@@ -2114,7 +2114,7 @@ export const bank: Bank = {
                 "am besten"
             ],
             answer: 2,
-            page: "42",
+            "page": "38",
             explain: "المقارنة بين صورتين: mit Hemd sieht er besser aus."
         },
         {
@@ -2131,7 +2131,7 @@ export const bank: Bank = {
                 "mögen"
             ],
             answer: 1,
-            page: "43",
+            "page": "38",
             explain: "تصريف mögen مع ich هو mag."
         },
         {
@@ -2148,7 +2148,7 @@ export const bank: Bank = {
                 "magst"
             ],
             answer: 0,
-            page: "43",
+            "page": "38",
             explain: "تصريف mögen مع ihr هو mögt."
         },
         {
@@ -2165,7 +2165,7 @@ export const bank: Bank = {
                 "Zeitschriften"
             ],
             answer: 3,
-            page: "44",
+            "page": "38",
             explain: "لوحة أقسام Kaufhaus: Bücher وZeitschriften في قسم واحد."
         },
         {
@@ -2182,7 +2182,7 @@ export const bank: Bank = {
                 "groß"
             ],
             answer: 2,
-            page: "44",
+            "page": "38",
             explain: "لو كانت المقاس المطلوب أكبر (52) فالحالية صغيرة جداً: Sie ist zu klein."
         },
         {
@@ -2199,7 +2199,7 @@ export const bank: Bank = {
                 "mit"
             ],
             answer: 1,
-            page: "44",
+            "page": "38",
             explain: "السؤال عن لون آخر: Gibt es den Pullover auch in Schwarz?"
         },
         {
@@ -2216,7 +2216,7 @@ export const bank: Bank = {
                 "bergauf"
             ],
             answer: 0,
-            page: "42",
+            "page": "38",
             explain: "نص Weltrekord im «Fahrrad-Rückwärts-Geigen»: 113 كم على الدراجة إلى الخلف مع العزف."
         },
         {
@@ -2233,7 +2233,7 @@ export const bank: Bank = {
                 "erst"
             ],
             answer: 0,
-            page: "50",
+            "page": "48",
             explain: "من 1 إلى 19 تأخذ الأعداد الترتيبية النهاية -te: der erste Mai."
         },
         {
@@ -2250,7 +2250,7 @@ export const bank: Bank = {
                 "zweiten"
             ],
             answer: 3,
-            page: "50",
+            "page": "48",
             explain: "بعد am يكون التاريخ في الداتيف: am zweiten Mai."
         },
         {
@@ -2267,7 +2267,7 @@ export const bank: Bank = {
                 "einundzwanzig"
             ],
             answer: 2,
-            page: "50",
+            "page": "48",
             explain: "من 20 وما بعدها تأخذ النهاية -ste: der einundzwanzigste."
         },
         {
@@ -2284,7 +2284,7 @@ export const bank: Bank = {
                 "-er"
             ],
             answer: 1,
-            page: "50",
+            "page": "48",
             explain: "القاعدة في الكتاب: 1.–19. ← -te، وab 20 ← -ste."
         },
         {
@@ -2301,7 +2301,7 @@ export const bank: Bank = {
                 "werden"
             ],
             answer: 0,
-            page: "49",
+            "page": "48",
             explain: "تصريف werden مع ich هو werde: Am 4. März werde ich 20."
         },
         {
@@ -2318,7 +2318,7 @@ export const bank: Bank = {
                 "wirst"
             ],
             answer: 3,
-            page: "53",
+            "page": "48",
             explain: "تصريف werden مع du هو wirst."
         },
         {
@@ -2335,7 +2335,7 @@ export const bank: Bank = {
                 "werde"
             ],
             answer: 2,
-            page: "53",
+            "page": "48",
             explain: "تصريف werden مع er/sie/es هو wird."
         },
         {
@@ -2352,7 +2352,7 @@ export const bank: Bank = {
                 "es"
             ],
             answer: 1,
-            page: "51",
+            "page": "48",
             explain: "جدول الضمائر: ich–mich, du–dich, er–ihn, es–es, sie–sie."
         },
         {
@@ -2369,7 +2369,7 @@ export const bank: Bank = {
                 "dein"
             ],
             answer: 0,
-            page: "51",
+            "page": "48",
             explain: "الفعل einladen يأخذ النصب: Ich lade dich ein."
         },
         {
@@ -2386,7 +2386,7 @@ export const bank: Bank = {
                 "ihn"
             ],
             answer: 3,
-            page: "51",
+            "page": "48",
             explain: "der Drucker مذكر، فالضمير في النصب ihn: Sie können ihn abholen."
         },
         {
@@ -2403,7 +2403,7 @@ export const bank: Bank = {
                 "ihr"
             ],
             answer: 2,
-            page: "51",
+            "page": "48",
             explain: "صيغة النصب من ihr هي euch: Wir warten auf euch."
         },
         {
@@ -2420,7 +2420,7 @@ export const bank: Bank = {
                 "dass"
             ],
             answer: 1,
-            page: "52",
+            "page": "48",
             explain: "من قاعدة الدرس: الجملة الثانية بعد denn يبقى ترتيبها عادياً (فعل في المكان الثاني)."
         },
         {
@@ -2437,7 +2437,7 @@ export const bank: Bank = {
                 "beim"
             ],
             answer: 0,
-            page: "53",
+            "page": "48",
             explain: "zu + dem = zum: zum Grillfest، وzu + der = zur مثل zur Hochzeit."
         },
         {
@@ -2454,7 +2454,7 @@ export const bank: Bank = {
                 "zur"
             ],
             answer: 3,
-            page: "53",
+            "page": "48",
             explain: "Hochzeit مؤنث، فـ zu + der = zur: zur Hochzeit."
         },
         {
@@ -2471,7 +2471,7 @@ export const bank: Bank = {
                 "Gute Besserung!"
             ],
             answer: 2,
-            page: "54",
+            "page": "48",
             explain: "من عبارات التهنئة: Herzlichen Glückwunsch zum Geburtstag!"
         },
         {
@@ -2488,7 +2488,7 @@ export const bank: Bank = {
                 "Fahrt"
             ],
             answer: 1,
-            page: "55",
+            "page": "48",
             explain: "عبارة Gute Besserung! تُقال للمريض، ومعناها شفاءً عاجلاً."
         },
         {
@@ -2505,7 +2505,7 @@ export const bank: Bank = {
                 "Neujahr"
             ],
             answer: 0,
-            page: "54",
+            "page": "48",
             explain: "ليلة 31 ديسمبر اسمها Silvester، وأول يناير Neujahr."
         }
     ]
