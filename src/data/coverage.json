@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T08:57:51.120Z",
+  "generatedAt": "2026-12-09T09:01:11.088Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 50972,
     "predictionBanks": 19,
     "trainingBanks": 12,
-    "trainingQuestions": 10321
+    "trainingQuestions": 10454
   },
   "grades": [
     {
@@ -760,13 +760,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 1756,
+      "questions": 1889,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 40,
+      "lessonsWithTraining": 43,
       "missingLessons": [
-        "نوع المقال واتجاه الكاتب",
-        "أفكار النص",
-        "الصور والأسلوب وخصائص الزيات",
         "تعريف الرواية ومحاكاة الواقع",
         "القصة القصيرة وبناؤها الفني",
         "نشأة الفن في الأدب العربي ورواده",
