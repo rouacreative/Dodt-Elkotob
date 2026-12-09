@@ -60,7 +60,9 @@ for (const [bankId, files] of Object.entries(jobs)) {
                 const fold = (t) => String(t || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[أإآ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/\s+/g, '');
                 let cand = [...lessons.keys()].filter((kk) => { const [u, l] = kk.split('||'); return u === unit && l.startsWith(q.lesson || '\u0000'); });
                 if (cand.length !== 1) { const want = fold(q.lesson); cand = [...lessons.keys()].filter((kk) => { const [u, l] = kk.split('||'); return u === unit && fold(l) === want; }); }
-                if (cand.length === 1) { q.lesson = cand[0].split('||')[1]; k = cand[0]; renamed++; }
+                // آخر محاولة: اسم الدرس فريد في البنك كله → ناخد وحدته ودرسه من البنك
+                if (cand.length !== 1) { const want = fold(q.lesson); cand = [...lessons.keys()].filter((kk) => { const l = kk.split('||')[1]; return fold(l) === want; }); }
+                if (cand.length === 1) { const [cu, cl] = cand[0].split('||'); q.unit = cu; q.lesson = cl; k = cand[0]; renamed++; }
             }
             if (!lessons.has(k)) { noLesson++; missing.add(k); }
             else { const bp = lessons.get(k); if (bp !== null && q.page !== undefined && digitsOf(q.page) !== digitsOf(bp)) { pageFixed++; q.page = bp; } }
