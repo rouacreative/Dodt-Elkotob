@@ -5,7 +5,7 @@
     "type": "module",
     "description": "دودة الكتب — موقع أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم",
     "scripts": {
-        "prebuild": "node scripts/check-banks.mjs",
+        "prebuild": "node scripts/check-banks.mjs && node scripts/check-excluded-pages.mjs",
         "check:banks": "node scripts/check-banks.mjs",
         "dev": "vite",
         "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && tsc --noEmit && vite build",
@@ -16,7 +16,8 @@
         "merge:bank": "node scripts/merge-bank.mjs",
         "bank:report": "node scripts/bank-report.mjs",
         "backfill:topics": "node scripts/backfill-topics.mjs",
-        "gen:seo": "node scripts/gen-seo.mjs"
+        "gen:seo": "node scripts/gen-seo.mjs",
+        "check:excluded": "node scripts/check-excluded-pages.mjs"
     },
     "dependencies": {
         "@vercel/analytics": "^2.0.1",
