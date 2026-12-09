@@ -5140,7 +5140,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ لا تُطرح من ٢، فنستلف ١ عشرة فتصبح ١٢ آحادًا: ١٢ − ٧ = ٥، ثم ٥ − ٣ = ٢، فيكون الناتج ٢٥.",
-            "page": "٤١"
+            "page": "41"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-136",
@@ -5157,7 +5157,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نأخذ ١ من العشرات لتصبح ١٦ آحادًا، ثم ١٦ − ٨ = ٨ و٣ − ٢ = ١، فالناتج ١٨.",
-            "page": "٤٠"
+            "page": "40"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-137",
@@ -5174,7 +5174,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "لا نطرح ٨ من ٢، فنستلف: ١٢ − ٨ = ٤، ثم ٦ − ٢ = ٤، فيتبقى ٤٤ قطعة.",
-            "page": "٤١"
+            "page": "41"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-138",
@@ -5191,7 +5191,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كل ١٠ عشرات تكوّن ١٠٠، وعندما نجمع ٦٠ عشرة يصبح العدد ٦٠٠.",
-            "page": "٧٠"
+            "page": "70"
         },
         {
             "id": "math2-t1-139",
