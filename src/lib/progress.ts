@@ -155,7 +155,8 @@ export type SessionAward = {
 };
 
 // نهاية جلسة درس: بيثبت نسبة الإتقان، ويطلع الشارات الجديدة
-export function finishLesson(input: { bankId: string; lessonKey: string; answered: number; correct: number }): SessionAward {
+// masteryBadge: false لجلسات التدريب، عشان شارة الإتقان تفضل على أسئلة المنهج بس.
+export function finishLesson(input: { bankId: string; lessonKey: string; answered: number; correct: number; masteryBadge?: boolean }): SessionAward {
     const key = lessonStoreKey(input.bankId, input.lessonKey);
     const pct = input.answered ? Math.round((input.correct / input.answered) * 100) : 0;
     const prev = state.lessons[key] || { answered: 0, correct: 0, bestPct: 0, attempts: 0, updatedAt: '' };
@@ -167,7 +168,7 @@ export function finishLesson(input: { bankId: string; lessonKey: string; answere
             newBadges.push(id);
         }
     };
-    if (pct >= 80) push(`mastery:${key}`);
+    if (pct >= 80 && input.masteryBadge !== false) push(`mastery:${key}`);
     if (state.streak >= 3) push('streak:3');
     if (state.streak >= 7) push('streak:7');
     if (state.streak >= 30) push('streak:30');

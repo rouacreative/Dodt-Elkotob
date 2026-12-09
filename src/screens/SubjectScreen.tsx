@@ -258,7 +258,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                     <div className="bwq-lessons">
                         {trainingLessons.filter((item) => item.unit === unit).map((item) => <div className="bwq-lesson" key={item.key}>
                             <div className="bwq-lesson-name">{item.lesson}</div>
-                            <LessonMeter bankId={bank ? bank.id : ''} lessonKey={item.key} />
+                            <LessonMeter bankId={bank ? bank.id : ''} lessonKey={`training:${item.key}`} />
                             <div className="bwq-lesson-row">
                                 <span className="bwq-chipx is-solid">{ar(item.count)} سؤال تدريب</span>
                                 <button type="button" className="bwq-mini" onClick={() => onTraining(item.key)}>ذاكر التدريب</button>

@@ -64,6 +64,8 @@ export function App() {
     // مدة المحاولة الحالية بالدقايق، عشان «حل تاني» يرجع نفس المدة بالظبط.
     const [spanMin, setSpanMin] = useState(10);
     const [mode, setMode] = useState<Mode>('study');
+    // جلسة تدريب: بتتحسب في النقاط والستريك، لكن مش في إتقان دروس المنهج
+    const [trainingMode, setTrainingMode] = useState(false);
     const [paperId, setPaperId] = useState('');
     const [takeExamId, setTakeExamId] = useState('');
     // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
@@ -145,6 +147,7 @@ export function App() {
         setBankId(target.id);
         setLesson(key);
         setMode(nextMode);
+        setTrainingMode(false);
         const pool = questionsForLesson(target.questions, key);
         // امتحان الدرس بياخد كل أسئلة الدرس لحد ٢٠، وبمؤقت دقيقة لكل سؤال زي الشامل.
         const lessonExam = nextMode === 'exam' && key !== null;
@@ -176,6 +179,7 @@ export function App() {
         setBankId(target.id);
         setLesson(key);
         setMode('study');
+        setTrainingMode(true);
         setQueue(pool);
         setSpanMin(10);
         setDeadline(undefined);
@@ -210,6 +214,7 @@ export function App() {
         if (!paper) return;
         setPaperId(paper.id);
         setMode('paper');
+        setTrainingMode(false);
         setQueue(paperQuestions(paper, MODEL_IMAGES));
         const paperClock = paperTime(paper);
         setSpanMin(paperClock.minutes);
@@ -635,7 +640,7 @@ export function App() {
                 onBack={() => go('subject')}
                 onRetry={retrySameSet}
             />
-            {award ? <Celebration award={award} onClose={() => setAward(null)} /> : null}
+            {award ? <Celebration award={award} onClose={() => setAward(null)} kind={trainingMode ? 'training' : 'lesson'} /> : null}
         </>;
     }
 
@@ -657,6 +662,9 @@ export function App() {
         return value === undefined ? null : value;
     };
 
+    // مفتاح التقدّم: جلسات التدريب بتتخزن تحت مفتاح لوحدها، فإتقان درس المنهج مبيتأثرش بيها.
+    const progressKey = () => (trainingMode ? `training:${lesson || '__all__'}` : (lesson || '__all__'));
+
     // بيسجل إجابة السؤال الحالي في طبقة التقدّم مرة واحدة، وبيرجّع لو السؤال محسوب.
     const recordCurrent = () => {
         const item = queue[pos];
@@ -667,7 +675,7 @@ export function App() {
         const list = (item as unknown as { answers?: number[] }).answers;
         const mrq = Array.isArray(list) && list.length > 1;
         const right = mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
-        recordAnswer({ bankId, lessonKey: lesson || '__all__', level: (item as unknown as { level?: string }).level, correct: right });
+        recordAnswer({ bankId, lessonKey: progressKey(), level: (item as unknown as { level?: string }).level, correct: right });
     };
 
     // نهاية الجلسة: بنثبت الإتقان ونطلع لحظة الاحتفال لو الجلسة لدرس.
@@ -682,7 +690,7 @@ export function App() {
             const chosenIndex = answers[item.id];
             return mrq ? chosenIndex === (list || []).reduce((m, i) => m | (1 << i), 0) : chosenIndex === item.answer;
         }).length;
-        setAward(finishLesson({ bankId, lessonKey: lesson || '__all__', answered: rows.length, correct }));
+        setAward(finishLesson({ bankId, lessonKey: progressKey(), answered: rows.length, correct, masteryBadge: !trainingMode }));
     };
 
     const next = () => {

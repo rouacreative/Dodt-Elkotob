@@ -56,7 +56,7 @@ export function LessonMeter({ bankId, lessonKey }: { bankId: string; lessonKey: 
 }
 
 // لحظة الاحتفال: بتظهر مرة واحدة بعد إنهاء درس
-export function Celebration({ award, onClose }: { award: SessionAward; onClose: () => void }) {
+export function Celebration({ award, onClose, kind = 'lesson' }: { award: SessionAward; onClose: () => void; kind?: 'lesson' | 'training' }) {
     const [shown, setShown] = useState(false);
     useEffect(() => {
         const id = window.setTimeout(() => setShown(true), 60);
@@ -66,7 +66,9 @@ export function Celebration({ award, onClose }: { award: SessionAward; onClose: 
         <div className="pg-celebrate-emoji" aria-hidden="true">{award.pct >= 80 ? '🏅' : '✨'}</div>
         <div className="pg-celebrate-body">
             <b className="pg-celebrate-title">
-                {award.pct >= 80 ? 'أتقنت الدرس!' : 'خلّصت الدرس!'}
+                {kind === 'training'
+                    ? (award.pct >= 80 ? 'أتقنت التدريب!' : 'خلصت التدريب!')
+                    : (award.pct >= 80 ? 'أتقنت الدرس!' : 'خلّصت الدرس!')}
             </b>
             <span className="pg-celebrate-line">
                 {ar(award.pct)}٪ إجابات صح · رصيدك بقى <b>{ar(award.points)}</b> نقطة · ستريك <b>{ar(award.streak)}</b> يوم
