@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:32:29.510Z",
+  "generatedAt": "2026-12-09T09:36:06.654Z",
   "totals": {
     "curriculumBanks": 147,
-    "curriculumQuestions": 51273,
+    "curriculumQuestions": 51449,
     "predictionBanks": 21,
-    "trainingBanks": 13,
-    "trainingQuestions": 10958
+    "trainingBanks": 14,
+    "trainingQuestions": 11034
   },
   "grades": [
     {
@@ -163,7 +163,7 @@
       "grade": "الصف الثالث الثانوي",
       "banks": 21,
       "withPredictions": 10,
-      "questions": 13110,
+      "questions": 13109,
       "missing": [
         {
           "subject": "التربية الدينية المسيحية",
@@ -661,7 +661,7 @@
       "grade": "الصف الثاني الثانوي",
       "banks": 20,
       "withPredictions": 4,
-      "questions": 7216,
+      "questions": 7393,
       "missing": [
         {
           "subject": "تطبيقات الرياضيات",
@@ -736,7 +736,7 @@
         {
           "subject": "الفيزياء",
           "bankId": "phy2s-t1",
-          "questions": 407
+          "questions": 584
         },
         {
           "subject": "الرياضيات البحتة",
@@ -849,6 +849,13 @@
       "questions": 183,
       "lessonsInBank": 32,
       "lessonsWithTraining": 32,
+      "missingLessons": []
+    },
+    {
+      "bankId": "phy2s-t1",
+      "questions": 76,
+      "lessonsInBank": 27,
+      "lessonsWithTraining": 27,
       "missingLessons": []
     },
     {
