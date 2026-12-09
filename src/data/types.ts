@@ -43,7 +43,19 @@ export type Question = {
     tag?: string;
     // مصدر السؤال: فيديو توقعات، أو علامة 'training' لأسئلة بنك التدريب
     source?: QuestionSource | 'training';
+    // نوع سؤال التدريب وحمولته. الغياب معناه mcq (زي الـ٦١ سؤال الأولى).
+    training?: TrainingPayload;
 };
+
+export type TrainingType = 'mcq' | 'tf' | 'fill' | 'match' | 'order';
+
+// حمولة سؤال التدريب حسب نوعه. الاختيار من متعدد بيفضل على الحقول العادية
+// (options + answer رقم)، والأنواع التانية بتاخد حمولتها هنا.
+export type TrainingPayload =
+    | { type: 'tf'; answer: boolean; fix?: string }
+    | { type: 'fill'; answer: string; bank?: string[] }
+    | { type: 'match'; pairs: [string, string][] }
+    | { type: 'order'; items: string[]; answer: number[] };
 
 export type Bank = {
     id: string;

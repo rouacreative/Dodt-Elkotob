@@ -2,7 +2,14 @@
 // الاستخدام:
 //   node scripts/merge-training.mjs file1.json file2.json            # فحص بس
 //   node scripts/merge-training.mjs --write file1.json file2.json    # فحص + كتابة
-// الفحص: source=training · id جديد · اسم الدرس والصفحة مطابقين للبنك الحي · إجابة صح جوه الاختيارات.
+//
+// سؤال التدريب بياخد `type`: mcq | tf | fill | match | order (الغياب = mcq).
+//   mcq:   options[] + answer رقم
+//   tf:    answer boolean + fix اختياري (نص التصحيح)
+//   fill:  answer نص + bank[] اختياري (إجابات بديلة)
+//   match: pairs [[أ,ب], ...]
+//   order: items[] + answer[] ترتيب المؤشرات
+// الفحص: source=training · id جديد · اسم الدرس والصفحة مطابقين للبنك الحي · قواعد كل نوع.
 import fs from 'node:fs';
 import path from 'node:path';
 import ts from 'typescript';
@@ -47,6 +54,75 @@ function lessonIndex(bank) {
     return map;
 }
 
+const TYPES = new Set(['mcq', 'tf', 'fill', 'match', 'order']);
+const isFilled = (v) => typeof v === 'string' && v.trim() !== '';
+
+// قواعد كل نوع. بترجع رسالة المشكلة أو null.
+function typeProblem(q) {
+    const type = q.type || 'mcq';
+    if (!TYPES.has(type)) return 'نوع غير معروف: ' + type;
+    if (!isFilled(q.text)) return 'نص السؤال فاضي';
+    if (type === 'mcq') {
+        if (!Array.isArray(q.options) || q.options.length < 2) return 'اختيارات ناقصة';
+        if (q.options.some((o) => !isFilled(o))) return 'اختيار فاضي';
+        if (typeof q.answer !== 'number' || q.answer < 0 || q.answer >= q.options.length) return 'رقم الإجابة غلط';
+        return null;
+    }
+    if (type === 'tf') {
+        if (typeof q.answer !== 'boolean') return 'إجابة صح/خطأ لازم true/false';
+        if (q.fix !== undefined && !isFilled(q.fix)) return 'حقل التصحيح فاضي';
+        if (q.answer === false && !isFilled(q.fix)) return 'جملة غلط من غير تصحيح (fix)';
+        return null;
+    }
+    if (type === 'fill') {
+        if (!isFilled(q.answer)) return 'إجابة «أكمل» لازم نص';
+        if (q.bank !== undefined && (!Array.isArray(q.bank) || q.bank.some((b) => !isFilled(b)))) return 'bank فيه عناصر فاضية';
+        return null;
+    }
+    if (type === 'match') {
+        if (!Array.isArray(q.pairs) || q.pairs.length < 2) return 'المطابقة محتاجة أزواج (٢ على الأقل)';
+        const lefts = new Set();
+        const rights = new Set();
+        for (const pair of q.pairs) {
+            if (!Array.isArray(pair) || pair.length !== 2 || !isFilled(pair[0]) || !isFilled(pair[1])) return 'زوج مش سليم';
+            if (lefts.has(pair[0])) return 'طرف أيسر مكرر: ' + pair[0];
+            if (rights.has(pair[1])) return 'طرف أيمن مكرر: ' + pair[1];
+            lefts.add(pair[0]);
+            rights.add(pair[1]);
+        }
+        return null;
+    }
+    // order
+    if (!Array.isArray(q.items) || q.items.length < 2) return 'الترتيب محتاج عنصرين على الأقل';
+    if (q.items.some((i) => !isFilled(i))) return 'عنصر فاضي في الترتيب';
+    if (!Array.isArray(q.answer) || q.answer.length !== q.items.length) return 'answer لازم يكون ترتيب كل العناصر';
+    const seen = new Set(q.answer);
+    if (seen.size !== q.items.length || q.answer.some((i) => typeof i !== 'number' || i < 0 || i >= q.items.length)) return 'answer مش ترتيب صحيح للمؤشرات';
+    return null;
+}
+
+// تحويل سؤال JSON لشكل السؤال الداخلي (mcq بيفضل على الحقول العادية، والباقي في training)
+function toInternal(q) {
+    const type = q.type || 'mcq';
+    const base = {
+        id: q.id,
+        unit: q.unit,
+        lesson: q.lesson,
+        page: q.page,
+        level: q.level,
+        topic: q.topic,
+        text: q.text,
+        explain: q.explain || '',
+        source: 'training',
+    };
+    if (type === 'mcq') return { ...base, options: q.options, answer: q.answer };
+    const noOptions = { ...base, options: [], answer: -1 };
+    if (type === 'tf') return { ...noOptions, training: { type: 'tf', answer: q.answer, ...(isFilled(q.fix) ? { fix: q.fix } : {}) } };
+    if (type === 'fill') return { ...noOptions, training: { type: 'fill', answer: q.answer, ...(Array.isArray(q.bank) && q.bank.length ? { bank: q.bank } : {}) } };
+    if (type === 'match') return { ...noOptions, training: { type: 'match', pairs: q.pairs } };
+    return { ...noOptions, training: { type: 'order', items: q.items, answer: q.answer } };
+}
+
 // البنوك اللي جاية في الملفات: بنستبعد نسخها القديمة من فحص التكرار
 const incomingBanks = new Set();
 for (const file of files) {
@@ -73,23 +149,26 @@ for (const file of files) {
         const questions = (set.questions || []).slice();
         let ok = 0;
         const bad = [];
+        const byType = { mcq: 0, tf: 0, fill: 0, match: 0, order: 0 };
         for (const q of questions) {
             const key = (q.unit || '') + '||' + (q.lesson || '');
+            const problem = typeProblem(q);
+            if (problem) { bad.push((q.id || 'بدون id') + ': ' + problem); continue; }
             if (!lessons.has(key)) { bad.push(q.id + ': اسم درس مش مطابق'); continue; }
             if (q.source !== 'training') { bad.push(q.id + ': source مش training'); continue; }
-            if (!Array.isArray(q.options) || q.options.length < 2) { bad.push(q.id + ': اختيارات ناقصة'); continue; }
-            if (typeof q.answer !== 'number' || q.answer < 0 || q.answer >= q.options.length) { bad.push(q.id + ': رقم الإجابة غلط'); continue; }
             if (bankIds.has(q.id)) { bad.push(q.id + ': id موجود في بنك المنهج'); continue; }
             if (trainingIds.has(q.id)) { bad.push(q.id + ': id مكرر في بنك التدريب'); continue; }
             const bankPage = lessons.get(key);
             if (bankPage !== null && q.page !== undefined && String(q.page) !== bankPage) { bad.push(q.id + ': صفحة ' + q.page + ' بدل ' + bankPage); continue; }
             trainingIds.add(q.id);
+            byType[q.type || 'mcq']++;
             ok++;
         }
         if (bad.length) { problems += bad.length; console.log('✗ ' + file + ' — ' + bankId + ': ' + bad.length + ' مشكلة\n  ' + bad.slice(0, 12).join('\n  ')); }
         if (!perBank.has(bankId)) perBank.set(bankId, []);
-        perBank.get(bankId).push({ bankId, unit: set.unit || '', questions });
-        console.log('• ' + bankId + ' / ' + (set.unit || '—') + ': ' + ok + ' سؤال سليم من ' + questions.length);
+        perBank.get(bankId).push({ bankId, unit: set.unit || '', questions: questions.map(toInternal) });
+        console.log('• ' + bankId + ' / ' + (set.unit || '—') + ': ' + ok + ' سؤال سليم من ' + questions.length
+            + ' (mcq ' + byType.mcq + ' · tf ' + byType.tf + ' · fill ' + byType.fill + ' · match ' + byType.match + ' · order ' + byType.order + ')');
     }
 }
 
