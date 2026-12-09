@@ -70,14 +70,14 @@ export function TrainingBody({ q, value, showResult, onAnswer }: {
 
     if (payload.type === 'match') {
         return <div className="tr-match">
-            {payload.pairs.map((pair, index) => <div className="tr-match-row" key={pair[0]}>
+            {payload.pairs.map((pair, index) => <div className="tr-match-row" key={index}>
                 <span className="tr-match-l">{ar(index + 1)}. {pair[0]}</span>
                 <select
                     className="tr-match-s"
-                    value={matchPick[pair[0]] || ''}
+                    value={matchPick[String(index)] || ''}
                     disabled={showResult}
                     onChange={(e) => {
-                        const next = { ...matchPick, [pair[0]]: e.target.value };
+                        const next = { ...matchPick, [String(index)]: e.target.value };
                         setMatchPick(next);
                         onAnswer(next);
                     }}

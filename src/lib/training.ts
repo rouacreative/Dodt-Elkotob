@@ -39,7 +39,8 @@ export function gradeTraining(q: Question, value: TrainingAnswerValue | undefine
     if (payload.type === 'match') {
         if (typeof value !== 'object' || Array.isArray(value)) return false;
         const map = value as Record<string, string>;
-        return payload.pairs.every((pair) => map[pair[0]] === pair[1]);
+        // المطابقة بتتخزن بترتيب الزوج (مش بنص الطرف الأيسر) عشان الكتاب فيه أكتر من صف بنفس الطرف
+        return payload.pairs.every((pair, index) => map[String(index)] === pair[1]);
     }
     if (!Array.isArray(value)) return false;
     return value.length === payload.answer.length && value.every((index, at) => index === payload.answer[at]);
@@ -53,7 +54,7 @@ export function trainingAnswerText(q: Question, value: TrainingAnswerValue | und
     if (payload.type === 'fill') return typeof value === 'string' ? value : '';
     if (payload.type === 'match') {
         const map = value && typeof value === 'object' && !Array.isArray(value) ? (value as Record<string, string>) : {};
-        return payload.pairs.map((pair) => pair[0] + ' ← ' + (map[pair[0]] || '—')).join(' · ');
+        return payload.pairs.map((pair, index) => pair[0] + ' ← ' + (map[String(index)] || '—')).join(' · ');
     }
     if (!Array.isArray(value)) return '';
     return value.map((index) => payload.items[index]).join(' ← ');

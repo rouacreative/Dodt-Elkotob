@@ -86,13 +86,11 @@ function typeProblem(q) {
     }
     if (type === 'match') {
         if (!Array.isArray(q.pairs) || q.pairs.length < 2) return 'المطابقة محتاجة أزواج (٢ على الأقل)';
-        const lefts = new Set();
         for (const pair of q.pairs) {
             if (!Array.isArray(pair) || pair.length !== 2 || !isFilled(pair[0]) || !isFilled(pair[1])) return 'زوج مش سليم';
-            // الطرف الأيسر لازم يكون فريد (هو مفتاح اختيار الطالب)، لكن الطرف الأيمن ممكن يتكرر
-            // لأن الكتاب فيه أكتر من عبارة لنفس المتحدث/التصنيف (customer مرتين، formal مرتين).
-            if (lefts.has(pair[0])) return 'طرف أيسر مكرر: ' + pair[0];
-            lefts.add(pair[0]);
+            // الطرفين ممكن يتكرروا: الكتاب فيه أكتر من عبارة لنفس المتحدث (customer مرتين)
+            // وأكتر من وصف لنفس التصنيف (الإلحاد القديم مرتين). الواجهة بتفتح صف لكل زوج
+            // وبتخزّن اختيار الطالب بترتيب الزوج، فالتكرار مش بيكسر حاجة.
         }
         return null;
     }

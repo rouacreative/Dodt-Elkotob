@@ -3,16 +3,17 @@
 import type { Question } from '../types';
 import { SETS as sets0 } from './ar3s-t1';
 import { SETS as sets1 } from './chem3s-t1';
-import { SETS as sets2 } from './eng3s-t1';
-import { SETS as sets3 } from './eng3s2-t1';
-import { SETS as sets4 } from './es3s-t1';
-import { SETS as sets5 } from './history3s-t1';
-import { SETS as sets6 } from './isl3s-t1';
-import { SETS as sets7 } from './psy3s-t1';
+import { SETS as sets2 } from './christ3s-t1';
+import { SETS as sets3 } from './eng3s-t1';
+import { SETS as sets4 } from './eng3s2-t1';
+import { SETS as sets5 } from './es3s-t1';
+import { SETS as sets6 } from './history3s-t1';
+import { SETS as sets7 } from './isl3s-t1';
+import { SETS as sets8 } from './psy3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
