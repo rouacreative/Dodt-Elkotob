@@ -1014,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             "id": "en6-960",
+            "page": "٨٨",
             "unit": "Unit 6: Water Savers",
             "lesson": "The Water Savers",
             "topic": "قراءة: قصة",
@@ -1841,7 +1842,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "فريدة اقترحت إنهم يكونوا Water Savers ويوروا كل الناس إن الأفعال الصغيرة بتفرق (ص٨٨).",
-            "id": "en6-t1-1011"
+            "id": "en6-t1-1011",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -1904,7 +1906,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نور كتبت كل حاجة شافتها: حنفيات بتنقّط، طلبة بيسيبوا المية مفتوحة وهما بيغسلوا إيديهم، وخراطيم سايبينها شغالة في الجنينة (ص٨٩).",
-            "id": "en6-t1-1015"
+            "id": "en6-t1-1015",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -1919,7 +1922,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "أحمد استخدم التابلت عشان يصوّر المشاكل ويعرضها بعدين في العروض بتاعتهم (ص٨٩).",
-            "id": "en6-t1-1016"
+            "id": "en6-t1-1016",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -1934,7 +1938,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "فريدة رسمت بوسترات مبهجة وملونة (ص٨٩).",
-            "id": "en6-t1-1017"
+            "id": "en6-t1-1017",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -1949,7 +1954,8 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "بوستر من البوسترات كان مكتوب عليه \"Turn off the tap while brushing!\" (ص٨٩).",
-            "id": "en6-t1-1018"
+            "id": "en6-t1-1018",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -1964,7 +1970,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "السيد يوسف هو عامل النظافة في المدرسة (ص٨٩).",
-            "id": "en6-t1-1019"
+            "id": "en6-t1-1019",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -1979,7 +1986,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "يوسف شرح لهم إن نقطة صغيرة ممكن تضيع لترات مية كل يوم (ص٨٩).",
-            "id": "en6-t1-1020"
+            "id": "en6-t1-1020",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -1994,7 +2002,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "زميل قال لهم بكلام مش لطيف: ليه بتهتموا بالميّة كده، دي كام نقطة (ص٨٩).",
-            "id": "en6-t1-1021"
+            "id": "en6-t1-1021",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -2009,7 +2018,8 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نور ردت بثقة: عشان المية هي الحياة، كلنا محتاجينها وكلنا لازم نحميها (ص٨٩).",
-            "id": "en6-t1-1022"
+            "id": "en6-t1-1022",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 6: Water Savers",
@@ -2024,7 +2034,8 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "أصحاب نور وقفوا جانبها وما سابوش التنمر يوقفهم عن اللي بيعملوه (ص٨٩).",
-            "id": "en6-t1-1023"
+            "id": "en6-t1-1023",
+            "page": "٨٨"
         },
         {
             "unit": "Unit 1: Amazing places in Egypt",
