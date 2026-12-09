@@ -1303,7 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-1",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "مسائل",
@@ -1320,7 +1320,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-2",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "مسائل",
@@ -1337,7 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-3",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الجمع الرأسي",
@@ -1354,7 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-4",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الطرح الرأسي",
@@ -1371,7 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-5",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الجمع الرأسي",
@@ -1388,7 +1388,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-6",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "الطرح الرأسي",
@@ -1405,7 +1405,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-7",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "ترتيب الأرقام",
@@ -1422,7 +1422,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-8",
-            "page": "115",
+            "page": "117",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "الجمع والطرح بالطريقة الرأسية (الجزء ٦)",
             "topic": "خطوات الحساب",
@@ -1575,6 +1575,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-1",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1591,6 +1592,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-2",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1607,6 +1609,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-3",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1623,6 +1626,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-4",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1639,6 +1643,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-5",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1655,6 +1660,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-6",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1671,6 +1677,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-7",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1687,6 +1694,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-8",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1703,6 +1711,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-9",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1719,6 +1728,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-10",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1735,6 +1745,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-11",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1751,6 +1762,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-12",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1767,6 +1779,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-13",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1783,6 +1796,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-14",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1799,6 +1813,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-15",
+            "page": "61",
             "unit": "الفصل الخامس: وحدات الطول",
             "lesson": "تدريبات: السنتيمتر والمليمتر",
             "topic": "تحويل الوحدات",
@@ -1815,6 +1830,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-16",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1831,6 +1847,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-17",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1847,6 +1864,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-18",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1863,6 +1881,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-19",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1879,6 +1898,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-20",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1895,6 +1915,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-21",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1911,6 +1932,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-22",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1927,6 +1949,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-23",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1943,6 +1966,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-24",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1959,6 +1983,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-25",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1975,6 +2000,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-26",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -1991,6 +2017,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-27",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -2007,6 +2034,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-28",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -2023,6 +2051,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-29",
+            "page": "75",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: قراءة وكتابة الأعداد حتى ٩٩٩",
             "topic": "الأعداد",
@@ -2039,6 +2068,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-30",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2055,6 +2085,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-31",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2071,6 +2102,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-32",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2087,6 +2119,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-33",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2103,6 +2136,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-34",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2119,6 +2153,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-35",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2135,6 +2170,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-36",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2151,6 +2187,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-37",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2167,6 +2204,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-38",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2183,6 +2221,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-39",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تكوين العدد",
@@ -2199,6 +2238,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-40",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2215,6 +2255,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-41",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2231,6 +2272,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-42",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2247,6 +2289,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-43",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2263,6 +2306,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-44",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2279,6 +2323,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-45",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2295,6 +2340,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-46",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2311,6 +2357,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-47",
+            "page": "79",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: تحليل الأعداد إلى مئات وعشرات وآحاد",
             "topic": "تحليل العدد",
@@ -2327,6 +2374,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-48",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2343,6 +2391,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-49",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2359,6 +2408,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-50",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2375,6 +2425,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-51",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2391,6 +2442,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-52",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2407,6 +2459,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-53",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2423,6 +2476,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-54",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2439,6 +2493,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-55",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2455,6 +2510,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-56",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2471,6 +2527,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-57",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2487,6 +2544,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-58",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2503,6 +2561,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-59",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2519,6 +2578,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-60",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2535,6 +2595,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-61",
+            "page": "83",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: العشرات في الأعداد",
             "topic": "العشرات",
@@ -2551,6 +2612,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-62",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "مقارنة",
@@ -2567,6 +2629,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-63",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "مقارنة",
@@ -2583,6 +2646,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-64",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "مقارنة",
@@ -2599,6 +2663,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-65",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "مقارنة",
@@ -2615,6 +2680,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-66",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "جمع ذهني",
@@ -2631,6 +2697,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-67",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "جمع ذهني",
@@ -2647,6 +2714,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-68",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "جمع ذهني",
@@ -2663,6 +2731,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-69",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "جمع ذهني",
@@ -2679,6 +2748,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-70",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "جمع ذهني",
@@ -2695,6 +2765,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-71",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "جمع ذهني",
@@ -2711,6 +2782,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-72",
+            "page": "97",
             "unit": "الفصل السادس: أعداد أكبر من ١٠٠",
             "lesson": "تدريبات: مقارنة الأعداد والجمع الذهني",
             "topic": "جمع ذهني",
@@ -2727,6 +2799,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-73",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2743,6 +2816,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-74",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2759,6 +2833,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-75",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2775,6 +2850,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-76",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2791,6 +2867,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-77",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2807,6 +2884,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-78",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2823,6 +2901,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-79",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2839,6 +2918,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-80",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2855,6 +2935,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-81",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2871,6 +2952,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-82",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2887,6 +2969,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-83",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2903,6 +2986,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-84",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2919,6 +3003,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-85",
+            "page": "103",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: اللتر والديسيلتر",
             "topic": "اللتر والديسيلتر",
@@ -2935,6 +3020,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-86",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -2951,6 +3037,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-87",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -2967,6 +3054,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-88",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -2983,6 +3071,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-89",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -2999,6 +3088,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-90",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -3015,6 +3105,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-91",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -3031,6 +3122,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-92",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -3047,6 +3139,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-93",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -3063,6 +3156,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-94",
+            "page": "105",
             "unit": "الفصل السابع: وحدات السعة",
             "lesson": "تدريبات: المليلتر وتحويلات السعة",
             "topic": "المليلتر",
@@ -3079,6 +3173,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-95",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3095,6 +3190,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-96",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3111,6 +3207,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-97",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3127,6 +3224,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-98",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3143,6 +3241,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-99",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3159,6 +3258,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-100",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3175,6 +3275,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-101",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3191,6 +3292,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-102",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "الجمع الرأسي",
@@ -3207,6 +3309,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-103",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3223,6 +3326,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-104",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3239,6 +3343,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-105",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3255,6 +3360,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-106",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3271,6 +3377,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-107",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3287,6 +3394,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-108",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3303,6 +3411,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-109",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3319,6 +3428,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-110",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3335,6 +3445,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-111",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3351,6 +3462,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-112",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "الطرح الرأسي",
@@ -3367,6 +3479,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-113",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "مسألة",
@@ -3383,6 +3496,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-114",
+            "page": "109",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الجمع بالطريقة الرأسية مع النقل",
             "topic": "مسألة",
@@ -3399,6 +3513,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-115",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "مسألة",
@@ -3415,6 +3530,7 @@ export const bank: Bank = {
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-116",
+            "page": "111",
             "unit": "الفصل الثامن: الجمع والطرح الرأسي",
             "lesson": "تدريبات: الطرح بالطريقة الرأسية مع الاستلاف",
             "topic": "مسألة",
@@ -4147,7 +4263,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٢ ديسيلتر = ٢٠٠ مليلتر، و٢٠٠ + ٣٠ = ٢٣٠ مليلترًا.",
-            "page": "104"
+            "page": "105"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-120",
@@ -4675,7 +4791,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ + ٤ = ١٢ نكتب ٢ ونحمل ١، و٥ + ٣ + ١ = ٩، و٨ تبقى ٨، فالناتج ٨٩٢.",
-            "page": "115"
+            "page": "117"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-10",
@@ -4691,7 +4807,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٣ أصغر من ٥ فنستلف من العشرات: ١٣ − ٥ = ٨، و٣ − ٧ لا يمكن فنستلف من المئات، فيكون الناتج ٦٨.",
-            "page": "115"
+            "page": "117"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-11",
@@ -4707,7 +4823,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٩ + ٤ = ١٣ نكتب ٣ ونحمل ١، و٣ + ١ + ١ = ٥، فالناتج ٤٥٣.",
-            "page": "115"
+            "page": "117"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-12",
@@ -4723,7 +4839,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٢ أصغر من ٧ فنستلف من العشرات: ١٢ − ٧ = ٥، والعشرات تصبح ٥، فالناتج ٥٥٥.",
-            "page": "115"
+            "page": "117"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-13",
@@ -4739,7 +4855,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٤ + ٨ = ١٢ نكتب ٢ ونحمل ١، و٥ + ٣ + ١ = ٩، فالناتج ٢٩٢ كتابًا.",
-            "page": "115"
+            "page": "117"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-14",
@@ -4755,7 +4871,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ أصغر من ٦ فنستلف من العشرات، فيكون ١١ − ٦ = ٥ والعشرات تصبح ٠، فالناتج ٩٠٥.",
-            "page": "115"
+            "page": "117"
         },
         {
             "id": "math2-t1-concepts-u8-u8-concepts-15",
@@ -4771,7 +4887,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "١ + ٩ = ١٠ نكتب ٠ ونحمل ١، و٠ + ٢ + ١ = ٣، فالناتج ٤٣٠.",
-            "page": "115"
+            "page": "117"
         },
         {
             "id": "math2-t1-concepts-u9-u9-concepts-9",
@@ -4979,7 +5095,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ + ٥ = ١١ نكتب ١ وننقل ١، و٧ + ١ + ١ = ٩، فالناتج ٩١.",
-            "page": "24"
+            "page": "109"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-126",
@@ -4995,7 +5111,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ + ٧ = ١٥ نكتب ٥ وننقل ١، و٥ + ٢ + ١ = ٨، فالناتج ٨٥.",
-            "page": "24"
+            "page": "109"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-127",
@@ -5011,7 +5127,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ + ٧ = ١٣ نكتب ٣ وننقل ١، و٣ + ١ + ١ = ٥، فالناتج ٥٣.",
-            "page": "24"
+            "page": "109"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-128",
@@ -5027,7 +5143,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٤ + ٩ = ١٣ نكتب ٣ وننقل ١، و٨ + ٣ + ١ = ١٢، فالناتج ١٢٣.",
-            "page": "25"
+            "page": "109"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-129",
@@ -5043,7 +5159,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "إذا كان مجموع الآحاد ١٠ أو أكثر نكتب الآحاد وننقل ١ إلى خانة العشرات، فيكون الناتج ٧٢.",
-            "page": "24"
+            "page": "109"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-130",
@@ -5059,7 +5175,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "الرقم ٧ في خانة المئات، فقيمته ٧٠٠.",
-            "page": "71"
+            "page": "75"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-131",
@@ -5075,7 +5191,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٦ عشرات + ٩ عشرات = ١٥ عشرة، أي ١٥٠.",
-            "page": "91"
+            "page": "97"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-132",
@@ -5091,7 +5207,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧ عشرات + ٥ عشرات = ١٢ عشرة، أي ١٢٠.",
-            "page": "91"
+            "page": "97"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-133",
@@ -5123,7 +5239,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٥ مئات − ٢ مئات = ٣ مئات، أي ٣٠٠.",
-            "page": "91"
+            "page": "97"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-135",
@@ -5140,7 +5256,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٨ لا تُطرح من ٢، فنستلف ١ عشرة فتصبح ١٢ آحادًا: ١٢ − ٧ = ٥، ثم ٥ − ٣ = ٢، فيكون الناتج ٢٥.",
-            "page": "41"
+            "page": "111"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-136",
@@ -5157,7 +5273,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نأخذ ١ من العشرات لتصبح ١٦ آحادًا، ثم ١٦ − ٨ = ٨ و٣ − ٢ = ١، فالناتج ١٨.",
-            "page": "40"
+            "page": "111"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-137",
@@ -5174,7 +5290,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "لا نطرح ٨ من ٢، فنستلف: ١٢ − ٨ = ٤، ثم ٦ − ٢ = ٤، فيتبقى ٤٤ قطعة.",
-            "page": "41"
+            "page": "111"
         },
         {
             "id": "math2-t1-practice-restore-u10-practice-138",
@@ -5191,7 +5307,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "كل ١٠ عشرات تكوّن ١٠٠، وعندما نجمع ٦٠ عشرة يصبح العدد ٦٠٠.",
-            "page": "70"
+            "page": "83"
         },
         {
             "id": "math2-t1-139",
@@ -5207,7 +5323,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٠ أصغر من ٧ فنستلف من العشرات: ١٠ − ٧ = ٣، والعشرات تصبح ٤، فالناتج ٤٣.",
-            "page": "44"
+            "page": "111"
         },
         {
             "id": "math2-t1-140",
@@ -5223,7 +5339,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٠ أصغر من ٨ فنستلف من العشرات: ١٠ − ٨ = ٢، و٨ − ٢ = ٦، فالناتج ٦٢.",
-            "page": "45"
+            "page": "111"
         },
         {
             "id": "math2-t1-141",
@@ -5239,7 +5355,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نستلف من العشرات ثم من المئات، فيكون ١٠٠ − ٤ = ٩٦.",
-            "page": "45"
+            "page": "111"
         },
         {
             "id": "math2-t1-142",
@@ -5255,7 +5371,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "٧٣٠ = ٧٣ عشرة، لأن كل عشرة تساوي ١٠.",
-            "page": "89"
+            "page": "83"
         }
     ]
 };
