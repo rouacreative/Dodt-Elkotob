@@ -28,7 +28,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-902",
-            "page": "٧",
+            "page": "٦",
             "unit": "Unit 1: Let's Get Started!",
             "lesson": "Unit 1: Let's Get Started!",
             "topic": "Greetings",
@@ -45,7 +45,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-903",
-            "page": "٧",
+            "page": "٦",
             "unit": "Unit 1: Let's Get Started!",
             "lesson": "Unit 1: Let's Get Started!",
             "topic": "Vocabulary",
@@ -130,7 +130,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-908",
-            "page": "١٠",
+            "page": "٦",
             "unit": "Unit 1: Let's Get Started!",
             "lesson": "Unit 1: Let's Get Started!",
             "topic": "Sentences",
@@ -164,7 +164,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-910",
-            "page": "١٩",
+            "page": "١٨",
             "unit": "Unit 2: Colors, Shapes, and Numbers",
             "lesson": "Unit 2: Colors, Shapes, and Numbers",
             "topic": "Colors and shapes",
@@ -283,7 +283,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-917",
-            "page": "٣٤",
+            "page": "٣٢",
             "unit": "Unit 3: Classroom Actions and Routines",
             "lesson": "Unit 3: Classroom Actions and Routines",
             "topic": "Sentences",
@@ -300,7 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-918",
-            "page": "٣٤",
+            "page": "٣٢",
             "unit": "Unit 3: Classroom Actions and Routines",
             "lesson": "Unit 3: Classroom Actions and Routines",
             "topic": "Sentences",
@@ -402,7 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-924",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 5: My Home",
             "lesson": "Unit 5: My Home",
             "topic": "Prepositions",
@@ -419,7 +419,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-925",
-            "page": "٦٦",
+            "page": "٦٥",
             "unit": "Unit 5: My Home",
             "lesson": "Unit 5: My Home",
             "topic": "Prepositions",
@@ -470,7 +470,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-928",
-            "page": "٨٦",
+            "page": "٨٣",
             "unit": "Unit 6: Rooms at Home",
             "lesson": "Unit 6: Rooms at Home",
             "topic": "Rooms",
@@ -487,7 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-929",
-            "page": "٨٦",
+            "page": "٨٣",
             "unit": "Unit 6: Rooms at Home",
             "lesson": "Unit 6: Rooms at Home",
             "topic": "Rooms",
@@ -504,7 +504,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-930",
-            "page": "٨٦",
+            "page": "٨٣",
             "unit": "Unit 6: Rooms at Home",
             "lesson": "Unit 6: Rooms at Home",
             "topic": "Rooms",
@@ -538,7 +538,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-1",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Sentences",
@@ -572,7 +572,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-3",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -589,7 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-4",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -606,7 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-5",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -623,7 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-6",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -640,7 +640,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-7",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -657,7 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-8",
-            "page": "٤٥",
+            "page": "٤٤",
             "unit": "Review: Units 1, 2, and 3",
             "lesson": "Review: Units 1, 2, and 3",
             "topic": "Spelling",
@@ -912,7 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2r-23",
-            "page": "٩٦",
+            "page": "٩٣",
             "unit": "Review: Units 4, 5, and 6",
             "lesson": "Review: Units 4, 5, and 6",
             "topic": "Rooms",
@@ -1082,7 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2-933",
-            "page": "٧٤",
+            "page": "٦٥",
             "unit": "Unit 5: My Home",
             "lesson": "Unit 5: My Home",
             "topic": "Language in Use",
@@ -1160,7 +1160,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "كلمات الدرس ٢ ص٨: desk, board, chair, window, door, pen, book, notebook, bag. (ص٨)",
-            "page": "8"
+            "page": "6"
         },
         {
             "id": "en2-938",
@@ -1176,7 +1176,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "عنوان الجزء في ص٨: Phonics Focus: Short a sound، والكلمات: cat, hat, fan, man, map, cap. (ص٨)",
-            "page": "8"
+            "page": "6"
         },
         {
             "id": "en2-939",
@@ -1192,7 +1192,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٤ ص٩ يعرض (hot / hat) مع صورة القبعة، والكلمة الصحيحة hat. (ص٩)",
-            "page": "9"
+            "page": "6"
         },
         {
             "id": "en2-940",
@@ -1208,7 +1208,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٥ ص١٠ يطلب ترتيب الكلمات لتكوين جملة، والترتيب الصحيح: This is a desk. (ص١٠)",
-            "page": "10"
+            "page": "6"
         },
         {
             "id": "en2-941",
@@ -1288,7 +1288,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٣ ص١٩: This is an orange triangle، فالصورة مثلث برتقالي. (ص١٩)",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "en2-946",
@@ -1304,7 +1304,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٣ ص١٩: This is a green square، فالمربع أخضر. (ص١٩)",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "en2-947",
@@ -1320,7 +1320,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نشاط ٤ ص١٩: سؤال What color is this? والصورة بقعة زرقاء، فالجواب blue. (ص١٩)",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "en2-948",
@@ -1336,7 +1336,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "نشاط ٤ ص١٩: الشكل الوردي له ثلاثة أضلاع، فالجواب a triangle. (ص١٩)",
-            "page": "19"
+            "page": "18"
         },
         {
             "id": "en2-949",
@@ -1352,7 +1352,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٥ ص٢٠ يطلب ترتيب الكلمات، والجملة الصحيحة: This is a red circle. (ص٢٠)",
-            "page": "20"
+            "page": "18"
         },
         {
             "id": "en2-950",
@@ -1368,7 +1368,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٦ ص٢٠: Color the ball red، أي لَوِّن الكرة بالأحمر. (ص٢٠)",
-            "page": "20"
+            "page": "18"
         },
         {
             "id": "en2-951",
@@ -1464,7 +1464,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "لوحة Daily Schedule في صفحة الوحدة ٣ (ص٣١) فيها Morning Greeting, Circle Time, Snack Time, Story Time. (ص٣١)",
-            "page": "31"
+            "page": "32"
         },
         {
             "id": "en2-957",
@@ -1480,7 +1480,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "قائمة مفردات الوحدة ٣ في صفحة Scope and Sequence (ص٤) فيها: write, draw, read, color, clean, play, sit, stand, raise, open, close, sing. (ص٤)",
-            "page": "4"
+            "page": "32"
         },
         {
             "id": "en2-958",
@@ -1496,7 +1496,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "صفحة Scope and Sequence (ص٤) تعرض للوحدة ٣: I read a book. What do you do? I draw. (ص٤)",
-            "page": "4"
+            "page": "32"
         },
         {
             "id": "en2-959",
@@ -1512,7 +1512,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "من لغة الوحدة ٣ في صفحة Scope and Sequence (ص٤): Stand up. Open your book. (ص٤)",
-            "page": "4"
+            "page": "32"
         },
         {
             "id": "en2-960",
@@ -1528,7 +1528,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "صفحة Scope and Sequence (ص٤): الوحدة ٣ تركز على Initial Consonant Sound مثل sit, clap, draw. (ص٤)",
-            "page": "4"
+            "page": "32"
         },
         {
             "id": "en2-961",
@@ -1544,7 +1544,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "نشاط ٢ ص٤٥ يعطي كلمات (one - big - three)، والجملة الصحيحة: This is a big desk. (ص٤٥)",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "en2-962",
@@ -1560,7 +1560,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "نشاط ٣ ص٤٥: الحروف t c a تكوّن كلمة cat من كلمات الوحدة الأولى. (ص٤٥)",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "en2-963",
@@ -1576,7 +1576,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "نشاط ٣ ص٤٥ فيه ست مجموعات حروف، والحروف d b e تكوّن كلمة bed. (ص٤٥)",
-            "page": "45"
+            "page": "44"
         },
         {
             "id": "en2-964",
@@ -1672,7 +1672,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٥١ في Language in Use: نستخدم my عندما يكون الشيء ملكًا للمتحدث. (ص٥١)",
-            "page": "51"
+            "page": "50"
         },
         {
             "id": "en2-970",
@@ -1688,7 +1688,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥١: نستخدم your للشيء الذي يملكه الشخص الذي تتحدث إليه. (ص٥١)",
-            "page": "51"
+            "page": "50"
         },
         {
             "id": "en2-971",
@@ -1704,7 +1704,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٥١: نضيف 's إلى الاسم لنبيّن الملكية: It's Ahmed's car. (ص٥١)",
-            "page": "51"
+            "page": "50"
         },
         {
             "id": "en2-972",
@@ -1720,7 +1720,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ص٥٢: mom كلمة أخرى تعني mother (الأم). (ص٥٢)",
-            "page": "52"
+            "page": "50"
         },
         {
             "id": "en2-973",
@@ -1736,7 +1736,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٥٤ نشاط ٥: ترتيب الحروف h m r e o t يعطي كلمة mother. (ص٥٤)",
-            "page": "54"
+            "page": "50"
         },
         {
             "id": "en2-974",
@@ -1752,7 +1752,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٥٥ نشاط ٣: في الزوج الأول (red / rose) الكلمة الصحيحة هي rose لأن فيها long o. (ص٥٥)",
-            "page": "55"
+            "page": "50"
         },
         {
             "id": "en2-975",
@@ -1768,7 +1768,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٥٦ نشاط ٥: ترتيب الحروف s e r o يعطي كلمة rose من كلمات long o. (ص٥٦)",
-            "page": "56"
+            "page": "50"
         },
         {
             "id": "en2-976",
@@ -1816,7 +1816,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ص٦٦ في Listening and Speaking: Where is the lamp? It is on the table. (ص٦٦)",
-            "page": "66"
+            "page": "65"
         },
         {
             "id": "en2-979",
@@ -1832,7 +1832,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٦٧ نشاط ٤: الصورة تظهر الكرة أسفل الطاولة، والجملة There is a ball under the table. (ص٦٧)",
-            "page": "67"
+            "page": "65"
         },
         {
             "id": "en2-980",
@@ -1848,7 +1848,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٦٧ نشاط ٤: القطة بجانب البيت، والجملة The cat is next to the house. (ص٦٧)",
-            "page": "67"
+            "page": "65"
         },
         {
             "id": "en2-981",
@@ -1864,7 +1864,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٦٦: The bed is in the bedroom، ونستخدم in مع الغرفة. (ص٦٦)",
-            "page": "66"
+            "page": "65"
         },
         {
             "id": "en2-982",
@@ -1880,7 +1880,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ص٦٨ نشاط ٦: Where is the bed? It is in the bedroom. (ص٦٨)",
-            "page": "68"
+            "page": "65"
         },
         {
             "id": "en2-983",
@@ -1896,7 +1896,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٦٨ نشاط ٥: نأكل في dining room (غرفة الطعام). (ص٦٨)",
-            "page": "68"
+            "page": "65"
         },
         {
             "id": "en2-984",
@@ -1912,7 +1912,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٦٩: kitchen هي المطبخ الذي نطبخ فيه، ووردت في مفردات الغرف. (ص٦٩)",
-            "page": "69"
+            "page": "65"
         },
         {
             "id": "en2-985",
@@ -1928,7 +1928,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٧٠ نشاط ٣: ترتيب الحروف o b h a t m r o يعطي كلمة bathroom أمام صورة الحمام. (ص٧٠)",
-            "page": "70"
+            "page": "65"
         },
         {
             "id": "en2-986",
@@ -1944,7 +1944,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ص٧١: There is a table in my room، نستخدم is مع المفرد. (ص٧١)",
-            "page": "71"
+            "page": "65"
         },
         {
             "id": "en2-987",
@@ -2024,7 +2024,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٨٦: I sleep in my bedroom at night، ننام في غرفة النوم ليلاً. (ص٨٦)",
-            "page": "86"
+            "page": "83"
         },
         {
             "id": "en2-992",
@@ -2040,7 +2040,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٨٦: الجملة هي We cook dinner in the kitchen، أي نطبخ العشاء في المطبخ. (ص٨٦)",
-            "page": "86"
+            "page": "83"
         },
         {
             "id": "en2-993",
@@ -2056,7 +2056,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ص٨٦: We watch TV in the living room، أي غرفة المعيشة هي مكان مشاهدة التلفاز. (ص٨٦)",
-            "page": "86"
+            "page": "83"
         },
         {
             "id": "en2-994",
@@ -2072,7 +2072,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٨٧: السؤال Where do you eat? إجابته I eat in the kitchen، أي آكل في المطبخ. (ص٨٧)",
-            "page": "87"
+            "page": "83"
         },
         {
             "id": "en2-995",
@@ -2088,7 +2088,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٨٧: Where is the bed? إجابتها It is next to the window، السرير بجوار الشباك. (ص٨٧)",
-            "page": "87"
+            "page": "83"
         },
         {
             "id": "en2-996",
@@ -2104,7 +2104,7 @@ export const bank: Bank = {
             ],
             "answer": 3,
             "explain": "ص٨٨: مع الجمع three bedrooms نستخدم There are، كما في There are three bedrooms. (ص٨٨)",
-            "page": "88"
+            "page": "83"
         },
         {
             "id": "en2-997",
@@ -2120,7 +2120,7 @@ export const bank: Bank = {
             ],
             "answer": 2,
             "explain": "ص٨٨: The flowers are in the garden، نستخدم in للدلالة على المكان المغلق مثل الحديقة. (ص٨٨)",
-            "page": "88"
+            "page": "83"
         },
         {
             "id": "en2-998",
@@ -2136,7 +2136,7 @@ export const bank: Bank = {
             ],
             "answer": 1,
             "explain": "ص٨٨: The bed is next to the window، next to تعني بجوار. (ص٨٨)",
-            "page": "88"
+            "page": "83"
         },
         {
             "id": "en2-999",
@@ -2152,7 +2152,7 @@ export const bank: Bank = {
             ],
             "answer": 0,
             "explain": "ص٨٩: beach تنتهي بصوت ch، أما cheese وchicken وchin فصوت ch في أولها. (ص٨٩)",
-            "page": "89"
+            "page": "83"
         }
     ]
 };
