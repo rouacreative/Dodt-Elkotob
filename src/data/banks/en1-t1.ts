@@ -8,6 +8,9 @@ export const bank: Bank = {
     "term": "الترم الأول",
     "unit": "Unit 1: Welcome to My School + Unit 2: The Garden of Colors and Shapes + Unit 3: I Love My Family + Unit 4: My Body and Senses + Unit 5: On the Farm + Unit 6: Animals Around Me",
     "note": "أسئلة من إعداد دودة الكتب على كتاب اللغة الإنجليزية (الصف الأول الابتدائي) — الترم الأول. الصفحات: ص٨–ص٦٣ و ص٨٥ و ص٩٤ و ص١٠٤–١١٤ (حسب أرقام صفحات الكتاب؛ نص الكتاب مقروء جزئياً وتحققت من الأجزاء المذكورة فقط. الإزاحة صفر: رقم صفحة الملف = الصفحة المطبوعة، اتأكدت من التذييل بصور الصفحات (ملف ٩ بيطبع ٩، و١٥←١٥، و٣٢←٣٢، و١١٥←١١٥)، وكل أرقام الصفحات المذكورة هنا هي أرقام الملف نفسه. كلمات دروس الصوتيات اتأكدت من الكتاب: Tt (tomato، tiger، table، tree) ص١٥، Ii (in، ill، insect، ink) ص٢١، Ss (sun، star، snake، spoon، spider) ص٣١–٣٣، Aa (ant، axe، arrow، apple) ص٣٨، Nn (nurse، nail، nose، neck، net) ص٤٧، Pp (panda، pencil، parrot، pizza، potato) ص٤٩، Hh (hair، hat، hands، horse، house) ص٥٦، Dd (door، doll، dog، duck، drum) ص٥٨. الإجابات والشروح من إعداد دودة الكتب وليست منشورة من الوزارة. أسئلة/دروس متخطّاة: الوحدة الرابعة (جسمي وحواسي): صفحاتها صور بلا نص مقروء. | دروس الوحدتين الخامسة والسادسة غير المذكورة: صور بلا نص مقروء. | أسئلة التطابق وتتبع الحروف: تعتمد على الصور فلم تدخل.",
+    "units": [
+        { "unit": "Unit 4: My Body and Senses", "official": "Unit 4: My Body and My Senses" }
+    ],
     "questions": [
         {
             "id": "en1-901",
