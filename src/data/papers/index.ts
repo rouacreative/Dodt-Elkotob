@@ -695,6 +695,14 @@ const RAW: ModelPaper[] = [
     p541,
     p542,
     p543,
+    p544,
+    p545,
+    p546,
+    p547,
+    p548,
+    p549,
+    p550,
+    p551,
 ];
 
 import { paper as p257 } from './prep-3--arabic--spec-paper-2';
@@ -864,6 +872,14 @@ import { paper as p540, images as i540 } from './primary-3--english--spec-paper-
 import { paper as p541, images as i541 } from './primary-4--english--spec-paper-3';
 import { paper as p542, images as i542 } from './primary-5--english--spec-paper-3';
 import { paper as p543, images as i543 } from './primary-6--english--spec-paper-3';
+import { paper as p544 } from './sec-3--statistics--spec-paper-3';
+import { paper as p545 } from './sec-3--biology--spec-paper-3';
+import { paper as p546 } from './sec-3--chemistry--spec-paper-3';
+import { paper as p547 } from './sec-3--physics--spec-paper-3';
+import { paper as p548, images as i548 } from './sec-3--arabic--spec-paper-3';
+import { paper as p549, images as i549 } from './sec-3--history--spec-paper-3';
+import { paper as p550, images as i550 } from './sec-3--geography--spec-paper-2';
+import { paper as p551, images as i551 } from './sec-3--geography--spec-paper-3';
 export const MODEL_IMAGES: Record<string, string> = {
     ...i0,
     ...i1,
@@ -904,6 +920,10 @@ export const MODEL_IMAGES: Record<string, string> = {
     ...i527,
     ...i530,
     ...i531,
+    ...i548,
+    ...i549,
+    ...i550,
+    ...i551,
     ...i532,
     ...i533,
     ...i534,
