@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T09:03:11.362Z",
+  "generatedAt": "2026-12-09T09:04:28.857Z",
   "totals": {
     "curriculumBanks": 147,
     "curriculumQuestions": 50972,
     "predictionBanks": 19,
     "trainingBanks": 12,
-    "trainingQuestions": 10529
+    "trainingQuestions": 10593
   },
   "grades": [
     {
@@ -760,13 +760,10 @@
   "training": [
     {
       "bankId": "ar3s-t1",
-      "questions": 1964,
+      "questions": 2028,
       "lessonsInBank": 78,
-      "lessonsWithTraining": 46,
+      "lessonsWithTraining": 49,
       "missingLessons": [
-        "مضمون القصة والوحدة الوطنية",
-        "مشاهد إمبابة والمدفع والكنيسة",
-        "المفارقة بين الماضي والحاضر",
         "تعريف المسرحية ووحدتها",
         "هيكل المسرحية وأسس بنائها",
         "اتجاهات المسرحية المصرية الحديثة",
