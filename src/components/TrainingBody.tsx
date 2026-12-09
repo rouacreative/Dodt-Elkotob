@@ -19,7 +19,7 @@ export function TrainingBody({ q, value, showResult, onAnswer }: {
     const [order, setOrder] = useState<number[]>([]);
 
     // ترتيب مخلوط ثابت للطرف الأيمن في المطابقة ولعناصر الترتيب
-    const rights = useMemo(() => (payload && payload.type === 'match' ? stableShuffle(payload.pairs.map((p) => p[1]), q.id) : []), [payload, q.id]);
+    const rights = useMemo(() => (payload && payload.type === 'match' ? stableShuffle(Array.from(new Set(payload.pairs.map((p) => p[1]))), q.id) : []), [payload, q.id]);
     const shuffled = useMemo(() => (payload && payload.type === 'order' ? stableShuffle(payload.items.map((_, i) => i), q.id) : []), [payload, q.id]);
     useEffect(() => { setOrder(shuffled); }, [shuffled]);
     useEffect(() => {
