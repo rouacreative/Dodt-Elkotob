@@ -55,8 +55,9 @@ function lessonIndex(bank) {
 }
 
 const TYPES = new Set(['mcq', 'tf', 'fill', 'match', 'order']);
-// أسماء بديلة بنقبلها ونطبّعها للأسماء الأساسية (الوكلاء بيسمّوها بأشكال مختلفة)
-const TYPE_ALIASES = { true_false: 'tf', truefalse: 'tf', boolean: 'tf', fill_blank: 'fill', fillblank: 'fill', blank: 'fill', matching: 'match', pairs: 'match', ordering: 'order', sort: 'order' };
+// مفيش أسماء بديلة: الأنواع الخمسة الرسمية بس (mcq, tf, fill, match, order).
+// أي اسم تاني بيترفض بدل ما يتطبّع بصمت.
+const TYPE_ALIASES = {};
 const normalizeType = (t) => { const v = String(t || 'mcq').trim().toLowerCase().replace(/[ -]/g, '_'); return TYPE_ALIASES[v] || v; };
 const isFilled = (v) => typeof v === 'string' && v.trim() !== '';
 // مقارنة أرقام الصفحات بغض النظر عن شكل الأرقام (٤٧ = 47)
