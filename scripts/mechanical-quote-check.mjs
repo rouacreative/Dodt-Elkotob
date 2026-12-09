@@ -75,6 +75,13 @@ function fuzzyIn(w, text) {
     return false;
 }
 
+// مرشحين اتقروا بالعين على الصفحة وطلعوا سليمين (الكلمة موجودة في الكتاب بصيغة تانية
+// أو غلط OCR). دول مابيتعرضوش كمرشحين تاني.
+const RESOLVED = new Set([
+    'ar3s-94', 'ar3s-1294', 'ar3s-117', 'ar3s-119', 'ar3s-154', 'ar3s-1279',
+    'ar3s-1182', 'ar3s-1184', 'ar3s-1196', 'ar3s-1197', 'ar3s-1198',
+]);
+
 const bank = load(path.join(root, 'src/data/banks', BANK_ID + '.ts')).bank;
 const pages = new Map();
 function pageText(p) {
@@ -112,6 +119,7 @@ for (const q of bank.questions) {
         const words = nq.split(' ').filter((w) => w.length >= 3);
         const missing = words.filter((w) => !text.includes(w) && !fuzzyIn(w, text));
         if (!missing.length) continue; // الكلمات موجودة بس مش ورا بعض (ترتيب سطور OCR)
+        if (RESOLVED.has(q.id)) continue;
         row.candidates += 1;
         candQ += 1;
         candidates.push({ id: q.id, lesson: row.lesson, page, quote, missing });
