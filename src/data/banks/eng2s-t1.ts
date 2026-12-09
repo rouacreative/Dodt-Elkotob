@@ -215,7 +215,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-913",
-            "page": "٤٢",
+            "page": "٤١",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
             "topic": "Vocabulary",
@@ -232,7 +232,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-914",
-            "page": "٤٢",
+            "page": "٤١",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
             "topic": "Vocabulary",
@@ -249,7 +249,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-915",
-            "page": "٤٢",
+            "page": "٤١",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٤١–٤٢",
             "topic": "Vocabulary",
@@ -283,7 +283,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-917",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -300,7 +300,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-918",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -317,7 +317,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-919",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -334,7 +334,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-920",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -351,7 +351,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-921",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -368,7 +368,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-922",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -385,7 +385,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-923",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -402,7 +402,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-924",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -487,7 +487,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-929",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -589,7 +589,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-905",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -606,7 +606,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-906",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -623,7 +623,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-907",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -640,7 +640,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-908",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -657,7 +657,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-909",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -674,7 +674,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-910",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -691,7 +691,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-911",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -708,7 +708,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-912",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -725,7 +725,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-913",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -742,7 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-914",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -759,7 +759,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-915",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -776,7 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-916",
-            "page": "٨٥",
+            "page": "٨٤",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "أولًا: المفردات (Vocabulary) — ص٨٣–٨٤",
             "topic": "Vocabulary",
@@ -861,7 +861,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-921",
-            "page": "٨٦",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -878,7 +878,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-922",
-            "page": "٨٦",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -895,7 +895,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-923",
-            "page": "٨٦",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -912,7 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-924",
-            "page": "٨٦",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -929,7 +929,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-925",
-            "page": "٨٦",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -963,7 +963,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-927",
-            "page": "٨٧",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -980,7 +980,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-928",
-            "page": "٨٧",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -1031,7 +1031,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-931",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -1048,7 +1048,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-932",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -1065,7 +1065,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-933",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1082,7 +1082,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-934",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1099,7 +1099,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-935",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1116,7 +1116,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-936",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1133,7 +1133,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-937",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1150,7 +1150,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-938",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1167,7 +1167,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-939",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1184,7 +1184,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-940",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -1252,7 +1252,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-903",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Reading",
@@ -1303,7 +1303,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-906",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Reading",
@@ -1320,7 +1320,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-907",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Reading",
@@ -1337,7 +1337,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-908",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Vocabulary",
@@ -1354,7 +1354,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-909",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Vocabulary",
@@ -1371,7 +1371,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-910",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Vocabulary",
@@ -1541,7 +1541,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-920",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -1558,7 +1558,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-921",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -1575,7 +1575,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-922",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -1592,7 +1592,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-923",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -1626,7 +1626,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-925",
-            "page": "١٥",
+            "page": "١٤",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
             "topic": "Reading",
@@ -1711,7 +1711,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-930",
-            "page": "١٥",
+            "page": "١٤",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
             "topic": "Reading",
@@ -1796,7 +1796,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-935",
-            "page": "١٥",
+            "page": "١٦",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
             "topic": "Writing",
@@ -1813,7 +1813,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-936",
-            "page": "١٥",
+            "page": "١٦",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
             "topic": "Writing",
@@ -1830,7 +1830,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-901",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Reading",
@@ -1881,7 +1881,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-904",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Reading",
@@ -1915,7 +1915,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-906",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Reading",
@@ -1966,7 +1966,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-909",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Vocabulary",
@@ -1983,7 +1983,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-910",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Vocabulary",
@@ -2000,7 +2000,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-911",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Vocabulary",
@@ -2136,7 +2136,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-919",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
             "topic": "Grammar",
@@ -2153,7 +2153,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-920",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
             "topic": "Grammar",
@@ -2170,7 +2170,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-921",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
             "topic": "Grammar",
@@ -2187,7 +2187,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-922",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
             "topic": "Grammar",
@@ -2272,7 +2272,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-927",
-            "page": "٢٧",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Reading",
@@ -2289,7 +2289,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-928",
-            "page": "٢٧",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Reading",
@@ -2323,7 +2323,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-930",
-            "page": "٢٧",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Reading",
@@ -2340,7 +2340,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-931",
-            "page": "٢٧",
+            "page": "٢٦",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الرابع: Small Places, Big Impact! — ص٢٦–٢٧",
             "topic": "Reading",
@@ -2442,7 +2442,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-937",
-            "page": "٢٩",
+            "page": "٢٨",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
             "topic": "Writing",
@@ -2493,7 +2493,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-902",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Reading",
@@ -2510,7 +2510,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-903",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Reading",
@@ -2527,7 +2527,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-904",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Reading",
@@ -2561,7 +2561,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-906",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Vocabulary",
@@ -2578,7 +2578,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-907",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Vocabulary",
@@ -2595,7 +2595,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-908",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Vocabulary",
@@ -2646,7 +2646,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-911",
-            "page": "٣٢",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Vocabulary",
@@ -2697,7 +2697,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-914",
-            "page": "٣٣",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Reading",
@@ -2833,7 +2833,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-922",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Reading",
@@ -2850,7 +2850,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-923",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Reading",
@@ -2867,7 +2867,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-924",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Reading",
@@ -2884,7 +2884,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-925",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Reading",
@@ -3020,7 +3020,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-933",
-            "page": "٤٠",
+            "page": "٣٩",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
             "topic": "Writing",
@@ -3037,7 +3037,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-934",
-            "page": "٤٠",
+            "page": "٣٩",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
             "topic": "Writing",
@@ -3105,7 +3105,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-904",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Reading",
@@ -3139,7 +3139,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-906",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Reading",
@@ -3156,7 +3156,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-907",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Vocabulary",
@@ -3173,7 +3173,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-908",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Vocabulary",
@@ -3190,7 +3190,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-909",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Vocabulary",
@@ -3207,7 +3207,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-910",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Vocabulary",
@@ -3241,7 +3241,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-912",
-            "page": "٥٣",
+            "page": "٥٢",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
             "topic": "Listening",
@@ -3275,7 +3275,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-914",
-            "page": "٥٣",
+            "page": "٥٢",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
             "topic": "Listening",
@@ -3479,7 +3479,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-926",
-            "page": "٥٦",
+            "page": "٥٥",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
             "topic": "Reading",
@@ -3513,7 +3513,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-928",
-            "page": "٥٦",
+            "page": "٥٥",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
             "topic": "Reading",
@@ -3615,7 +3615,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-934",
-            "page": "٥٨",
+            "page": "٥٧",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
             "topic": "Writing",
@@ -3683,7 +3683,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-904",
-            "page": "٦٣",
+            "page": "٦٢",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
             "topic": "Reading",
@@ -3751,7 +3751,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-908",
-            "page": "٦٣",
+            "page": "٦٢",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
             "topic": "Vocabulary",
@@ -3768,7 +3768,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-909",
-            "page": "٦٣",
+            "page": "٦٢",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
             "topic": "Vocabulary",
@@ -3785,7 +3785,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-910",
-            "page": "٦٣",
+            "page": "٦٢",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
             "topic": "Vocabulary",
@@ -3802,7 +3802,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-911",
-            "page": "٦٣",
+            "page": "٦٢",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
             "topic": "Vocabulary",
@@ -3904,7 +3904,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-917",
-            "page": "٦٥",
+            "page": "٦٤",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
             "topic": "Listening",
@@ -4006,7 +4006,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-923",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -4023,7 +4023,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-924",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -4040,7 +4040,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-925",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -4057,7 +4057,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-926",
-            "page": "٦٩",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Reading",
@@ -4074,7 +4074,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-927",
-            "page": "٦٩",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Reading",
@@ -4125,7 +4125,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-930",
-            "page": "٦٩",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Reading",
@@ -4142,7 +4142,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-931",
-            "page": "٦٩",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Reading",
@@ -4159,7 +4159,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-932",
-            "page": "٦٦",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Reading",
@@ -4278,7 +4278,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-903",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Reading",
@@ -4312,7 +4312,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-905",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Reading",
@@ -4329,7 +4329,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-906",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Reading",
@@ -4363,7 +4363,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-908",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Reading",
@@ -4380,7 +4380,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-909",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Vocabulary",
@@ -4397,7 +4397,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-910",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Vocabulary",
@@ -4414,7 +4414,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-911",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Vocabulary",
@@ -4635,7 +4635,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-924",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -4652,7 +4652,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-925",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -4669,7 +4669,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-926",
-            "page": "٨٠",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -4686,7 +4686,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-927",
-            "page": "٧٧",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -4703,7 +4703,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-928",
-            "page": "٨٠",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -4720,7 +4720,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-929",
-            "page": "٨٠",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -4754,7 +4754,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-931",
-            "page": "٨١",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -4771,7 +4771,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-932",
-            "page": "٨٠",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -4958,7 +4958,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-940",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Vocabulary",
@@ -4975,7 +4975,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-941",
-            "page": "٩",
+            "page": "٨",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الأول: Egypt: Gateway to Africa (reading) — ص٨–٩",
             "topic": "Vocabulary",
@@ -5026,7 +5026,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-944",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -5043,7 +5043,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-945",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -5060,7 +5060,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-946",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -5077,7 +5077,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-947",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -5094,7 +5094,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-948",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -5111,7 +5111,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-949",
-            "page": "١٣",
+            "page": "١٢",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثالث: Egypt and Africa — Present Continuous Active and Passive — ص١٢–١٣",
             "topic": "Grammar",
@@ -5179,7 +5179,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-953",
-            "page": "١٥",
+            "page": "١٤",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
             "topic": "Vocabulary",
@@ -5196,7 +5196,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-954",
-            "page": "١٥",
+            "page": "١٤",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
             "topic": "Vocabulary",
@@ -5230,7 +5230,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-956",
-            "page": "١٥",
+            "page": "١٤",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
             "topic": "Reading",
@@ -5247,7 +5247,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-957",
-            "page": "١٥",
+            "page": "١٤",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الرابع: Success Stories in African Partnership — ص١٤–١٥",
             "topic": "Reading",
@@ -5315,7 +5315,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-961",
-            "page": "١٧",
+            "page": "١٦",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
             "topic": "Writing",
@@ -5332,7 +5332,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-962",
-            "page": "١٧",
+            "page": "١٦",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
             "topic": "Writing",
@@ -5349,7 +5349,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-963",
-            "page": "١٧",
+            "page": "١٦",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
             "topic": "Writing",
@@ -5366,7 +5366,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-939",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Vocabulary",
@@ -5383,7 +5383,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-940",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Vocabulary",
@@ -5400,7 +5400,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-941",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Vocabulary",
@@ -5417,7 +5417,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-942",
-            "page": "٢١",
+            "page": "٢٠",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الأول: Inspiring Entrepreneurs (reading) — ص٢٠–٢١",
             "topic": "Vocabulary",
@@ -5502,7 +5502,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-947",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
             "topic": "Grammar",
@@ -5519,7 +5519,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-948",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
             "topic": "Grammar",
@@ -5570,7 +5570,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-951",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثالث: Past Perfect Active and Passive — ص٢٤–٢٥",
             "topic": "Grammar",
@@ -5723,7 +5723,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-960",
-            "page": "٢٩",
+            "page": "٢٨",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
             "topic": "Writing",
@@ -5740,7 +5740,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-961",
-            "page": "٢٩",
+            "page": "٢٨",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الخامس: Business Email — ص٢٨–٢٩",
             "topic": "Writing",
@@ -5859,7 +5859,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-935",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Vocabulary",
@@ -5876,7 +5876,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-936",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Vocabulary",
@@ -5893,7 +5893,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-937",
-            "page": "٥١",
+            "page": "٥٠",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الأول: A Call for Adaptation (reading) — ص٥٠–٥١",
             "topic": "Vocabulary",
@@ -5944,7 +5944,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-940",
-            "page": "٥٣",
+            "page": "٥٢",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
             "topic": "Listening",
@@ -5961,7 +5961,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-941",
-            "page": "٥٣",
+            "page": "٥٢",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
             "topic": "Listening",
@@ -5978,7 +5978,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-942",
-            "page": "٥٣",
+            "page": "٥٢",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
             "topic": "Listening",
@@ -6216,7 +6216,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-956",
-            "page": "٥٦",
+            "page": "٥٥",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
             "topic": "Reading",
@@ -6233,7 +6233,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-957",
-            "page": "٥٦",
+            "page": "٥٥",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
             "topic": "Reading",
@@ -6250,7 +6250,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-958",
-            "page": "٥٦",
+            "page": "٥٥",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الرابع: Learning from the Past — ص٥٥–٥٦",
             "topic": "Reading",
@@ -6267,7 +6267,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-959",
-            "page": "٥٨",
+            "page": "٥٧",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
             "topic": "Writing",
@@ -6284,7 +6284,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-960",
-            "page": "٥٨",
+            "page": "٥٧",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
             "topic": "Writing",
@@ -6301,7 +6301,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-961",
-            "page": "٥٨",
+            "page": "٥٧",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
             "topic": "Writing",
@@ -6318,7 +6318,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-962",
-            "page": "٥٨",
+            "page": "٥٧",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
             "topic": "Writing",
@@ -6335,7 +6335,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-963",
-            "page": "٥٨",
+            "page": "٥٧",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
             "topic": "Writing",
@@ -6420,7 +6420,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-968",
-            "page": "٥٨",
+            "page": "٥٧",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الخامس: Reporting Disasters — Formal Report — ص٥٧–٥٨",
             "topic": "Writing",
@@ -6437,7 +6437,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-937",
-            "page": "٦٣",
+            "page": "٦٢",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
             "topic": "Vocabulary",
@@ -6454,7 +6454,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-938",
-            "page": "٦٣",
+            "page": "٦٢",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الأول: The Anatomy of Fake News — ص٦١–٦٢",
             "topic": "Vocabulary",
@@ -6556,7 +6556,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-944",
-            "page": "٦٥",
+            "page": "٦٤",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
             "topic": "Listening",
@@ -6573,7 +6573,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-945",
-            "page": "٦٥",
+            "page": "٦٤",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
             "topic": "Listening",
@@ -6590,7 +6590,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-946",
-            "page": "٦٥",
+            "page": "٦٤",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
             "topic": "Listening",
@@ -6607,7 +6607,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-947",
-            "page": "٦٥",
+            "page": "٦٤",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
             "topic": "Listening",
@@ -6624,7 +6624,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-948",
-            "page": "٦٥",
+            "page": "٦٤",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
             "topic": "Listening",
@@ -6641,7 +6641,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-949",
-            "page": "٦٥",
+            "page": "٦٤",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثاني: Radio Debate on Content Moderation — ص٦٣–٦٤",
             "topic": "Listening",
@@ -6658,7 +6658,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-950",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -6675,7 +6675,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-951",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -6692,7 +6692,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-952",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -6709,7 +6709,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-953",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -6726,7 +6726,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-954",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -6743,7 +6743,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-955",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -6760,7 +6760,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-956",
-            "page": "٦٧",
+            "page": "٦٦",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الثالث: Tag Questions — ص٦٥–٦٦",
             "topic": "Grammar",
@@ -6896,7 +6896,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-964",
-            "page": "٦٩",
+            "page": "٦٨",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الرابع: The Puppet Masters — ص٦٧–٦٨",
             "topic": "Reading",
@@ -6930,7 +6930,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-966",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -6947,7 +6947,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-967",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -6964,7 +6964,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-968",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -6981,7 +6981,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-969",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -6998,7 +6998,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-970",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -7015,7 +7015,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-971",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -7032,7 +7032,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-972",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -7049,7 +7049,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su5-973",
-            "page": "٧١",
+            "page": "٧٠",
             "unit": "الوحدة الخامسة: Media Manipulation",
             "lesson": "الدرس الخامس: Opinion Essay — ص٦٩–٧٠",
             "topic": "Writing",
@@ -7100,7 +7100,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-940",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Vocabulary",
@@ -7117,7 +7117,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-941",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Vocabulary",
@@ -7134,7 +7134,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-942",
-            "page": "٧٥",
+            "page": "٧٤",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الأول: Soft Skills VS. Hard Skills (reading) — ص٧٣–٧٤",
             "topic": "Reading",
@@ -7168,7 +7168,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-944",
-            "page": "٧٤",
+            "page": "٧٦",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثاني: Radio Debate on Personal Qualities",
             "topic": "Vocabulary",
@@ -7202,7 +7202,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-946",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -7219,7 +7219,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-947",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -7236,7 +7236,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-948",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -7253,7 +7253,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-949",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -7270,7 +7270,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-950",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -7287,7 +7287,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-951",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -7304,7 +7304,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-952",
-            "page": "٧٨",
+            "page": "٧٧",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الثالث: Defining and Non-defining Relative Clauses — ص٧٦–٧٧",
             "topic": "Grammar",
@@ -7372,7 +7372,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-956",
-            "page": "٨١",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -7389,7 +7389,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-957",
-            "page": "٨١",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -7406,7 +7406,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-958",
-            "page": "٨١",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -7423,7 +7423,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su6-959",
-            "page": "٨٠",
+            "page": "٧٩",
             "unit": "الوحدة السادسة: Soft Skills Vs. Hard Skills",
             "lesson": "الدرس الرابع: Hard Skills vs. Soft Skills: Finding the Balance — ص٧٨–٨٠",
             "topic": "Reading",
@@ -7593,7 +7593,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-935",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Vocabulary",
@@ -7610,7 +7610,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-936",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Vocabulary",
@@ -7627,7 +7627,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-937",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Reading",
@@ -7644,7 +7644,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-938",
-            "page": "٣٣",
+            "page": "٣٢",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الأول: Egypt Vision ٢٠٣٠ (reading) — ص٣٢–٣٣",
             "topic": "Reading",
@@ -7763,7 +7763,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-945",
-            "page": "٣٥",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Listening",
@@ -7780,7 +7780,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-946",
-            "page": "٣٥",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Listening",
@@ -7797,7 +7797,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-947",
-            "page": "٣٥",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Listening",
@@ -7814,7 +7814,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-948",
-            "page": "٣٥",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Listening",
@@ -7831,7 +7831,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-949",
-            "page": "٣٥",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Listening",
@@ -7848,7 +7848,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-950",
-            "page": "٣٥",
+            "page": "٣٤",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الثاني: Egypt's Path to Better Healthcare — ص٣٤–٣٥",
             "topic": "Listening",
@@ -8001,7 +8001,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-959",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Reading",
@@ -8018,7 +8018,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-960",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Reading",
@@ -8035,7 +8035,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-961",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Vocabulary",
@@ -8052,7 +8052,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-962",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Vocabulary",
@@ -8069,7 +8069,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-963",
-            "page": "٣٨",
+            "page": "٣٧",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الرابع: Egypt Education Vision ٢٠٣٠ — ص٣٧–٣٨",
             "topic": "Vocabulary",
@@ -8222,7 +8222,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-972",
-            "page": "٤٠",
+            "page": "٣٩",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
             "topic": "Writing",
@@ -8256,7 +8256,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-974",
-            "page": "٤٠",
+            "page": "٣٩",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
             "topic": "Writing",
@@ -8273,7 +8273,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su3-975",
-            "page": "٤٠",
+            "page": "٣٩",
             "unit": "الوحدة الثالثة: Sustainable Development Goals (SDG)",
             "lesson": "الدرس الخامس: Writing a Blog Post — ص٣٩–٤٠",
             "topic": "Writing",
@@ -8341,7 +8341,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-934",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -8358,7 +8358,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-935",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -8375,7 +8375,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-936",
-            "page": "٤٣",
+            "page": "٤٢",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "ثانيًا: اللغة (Language) — ص٤٢–٤٤",
             "topic": "Grammar",
@@ -8409,7 +8409,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-938",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -8426,7 +8426,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-939",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -8443,7 +8443,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-940",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -8460,7 +8460,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-941",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -8477,7 +8477,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-942",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Vocabulary",
@@ -8528,7 +8528,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-944",
-            "page": "٨٦",
+            "page": "٨٥",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثانيًا: اللغة (Language) — ص٨٤–٨٦",
             "topic": "Grammar",
@@ -8749,7 +8749,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-966",
-            "page": "١٧",
+            "page": "١٦",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الخامس: Essay Writing — ص١٦–١٧",
             "topic": "Writing",
@@ -8970,7 +8970,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-955",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -9021,7 +9021,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-958",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -9055,7 +9055,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-960",
-            "page": "٤٦",
+            "page": "٤٥",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٤٥–٤٧",
             "topic": "Reading",
@@ -9157,7 +9157,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-972",
-            "page": "١١",
+            "page": "١٠",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
             "topic": "Vocabulary",
@@ -9174,7 +9174,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-973",
-            "page": "١١",
+            "page": "١٠",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
             "topic": "Vocabulary",
@@ -9191,7 +9191,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-974",
-            "page": "١١",
+            "page": "١٠",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
             "topic": "Vocabulary",
@@ -9208,7 +9208,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su1-975",
-            "page": "١١",
+            "page": "١٠",
             "unit": "الوحدة الأولى: Egypt-Africa Cooperation",
             "lesson": "الدرس الثاني: Voices from the Partnership (vocabulary) — ص١٠–١١",
             "topic": "Vocabulary",
@@ -9310,7 +9310,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-973",
-            "page": "٢٣",
+            "page": "٢٢",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
             "topic": "Vocabulary",
@@ -9327,7 +9327,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su2-974",
-            "page": "٢٣",
+            "page": "٢٢",
             "unit": "الوحدة الثانية: Startups & Young Entrepreneurs",
             "lesson": "الدرس الثاني: Startup Pitch Competition (vocabulary) — ص٢٢–٢٣",
             "topic": "Vocabulary",
@@ -9361,7 +9361,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-955",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -9463,7 +9463,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-961",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -9480,7 +9480,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-962",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -9497,7 +9497,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-963",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -9514,7 +9514,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-964",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -9531,7 +9531,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-965",
-            "page": "٨٨",
+            "page": "٨٧",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "ثالثًا: الترجمة (Translation) — ص٨٦–٨٧",
             "topic": "Translation",
@@ -9548,7 +9548,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-966",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -9650,7 +9650,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview2-972",
-            "page": "٨٩",
+            "page": "٨٨",
             "unit": "مراجعة ٢: الوحدات ٤–٦",
             "lesson": "رابعًا: فهم المقروء (Reading Comprehension) — ص٨٧–٨٩",
             "topic": "Reading",
@@ -9837,7 +9837,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2su4-975",
-            "page": "٥٣",
+            "page": "٥٢",
             "unit": "الوحدة الرابعة: Natural Disasters",
             "lesson": "الدرس الثاني: Emergency Awareness — ص٥٢–٥٣",
             "topic": "Vocabulary",
@@ -10007,7 +10007,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-963",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10024,7 +10024,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-964",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10041,7 +10041,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-965",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10058,7 +10058,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-966",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10075,7 +10075,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-967",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10092,7 +10092,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-968",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10109,7 +10109,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-969",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10160,7 +10160,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-972",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10177,7 +10177,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-973",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10194,7 +10194,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-974",
-            "page": "٤٥",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10211,7 +10211,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2sreview1-975",
-            "page": "٤٧",
+            "page": "٤٦",
             "unit": "مراجعة ١: الوحدات ١–٣",
             "lesson": "خامسًا: الكتابة (Writing) — ص٤٦–٤٧",
             "topic": "Writing",
@@ -10262,7 +10262,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-903",
-            "page": "٥",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10313,7 +10313,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-906",
-            "page": "٦",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10330,7 +10330,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-907",
-            "page": "٣",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10347,7 +10347,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-908",
-            "page": "٣",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10364,7 +10364,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-909",
-            "page": "٣",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10381,7 +10381,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-910",
-            "page": "٣",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10398,7 +10398,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-911",
-            "page": "٣",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10415,7 +10415,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-912",
-            "page": "٣",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10432,7 +10432,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-913",
-            "page": "٤",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10449,7 +10449,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-914",
-            "page": "٤",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10466,7 +10466,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-915",
-            "page": "٥",
+            "page": "٢",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الأول: The Mysterious Gentleman of Savile Row — ص٢–٥",
             "topic": "Reading",
@@ -10517,7 +10517,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-918",
-            "page": "٧",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10534,7 +10534,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-919",
-            "page": "٧",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10551,7 +10551,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-920",
-            "page": "٧",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10568,7 +10568,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-921",
-            "page": "٧",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10585,7 +10585,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-922",
-            "page": "٧",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10602,7 +10602,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-923",
-            "page": "٨",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10619,7 +10619,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-924",
-            "page": "٨",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10636,7 +10636,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-925",
-            "page": "٨",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10653,7 +10653,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-926",
-            "page": "٨",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10670,7 +10670,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-927",
-            "page": "٩",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10687,7 +10687,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-928",
-            "page": "٩",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10704,7 +10704,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-929",
-            "page": "٩",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10721,7 +10721,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-930",
-            "page": "١٠",
+            "page": "٦",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثاني: The Challenge at the Reform Club — ص٦–١٠",
             "topic": "Reading",
@@ -10772,7 +10772,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-933",
-            "page": "٩",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10789,7 +10789,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-934",
-            "page": "١٢",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10806,7 +10806,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-935",
-            "page": "١٢",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10857,7 +10857,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-938",
-            "page": "١٥",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10874,7 +10874,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-939",
-            "page": "١٦",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10891,7 +10891,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-940",
-            "page": "١٥",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10908,7 +10908,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-941",
-            "page": "١٦",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10925,7 +10925,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-942",
-            "page": "١٦",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10942,7 +10942,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-943",
-            "page": "١٦",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10959,7 +10959,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-944",
-            "page": "١٧",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -10976,7 +10976,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-945",
-            "page": "١٣",
+            "page": "١١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الثالث: Across the Mediterranean to Suez — ص١١–١٧",
             "topic": "Reading",
@@ -11044,7 +11044,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-949",
-            "page": "١٩",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11061,7 +11061,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-950",
-            "page": "١٩",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11078,7 +11078,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-951",
-            "page": "١٩",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11095,7 +11095,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-952",
-            "page": "٢٠",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11112,7 +11112,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-953",
-            "page": "٢٠",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11129,7 +11129,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-954",
-            "page": "٢٠",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11146,7 +11146,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-955",
-            "page": "٢١",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11163,7 +11163,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-956",
-            "page": "٢١",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11180,7 +11180,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-957",
-            "page": "١٩",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11197,7 +11197,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-958",
-            "page": "١٩",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11214,7 +11214,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-959",
-            "page": "٢٣",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11231,7 +11231,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-960",
-            "page": "٢٣",
+            "page": "١٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الرابع: The Desert Crossing and Cairo — ص١٨–٢٣",
             "topic": "Reading",
@@ -11248,7 +11248,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-961",
-            "page": "٢٢",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11265,7 +11265,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-962",
-            "page": "٢٢",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11299,7 +11299,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-964",
-            "page": "٢٥",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11316,7 +11316,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-965",
-            "page": "٢٢",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11333,7 +11333,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-966",
-            "page": "٢٦",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11350,7 +11350,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-967",
-            "page": "٢٦",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11367,7 +11367,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-968",
-            "page": "٢٦",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11401,7 +11401,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-970",
-            "page": "٢٧",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11418,7 +11418,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-971",
-            "page": "٢٧",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11435,7 +11435,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-972",
-            "page": "٢٢",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11452,7 +11452,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-973",
-            "page": "٢٨",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11469,7 +11469,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-974",
-            "page": "٢٨",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11486,7 +11486,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-975",
-            "page": "٣٠",
+            "page": "٢٤",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل الخامس: The Indian Ocean and Bombay — ص٢٤–٣٠",
             "topic": "Reading",
@@ -11520,7 +11520,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-977",
-            "page": "٣٢",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11537,7 +11537,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-978",
-            "page": "٣٣",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11554,7 +11554,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-979",
-            "page": "٣٣",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11571,7 +11571,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-980",
-            "page": "٣٤",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11588,7 +11588,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-981",
-            "page": "٣٤",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11605,7 +11605,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-982",
-            "page": "٣٤",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11622,7 +11622,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-983",
-            "page": "٣٤",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11639,7 +11639,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-984",
-            "page": "٣٤",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11656,7 +11656,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-985",
-            "page": "٣٤",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11673,7 +11673,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-986",
-            "page": "٣٥",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11690,7 +11690,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-987",
-            "page": "٣٥",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11707,7 +11707,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-988",
-            "page": "٣٥",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11724,7 +11724,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-989",
-            "page": "٣٦",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11741,7 +11741,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-990",
-            "page": "٢٩",
+            "page": "٣١",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "الفصل السادس: Across India by Rail — ص٣١–٣٧",
             "topic": "Reading",
@@ -11775,7 +11775,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-992",
-            "page": "٤٠",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11792,7 +11792,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-993",
-            "page": "٤٠",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11809,7 +11809,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-994",
-            "page": "٤١",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11826,7 +11826,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-995",
-            "page": "٤١",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11843,7 +11843,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-996",
-            "page": "٤٤",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11860,7 +11860,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-997",
-            "page": "٤٤",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11877,7 +11877,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-998",
-            "page": "٤٤",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11894,7 +11894,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-999",
-            "page": "٤٥",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11911,7 +11911,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1000",
-            "page": "٤٥",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11928,7 +11928,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1001",
-            "page": "٤٦",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11945,7 +11945,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1002",
-            "page": "٤٦",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11962,7 +11962,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1003",
-            "page": "٥٠",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11979,7 +11979,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1004",
-            "page": "٥٠",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -11996,7 +11996,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1005",
-            "page": "٥١",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12013,7 +12013,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1006",
-            "page": "٥٣",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12030,7 +12030,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1007",
-            "page": "٥٧",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12047,7 +12047,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1008",
-            "page": "٥٨",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12064,7 +12064,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1009",
-            "page": "٥٩",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12081,7 +12081,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1010",
-            "page": "٥٩",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12098,7 +12098,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1011",
-            "page": "٦٢",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12115,7 +12115,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1012",
-            "page": "٦٣",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12132,7 +12132,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1013",
-            "page": "٦٤",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12149,7 +12149,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1014",
-            "page": "٦٨",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
@@ -12166,7 +12166,7 @@ export const bank: Bank = {
         },
         {
             "id": "en2snovel-1015",
-            "page": "٧٠",
+            "page": "٣٨",
             "unit": "الرواية: Around the World in Eighty Days",
             "lesson": "أسئلة الفصول (Chapter Questions) — ص٣٨–٧٣",
             "topic": "Reading",
