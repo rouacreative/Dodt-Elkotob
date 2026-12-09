@@ -69,6 +69,12 @@
 | اللغة الإيطالية | `it1s-t1` (٩٠) | حالي | `Italiano_language_Sec1_Tr1.pdf`: Unità 1 «A Parole e lettere» — نفس اسم الوحدة في بنكنا |
 | بنوك التوقعات المقابلة | `sci1s/ar1s/history1s/ict1s/phil1s-t1-pred` | حالي | كلها مبنية على دروس البنوك اللي فوق |
 
+## أولى ثانوي — الرياضيات (من كتاب الوزارة ٢٠٢٦/٢٠٢٧)
+
+| المادة | البنك | الحالة | الدليل |
+|---|---|---|---|
+| الرياضيات | `math1s-t1` (+pred) | حالي | `Mathematics_AR_Tr1_Secondary.pdf` (١٢١ ص، صور بلا طبقة نص، قراءة بالعين): صفحة الوحدة الأولى (ص ٤) «الجبر والعلاقات والدوال / Algebra, Relations and Functions» وفيها الدروس الخمسة بنفس أسماء البنك (١-١ مقدمة عن الأعداد المركبة · ١-٢ تحديد نوع جذري المعادلة التربيعية · ١-٣ العلاقة بين جذري معادلة الدرجة الثانية ومعاملات حدودها · ١-٤ إشارة الدالة · ١-٥ متباينات الدرجة الثانية في مجهول واحد)؛ صفحة الوحدة الثانية (ص ٣٢) «التشابه / Similarity» · صفحة الوحدة الثالثة (ص ٦٢) «الهندسة: نظريات التناسب في المثلث / The Triangle Proportionality Theorem» · صفحة الوحدة الرابعة (ص ٧٨) «حساب المثلثات / Trigonometry» — نفس الوحدات الأربع ونفس ترتيبها، وعناوين الدروس الظاهرة في صفحات الوحدات (منصف الزاوية والأجزاء المتناسبة · الزاوية الموجهة · القياس الستيني والقياس الدائري) مطابقة لدروس البنك |
+
 ## أولى ثانوي — اللغات (من كتب الوزارة ٢٠٢٦/٢٠٢٧)
 
 | المادة | البنك | الحالة | الدليل |
@@ -76,8 +82,8 @@
 | اللغة الفرنسية (لغة أولى) | `fr1s-t1` | حالي | `Premiere_langue_francaise_Sec1_Tr1.pdf` (١٧٠ ص، فيه طبقة نص، «Nouveau Champion 1 — 2026-2027»): TABLEAU DES CONTENUS — Unité 1 Voyager autrement (Voyager autrement, comment ? · Le tourisme : chance ou danger ? · Voyager sans détruire, c'est possible ? · Le voyage de demain ! · Point culture) · Unité 2 Sport et alimentation (Pratiquer un sport · Alimentation et santé · Sport et performance · Équilibre de vie · Point culture) · Unité 3 Mode, identité et consommation (Mode et image de soi · Consommation et argent · Consommer autrement · Choisir son mode de vie) · Unité 4 Art moderne, cinéma et théâtre (L'art moderne et contemporain · Le cinéma · Le théâtre · Créer et diffuser son art) — نفس الوحدات الأربع ونفس الـ٢٠ درس بنفس الأسماء والترتيب |
 | اللغة الفرنسية (لغة ثانية) | `fsl1s-t1` | حالي | `Une_deuxieme_langue_francaise_Sec1_Tr1.pdf` (١٢٦ ص، فيه طبقة نص، «Club@dos plus 1»): Tableau des contenus — Unité 1 Le Club de ma classe (ص ٦–١٩) · 2 Le Club des artistes (٢٠–٣٥) · 3 Le Club des lecteurs (٣٨–٥١) · 4 Le Club des athlètes (٥٢–٦٧)، ونقاط التواصل في كل وحدة هي نفس دروس البنك الاثني عشر (Se présenter · Présenter et identifier ses copains · Parler du caractère · Identifier et décrire des objets · l'âge et la date d'anniversaire · Exprimer ses goûts · Décrire son lycée · l'heure et l'emploi du temps · adjectifs possessifs · Décrire des personnes · la famille · activités et loisirs) |
 | اللغة الألمانية (لغة ثانية) | `de1s-t1` | حالي | `Deutschl_anguage_Sec1_Tr1.pdf` (١١٢ ص، صور بلا طبقة نص، OCR لاتيني من «Inhalt Kursbuch» ص ٥–٦): Lektion 1 Guten Tag. Mein Name ist… · 2 Familie und Freunde · 3 Essen und Trinken · 4 Meine Wohnung — نفس دروس البنك الأربعة بنفس الأسماء والترتيب |
-### لسه ما اتأكدش في أولى ثانوي (٧ بنوك)
-`isl1s-t1` (+pred) · `christ1s-t1` (+pred) · `math1s-t1` (+pred) · `es1s-t1`.
+### لسه ما اتأكدش في أولى ثانوي (٥ بنوك)
+`isl1s-t1` (+pred) · `christ1s-t1` (+pred) · `es1s-t1`.
 الكتب اتحملت في `/tmp/s1/` (الدين الإسلامي `deen_islamy_1sec_t1_t2.pdf` ١١٢ ص · المسيحي `Christian_1sec_t1.pdf` ١٦٠ ص · الرياضيات `Mathematics_AR_Tr1_Secondary.pdf` ١٢١ ص · الإسباني `Espanol_language_Sec1_Tr1.pdf` ٨٠ ص) وكلها صور بلا طبقة نص، فبتتقرا بالعين.
 
 ## الثالث الثانوي (٢٧ بنك)
@@ -202,11 +208,11 @@
 
 | الصف | حالي | قديم | مش متأكد | الإجمالي |
 |---|---|---|---|---|
-| الأول الثانوي | ١٦ | ٠ | ٧ | ٢٣ |
+| الأول الثانوي | ١٨ | ٠ | ٥ | ٢٣ |
 | الثاني الثانوي | ١ | ٣ | ٢١ | ٢٥ |
 | الثالث الثانوي | ٢٧ | ٠ | ٠ | ٢٧ |
 | الأول الإعدادي | ١٤ | ٠ | ٠ | ١٤ |
 | الثاني الإعدادي | ١٧ | ٠ | ٠ | ١٧ |
 | الثالث الإعدادي | ١٩ | ٠ | ١ | ٢٠ |
 | باقي الصفوف | ٠ | ٠ | ٥٦ | ٥٦ |
-| **الإجمالي** | **٩٤** | **٣** | **٨٥** | **١٨٢** |
+| **الإجمالي** | **٩٦** | **٣** | **٨٣** | **١٨٢** |
