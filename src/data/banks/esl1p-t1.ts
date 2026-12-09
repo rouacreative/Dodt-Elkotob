@@ -113,6 +113,7 @@ export const bank: Bank = {
         },
         {
             "id": "esl1p-1007",
+            "page": "6",
             "unit": "Unit 1: About Me",
             "lesson": "Unit 1: About Me",
             "topic": "Unit 1: About Me",
@@ -741,6 +742,7 @@ export const bank: Bank = {
         },
         {
             "id": "esl1p-1044",
+            "page": "17",
             "unit": "Unit 1: About Me",
             "lesson": "Unit 1: About Me",
             "topic": "الصوتيات: صوت /s/",
@@ -774,6 +776,7 @@ export const bank: Bank = {
         },
         {
             "id": "esl1p-1046",
+            "page": "21",
             "unit": "Unit 2: My Family",
             "lesson": "Unit 2: My Family",
             "topic": "قراءة: أسرة شيرين",
@@ -790,6 +793,7 @@ export const bank: Bank = {
         },
         {
             "id": "esl1p-1047",
+            "page": "21",
             "unit": "Unit 2: My Family",
             "lesson": "Unit 2: My Family",
             "topic": "قراءة: أسرة شيرين",
@@ -908,6 +912,7 @@ export const bank: Bank = {
         },
         {
             "id": "esl1p-1054",
+            "page": "34",
             "unit": "Unit 3: In My Classroom",
             "lesson": "Unit 3: In My Classroom",
             "topic": "مفردات: أدوات الفصل",
@@ -1009,6 +1014,7 @@ export const bank: Bank = {
         },
         {
             "id": "esl1p-1060",
+            "page": "49",
             "unit": "Unit 1: About Me",
             "lesson": "Unit 1: About Me",
             "topic": "مراجعة المفردات",
