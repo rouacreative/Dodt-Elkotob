@@ -3292,3 +3292,10 @@ button.bwq-login {
 .tr-order-mv { display: flex; gap: 6px; }
 .tr-arrow { width: 34px; height: 34px; border-radius: 10px; border: 1.5px solid #d8dbe6; background: #fff; font-size: 16px; cursor: pointer; }
 .tr-arrow:disabled { opacity: .35; cursor: default; }
+
+/* المقالي في بنك التدريب: مساحة كتابة ثم إظهار الإجابة النموذجية بعد التسليم */
+.tr-essay { margin: 18px 0; }
+.tr-essay-in { width: 100%; max-width: 720px; padding: 14px 16px; border-radius: 14px; border: 1.5px solid #d8dbe6; font: inherit; font-size: 17px; line-height: 1.9; resize: vertical; }
+.tr-essay-model { margin: 14px auto 0; max-width: 720px; padding: 14px 16px; border-radius: 14px; background: #f6f7fb; border: 1px solid #e3e6ef; text-align: start; }
+.tr-essay-h { margin: 0 0 8px; font-weight: 700; color: #3b3f52; }
+.tr-essay-a { margin: 0; line-height: 2; white-space: pre-wrap; }

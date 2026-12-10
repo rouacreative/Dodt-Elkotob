@@ -68,6 +68,34 @@ export function TrainingBody({ q, value, showResult, onAnswer }: {
         </div>;
     }
 
+    // المقالي: الطالب بيكتب إجابته، وبعد ما يسلّم بتظهر الإجابة النموذجية للمقارنة (مفيش تصحيح آلي).
+    if (payload.type === 'essay') {
+        return <div className="tr-essay">
+            <textarea
+                className="tr-essay-in"
+                dir="rtl"
+                rows={6}
+                value={text}
+                placeholder="اكتب إجابتك هنا…"
+                disabled={showResult}
+                onChange={(e) => setText(e.target.value)}
+            />
+            {showResult
+                ? <div className="tr-essay-model">
+                    <p className="tr-essay-h">الإجابة النموذجية</p>
+                    <p className="tr-essay-a">{payload.modelAnswer}</p>
+                </div>
+                : <div className="tr-fill">
+                    <button
+                        type="button"
+                        className="tr-submit"
+                        disabled={!text.trim()}
+                        onClick={() => onAnswer(text)}
+                    >قارن بالإجابة النموذجية</button>
+                </div>}
+        </div>;
+    }
+
     if (payload.type === 'match') {
         return <div className="tr-match">
             {payload.pairs.map((pair, index) => <div className="tr-match-row" key={index}>

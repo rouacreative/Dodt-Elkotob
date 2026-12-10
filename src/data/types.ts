@@ -55,7 +55,9 @@ export type TrainingPayload =
     | { type: 'tf'; answer: boolean; fix?: string }
     | { type: 'fill'; answer: string; bank?: string[] }
     | { type: 'match'; pairs: [string, string][] }
-    | { type: 'order'; items: string[]; answer: number[] };
+    | { type: 'order'; items: string[]; answer: number[] }
+    // المقالي: الطالب بيكتب إجابته بحرية وبعدها بتظهر الإجابة النموذجية للمقارنة، ومابيتصححش آليًا.
+    | { type: 'essay'; modelAnswer: string };
 
 export type Bank = {
     id: string;

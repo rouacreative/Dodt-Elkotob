@@ -314,11 +314,12 @@ export type BookletPayload =
     | { type: 'tf'; answer: boolean; fix?: string }
     | { type: 'fill'; answer: string; bank?: string[] }
     | { type: 'match'; pairs: [string, string][] }
-    | { type: 'order'; items: string[]; answer: number[] };
+    | { type: 'order'; items: string[]; answer: number[] }
+    | { type: 'essay'; modelAnswer: string };
 
 export type BookletQuestion = {
     text: string;
-    kind?: 'mcq' | 'tf' | 'fill' | 'match' | 'order';
+    kind?: 'mcq' | 'tf' | 'fill' | 'match' | 'order' | 'essay';
     options: string[];
     answer: number;
     payload?: BookletPayload;

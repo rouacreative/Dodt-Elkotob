@@ -3,7 +3,7 @@
 //   node scripts/merge-training.mjs file1.json file2.json            # فحص بس
 //   node scripts/merge-training.mjs --write file1.json file2.json    # فحص + كتابة
 //
-// سؤال التدريب بياخد `type`: mcq | tf | fill | match | order (الغياب = mcq).
+// سؤال التدريب بياخد `type`: mcq | tf | fill | match | order | essay (الغياب = mcq).
 //   mcq:   options[] + answer رقم
 //   tf:    answer boolean + fix اختياري (نص التصحيح)
 //   fill:  answer نص + bank[] اختياري (إجابات بديلة)
@@ -54,7 +54,7 @@ function lessonIndex(bank) {
     return map;
 }
 
-const TYPES = new Set(['mcq', 'tf', 'fill', 'match', 'order']);
+const TYPES = new Set(['mcq', 'tf', 'fill', 'match', 'order', 'essay']);
 // مفيش أسماء بديلة: الأنواع الخمسة الرسمية بس (mcq, tf, fill, match, order).
 // أي اسم تاني بيترفض بدل ما يتطبّع بصمت.
 const TYPE_ALIASES = {};
@@ -94,6 +94,10 @@ function typeProblem(q) {
         }
         return null;
     }
+    if (type === 'essay') {
+        if (!isFilled(q.modelAnswer) || q.modelAnswer.trim().length < 30) return 'المقالي محتاج نموذج إجابة (modelAnswer) كامل';
+        return null;
+    }
     // order
     if (!Array.isArray(q.items) || q.items.length < 2) return 'الترتيب محتاج عنصرين على الأقل';
     if (q.items.some((i) => !isFilled(i))) return 'عنصر فاضي في الترتيب';
@@ -122,6 +126,7 @@ function toInternal(q, bankPage) {
     if (type === 'tf') return { ...noOptions, training: { type: 'tf', answer: q.answer, ...(isFilled(q.fix) ? { fix: q.fix } : {}) } };
     if (type === 'fill') return { ...noOptions, training: { type: 'fill', answer: q.answer, ...(Array.isArray(q.bank) && q.bank.length ? { bank: q.bank } : {}) } };
     if (type === 'match') return { ...noOptions, training: { type: 'match', pairs: q.pairs } };
+    if (type === 'essay') return { ...noOptions, training: { type: 'essay', modelAnswer: String(q.modelAnswer).trim() } };
     return { ...noOptions, training: { type: 'order', items: q.items, answer: q.answer } };
 }
 
@@ -151,7 +156,7 @@ for (const file of files) {
         const questions = (set.questions || []).slice();
         let ok = 0;
         const bad = [];
-        const byType = { mcq: 0, tf: 0, fill: 0, match: 0, order: 0 };
+        const byType = { mcq: 0, tf: 0, fill: 0, match: 0, order: 0, essay: 0 };
         const good = [];
         for (const q of questions) {
             const key = (q.unit || '') + '||' + (q.lesson || '');
@@ -173,7 +178,7 @@ for (const file of files) {
         if (!perBank.has(bankId)) perBank.set(bankId, []);
         perBank.get(bankId).push({ bankId, unit: set.unit || '', questions: good.map((q) => toInternal(q, lessons.get((q.unit || '') + '||' + (q.lesson || '')))) });
         console.log('• ' + bankId + ' / ' + (set.unit || '—') + ': ' + ok + ' سؤال سليم من ' + questions.length
-            + ' (mcq ' + byType.mcq + ' · tf ' + byType.tf + ' · fill ' + byType.fill + ' · match ' + byType.match + ' · order ' + byType.order + ')');
+            + ' (mcq ' + byType.mcq + ' · tf ' + byType.tf + ' · fill ' + byType.fill + ' · match ' + byType.match + ' · order ' + byType.order + ' · essay ' + byType.essay + ')');
     }
 }
 

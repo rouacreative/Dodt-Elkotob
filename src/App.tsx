@@ -25,7 +25,7 @@ import { QuizScreen } from './screens/QuizScreen';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import { Celebration } from './components/ProgressUI';
 import { finishLesson, recordAnswer, type SessionAward } from './lib/progress';
-import { gradeTraining, type TrainingAnswerValue } from './lib/training';
+import { gradeTraining, isScored, type TrainingAnswerValue } from './lib/training';
 import type { Question } from './data/types';
 import {
     examAllPath, homePath, keyFromSlug, legacyPath, lessonPath, paperPath, parsePath, routePath, stageOfYear, stagePath,
@@ -685,6 +685,8 @@ export function App() {
             const tValue = tAnswers[item.id];
             const answered = item.training ? tValue !== undefined : chosenIndex !== undefined;
             if (!answered || recorded.current.has(item.id)) return;
+            // المقالي مالوش تصحيح آلي، فمابيدخلش في حساب الإتقان
+            if (item.training && !isScored(item as Question)) return;
             recorded.current.add(item.id);
             const list = (item as unknown as { answers?: number[] }).answers;
             const mrq = Array.isArray(list) && list.length > 1;

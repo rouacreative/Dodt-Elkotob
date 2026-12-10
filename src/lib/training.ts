@@ -21,7 +21,10 @@ export const normalizeFill = (value: string): string =>
         .trim()
         .toLowerCase();
 
-export const trainingType = (q: Question): 'mcq' | 'tf' | 'fill' | 'match' | 'order' => (q.training ? q.training.type : 'mcq');
+export const trainingType = (q: Question): 'mcq' | 'tf' | 'fill' | 'match' | 'order' | 'essay' => (q.training ? q.training.type : 'mcq');
+
+// المقالي بيتكتب وبيتقارن بنموذج الإجابة، ومابيتصححش آليًا ومابيدخلش في حساب الإتقان.
+export const isScored = (q: Question): boolean => trainingType(q) !== 'essay';
 
 // هل الإجابة صح؟ (المطابقة والترتيب: درجة كاملة أو صفر، مفيش نصف درجة)
 export function gradeTraining(q: Question, value: TrainingAnswerValue | undefined): boolean {
@@ -42,6 +45,7 @@ export function gradeTraining(q: Question, value: TrainingAnswerValue | undefine
         // المطابقة بتتخزن بترتيب الزوج (مش بنص الطرف الأيسر) عشان الكتاب فيه أكتر من صف بنفس الطرف
         return payload.pairs.every((pair, index) => map[String(index)] === pair[1]);
     }
+    if (payload.type === 'essay') return typeof value === 'string' && value.trim() !== '';
     if (!Array.isArray(value)) return false;
     return value.length === payload.answer.length && value.every((index, at) => index === payload.answer[at]);
 }
@@ -56,6 +60,7 @@ export function trainingAnswerText(q: Question, value: TrainingAnswerValue | und
         const map = value && typeof value === 'object' && !Array.isArray(value) ? (value as Record<string, string>) : {};
         return payload.pairs.map((pair, index) => pair[0] + ' ← ' + (map[String(index)] || '—')).join(' · ');
     }
+    if (payload.type === 'essay') return typeof value === 'string' ? value : '';
     if (!Array.isArray(value)) return '';
     return value.map((index) => payload.items[index]).join(' ← ');
 }

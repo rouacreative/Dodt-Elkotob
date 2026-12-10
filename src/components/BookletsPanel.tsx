@@ -35,7 +35,8 @@ type TrainingPayload =
     | { type: 'tf'; answer: boolean; fix?: string }
     | { type: 'fill'; answer: string; bank?: string[] }
     | { type: 'match'; pairs: [string, string][] }
-    | { type: 'order'; items: string[]; answer: number[] };
+    | { type: 'order'; items: string[]; answer: number[] }
+    | { type: 'essay'; modelAnswer: string };
 type BankQuestion = {
     text: string; options: string[]; answer: number; explain?: string; page?: string;
     unit?: string; lesson?: string; training?: TrainingPayload;

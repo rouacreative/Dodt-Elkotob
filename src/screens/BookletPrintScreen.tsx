@@ -8,7 +8,7 @@ import '../styles/staff-chat.css';
 
 // اسم النوع زي ما بيظهر في المطبوع.
 const kindLabel = (kind: string) => (
-    kind === 'tf' ? 'صح أم خطأ' : kind === 'fill' ? 'أكمل' : kind === 'match' ? 'وصّل' : kind === 'order' ? 'رتّب' : ''
+    kind === 'tf' ? 'صح أم خطأ' : kind === 'fill' ? 'أكمل' : kind === 'match' ? 'وصّل' : kind === 'order' ? 'رتّب' : kind === 'essay' ? 'مقالي' : ''
 );
 
 // رسم الأنواع غير الاختيارية: صح/خطأ، أكمل، مطابقة، ترتيب.
@@ -32,6 +32,12 @@ function renderNonMcq(question: BookletQuestion, solved: boolean) {
                 </p>
             )
             : <p className="bk-blank">الإجابة: ....................................</p>;
+    }
+
+    if (payload.type === 'essay') {
+        return solved
+            ? <p className="bk-answer"><strong>الإجابة النموذجية: </strong>{payload.modelAnswer}</p>
+            : <p className="bk-blank">الإجابة: ................................................................</p>;
     }
 
     if (payload.type === 'match') {

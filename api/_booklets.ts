@@ -8,8 +8,8 @@ type BookletQuestion = {
     kind?: unknown; payload?: unknown;
 };
 
-// أنواع الأسئلة اللي بتدخل المراجعة: اختياري + الأنواع الأربعة التانية.
-const KINDS = ['mcq', 'tf', 'fill', 'match', 'order'];
+// أنواع الأسئلة اللي بتدخل المراجعة: اختياري + الأنواع الأربعة التانية + المقالي.
+const KINDS = ['mcq', 'tf', 'fill', 'match', 'order', 'essay'];
 
 // حمولة السؤال حسب نوعه، بنقبل منها الحقول المعروفة بس.
 const cleanPayload = (kind: string, raw: unknown) => {
@@ -31,6 +31,7 @@ const cleanPayload = (kind: string, raw: unknown) => {
                 .filter((pair) => pair[0] && pair[1]),
         };
     }
+    if (kind === 'essay') return { type: 'essay', modelAnswer: String(payload.modelAnswer || '').slice(0, 4000) };
     if (kind === 'order') {
         return {
             type: 'order',
