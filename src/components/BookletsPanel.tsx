@@ -39,7 +39,7 @@ type TrainingPayload =
     | { type: 'essay'; modelAnswer: string };
 type BankQuestion = {
     text: string; options: string[]; answer: number; explain?: string; page?: string;
-    unit?: string; lesson?: string; training?: TrainingPayload;
+    unit?: string; lesson?: string; officialLesson?: string; training?: TrainingPayload;
 };
 const wholeSubjectQuestions = (bank: { unit?: string; questions: BankQuestion[] }): BankQuestion[] => {
     const groups = new Map<string, BankQuestion[]>();
@@ -98,6 +98,12 @@ export function BookletsPanel() {
                 const key = `${question.unit || bank.unit}||${question.lesson}`;
                 if (!seen.has(key)) seen.set(key, question.officialLesson || question.lesson);
             }
+            // دروس ليها أسئلة مقالية بس لازم تظهر في القايمة كمان.
+            for (const question of trainingFor(subject.bankId).flatMap((set) => set.questions) as BankQuestion[]) {
+                if (question.training && question.training.type !== 'essay') continue;
+                const key = `${question.unit || ''}||${question.lesson}`;
+                if (!seen.has(key)) seen.set(key, question.officialLesson || question.lesson || '');
+            }
             // آخر اختيار في القايمة: المادة كلها — مراجعة شاملة لكل دروسها.
             setLessons([
                 { key: WHOLE_SUBJECT, label: `المادة كلها — ${ar(bank.questions.length)} سؤال` },
@@ -116,14 +122,21 @@ export function BookletsPanel() {
             const bank = await loadBank(subject.bankId);
             if (!bank) throw new Error('مقدرناش نحمّل أسئلة المادة دي');
             // كل الأنواع: اختياري من بنك المنهج + صح/خطأ وأكمل ومطابقة وترتيب من بنك التدريب.
-            const trainingAll = trainingFor(subject.bankId).flatMap((set) => set.questions) as BankQuestion[];
+            // فورمات الامتحان: اختياري + مقالي بس. الأنواع التانية (صح/خطأ، أكمل، وصّل، رتّب)
+            // مش من فورمات أي صف، فمش بتدخل المراجعة ولا الملزمة.
+            const trainingAll = (trainingFor(subject.bankId).flatMap((set) => set.questions) as BankQuestion[])
+                .filter((question) => question.training && question.training.type === 'essay');
             const trainingPicked = lessonKey === WHOLE_SUBJECT
                 ? trainingAll
                 : trainingAll.filter((question) => `${question.unit || ''}||${question.lesson}` === lessonKey);
             const picked = (lessonKey === WHOLE_SUBJECT
                 ? wholeSubjectQuestions(bank)
                 : bank.questions.filter((question) => `${question.unit || bank.unit}||${question.lesson}` === lessonKey)) as BankQuestion[];
-            const questions = [...picked, ...trainingPicked].map((question) => ({
+            // المقالي في آخر المراجعة زي ورقة الامتحان.
+            const ordered = [...picked, ...trainingPicked].sort((a, b) => (
+                (a.training ? 1 : 0) - (b.training ? 1 : 0)
+            ));
+            const questions = ordered.map((question) => ({
                 text: question.text,
                 kind: (question.training ? question.training.type : 'mcq') as 'mcq' | 'tf' | 'fill' | 'match' | 'order',
                 options: question.training ? [] : question.options,
@@ -183,7 +196,7 @@ export function BookletsPanel() {
         <>
             <section className="tsh-block">
                 <h2 className="tsh-block-title">ملزمة أو مراجعة جديدة</h2>
-                <p className="tsh-soon-text">اختار المادة، وبعدين درس واحد أو المادة كلها. تقدر تطلعها ملزمة للطلاب، أو مراجعة محلولة الإجابة تحت كل سؤال — الاتنين جاهزين للطباعة أو الحفظ PDF.</p>
+                <p className="tsh-soon-text">اختار المادة، وبعدين درس واحد أو المادة كلها. المطبوع على فورمات الامتحان: أسئلة اختيار من متعدد وبعدها أسئلة مقالية بنماذج إجابتها. تقدر تطلعها ملزمة للطلاب، أو مراجعة محلولة الإجابة تحت كل سؤال — الاتنين جاهزين للطباعة أو الحفظ PDF.</p>
 
                 <div className="tsh-form">
                     <label className="tsh-field">

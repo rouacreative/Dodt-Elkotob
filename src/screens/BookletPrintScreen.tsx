@@ -158,10 +158,12 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                     <h2 className="bk-key-title">مفتاح الإجابة</h2>
                     <ol className="bk-key-list">
                         {questions.map((question, index) => (
-                            <li key={index} className="bk-key-row">
-                                <span className="bk-key-n">{ar(index + 1)}</span>
-                                <span className="bk-key-a">{'أبجد'[question.answer] || question.answer + 1}</span>
-                            </li>
+                            question.kind && question.kind !== 'mcq' ? null : (
+                                <li key={index} className="bk-key-row">
+                                    <span className="bk-key-n">{ar(index + 1)}</span>
+                                    <span className="bk-key-a">{'أبجد'[question.answer] || question.answer + 1}</span>
+                                </li>
+                            )
                         ))}
                     </ol>
                 </section>}
