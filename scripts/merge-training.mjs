@@ -217,17 +217,27 @@ if (!write) {
 } else {
     for (const [bankId, sets] of perBank) {
         // حماية: لو الملف موجود قبل كده، أسئلته القديمة بتفضل مكانها ومبتتمسحش.
+        // وكل سؤال بيرجع لوحدته هو، مش بيتكرر في كل وحدات البنك.
         const target = path.join(trainingDir, bankId + '.ts');
-        const kept = [];
+        const keptByUnit = new Map();
+        let keptTotal = 0;
         if (fs.existsSync(target)) {
             const oldSrc = fs.readFileSync(target, 'utf8');
             const newIds = new Set(sets.flatMap((s) => s.questions.map((q) => q.id)));
             for (const m of oldSrc.matchAll(/^\s*(\{"id":.*\}),?$/gm)) {
-                let id = null;
-                try { id = JSON.parse(m[1]).id; } catch { continue; }
-                if (id && !newIds.has(id)) kept.push(m[1]);
+                let parsed = null;
+                try { parsed = JSON.parse(m[1]); } catch { continue; }
+                if (!parsed || !parsed.id || newIds.has(parsed.id)) continue;
+                const unit = parsed.unit || '';
+                if (!keptByUnit.has(unit)) keptByUnit.set(unit, []);
+                keptByUnit.get(unit).push(m[1]);
+                keptTotal += 1;
             }
         }
+        // أي وحدة قديمة مالهاش مجموعة في التوليد الجديد: بنحط أسئلتها في أول مجموعة عشان مفيش سؤال يضيع.
+        const placedUnits = new Set(sets.map((s) => s.unit || ''));
+        const orphans = [];
+        for (const [unit, rows] of keptByUnit) if (!placedUnits.has(unit)) orphans.push(...rows);
         const lines = [];
         lines.push('// بنك تدريب ' + bankId + ' — مولّد من كتاب الطالب ومتحقق منه. متعدّلش بإيدك.');
         lines.push("import type { TrainingSet } from './index';");
@@ -238,16 +248,28 @@ if (!write) {
             lines.push('        bankId: ' + JSON.stringify(set.bankId) + ',');
             lines.push('        unit: ' + JSON.stringify(set.unit) + ',');
             lines.push('        questions: [');
-            for (const q of kept) lines.push('            ' + q + ',');
+            for (const q of (keptByUnit.get(set.unit || '') || [])) lines.push('            ' + q + ',');
             for (const q of set.questions) lines.push('            ' + JSON.stringify(q) + ',');
             lines.push('        ],');
             lines.push('    },');
+        }
+        if (orphans.length) {
+            // مفيش وحدة مطابقة: بنضيفهم لمجموعة واحدة جديدة باسم وحدتهم الأصلية بدل ما نرميهم.
+            const orphanUnit = Array.from(keptByUnit.keys()).filter((u) => !placedUnits.has(u))[0] || '';
+            lines.push('    {');
+            lines.push('        bankId: ' + JSON.stringify(bankId) + ',');
+            lines.push('        unit: ' + JSON.stringify(orphanUnit) + ',');
+            lines.push('        questions: [');
+            for (const q of orphans) lines.push('            ' + q + ',');
+            lines.push('        ],');
+            lines.push('    },');
+            console.log('تحذير: ' + bankId + ' — ' + orphans.length + ' سؤال في وحدة مش موجودة في التوليد الجديد (' + orphanUnit + ')، اتحفظوا في مجموعة لوحدهم');
         }
         lines.push('];');
         lines.push('');
         fs.mkdirSync(trainingDir, { recursive: true });
         fs.writeFileSync(target, lines.join('\n'), 'utf8');
-        console.log('كتبت src/data/training/' + bankId + '.ts' + (kept.length ? ' (+' + kept.length + ' سؤال قديم محفوظ)' : ''));
+        console.log('كتبت src/data/training/' + bankId + '.ts' + (keptTotal ? ' (+' + keptTotal + ' سؤال قديم محفوظ)' : ''));
     }
     writeIndex();
 }
