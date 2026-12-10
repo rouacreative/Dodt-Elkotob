@@ -17,21 +17,22 @@ import { SETS as sets12 } from './fr3s2-t1';
 import { SETS as sets13 } from './geo3s-t1';
 import { SETS as sets14 } from './history3s-t1';
 import { SETS as sets15 } from './ict3s-t1';
-import { SETS as sets16 } from './isl3s-t1';
-import { SETS as sets17 } from './it1s-t1';
-import { SETS as sets18 } from './it3s-t1';
-import { SETS as sets19 } from './nat3s-t1';
-import { SETS as sets20 } from './phil1s-t1';
-import { SETS as sets21 } from './phy2s-t1';
-import { SETS as sets22 } from './phy3s-t1';
-import { SETS as sets23 } from './pms3-t1';
-import { SETS as sets24 } from './psy2s-t1';
-import { SETS as sets25 } from './psy3s-t1';
-import { SETS as sets26 } from './st3s-t1';
+import { SETS as sets16 } from './isl1s-t1';
+import { SETS as sets17 } from './isl3s-t1';
+import { SETS as sets18 } from './it1s-t1';
+import { SETS as sets19 } from './it3s-t1';
+import { SETS as sets20 } from './nat3s-t1';
+import { SETS as sets21 } from './phil1s-t1';
+import { SETS as sets22 } from './phy2s-t1';
+import { SETS as sets23 } from './phy3s-t1';
+import { SETS as sets24 } from './pms3-t1';
+import { SETS as sets25 } from './psy2s-t1';
+import { SETS as sets26 } from './psy3s-t1';
+import { SETS as sets27 } from './st3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26, ...sets27];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
