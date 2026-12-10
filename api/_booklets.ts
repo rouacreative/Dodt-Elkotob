@@ -3,7 +3,43 @@
 
 import { bearer, ensureStudentSchema, fail, q, readBody, serverError, userFromToken, type Req, type Res } from './_lib.js';
 
-type BookletQuestion = { text?: string; options?: unknown; answer?: unknown; explain?: unknown; page?: unknown };
+type BookletQuestion = {
+    text?: string; options?: unknown; answer?: unknown; explain?: unknown; page?: unknown;
+    kind?: unknown; payload?: unknown;
+};
+
+// أنواع الأسئلة اللي بتدخل المراجعة: اختياري + الأنواع الأربعة التانية.
+const KINDS = ['mcq', 'tf', 'fill', 'match', 'order'];
+
+// حمولة السؤال حسب نوعه، بنقبل منها الحقول المعروفة بس.
+const cleanPayload = (kind: string, raw: unknown) => {
+    const payload = (raw || {}) as Record<string, unknown>;
+    if (kind === 'tf') return { type: 'tf', answer: payload.answer === true, ...(payload.fix ? { fix: String(payload.fix) } : {}) };
+    if (kind === 'fill') {
+        return {
+            type: 'fill',
+            answer: String(payload.answer || ''),
+            ...(Array.isArray(payload.bank) ? { bank: payload.bank.map((item) => String(item)).slice(0, 20) } : {}),
+        };
+    }
+    if (kind === 'match') {
+        const pairs = Array.isArray(payload.pairs) ? payload.pairs.slice(0, 20) : [];
+        return {
+            type: 'match',
+            pairs: pairs
+                .map((pair) => (Array.isArray(pair) ? [String(pair[0] || ''), String(pair[1] || '')] : ['', '']))
+                .filter((pair) => pair[0] && pair[1]),
+        };
+    }
+    if (kind === 'order') {
+        return {
+            type: 'order',
+            items: Array.isArray(payload.items) ? payload.items.map((item) => String(item)).slice(0, 20) : [],
+            answer: Array.isArray(payload.answer) ? payload.answer.map((index) => Number(index) || 0).slice(0, 20) : [],
+        };
+    }
+    return undefined;
+};
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
@@ -41,14 +77,20 @@ export default async function handler(req: Req, res: Res) {
             const raw = Array.isArray(body.questions) ? body.questions : [];
             const questions = raw.slice(0, cap).map((item) => {
                 const question = (item || {}) as BookletQuestion;
+                const kind = KINDS.indexOf(String(question.kind || 'mcq')) >= 0 ? String(question.kind || 'mcq') : 'mcq';
+                const payload = kind === 'mcq' ? undefined : cleanPayload(kind, question.payload);
                 return {
                     text: String(question.text || '').trim(),
-                    options: Array.isArray(question.options) ? question.options.map((option) => String(option)) : [],
-                    answer: Number(question.answer) || 0,
+                    kind,
+                    options: kind === 'mcq' && Array.isArray(question.options) ? question.options.map((option) => String(option)) : [],
+                    answer: kind === 'mcq' ? Number(question.answer) || 0 : 0,
+                    ...(payload ? { payload } : {}),
                     ...(question.explain ? { explain: String(question.explain) } : {}),
                     ...(question.page ? { page: String(question.page) } : {}),
                 };
-            }).filter((question) => question.text && question.options.length >= 2);
+            }).filter((question) => question.text && (
+                question.kind !== 'mcq' || question.options.length >= 2
+            ));
             if (!questions.length) return fail(res, 400, 'مفيش أسئلة في الملزمة');
             const rows = await q<{ id: string; title: string; status: string; created_at: string }>(
                 `insert into booklets (teacher_id, title, subject, grade, lesson_key, mode, questions)

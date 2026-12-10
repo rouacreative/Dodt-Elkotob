@@ -4,6 +4,7 @@ import React from 'react';
 import { ar } from '../lib/text';
 import { STAGES } from '../data/curriculum';
 import { loadBank } from '../data/banks';
+import { trainingFor } from '../data/training';
 import { bookletsApi, type BookletRow } from '../exams/api';
 
 type SubjectOption = { key: string; label: string; bankId: string; subject: string; grade: string };
@@ -30,7 +31,15 @@ const REVIEW_CAP = 600;
 
 // مراجعة المادة كلها: بناخد الأسئلة من كل درس بنصيب متساوي،
 // ولو المادة أكبر من الحد بناخد الحد بس ونوزّعه على الدروس.
-type BankQuestion = { text: string; options: string[]; answer: number; explain?: string; page?: string; unit?: string; lesson?: string };
+type TrainingPayload =
+    | { type: 'tf'; answer: boolean; fix?: string }
+    | { type: 'fill'; answer: string; bank?: string[] }
+    | { type: 'match'; pairs: [string, string][] }
+    | { type: 'order'; items: string[]; answer: number[] };
+type BankQuestion = {
+    text: string; options: string[]; answer: number; explain?: string; page?: string;
+    unit?: string; lesson?: string; training?: TrainingPayload;
+};
 const wholeSubjectQuestions = (bank: { unit?: string; questions: BankQuestion[] }): BankQuestion[] => {
     const groups = new Map<string, BankQuestion[]>();
     for (const question of bank.questions) {
@@ -105,15 +114,22 @@ export function BookletsPanel() {
         try {
             const bank = await loadBank(subject.bankId);
             if (!bank) throw new Error('مقدرناش نحمّل أسئلة المادة دي');
-            const picked = lessonKey === WHOLE_SUBJECT
+            // كل الأنواع: اختياري من بنك المنهج + صح/خطأ وأكمل ومطابقة وترتيب من بنك التدريب.
+            const trainingAll = trainingFor(subject.bankId).flatMap((set) => set.questions) as BankQuestion[];
+            const trainingPicked = lessonKey === WHOLE_SUBJECT
+                ? trainingAll
+                : trainingAll.filter((question) => `${question.unit || ''}||${question.lesson}` === lessonKey);
+            const picked = (lessonKey === WHOLE_SUBJECT
                 ? wholeSubjectQuestions(bank)
-                : bank.questions.filter((question) => `${question.unit || bank.unit}||${question.lesson}` === lessonKey);
-            const questions = picked.map((question) => ({
+                : bank.questions.filter((question) => `${question.unit || bank.unit}||${question.lesson}` === lessonKey)) as BankQuestion[];
+            const questions = [...picked, ...trainingPicked].map((question) => ({
                 text: question.text,
-                options: question.options,
-                answer: question.answer,
+                kind: (question.training ? question.training.type : 'mcq') as 'mcq' | 'tf' | 'fill' | 'match' | 'order',
+                options: question.training ? [] : question.options,
+                answer: question.training ? 0 : question.answer,
+                ...(question.training ? { payload: question.training } : {}),
                 ...(question.explain ? { explain: question.explain } : {}),
-                ...(question.page ? { page: question.page } : {}),
+                ...(question.page ? { page: String(question.page) } : {}),
             }));
             if (!questions.length) throw new Error('مفيش أسئلة في الاختيار ده');
             const cleanTitle = title.trim() || (

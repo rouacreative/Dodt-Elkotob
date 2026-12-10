@@ -1251,3 +1251,26 @@
 @media print {
     .bk-answer { break-inside: avoid; }
 }
+
+/* الأنواع غير الاختيارية في الملزمة والمراجعة: صح/خطأ، أكمل، وصّل، رتّب. */
+.bk-q-kind {
+    display: inline-block;
+    margin-inline-end: 6px;
+    padding: 1px 6px;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: 700;
+    vertical-align: middle;
+}
+.bk-blank { margin: 6px 0 0; font-size: 0.95em; }
+.bk-match { margin: 6px 0 0; border-collapse: collapse; width: 100%; }
+.bk-match td { padding: 3px 8px; border-bottom: 1px dotted currentColor; font-size: 0.95em; }
+.bk-match-left { width: 50%; }
+.bk-order { margin: 6px 0 0; padding-inline-start: 20px; font-size: 0.95em; }
+.bk-order li { margin: 2px 0; }
+.bk-order-n { opacity: 0.75; }
+.bk-answer-why-line { margin: 4px 0 0; font-size: 0.9em; opacity: 0.85; }
+@media print {
+    .bk-match, .bk-order { break-inside: avoid; }
+}

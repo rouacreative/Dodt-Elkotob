@@ -306,7 +306,24 @@ export type BookletFull = {
     mode?: 'booklet' | 'review';
     created_at: string;
     teacher_name: string | null;
-    questions: { text: string; options: string[]; answer: number; explain?: string; page?: string }[];
+    questions: BookletQuestion[];
+};
+
+// سؤال في الملزمة أو المراجعة: اختياري أو واحد من الأنواع الأربعة التانية.
+export type BookletPayload =
+    | { type: 'tf'; answer: boolean; fix?: string }
+    | { type: 'fill'; answer: string; bank?: string[] }
+    | { type: 'match'; pairs: [string, string][] }
+    | { type: 'order'; items: string[]; answer: number[] };
+
+export type BookletQuestion = {
+    text: string;
+    kind?: 'mcq' | 'tf' | 'fill' | 'match' | 'order';
+    options: string[];
+    answer: number;
+    payload?: BookletPayload;
+    explain?: string;
+    page?: string;
 };
 
 export const bookletsApi = {
@@ -317,7 +334,7 @@ export const bookletsApi = {
         grade?: string;
         lessonKey?: string;
         mode?: 'booklet' | 'review';
-        questions: { text: string; options: string[]; answer: number; explain?: string; page?: string }[];
+        questions: BookletQuestion[];
     }) => call<{ booklet: BookletRow }>('/api/booklets', { action: 'create', ...input }),
     setStatus: (id: string, published: boolean) =>
         call<{ booklet: { id: string; status: string } }>('/api/booklets', { action: 'setStatus', id, published }),

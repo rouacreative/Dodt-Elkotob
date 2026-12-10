@@ -1,10 +1,68 @@
 // صفحة طباعة الملزمة: ورقة نضيفة بحجم A4 فيها الأسئلة، وفي آخرها مفتاح الإجابة.
 // الطباعة PDF بتحصل من المتصفح نفسه (اطبع → حفظ كـPDF).
 import { useEffect, useState } from 'react';
-import { bookletsApi, type BookletFull } from '../exams/api';
+import { bookletsApi, type BookletFull, type BookletQuestion } from '../exams/api';
 import { ar } from '../lib/text';
 import { printOrders } from '../lib/print-order.mjs';
 import '../styles/staff-chat.css';
+
+// اسم النوع زي ما بيظهر في المطبوع.
+const kindLabel = (kind: string) => (
+    kind === 'tf' ? 'صح أم خطأ' : kind === 'fill' ? 'أكمل' : kind === 'match' ? 'وصّل' : kind === 'order' ? 'رتّب' : ''
+);
+
+// رسم الأنواع غير الاختيارية: صح/خطأ، أكمل، مطابقة، ترتيب.
+// في المراجعة المحلولة الإجابة بتظهر، وفي الملزمة بتسيب مكان للطالب.
+function renderNonMcq(question: BookletQuestion, solved: boolean) {
+    const payload = question.payload;
+    if (!payload) return null;
+
+    if (payload.type === 'tf') {
+        return solved
+            ? <p className="bk-answer"><strong>الإجابة: </strong>{payload.answer ? 'صح' : 'خطأ'}{payload.fix ? <span className="bk-answer-why"> · {payload.fix}</span> : null}</p>
+            : <p className="bk-blank">الإجابة: صح / خطأ</p>;
+    }
+
+    if (payload.type === 'fill') {
+        return solved
+            ? (
+                <p className="bk-answer">
+                    <strong>الإجابة: </strong>{payload.answer}
+                    {payload.bank && payload.bank.length ? <span className="bk-answer-why"> · ويُقبل: {payload.bank.join(' / ')}</span> : null}
+                </p>
+            )
+            : <p className="bk-blank">الإجابة: ....................................</p>;
+    }
+
+    if (payload.type === 'match') {
+        return (
+            <table className="bk-match">
+                <tbody>
+                    {payload.pairs.map((pair, pairIndex) => (
+                        <tr key={pairIndex}>
+                            <td className="bk-match-left">{pair[0]}</td>
+                            <td className="bk-match-right">{solved ? pair[1] : '....................................'}</td>
+                        </tr>
+                    ))}
+                </tbody>
+            </table>
+        );
+    }
+
+    // ترتيب: في المراجعة بنعرض العناصر بترتيبها الصح، وفي الملزمة بنعرضها مبعوّتة.
+    const items = payload.items;
+    const order = payload.answer.length === items.length ? payload.answer : items.map((_, itemIndex) => itemIndex);
+    return (
+        <ol className="bk-order">
+            {order.map((itemIndex, position) => (
+                <li key={position}>
+                    {items[itemIndex]}
+                    {solved ? <span className="bk-order-n"> ({position + 1})</span> : null}
+                </li>
+            ))}
+        </ol>
+    );
+}
 
 export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => void }) {
     const [booklet, setBooklet] = useState<BookletFull | null>(null);
@@ -61,7 +119,11 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                 <ol className="bk-questions">
                     {questions.map((question, index) => (
                         <li key={index} className="bk-question">
-                            <p className="bk-q-text">{question.text}</p>
+                            <p className="bk-q-text">
+                                {question.kind && question.kind !== 'mcq' ? <span className="bk-q-kind">{kindLabel(question.kind)}</span> : null}
+                                {question.text}
+                            </p>
+                            {question.kind && question.kind !== 'mcq' ? renderNonMcq(question, solved) : (
                             <ul className="bk-options">
                                 {question.options.map((option, optionIndex) => (
                                     <li key={optionIndex} className={`bk-option${solved && optionIndex === question.answer ? ' is-right' : ''}`}>
@@ -71,12 +133,16 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                                     </li>
                                 ))}
                             </ul>
-                            {solved ? (
+                            )}
+                            {(!question.kind || question.kind === 'mcq') && solved ? (
                                 <p className="bk-answer">
                                     <strong>الإجابة: </strong>
                                     {'أبجد'[question.answer] || question.answer + 1} — {question.options[question.answer]}
                                     {question.explain ? <span className="bk-answer-why"> · {question.explain}</span> : null}
                                 </p>
+                            ) : null}
+                            {question.kind && question.kind !== 'mcq' && solved && question.explain ? (
+                                <p className="bk-answer-why-line">{question.explain}</p>
                             ) : null}
                         </li>
                     ))}
