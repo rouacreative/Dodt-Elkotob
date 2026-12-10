@@ -7,7 +7,7 @@ import type { QuizQ } from '../lib/quiz';
 import { copyText } from '../lib/routes';
 import { loadDraft, saveDraft } from '../lib/drafts';
 import { TrainingBody } from '../components/TrainingBody';
-import { gradeTraining, trainingCorrectText, type TrainingAnswerValue } from '../lib/training';
+import { gradeTraining, isScored, trainingCorrectText, type TrainingAnswerValue } from '../lib/training';
 import type { Question } from '../data/types';
 
 // ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
@@ -109,7 +109,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
         && mrqAnswers.every((i) => (((chosen || 0) >> i) & 1) === 1);
     const isRightAnswer = isTraining ? gradeTraining(q as Question, trainingValue) : (isMrq ? mrqOk : picked === q.answer);
     // سؤال إجابته مش منشورة (مش محسوب في الدرجة): مفيش «صح» نعرضه.
-    const unscored = !isTraining && q.answer < 0 && !(q.answers && q.answers.length > 1);
+    // والمقالي كمان: بيتكتب وبيتقارن بالنموذج، مفيش تصحيح آلي ومش محسوب.
+    const isEssay = isTraining && !isScored(q as Question);
+    const unscored = isEssay || (!isTraining && q.answer < 0 && !(q.answers && q.answers.length > 1));
     // سؤال مقالي: مفيش اختيارات، وبيتصحح يدويًا، والإجابة النموذجية بتظهر لما الطالب يطلبها.
     const isOpen = !isTraining && q.options.length === 0;
     const [revealed, setRevealed] = useState(false);
@@ -262,7 +264,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         ? <div ref={fbRef} className={`ex-fb${unscored ? ' is-none' : isRightAnswer ? ' is-right' : ' is-wrong'}`}>
                             <p className="ex-fb-h">
                                 <span className="ex-fb-i" aria-hidden="true">{unscored ? '!' : isRightAnswer ? '✓' : '✕'}</span>
-                                {unscored
+                                {isEssay
+                                    ? 'المقالي مش بيتصحح آليًا — قارن إجابتك بالنموذج'
+                                    : unscored
                                     ? 'السؤال ده مش محسوب في الدرجة'
                                     : isRightAnswer
                                         ? 'إجابة صح'
