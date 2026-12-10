@@ -4,6 +4,49 @@ import { PageShell } from './PageShell';
 import { SiteHead } from './SiteHead';
 import { drivePreviewUrl, driveViewUrl, type LessonVideo } from '../data/videos';
 
+// التكبير: iOS Safari مش بيدعم fullscreen على عنصر عادي، فبنلف على سلسلة احتياطية.
+type FsCapable = HTMLElement & {
+    webkitRequestFullscreen?: () => Promise<void> | void;
+    webkitEnterFullscreen?: () => Promise<void> | void;
+    msRequestFullscreen?: () => Promise<void> | void;
+};
+type FsDocument = Document & {
+    webkitFullscreenElement?: Element | null;
+    webkitFullscreenEnabled?: boolean;
+    webkitExitFullscreen?: () => Promise<void> | void;
+    msFullscreenElement?: Element | null;
+};
+
+const currentFullscreenElement = (): Element | null => {
+    const d = document as FsDocument;
+    return d.fullscreenElement || d.webkitFullscreenElement || d.msFullscreenElement || null;
+};
+
+// هل المتصفح بيدعم تكبير عنصر أصلاً؟ على آيفون الجواب لا، فبنروح على التاب الجديد على طول.
+const elementFullscreenEnabled = (): boolean => {
+    const d = document as FsDocument;
+    if (d.fullscreenEnabled === false) return false;
+    if (d.webkitFullscreenEnabled === false) return false;
+    if (d.fullscreenEnabled || d.webkitFullscreenEnabled) return true;
+    const probe = document.createElement('div') as FsCapable;
+    return typeof probe.requestFullscreen === 'function' || typeof probe.webkitRequestFullscreen === 'function';
+};
+
+const requestOn = (el: FsCapable | null): boolean => {
+    if (!el) return false;
+    const request = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+    if (typeof request !== 'function') return false;
+    try {
+        const result = request.call(el);
+        if (result && typeof (result as Promise<void>).catch === 'function') {
+            (result as Promise<void>).catch(() => { /* المتصفح رفض: الحل في اللينك الاحتياطي */ });
+        }
+        return true;
+    } catch {
+        return false;
+    }
+};
+
 export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }: {
     video: LessonVideo;
     lessonName: string;
@@ -12,10 +55,15 @@ export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }
     onBack: () => void;
 }) {
     const stageRef = useRef<HTMLDivElement>(null);
+    const frameRef = useRef<HTMLIFrameElement>(null);
     const [isFull, setIsFull] = useState(false);
+    // آيفون/سفاري: مفيش fullscreen على عنصر، فالزرار بيفتح تاب جديد على طول.
+    const [canElementFs, setCanElementFs] = useState<boolean>(() => (typeof document === 'undefined' ? true : elementFullscreenEnabled()));
+    const fallbackUrl = video.driveId ? driveViewUrl(video.driveId) : video.src || null;
 
     useEffect(() => {
-        const onChange = () => setIsFull(Boolean(document.fullscreenElement));
+        setCanElementFs(elementFullscreenEnabled());
+        const onChange = () => setIsFull(Boolean(currentFullscreenElement()));
         document.addEventListener('fullscreenchange', onChange);
         document.addEventListener('webkitfullscreenchange', onChange);
         return () => {
@@ -24,20 +72,23 @@ export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }
         };
     }, []);
 
-    const toggleFullscreen = async () => {
-        const stage = stageRef.current;
-        if (!stage) return;
-        try {
-            if (document.fullscreenElement) {
-                await document.exitFullscreen();
-                return;
+    const toggleFullscreen = () => {
+        // 1) لو إحنا في fullscreen خلاص → اخرج.
+        if (currentFullscreenElement()) {
+            const d = document as FsDocument;
+            const exit = d.exitFullscreen || d.webkitExitFullscreen;
+            if (exit) {
+                try { void exit.call(document); } catch { /* تجاهل */ }
             }
-            const request = stage.requestFullscreen
-                || (stage as unknown as { webkitRequestFullscreen?: () => Promise<void> }).webkitRequestFullscreen;
-            if (request) await request.call(stage);
-        } catch {
-            // المتصفح رفض التكبير: المشغّل نفسه فيه زرار تكبير جواه.
+            return;
         }
+        // 2) جرّب الحاوية، وبعدها الـiframe نفسه.
+        if (canElementFs) {
+            if (requestOn(stageRef.current as FsCapable | null)) return;
+            if (requestOn(frameRef.current as unknown as FsCapable | null)) return;
+        }
+        // 3) آيفون أو متصفح رافض: افتح الفيديو في تاب جديد (زرار درايف جواه بيكبّر عادي).
+        if (fallbackUrl) window.open(fallbackUrl, '_blank', 'noopener');
     };
 
     return <PageShell>
@@ -65,6 +116,7 @@ export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }
                                 >متصفحك مش بيدعم تشغيل الفيديو.</video>
                                 : video.driveId
                                     ? <iframe
+                                        ref={frameRef}
                                         src={drivePreviewUrl(video.driveId)}
                                         title={video.title || lessonName}
                                         allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
@@ -75,14 +127,14 @@ export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }
                         </div>
                         <button
                             type="button"
-                            className="lv-fs"
+                            className={`lv-fs${canElementFs ? '' : ' is-open'}`}
                             onClick={toggleFullscreen}
-                            aria-label={isFull ? 'تصغير الفيديو' : 'تكبير الفيديو'}
-                        >{isFull ? 'تصغير' : 'تكبير'}</button>
+                            aria-label={isFull ? 'تصغير الفيديو' : (canElementFs ? 'تكبير الفيديو' : 'تشغيل الفيديو على الشاشة الكاملة')}
+                        >{isFull ? 'تصغير' : (canElementFs ? 'تكبير' : 'شغّل على الشاشة الكاملة')}</button>
                     </div>
-                    {video.driveId && <p className="lv-alt">
-                        المشغّل مش شغال؟ <a href={driveViewUrl(video.driveId)} target="_blank" rel="noreferrer">افتح الفيديو في تاب جديد</a>
-                    </p>}
+                    {fallbackUrl && <div className="lv-tools">
+                        <a className="lv-open" href={fallbackUrl} target="_blank" rel="noreferrer">فتح في درايف</a>
+                    </div>}
                     <p className="lv-note">اتفرّج على الدرس الأول، وبعد كده حل أسئلته، وفي آخر الدرس امتحان قصير.</p>
                     <button type="button" className="lv-start" onClick={onStart}>يلا نحل أسئلة الدرس</button>
                 </section>
