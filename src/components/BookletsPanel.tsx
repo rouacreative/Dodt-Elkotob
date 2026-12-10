@@ -23,6 +23,37 @@ const SUBJECTS: SubjectOption[] = STAGES.flatMap((stage) => stage.years.flatMap(
 
 type LessonOption = { key: string; label: string };
 
+// مفتاح خاص لمراجعة المادة كلها بدل درس واحد.
+const WHOLE_SUBJECT = '__all__';
+// أقصى عدد أسئلة في المراجعة الشاملة (نفس حد السيرفر).
+const REVIEW_CAP = 600;
+
+// مراجعة المادة كلها: بناخد الأسئلة من كل درس بنصيب متساوي،
+// ولو المادة أكبر من الحد بناخد الحد بس ونوزّعه على الدروس.
+type BankQuestion = { text: string; options: string[]; answer: number; explain?: string; page?: string; unit?: string; lesson?: string };
+const wholeSubjectQuestions = (bank: { unit?: string; questions: BankQuestion[] }): BankQuestion[] => {
+    const groups = new Map<string, BankQuestion[]>();
+    for (const question of bank.questions) {
+        const key = `${question.unit || bank.unit || ''}||${question.lesson || ''}`;
+        const list = groups.get(key) || [];
+        list.push(question);
+        groups.set(key, list);
+    }
+    const buckets = Array.from(groups.values());
+    if (!buckets.length) return [];
+    const total = bank.questions.length;
+    if (total <= REVIEW_CAP) return bank.questions;
+    // نصيب كل درس = الحد ÷ عدد الدروس، والباقي بيتوزّع على الدروس اللي فيها أسئلة أكتر.
+    const perLesson = Math.max(1, Math.floor(REVIEW_CAP / buckets.length));
+    const picked: BankQuestion[] = [];
+    for (const list of buckets) picked.push(...list.slice(0, perLesson));
+    for (const list of buckets) {
+        if (picked.length >= REVIEW_CAP) break;
+        picked.push(...list.slice(perLesson, perLesson + (REVIEW_CAP - picked.length)));
+    }
+    return picked.slice(0, REVIEW_CAP);
+};
+
 export function BookletsPanel() {
     const [rows, setRows] = React.useState<BookletRow[] | null>(null);
     const [error, setError] = React.useState('');
@@ -32,6 +63,7 @@ export function BookletsPanel() {
     const [lessons, setLessons] = React.useState<LessonOption[]>([]);
     const [lessonKey, setLessonKey] = React.useState('');
     const [title, setTitle] = React.useState('');
+    const [mode, setMode] = React.useState<'booklet' | 'review'>('booklet');
 
     const load = React.useCallback(() => {
         void bookletsApi.list()
@@ -56,7 +88,11 @@ export function BookletsPanel() {
                 const key = `${question.unit || bank.unit}||${question.lesson}`;
                 if (!seen.has(key)) seen.set(key, question.officialLesson || question.lesson);
             }
-            setLessons(Array.from(seen, ([key, label]) => ({ key, label })));
+            // آخر اختيار في القايمة: المادة كلها — مراجعة شاملة لكل دروسها.
+            setLessons([
+                { key: WHOLE_SUBJECT, label: `المادة كلها — ${ar(bank.questions.length)} سؤال` },
+                ...Array.from(seen, ([key, label]) => ({ key, label })),
+            ]);
         });
         return () => { alive = false; };
     }, [subjectKey]);
@@ -69,25 +105,33 @@ export function BookletsPanel() {
         try {
             const bank = await loadBank(subject.bankId);
             if (!bank) throw new Error('مقدرناش نحمّل أسئلة المادة دي');
-            const questions = bank.questions
-                .filter((question) => `${question.unit || bank.unit}||${question.lesson}` === lessonKey)
-                .map((question) => ({
-                    text: question.text,
-                    options: question.options,
-                    answer: question.answer,
-                    ...(question.explain ? { explain: question.explain } : {}),
-                    ...(question.page ? { page: question.page } : {}),
-                }));
-            if (!questions.length) throw new Error('الدرس ده مفيش فيه أسئلة');
-            const cleanTitle = title.trim() || `${subject.subject} — ${lessons.filter((l) => l.key === lessonKey)[0]?.label || ''}`;
+            const picked = lessonKey === WHOLE_SUBJECT
+                ? wholeSubjectQuestions(bank)
+                : bank.questions.filter((question) => `${question.unit || bank.unit}||${question.lesson}` === lessonKey);
+            const questions = picked.map((question) => ({
+                text: question.text,
+                options: question.options,
+                answer: question.answer,
+                ...(question.explain ? { explain: question.explain } : {}),
+                ...(question.page ? { page: question.page } : {}),
+            }));
+            if (!questions.length) throw new Error('مفيش أسئلة في الاختيار ده');
+            const cleanTitle = title.trim() || (
+                lessonKey === WHOLE_SUBJECT
+                    ? `${subject.subject} — مراجعة المادة كاملة`
+                    : `${subject.subject} — ${lessons.filter((l) => l.key === lessonKey)[0]?.label || ''}`
+            );
             const data = await bookletsApi.create({
                 title: cleanTitle,
                 subject: subject.subject,
                 grade: subject.grade,
                 lessonKey,
+                mode,
                 questions,
             });
-            setNotice(`اتعملت ملزمة «${data.booklet.title}» فيها ${ar(questions.length)} سؤال.`);
+            setNotice(mode === 'review'
+                ? `اتعملت مراجعة محلولة «${data.booklet.title}» فيها ${ar(questions.length)} سؤال بإجاباتها.`
+                : `اتعملت ملزمة «${data.booklet.title}» فيها ${ar(questions.length)} سؤال.`);
             setTitle('');
             setLessonKey('');
             load();
@@ -121,8 +165,8 @@ export function BookletsPanel() {
     return (
         <>
             <section className="tsh-block">
-                <h2 className="tsh-block-title">ملزمة جديدة</h2>
-                <p className="tsh-soon-text">اختار المادة والدرس، وهنجمع أسئلة الدرس في ملزمة جاهزة للطباعة أو للحفظ PDF.</p>
+                <h2 className="tsh-block-title">ملزمة أو مراجعة جديدة</h2>
+                <p className="tsh-soon-text">اختار المادة، وبعدين درس واحد أو المادة كلها. تقدر تطلعها ملزمة للطلاب، أو مراجعة محلولة الإجابة تحت كل سؤال — الاتنين جاهزين للطباعة أو الحفظ PDF.</p>
 
                 <div className="tsh-form">
                     <label className="tsh-field">
@@ -151,6 +195,14 @@ export function BookletsPanel() {
                     </label>
 
                     <label className="tsh-field">
+                        <span className="tsh-label">نوع المطبوع</span>
+                        <select className="tsh-input" value={mode} onChange={(event) => setMode(event.target.value === 'review' ? 'review' : 'booklet')}>
+                            <option value="booklet">ملزمة — الأسئلة وبعدها مفتاح الإجابة</option>
+                            <option value="review">مراجعة محلولة — الإجابة تحت كل سؤال</option>
+                        </select>
+                    </label>
+
+                    <label className="tsh-field">
                         <span className="tsh-label">اسم الملزمة (اختياري)</span>
                         <input
                             className="tsh-input"
@@ -166,7 +218,7 @@ export function BookletsPanel() {
                         disabled={busy === 'create' || !lessonKey}
                         onClick={() => { void create(); }}
                     >
-                        {busy === 'create' ? 'بنعمل الملزمة…' : 'اعمل الملزمة'}
+                        {busy === 'create' ? 'بنعمل…' : mode === 'review' ? 'اعمل المراجعة المحلولة' : 'اعمل الملزمة'}
                     </button>
                 </div>
 

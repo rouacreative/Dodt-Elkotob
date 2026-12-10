@@ -1237,3 +1237,17 @@
     .bk-page { background: #fff !important; padding: 0 !important; }
     .bk-sheet { box-shadow: none !important; border-radius: 0 !important; margin: 0 !important; max-width: none !important; padding: 0 !important; }
 }
+
+/* المراجعة المحلولة: الإجابة الصح بتتعلّم في الاختيارات، وبتتكتب تحت السؤال. */
+.bk-option.is-right { font-weight: 700; }
+.bk-option-mark { margin-inline-start: 6px; font-weight: 700; }
+.bk-answer {
+    margin: 6px 0 0;
+    padding: 6px 10px;
+    border-inline-start: 3px solid currentColor;
+    font-size: 0.95em;
+}
+.bk-answer-why { font-weight: 400; }
+@media print {
+    .bk-answer { break-inside: avoid; }
+}

@@ -2,9 +2,10 @@
 // الحساب والباسورد في قاعدة البيانات نفسها، والسيرفر بيكلمها مباشرة.
 
 import {
-    bearer, clearFailures, clientIp, createSession, dropSession, ensureStudentSchema, fail, linkStudentToTeacher,
-    loginStudent, loginWithPassword, normPhone, q, readBody, recordFailure, recentFailures, registerStudent,
-    registerTeacher, serverError, unlinkStudentTeacher, userFromToken, validPhone, type Req, type Res,
+    addTeamTeacher, bearer, clearFailures, clientIp, createSession, dropSession, ensureStudentSchema, fail,
+    linkStudentToTeacher, listTeam, loginStudent, loginWithPassword, normPhone, ownerIdOf, q, readBody,
+    recordFailure, recentFailures, registerStudent, registerTeacher, removeTeamTeacher, resetTeamPassword,
+    serverError, tempPassword, unlinkStudentTeacher, userFromToken, validPhone, type Req, type Res,
 } from './_lib.js';
 
 // حدود المحاولات: ١٠ محاولات فاشلة على نفس الحساب في ١٥ دقيقة،
@@ -159,6 +160,44 @@ export default async function handler(req: Req, res: Res) {
                 [user.id, tokens],
             );
             return res.status(200).json({ claimed: rows.length });
+        }
+
+        // ===== فريق المدرس: إضافة مدرسين تحت الحساب =====
+        // كل مدرس بيشوف مادته ومراجعاته وطلابه بس، وكلهم بيفضلوا تحت راس الفريق.
+        if (action === 'team_list' || action === 'team_add' || action === 'team_reset' || action === 'team_remove') {
+            const user = await userFromToken(bearer(req));
+            if (!user) return fail(res, 401, 'الجلسة باطلة');
+            if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+            if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
+            const ownerId = await ownerIdOf(user.id);
+
+            if (action === 'team_list') {
+                return res.status(200).json({ teachers: await listTeam(ownerId) });
+            }
+
+            if (action === 'team_add') {
+                const email = String(body.email || '').trim().toLowerCase();
+                const name = String(body.name || '').trim();
+                const password = String(body.password || '').trim() || tempPassword();
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail(res, 400, 'اكتب إيميل صح');
+                if (name.length < 2) return fail(res, 400, 'اكتب اسم المدرس');
+                if (password.length < 8) return fail(res, 400, 'الباسورد لازم ٨ حروف أو أكتر');
+                const out = await addTeamTeacher(ownerId, email, name, password);
+                if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
+                return res.status(200).json({ teacher: out.teacher, password });
+            }
+
+            if (action === 'team_reset') {
+                const password = await resetTeamPassword(ownerId, String(body.id || ''));
+                if (!password) return fail(res, 404, 'المدرس ده مش في فريقك');
+                return res.status(200).json({ password });
+            }
+
+            if (action === 'team_remove') {
+                const ok = await removeTeamTeacher(ownerId, String(body.id || ''));
+                if (!ok) return fail(res, 404, 'المدرس ده مش في فريقك');
+                return res.status(200).json({ ok: true });
+            }
         }
 
         return fail(res, 400, 'إجراء غير معروف');

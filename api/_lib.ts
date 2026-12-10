@@ -173,6 +173,68 @@ export async function registerTeacher(email: string, name: string, password: str
     return { user: toUser(rows[0]) };
 }
 
+// ===== فريق المدرس =====
+// المدرس بيضيف مدرسين تحت حسابه بإيميل وباسورد مؤقتة. كل مدرس بيشوف شغله هو بس،
+// والفريق كله بيتحسب على راس الفريق (المدرس اللي اتعمل من غير صاحب).
+export async function ownerIdOf(teacherId: string): Promise<string> {
+    const row = await one<{ owner_id: string | null }>('select owner_id from profiles where id = $1 limit 1', [teacherId]);
+    return (row && row.owner_id) || teacherId;
+}
+
+export type TeamRow = {
+    id: string; full_name: string | null; email: string | null;
+    approval_status: string; created_at: string;
+};
+
+export async function listTeam(ownerId: string): Promise<TeamRow[]> {
+    return q<TeamRow>(
+        `select id, full_name, email, approval_status, created_at
+         from profiles where owner_id = $1 and role = 'teacher'
+         order by created_at desc limit 100`,
+        [ownerId],
+    );
+}
+
+// باسورد مؤقت سهل يتكتب في الشات: حروف وأرقام بس، ١٠ خانات.
+export function tempPassword(): string {
+    const alphabet = 'abcdefghjkmnpqrstuvwxyz23456789';
+    const bytes = randomBytes(10);
+    let out = '';
+    for (let index = 0; index < 10; index += 1) out += alphabet[bytes[index] % alphabet.length];
+    return out;
+}
+
+export async function addTeamTeacher(ownerId: string, email: string, name: string, password: string) {
+    const existing = await one('select id from profiles where lower(email) = lower($1) limit 1', [email]);
+    if (existing) return { error: 'فيه حساب بالإيميل ده بالفعل', code: 409 as const };
+    const rows = await q<TeamRow>(
+        `insert into profiles (role, full_name, email, password_hash, approval_status, owner_id)
+         values ('teacher', $1, $2, $3, 'approved', $4)
+         returning id, full_name, email, approval_status, created_at`,
+        [name, email, hashPassword(password), ownerId],
+    );
+    return { teacher: rows[0] };
+}
+
+// باسورد مؤقت جديد لمدرس في الفريق، وبيرجع نصه عشان صاحب الفريق يبعته.
+export async function resetTeamPassword(ownerId: string, teacherId: string): Promise<string | null> {
+    const password = tempPassword();
+    const rows = await q<{ id: string }>(
+        `update profiles set password_hash = $3
+         where id = $1 and owner_id = $2 and role = 'teacher' returning id`,
+        [teacherId, ownerId, hashPassword(password)],
+    );
+    return rows[0] ? password : null;
+}
+
+export async function removeTeamTeacher(ownerId: string, teacherId: string): Promise<boolean> {
+    const rows = await q<{ id: string }>(
+        `delete from profiles where id = $1 and owner_id = $2 and role = 'teacher' returning id`,
+        [teacherId, ownerId],
+    );
+    return Boolean(rows[0]);
+}
+
 export function fail(res: Res, code: number, error: string) {
     res.status(code).json({ error });
 }
@@ -284,10 +346,13 @@ export function ensureStudentSchema(): Promise<void> {
                 subject text not null default '',
                 grade text not null default '',
                 lesson_key text not null default '',
+                mode text not null default 'booklet',
                 status text not null default 'draft',
                 questions jsonb not null default '[]'::jsonb,
                 created_at timestamptz not null default now()
             )`);
+            // نوع المطبوع: ملزمة (أسئلة + مفتاح) أو مراجعة محلولة (الإجابة تحت كل سؤال).
+            await q("alter table booklets add column if not exists mode text not null default 'booklet'");
             await q('create index if not exists booklets_teacher_idx on booklets (teacher_id, created_at desc)');
             // الكتب: تجميع ملازم في كتاب واحد بفهرس وغلاف.
             await q(`create table if not exists books (
@@ -311,6 +376,8 @@ export function ensureStudentSchema(): Promise<void> {
             // لحد ما الإدارة تأكد الرقم، تعليمات الدفع بتظهر «قيد التأكيد» ومش بنعرض الرقم للمدرس.
             await q("insert into app_settings (key, value) values ('instapay_confirmed', '0') on conflict (key) do nothing");
             await q("alter table profiles add column if not exists whatsapp text not null default ''");
+            // صاحب الفريق: المدرس اللي ضاف المدرس ده. المدرس اللي مالوش صاحب هو راس الفريق.
+            await q('alter table profiles add column if not exists owner_id uuid');
             // الاشتراك والمدفوعات: اشتراك المدرس + فواتير إنستاباي بتتأكد يدوي من الإدارة.
             await q(`create table if not exists subscriptions (
                 teacher_id uuid primary key references profiles(id) on delete cascade,

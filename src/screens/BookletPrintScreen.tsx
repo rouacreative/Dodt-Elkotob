@@ -35,6 +35,8 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
     // ترتيب الاختيارات في المطبوع ثابت لكل سؤال (نفس الترتيب في كل طبعة)، ومفتاح الإجابة بيتحرك معاه.
     const ordered = printOrders(booklet.questions.map((question) => ({ key: question.text, options: question.options, answer: question.answer })));
     const questions = booklet.questions.map((question, index) => ({ ...question, ...ordered[index] }));
+    // المراجعة المحلولة: الإجابة بتظهر تحت السؤال نفسه، ومفيش مفتاح في الآخر.
+    const solved = booklet.mode === 'review';
 
     return (
         <main className="bk-page">
@@ -48,7 +50,7 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                     <div className="bk-head-meta">
                         <h1 className="bk-title">{booklet.title}</h1>
                         <p className="bk-sub">
-                            {booklet.subject || 'مراجعة'} · {booklet.grade || ''} · {ar(booklet.questions.length)} سؤال
+                            {solved ? 'مراجعة محلولة' : 'ملزمة'} · {booklet.subject || 'مراجعة'} · {booklet.grade || ''} · {ar(booklet.questions.length)} سؤال
                         </p>
                         <p className="bk-sub">
                             إعداد: {booklet.teacher_name || 'المدرس'} · {day}
@@ -62,17 +64,25 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                             <p className="bk-q-text">{question.text}</p>
                             <ul className="bk-options">
                                 {question.options.map((option, optionIndex) => (
-                                    <li key={optionIndex} className="bk-option">
+                                    <li key={optionIndex} className={`bk-option${solved && optionIndex === question.answer ? ' is-right' : ''}`}>
                                         <span className="bk-option-letter">{'أبجد'[optionIndex] || optionIndex + 1}</span>
                                         <span>{option}</span>
+                                        {solved && optionIndex === question.answer ? <span className="bk-option-mark">✓</span> : null}
                                     </li>
                                 ))}
                             </ul>
+                            {solved ? (
+                                <p className="bk-answer">
+                                    <strong>الإجابة: </strong>
+                                    {'أبجد'[question.answer] || question.answer + 1} — {question.options[question.answer]}
+                                    {question.explain ? <span className="bk-answer-why"> · {question.explain}</span> : null}
+                                </p>
+                            ) : null}
                         </li>
                     ))}
                 </ol>
 
-                <section className="bk-key">
+                {solved ? null : <section className="bk-key">
                     <h2 className="bk-key-title">مفتاح الإجابة</h2>
                     <ol className="bk-key-list">
                         {questions.map((question, index) => (
@@ -82,7 +92,7 @@ export function BookletPrintScreen({ id, onHome }: { id: string; onHome: () => v
                             </li>
                         ))}
                     </ol>
-                </section>
+                </section>}
 
                 <footer className="bk-foot">
                     <span className="bk-foot-brand">دودة الكتب</span>

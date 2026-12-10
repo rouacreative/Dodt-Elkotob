@@ -20,10 +20,10 @@ export default async function handler(req: Req, res: Res) {
 
         if (action === 'list') {
             const rows = await q<{
-                id: string; title: string; subject: string; grade: string; status: string;
+                id: string; title: string; subject: string; grade: string; status: string; mode: string;
                 created_at: string; count: number;
             }>(
-                `select id, title, subject, grade, status, created_at,
+                `select id, title, subject, grade, status, mode, created_at,
                         jsonb_array_length(questions) as count
                  from booklets where teacher_id = $1
                  order by created_at desc limit 100`,
@@ -35,8 +35,11 @@ export default async function handler(req: Req, res: Res) {
         if (action === 'create') {
             const title = String(body.title || '').trim();
             if (title.length < 2) return fail(res, 400, 'اكتب اسم الملزمة');
+            // المراجعة المحلولة بتاخد أسئلة المادة كلها، فالحد فيها أعلى من الملزمة.
+            const mode = String(body.mode || 'booklet') === 'review' ? 'review' : 'booklet';
+            const cap = mode === 'review' ? 600 : 300;
             const raw = Array.isArray(body.questions) ? body.questions : [];
-            const questions = raw.slice(0, 300).map((item) => {
+            const questions = raw.slice(0, cap).map((item) => {
                 const question = (item || {}) as BookletQuestion;
                 return {
                     text: String(question.text || '').trim(),
@@ -48,15 +51,16 @@ export default async function handler(req: Req, res: Res) {
             }).filter((question) => question.text && question.options.length >= 2);
             if (!questions.length) return fail(res, 400, 'مفيش أسئلة في الملزمة');
             const rows = await q<{ id: string; title: string; status: string; created_at: string }>(
-                `insert into booklets (teacher_id, title, subject, grade, lesson_key, questions)
-                 values ($1, $2, $3, $4, $5, $6::jsonb)
-                 returning id, title, status, created_at`,
+                `insert into booklets (teacher_id, title, subject, grade, lesson_key, mode, questions)
+                 values ($1, $2, $3, $4, $5, $6, $7::jsonb)
+                 returning id, title, status, mode, created_at`,
                 [
                     user.id,
                     title,
                     String(body.subject || '').trim(),
                     String(body.grade || '').trim(),
                     String(body.lessonKey || '').trim(),
+                    mode,
                     JSON.stringify(questions),
                 ],
             );
@@ -86,10 +90,10 @@ export default async function handler(req: Req, res: Res) {
         // الملزمة كاملة للطباعة: عنوانها واسم المدرس وأسئلتها.
         if (action === 'get') {
             const row = await q<{
-                id: string; title: string; subject: string; grade: string; status: string;
+                id: string; title: string; subject: string; grade: string; status: string; mode: string;
                 created_at: string; questions: unknown; teacher_name: string | null;
             }>(
-                `select b.id, b.title, b.subject, b.grade, b.status, b.created_at, b.questions,
+                `select b.id, b.title, b.subject, b.grade, b.status, b.mode, b.created_at, b.questions,
                         p.full_name as teacher_name
                  from booklets b join profiles p on p.id = b.teacher_id
                  where b.id = $1 and b.teacher_id = $2`,

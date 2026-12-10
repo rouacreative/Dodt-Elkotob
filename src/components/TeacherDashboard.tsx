@@ -9,8 +9,9 @@ import { BooksPanel } from './BooksPanel';
 import { ReportsPanel } from './ReportsPanel';
 import { AdminInvoices, BillingPanel } from './BillingPanel';
 import { SettingsPanel } from './SettingsPanel';
+import { TeamPanel } from './TeamPanel';
 
-export type SectionId = 'overview' | 'exams' | 'bank' | 'booklets' | 'books' | 'students' | 'reports' | 'billing' | 'settings';
+export type SectionId = 'overview' | 'exams' | 'bank' | 'booklets' | 'books' | 'students' | 'team' | 'reports' | 'billing' | 'settings';
 
 export type ShellStats = {
     exams: number;
@@ -30,6 +31,7 @@ const SECTIONS: { id: SectionId; label: string; badge?: 'مجاني' | 'مدفو
     { id: 'booklets', label: 'الملازم', badge: 'مدفوع' },
     { id: 'books', label: 'الكتب', badge: 'مدفوع' },
     { id: 'students', label: 'الطلاب والمجموعات' },
+    { id: 'team', label: 'فريقي' },
     { id: 'reports', label: 'التقارير والتحليل', badge: 'مدفوع' },
     { id: 'billing', label: 'الاشتراك والمدفوعات' },
     { id: 'settings', label: 'الإعدادات' },
@@ -235,6 +237,8 @@ export function TeacherDashboard({
                     children
                 ) : section === 'students' ? (
                     <StudentsPanel />
+                ) : section === 'team' ? (
+                    <TeamPanel />
                 ) : section === 'booklets' ? (
                     <BookletsPanel />
                 ) : section === 'books' ? (

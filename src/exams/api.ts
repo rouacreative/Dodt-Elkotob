@@ -292,6 +292,7 @@ export type BookletRow = {
     subject: string;
     grade: string;
     status: 'draft' | 'published';
+    mode?: 'booklet' | 'review';
     created_at: string;
     count: number;
 };
@@ -302,6 +303,7 @@ export type BookletFull = {
     subject: string;
     grade: string;
     status: string;
+    mode?: 'booklet' | 'review';
     created_at: string;
     teacher_name: string | null;
     questions: { text: string; options: string[]; answer: number; explain?: string; page?: string }[];
@@ -314,6 +316,7 @@ export const bookletsApi = {
         subject?: string;
         grade?: string;
         lessonKey?: string;
+        mode?: 'booklet' | 'review';
         questions: { text: string; options: string[]; answer: number; explain?: string; page?: string }[];
     }) => call<{ booklet: BookletRow }>('/api/booklets', { action: 'create', ...input }),
     setStatus: (id: string, published: boolean) =>
@@ -410,4 +413,21 @@ export const settingsApi = {
     changePassword: (input: { current: string; next: string }) =>
         call<{ ok: boolean }>('/api/settings', { action: 'changePassword', ...input }),
     saveInstapay: (number: string) => call<{ number: string; confirmed: boolean }>('/api/settings', { action: 'saveInstapay', number }),
+};
+
+// ===== فريق المدرس =====
+export type TeamTeacher = {
+    id: string;
+    full_name: string | null;
+    email: string | null;
+    approval_status: string;
+    created_at: string;
+};
+
+export const teamApi = {
+    list: () => call<{ teachers: TeamTeacher[] }>('/api/auth', { action: 'team_list' }),
+    add: (input: { name: string; email: string; password?: string }) =>
+        call<{ teacher: TeamTeacher; password: string }>('/api/auth', { action: 'team_add', ...input }),
+    reset: (id: string) => call<{ password: string }>('/api/auth', { action: 'team_reset', id }),
+    remove: (id: string) => call<{ ok: boolean }>('/api/auth', { action: 'team_remove', id }),
 };
