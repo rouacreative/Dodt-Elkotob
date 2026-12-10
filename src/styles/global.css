@@ -3299,3 +3299,14 @@ button.bwq-login {
 .tr-essay-model { margin: 14px auto 0; max-width: 720px; padding: 14px 16px; border-radius: 14px; background: #f6f7fb; border: 1px solid #e3e6ef; text-align: start; }
 .tr-essay-h { margin: 0 0 8px; font-weight: 700; color: #3b3f52; }
 .tr-essay-a { margin: 0; line-height: 2; white-space: pre-wrap; }
+
+/* صفحة الدرس بالفيديو: الفيديو فوق والأسئلة بعده والامتحان في الآخر. */
+.bwq-lesson-video .lv-wrap { max-width: 900px; margin: 0 auto; padding: 8px 16px 40px; }
+.lv-h { margin: 10px 0 14px; font-size: 22px; line-height: 1.5; color: #23283c; }
+.lv-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #0d1020; border: 1px solid #e3e6ef; }
+.lv-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.lv-note { margin: 14px 0 18px; color: #5b6178; font-size: 15px; line-height: 1.9; }
+.lv-start { display: block; width: 100%; max-width: 420px; margin: 0 auto; padding: 15px 18px; border: 0; border-radius: 14px; background: #f5b301; color: #1b1f30; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; }
+.lv-start:hover { background: #e8a900; }
+.ex-exam-cta { background: #1b7f4b; color: #fff; }
+.ex-exam-cta:hover { background: #166b3f; }
