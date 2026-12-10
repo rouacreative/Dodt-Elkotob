@@ -22,25 +22,26 @@ import { SETS as sets17 } from './fsl1s-t1';
 import { SETS as sets18 } from './geo3s-t1';
 import { SETS as sets19 } from './history1s-t1';
 import { SETS as sets20 } from './history3s-t1';
-import { SETS as sets21 } from './ict3s-t1';
-import { SETS as sets22 } from './isl1s-t1';
-import { SETS as sets23 } from './isl3s-t1';
-import { SETS as sets24 } from './it1s-t1';
-import { SETS as sets25 } from './it3s-t1';
-import { SETS as sets26 } from './math1s-t1';
-import { SETS as sets27 } from './nat3s-t1';
-import { SETS as sets28 } from './phil1s-t1';
-import { SETS as sets29 } from './phy2s-t1';
-import { SETS as sets30 } from './phy3s-t1';
-import { SETS as sets31 } from './pms3-t1';
-import { SETS as sets32 } from './psy2s-t1';
-import { SETS as sets33 } from './psy3s-t1';
-import { SETS as sets34 } from './sci1s-t1';
-import { SETS as sets35 } from './st3s-t1';
+import { SETS as sets21 } from './ict1s-t1';
+import { SETS as sets22 } from './ict3s-t1';
+import { SETS as sets23 } from './isl1s-t1';
+import { SETS as sets24 } from './isl3s-t1';
+import { SETS as sets25 } from './it1s-t1';
+import { SETS as sets26 } from './it3s-t1';
+import { SETS as sets27 } from './math1s-t1';
+import { SETS as sets28 } from './nat3s-t1';
+import { SETS as sets29 } from './phil1s-t1';
+import { SETS as sets30 } from './phy2s-t1';
+import { SETS as sets31 } from './phy3s-t1';
+import { SETS as sets32 } from './pms3-t1';
+import { SETS as sets33 } from './psy2s-t1';
+import { SETS as sets34 } from './psy3s-t1';
+import { SETS as sets35 } from './sci1s-t1';
+import { SETS as sets36 } from './st3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26, ...sets27, ...sets28, ...sets29, ...sets30, ...sets31, ...sets32, ...sets33, ...sets34, ...sets35];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26, ...sets27, ...sets28, ...sets29, ...sets30, ...sets31, ...sets32, ...sets33, ...sets34, ...sets35, ...sets36];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
