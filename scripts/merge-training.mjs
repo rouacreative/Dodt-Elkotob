@@ -216,6 +216,18 @@ if (!write) {
     console.log('\nفحص بس. للكتابة: --write');
 } else {
     for (const [bankId, sets] of perBank) {
+        // حماية: لو الملف موجود قبل كده، أسئلته القديمة بتفضل مكانها ومبتتمسحش.
+        const target = path.join(trainingDir, bankId + '.ts');
+        const kept = [];
+        if (fs.existsSync(target)) {
+            const oldSrc = fs.readFileSync(target, 'utf8');
+            const newIds = new Set(sets.flatMap((s) => s.questions.map((q) => q.id)));
+            for (const m of oldSrc.matchAll(/^\s*(\{"id":.*\}),?$/gm)) {
+                let id = null;
+                try { id = JSON.parse(m[1]).id; } catch { continue; }
+                if (id && !newIds.has(id)) kept.push(m[1]);
+            }
+        }
         const lines = [];
         lines.push('// بنك تدريب ' + bankId + ' — مولّد من كتاب الطالب ومتحقق منه. متعدّلش بإيدك.');
         lines.push("import type { TrainingSet } from './index';");
@@ -226,6 +238,7 @@ if (!write) {
             lines.push('        bankId: ' + JSON.stringify(set.bankId) + ',');
             lines.push('        unit: ' + JSON.stringify(set.unit) + ',');
             lines.push('        questions: [');
+            for (const q of kept) lines.push('            ' + q + ',');
             for (const q of set.questions) lines.push('            ' + JSON.stringify(q) + ',');
             lines.push('        ],');
             lines.push('    },');
@@ -233,8 +246,8 @@ if (!write) {
         lines.push('];');
         lines.push('');
         fs.mkdirSync(trainingDir, { recursive: true });
-        fs.writeFileSync(path.join(trainingDir, bankId + '.ts'), lines.join('\n'), 'utf8');
-        console.log('كتبت src/data/training/' + bankId + '.ts');
+        fs.writeFileSync(target, lines.join('\n'), 'utf8');
+        console.log('كتبت src/data/training/' + bankId + '.ts' + (kept.length ? ' (+' + kept.length + ' سؤال قديم محفوظ)' : ''));
     }
     writeIndex();
 }
