@@ -22,6 +22,8 @@ import { ExamRunScreen } from './screens/ExamRunScreen';
 import { ResultScreen } from './screens/ResultScreen';
 import { StatementScreen } from './screens/StatementScreen';
 import { QuizScreen } from './screens/QuizScreen';
+import { LessonVideoScreen } from './components/LessonVideoScreen';
+import { videoFor } from './data/videos';
 import { DoneScreen, PaperDoneScreen } from './screens/DoneScreen';
 import { Celebration } from './components/ProgressUI';
 import { finishLesson, recordAnswer, type SessionAward } from './lib/progress';
@@ -66,6 +68,8 @@ export function App() {
     // مدة المحاولة الحالية بالدقايق، عشان «حل تاني» يرجع نفس المدة بالظبط.
     const [spanMin, setSpanMin] = useState(10);
     const [mode, setMode] = useState<Mode>('study');
+    // خطوة الفيديو في أول الدرس: بتتفتح مرة واحدة في بداية الجلسة.
+    const [videoSeen, setVideoSeen] = useState(false);
     // جلسة تدريب: بتتحسب في النقاط والستريك، لكن مش في إتقان دروس المنهج
     const [trainingMode, setTrainingMode] = useState(false);
     const [paperId, setPaperId] = useState('');
@@ -170,6 +174,7 @@ export function App() {
         setPicked(null);
         recorded.current = new Set();
         setAward(null);
+        setVideoSeen(false);
         go('quiz');
     };
 
@@ -650,9 +655,23 @@ export function App() {
                 onHome={goHome}
                 onBack={() => go('subject')}
                 onRetry={retrySameSet}
+                onExam={mode === 'study' && lesson ? () => start('exam', bankId, lesson, 10) : undefined}
             />
             {award ? <Celebration award={award} onClose={() => setAward(null)} kind={trainingMode ? 'training' : 'lesson'} /> : null}
         </>;
+    }
+
+    // فيديو الدرس: بيظهر قبل أول سؤال في جلسة الدرس، وبيتخطى لو الدرس مالوش فيديو.
+    const lessonVideo = mode === 'study' && lesson ? videoFor(bankId, lesson) : undefined;
+    if (lessonVideo && !videoSeen && queue.length > 0) {
+        const lessonName = (bank ? bank.questions : []).filter((item) => `${item.unit || ''}||${item.lesson}` === lesson)[0];
+        return <LessonVideoScreen
+            video={lessonVideo}
+            lessonName={(lessonName && lessonName.lesson) || 'الدرس'}
+            onStart={() => setVideoSeen(true)}
+            onHome={goHome}
+            onBack={() => go('subject')}
+        />;
     }
 
     const q = queue[pos];

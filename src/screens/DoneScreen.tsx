@@ -225,6 +225,8 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
     onHome: () => void;
     onBack: () => void;
     onRetry: () => void;
+    // امتحان الدرس في آخر الأسئلة: بيظهر بس في جلسة درس لها امتحان.
+    onExam?: () => void;
     // الوقت خلص والطالب لسه في النص: النتيجة مش نهائية، ولازم تتقال كده
     timedOut?: boolean;
 }) {
@@ -365,7 +367,7 @@ export function PaperDoneScreen({ queue, answers, paper, onHome, onBack, onRetry
 }
 
 // نتيجة المذاكرة أو الامتحان على بنك أسئلة المنهج.
-export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, timedOut, trainingValues }: {
+export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, onExam, timedOut, trainingValues }: {
     queue: QuizQ[];
     answers: Record<string, number>;
     // إجابات أسئلة التدريب غير الاختيار من متعدد
@@ -374,6 +376,8 @@ export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, t
     onHome: () => void;
     onBack: () => void;
     onRetry: () => void;
+    // امتحان الدرس في آخر الأسئلة: بيظهر بس في جلسة درس لها امتحان.
+    onExam?: () => void;
     // الوقت خلص والطالب لسه في النص: الشاشة لازم تقول كده بدل ما تدّي انطباع إنه سلّم
     timedOut?: boolean;
 }) {
@@ -417,6 +421,7 @@ export function DoneScreen({ queue, answers, examKey, onHome, onBack, onRetry, t
                     <div className="ex-foot-btns">
                         <button type="button" className="ex-prev" onClick={onBack}>رجوع للمادة</button>
                         <button type="button" className="ex-next" onClick={onRetry}>من الأول تاني</button>
+                        {onExam ? <button type="button" className="ex-next ex-exam-cta" onClick={onExam}>امتحان الدرس</button> : null}
                     </div>
                     <p className="bwq-footline"><b>دودة الكتب</b><span>أسئلة على المنهج</span></p>
                 </footer>
