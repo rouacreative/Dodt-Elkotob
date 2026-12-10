@@ -72,6 +72,7 @@ export function trainingCorrectText(q: Question): string {
     if (payload.type === 'tf') return payload.answer ? 'صح' : 'غلط';
     if (payload.type === 'fill') return payload.answer;
     if (payload.type === 'match') return payload.pairs.map((pair) => pair[0] + ' ← ' + pair[1]).join(' · ');
+    if (payload.type === 'essay') return payload.modelAnswer;
     return payload.answer.map((index) => payload.items[index]).join(' ← ');
 }
 
