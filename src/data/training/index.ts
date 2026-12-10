@@ -54,13 +54,14 @@ import { SETS as sets49 } from './phy3s-t1';
 import { SETS as sets50 } from './pm2s-t1';
 import { SETS as sets51 } from './pms3-t1';
 import { SETS as sets52 } from './psy2s-t1';
-import { SETS as sets53 } from './psy3s-t1';
-import { SETS as sets54 } from './sci1s-t1';
-import { SETS as sets55 } from './st3s-t1';
+import { SETS as sets53 } from './psy2s-t1-pred';
+import { SETS as sets54 } from './psy3s-t1';
+import { SETS as sets55 } from './sci1s-t1';
+import { SETS as sets56 } from './st3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26, ...sets27, ...sets28, ...sets29, ...sets30, ...sets31, ...sets32, ...sets33, ...sets34, ...sets35, ...sets36, ...sets37, ...sets38, ...sets39, ...sets40, ...sets41, ...sets42, ...sets43, ...sets44, ...sets45, ...sets46, ...sets47, ...sets48, ...sets49, ...sets50, ...sets51, ...sets52, ...sets53, ...sets54, ...sets55];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26, ...sets27, ...sets28, ...sets29, ...sets30, ...sets31, ...sets32, ...sets33, ...sets34, ...sets35, ...sets36, ...sets37, ...sets38, ...sets39, ...sets40, ...sets41, ...sets42, ...sets43, ...sets44, ...sets45, ...sets46, ...sets47, ...sets48, ...sets49, ...sets50, ...sets51, ...sets52, ...sets53, ...sets54, ...sets55, ...sets56];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
