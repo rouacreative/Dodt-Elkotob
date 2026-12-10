@@ -8,5 +8,5 @@ const by={};
 for(const q of qs){const k=(q.unit||'')+'||'+q.lesson; (by[k]=by[k]||[]).push(q);}
 for(const [k,list] of Object.entries(by)){
   console.log('\n### '+k+'  [p='+list[0].page+']');
-  for(const q of list.slice(0,2)) console.log('Q: '+q.text+'\nA: '+q.training.modelAnswer.slice(0,420));
+  for(const q of list.slice(0,2)) console.log('Q: '+q.text+'\nA: '+q.training.modelAnswer.slice(0,900));
 }
