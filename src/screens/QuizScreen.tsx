@@ -88,8 +88,19 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     };
     // سؤال mrq بيفضل مفتوح لحد ما الطالب يختار اختيارين، وبعدها بس بيظهر التصحيح.
     const mrqFull = typeof chosen === 'number' && [0,1,2,3,4,5,6,7].filter((b) => ((chosen >> b) & 1) === 1).length >= 2;
+    // المطابقة محتاجة كل الصفوف تتظبط قبل التصحيح، وإلا السؤال بيتقفل بعد أول اختيار
+    // وبيتصحح غلط. الترتيب بيبعت إجابته من زر «تحقّق» فبيوصل هنا كامل.
+    const trainingPayload = (q as Question).training;
+    const trainingDone = (() => {
+        if (trainingValue === undefined) return false;
+        if (!trainingPayload || trainingPayload.type !== 'match') return true;
+        const picks = typeof trainingValue === 'object' && !Array.isArray(trainingValue)
+            ? (trainingValue as Record<string, string>)
+            : {};
+        return trainingPayload.pairs.every((_, index) => !!picks[String(index)]);
+    })();
     const showResult = isTraining
-        ? mode !== 'exam' && trainingValue !== undefined
+        ? mode !== 'exam' && trainingDone
         : mode !== 'exam' && picked !== null && (!isMrq || mrqFull);
     // تصحيح mrq: صح لما الطالب يختار نفس المجموعة الصح بالظبط، مش لما رقمه يساوي رقم الإجابة.
     const mrqChosenBits = [0,1,2,3,4,5,6,7].filter((b) => (((chosen || 0) >> b) & 1) === 1);

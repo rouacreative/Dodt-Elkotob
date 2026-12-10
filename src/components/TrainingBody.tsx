@@ -21,7 +21,7 @@ export function TrainingBody({ q, value, showResult, onAnswer }: {
     // ترتيب مخلوط ثابت للطرف الأيمن في المطابقة ولعناصر الترتيب
     const rights = useMemo(() => (payload && payload.type === 'match' ? stableShuffle(Array.from(new Set(payload.pairs.map((p) => p[1]))), q.id) : []), [payload, q.id]);
     const shuffled = useMemo(() => (payload && payload.type === 'order' ? stableShuffle(payload.items.map((_, i) => i), q.id) : []), [payload, q.id]);
-    useEffect(() => { setOrder(shuffled); }, [shuffled]);
+    useEffect(() => { setOrder(Array.isArray(value) ? (value as number[]) : shuffled); }, [shuffled, q.id]);
     useEffect(() => {
         setText(typeof value === 'string' ? value : '');
         setMatchPick(value && typeof value === 'object' && !Array.isArray(value) ? (value as Record<string, string>) : {});
@@ -99,8 +99,8 @@ export function TrainingBody({ q, value, showResult, onAnswer }: {
         next[at] = next[to];
         next[to] = tmp;
         setOrder(next);
-        onAnswer(next);
     };
+    // الترتيب مبيتصححش غير لما الطالب يخلص ويضغط «تحقّق»، وإلا بيتقفل بعد أول سهم.
     return <div className="tr-order">
         {order.map((itemIndex, at) => <div className="tr-order-row" key={itemIndex}>
             <span className="tr-order-n">{ar(at + 1)}</span>
@@ -110,5 +110,8 @@ export function TrainingBody({ q, value, showResult, onAnswer }: {
                 <button type="button" className="tr-arrow" aria-label="تحت" disabled={at === order.length - 1} onClick={() => move(at, 1)}>↓</button>
             </span>}
         </div>)}
+        {showResult ? null : <div className="tr-fill">
+            <button type="button" className="tr-submit" onClick={() => onAnswer(order)}>تحقّق</button>
+        </div>}
     </div>;
 }
