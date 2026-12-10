@@ -232,17 +232,31 @@ if (!write) {
         lines.push('// بنك تدريب ' + bankId + ' — مولّد من كتاب الطالب ومتحقق منه. متعدّلش بإيدك.');
         lines.push("import type { TrainingSet } from './index';");
         lines.push('');
+        const chunkSize = 400;
+        let chunkIndex = 0;
+        const emitChunks = (qs) => {
+            const names = [];
+            for (let i = 0; i < qs.length; i += chunkSize) {
+                const name = 'Q' + (++chunkIndex);
+                lines.push('const ' + name + ": TrainingSet['questions'] = [");
+                for (const q of qs.slice(i, i + chunkSize)) lines.push('    ' + q + ',');
+                lines.push('];');
+                lines.push('');
+                names.push(name);
+            }
+            return names;
+        };
+        const setChunks = sets.map((set) => emitChunks(kept.concat(set.questions.map((q) => JSON.stringify(q)))));
         lines.push('export const SETS: TrainingSet[] = [');
-        for (const set of sets) {
+        sets.forEach((set, i) => {
+            const names = setChunks[i];
+            const qexpr = names.length === 0 ? '[]' : names.length === 1 ? names[0] : '[' + names.map((n) => '...' + n).join(', ') + ']';
             lines.push('    {');
             lines.push('        bankId: ' + JSON.stringify(set.bankId) + ',');
             lines.push('        unit: ' + JSON.stringify(set.unit) + ',');
-            lines.push('        questions: [');
-            for (const q of kept) lines.push('            ' + q + ',');
-            for (const q of set.questions) lines.push('            ' + JSON.stringify(q) + ',');
-            lines.push('        ],');
+            lines.push('        questions: ' + qexpr + ',');
             lines.push('    },');
-        }
+        });
         lines.push('];');
         lines.push('');
         fs.mkdirSync(trainingDir, { recursive: true });
