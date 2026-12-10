@@ -74,3 +74,12 @@ export const drivePreviewUrl = (driveId: string): string => `https://drive.googl
 
 // رابط المشاهدة العادي (احتياطي لو المتصفح رفض التضمين).
 export const driveViewUrl = (driveId: string): string => `https://drive.google.com/file/d/${driveId}/view`;
+
+// رابط الملف المباشر من درايف: بيدعم Range (206) وcontent-type video/mp4،
+// فبيشتغل في <video> عادي ونقدر نتحكم فيه (±١٠ ثانية، شريط تقدم).
+export const driveStreamUrl = (driveId: string): string =>
+    `https://drive.usercontent.google.com/download?id=${driveId}&export=download`;
+
+// صورة مصغّرة للكارت (بتشتغل للملفات المتشاركة anyone-with-link).
+export const driveThumbUrl = (driveId: string, width = 720): string =>
+    `https://drive.google.com/thumbnail?id=${driveId}&sz=w${width}`;

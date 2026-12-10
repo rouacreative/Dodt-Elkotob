@@ -1,50 +1,14 @@
-// خطوة الفيديو في أول الدرس: مشغّل الدرايف فوق، وبعده زرار يبدأ الأسئلة.
+// خطوة الفيديو في أول الدرس: كارت الدرس → نافذة فيديو فوق الصفحة (زي منصة رؤى).
 import { useEffect, useRef, useState } from 'react';
 import { PageShell } from './PageShell';
 import { SiteHead } from './SiteHead';
-import { drivePreviewUrl, driveViewUrl, type LessonVideo } from '../data/videos';
+import { drivePreviewUrl, driveThumbUrl, driveViewUrl, type LessonVideo } from '../data/videos';
 
-// التكبير: iOS Safari مش بيدعم fullscreen على عنصر عادي، فبنلف على سلسلة احتياطية.
-type FsCapable = HTMLElement & {
-    webkitRequestFullscreen?: () => Promise<void> | void;
-    webkitEnterFullscreen?: () => Promise<void> | void;
-    msRequestFullscreen?: () => Promise<void> | void;
-};
-type FsDocument = Document & {
-    webkitFullscreenElement?: Element | null;
-    webkitFullscreenEnabled?: boolean;
-    webkitExitFullscreen?: () => Promise<void> | void;
-    msFullscreenElement?: Element | null;
-};
-
-const currentFullscreenElement = (): Element | null => {
-    const d = document as FsDocument;
-    return d.fullscreenElement || d.webkitFullscreenElement || d.msFullscreenElement || null;
-};
-
-// هل المتصفح بيدعم تكبير عنصر أصلاً؟ على آيفون الجواب لا، فبنروح على التاب الجديد على طول.
-const elementFullscreenEnabled = (): boolean => {
-    const d = document as FsDocument;
-    if (d.fullscreenEnabled === false) return false;
-    if (d.webkitFullscreenEnabled === false) return false;
-    if (d.fullscreenEnabled || d.webkitFullscreenEnabled) return true;
-    const probe = document.createElement('div') as FsCapable;
-    return typeof probe.requestFullscreen === 'function' || typeof probe.webkitRequestFullscreen === 'function';
-};
-
-const requestOn = (el: FsCapable | null): boolean => {
-    if (!el) return false;
-    const request = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
-    if (typeof request !== 'function') return false;
-    try {
-        const result = request.call(el);
-        if (result && typeof (result as Promise<void>).catch === 'function') {
-            (result as Promise<void>).catch(() => { /* المتصفح رفض: الحل في اللينك الاحتياطي */ });
-        }
-        return true;
-    } catch {
-        return false;
-    }
+const fmt = (seconds: number): string => {
+    if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
+    const m = Math.floor(seconds / 60);
+    const s = Math.floor(seconds % 60);
+    return `${m}:${String(s).padStart(2, '0')}`;
 };
 
 export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }: {
@@ -54,41 +18,51 @@ export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }
     onHome: () => void;
     onBack: () => void;
 }) {
-    const stageRef = useRef<HTMLDivElement>(null);
-    const frameRef = useRef<HTMLIFrameElement>(null);
-    const [isFull, setIsFull] = useState(false);
-    // آيفون/سفاري: مفيش fullscreen على عنصر، فالزرار بيفتح تاب جديد على طول.
-    const [canElementFs, setCanElementFs] = useState<boolean>(() => (typeof document === 'undefined' ? true : elementFullscreenEnabled()));
+    const [open, setOpen] = useState(false);
+    const [playing, setPlaying] = useState(false);
+    const [time, setTime] = useState(0);
+    const [duration, setDuration] = useState(0);
+    const [failed, setFailed] = useState(false);
+    const videoRef = useRef<HTMLVideoElement>(null);
+
+    const title = video.title || lessonName;
+    // درايف مش بيدعم التشغيل المباشر في <video> (بيتمرّد على CORS، فبنستخدم الـiframe).
+    // التحكم المخصص (±١٠ ثانية) بيشتغل بس على فيديو مستضاف عندنا (src).
+    const streamUrl = video.src || null;
+    const poster = video.poster || (video.driveId ? driveThumbUrl(video.driveId, 720) : undefined);
     const fallbackUrl = video.driveId ? driveViewUrl(video.driveId) : video.src || null;
 
+    // قفل تمرير الصفحة ورا النافذة + الهروب بيقفل.
     useEffect(() => {
-        setCanElementFs(elementFullscreenEnabled());
-        const onChange = () => setIsFull(Boolean(currentFullscreenElement()));
-        document.addEventListener('fullscreenchange', onChange);
-        document.addEventListener('webkitfullscreenchange', onChange);
+        if (!open) return;
+        const prev = document.body.style.overflow;
+        document.body.style.overflow = 'hidden';
+        const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+        document.addEventListener('keydown', onKey);
         return () => {
-            document.removeEventListener('fullscreenchange', onChange);
-            document.removeEventListener('webkitfullscreenchange', onChange);
+            document.body.style.overflow = prev;
+            document.removeEventListener('keydown', onKey);
         };
-    }, []);
+    }, [open]);
 
-    const toggleFullscreen = () => {
-        // 1) لو إحنا في fullscreen خلاص → اخرج.
-        if (currentFullscreenElement()) {
-            const d = document as FsDocument;
-            const exit = d.exitFullscreen || d.webkitExitFullscreen;
-            if (exit) {
-                try { void exit.call(document); } catch { /* تجاهل */ }
-            }
-            return;
-        }
-        // 2) جرّب الحاوية، وبعدها الـiframe نفسه.
-        if (canElementFs) {
-            if (requestOn(stageRef.current as FsCapable | null)) return;
-            if (requestOn(frameRef.current as unknown as FsCapable | null)) return;
-        }
-        // 3) آيفون أو متصفح رافض: افتح الفيديو في تاب جديد (زرار درايف جواه بيكبّر عادي).
-        if (fallbackUrl) window.open(fallbackUrl, '_blank', 'noopener');
+    const seekBy = (delta: number) => {
+        const el = videoRef.current;
+        if (!el) return;
+        el.currentTime = Math.max(0, Math.min((el.duration || 0), el.currentTime + delta));
+        setTime(el.currentTime);
+    };
+
+    const togglePlay = () => {
+        const el = videoRef.current;
+        if (!el) return;
+        if (el.paused) void el.play().catch(() => {});
+        else el.pause();
+    };
+
+    const close = () => {
+        const el = videoRef.current;
+        if (el) el.pause();
+        setOpen(false);
     };
 
     return <PageShell>
@@ -100,45 +74,79 @@ export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }
                     <span className="ex-top-t">{lessonName}</span>
                 </div>
                 <section className="lv-wrap">
-                    <h1 className="lv-h">{video.title || lessonName}</h1>
-                    <div className={`lv-stage${video.portrait ? ' is-portrait' : ''}`} ref={stageRef}>
-                        <div className="lv-frame">
-                            {video.src
-                                ? <video
-                                    className="lv-player"
-                                    src={video.src}
-                                    poster={video.poster}
-                                    controls
-                                    playsInline
-                                    preload="metadata"
-                                    controlsList="nodownload"
-                                    onContextMenu={(event) => event.preventDefault()}
-                                >متصفحك مش بيدعم تشغيل الفيديو.</video>
-                                : video.driveId
-                                    ? <iframe
-                                        ref={frameRef}
-                                        src={drivePreviewUrl(video.driveId)}
-                                        title={video.title || lessonName}
-                                        allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
-                                        allowFullScreen
-                                        loading="lazy"
-                                    />
-                                    : null}
-                        </div>
-                        <button
-                            type="button"
-                            className={`lv-fs${canElementFs ? '' : ' is-open'}`}
-                            onClick={toggleFullscreen}
-                            aria-label={isFull ? 'تصغير الفيديو' : (canElementFs ? 'تكبير الفيديو' : 'تشغيل الفيديو على الشاشة الكاملة')}
-                        >{isFull ? 'تصغير' : (canElementFs ? 'تكبير' : 'شغّل على الشاشة الكاملة')}</button>
-                    </div>
-                    {fallbackUrl && <div className="lv-tools">
-                        <a className="lv-open" href={fallbackUrl} target="_blank" rel="noreferrer">فتح في درايف</a>
-                    </div>}
+                    <h1 className="lv-h">{title}</h1>
+
+                    <button type="button" className={`lv-card${video.portrait ? ' is-portrait' : ''}`} onClick={() => setOpen(true)}>
+                        <span className="lv-card-media">
+                            {poster ? <img src={poster} alt="" loading="lazy" /> : null}
+                            <span className="lv-card-play" aria-hidden="true" />
+                        </span>
+                        <span className="lv-card-body">
+                            <span className="lv-card-badge">فيديو الدرس</span>
+                            <span className="lv-card-title">{title}</span>
+                            <span className="lv-card-sub">اتفرّج قبل ما تحل الأسئلة</span>
+                        </span>
+                    </button>
+
                     <p className="lv-note">اتفرّج على الدرس الأول، وبعد كده حل أسئلته، وفي آخر الدرس امتحان قصير.</p>
                     <button type="button" className="lv-start" onClick={onStart}>يلا نحل أسئلة الدرس</button>
                 </section>
             </div>
         </div>
+
+        {open && <div className="lv-modal" role="dialog" aria-modal="true" aria-label={title}>
+            <button type="button" className="lv-modal-close" onClick={close} aria-label="إغلاق">×</button>
+            {streamUrl && !failed
+                ? <video
+                    ref={videoRef}
+                    className="lv-modal-video"
+                    src={streamUrl}
+                    poster={poster}
+                    playsInline
+                    preload="metadata"
+                    onPlay={() => setPlaying(true)}
+                    onPause={() => setPlaying(false)}
+                    onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
+                    onLoadedMetadata={(e) => setDuration(e.currentTarget.duration)}
+                    onError={() => setFailed(true)}
+                />
+                : video.driveId
+                    ? <iframe
+                        className="lv-modal-frame"
+                        src={drivePreviewUrl(video.driveId)}
+                        title={title}
+                        allow="autoplay; fullscreen; encrypted-media"
+                        allowFullScreen
+                    />
+                    : null}
+
+            {streamUrl && !failed && <div className="lv-modal-bar">
+                <input
+                    className="lv-modal-seek"
+                    type="range"
+                    min={0}
+                    max={Math.max(1, Math.floor(duration))}
+                    value={Math.floor(time)}
+                    onChange={(e) => {
+                        const el = videoRef.current;
+                        const v = Number(e.target.value);
+                        if (el) el.currentTime = v;
+                        setTime(v);
+                    }}
+                    aria-label="شريط التقدم"
+                />
+                <div className="lv-modal-row">
+                    <button type="button" className="lv-modal-btn lv-back10" onClick={() => seekBy(-10)} aria-label="رجوع ١٠ ثوان">−١٠</button>
+                    <button type="button" className="lv-modal-btn lv-play" onClick={togglePlay} aria-label={playing ? 'إيقاف' : 'تشغيل'}>{playing ? '❚❚' : '▶'}</button>
+                    <button type="button" className="lv-modal-btn lv-fwd10" onClick={() => seekBy(10)} aria-label="تقديم ١٠ ثوان">+١٠</button>
+                </div>
+                <div className="lv-modal-time">{fmt(time)} / {fmt(duration)}</div>
+            </div>}
+
+            <div className="lv-modal-foot">
+                <span className="lv-modal-title">{title}</span>
+                {fallbackUrl && <a className="lv-modal-alt" href={fallbackUrl} target="_blank" rel="noreferrer">فتح في درايف</a>}
+            </div>
+        </div>}
     </PageShell>;
 }

@@ -3303,20 +3303,31 @@ button.bwq-login {
 /* صفحة الدرس بالفيديو: الفيديو فوق والأسئلة بعده والامتحان في الآخر. */
 .bwq-lesson-video .lv-wrap { max-width: 900px; margin: 0 auto; padding: 8px 16px 40px; }
 .lv-h { margin: 10px 0 14px; font-size: 22px; line-height: 1.5; color: #23283c; }
-.lv-stage { position: relative; width: 100%; max-width: 900px; margin: 0 auto; }
-.lv-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; overflow: hidden; background: #0d1020; border: 1px solid #e3e6ef; }
-.lv-stage.is-portrait { max-width: 420px; }
-.lv-stage.is-portrait .lv-frame { aspect-ratio: 9 / 16; }
-.lv-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-.lv-fs { position: absolute; inset-inline-end: 10px; inset-block-start: 10px; z-index: 2; padding: 8px 14px; border: 0; border-radius: 10px; background: rgba(13,16,32,.72); color: #fff; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; backdrop-filter: blur(4px); }
-.lv-fs:hover { background: rgba(13,16,32,.9); }
-.lv-tools { display: flex; justify-content: center; gap: 10px; margin: 10px 0 0; }
-.lv-open { display: inline-block; padding: 7px 14px; border: 1px solid #d9deeb; border-radius: 10px; background: #fff; color: #3a4257; font-size: 13px; text-decoration: none; }
-.lv-open:hover { border-color: #b9c2d8; background: #f7f9ff; }
-.lv-fs.is-open { padding: 8px 12px; font-size: 13px; }
-.lv-stage:fullscreen, .lv-stage:-webkit-full-screen { max-width: none; width: 100vw; height: 100vh; margin: 0; background: #000; display: flex; align-items: center; justify-content: center; }
-.lv-stage:fullscreen .lv-frame, .lv-stage:-webkit-full-screen .lv-frame { aspect-ratio: auto; width: 100vw; height: 100vh; max-width: none; border: 0; border-radius: 0; }
-.lv-stage:fullscreen .lv-fs, .lv-stage:-webkit-full-screen .lv-fs { inset-block-start: 12px; inset-inline-end: 12px; background: rgba(0,0,0,.55); }
+.lv-card { display: block; width: 100%; padding: 0; border: 0; border-radius: 18px; overflow: hidden; background: #0f1224; color: #fff; text-align: start; cursor: pointer; box-shadow: 0 10px 30px rgba(16,20,40,.18); }
+.lv-card-media { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; background: #0d1020; }
+.lv-card.is-portrait .lv-card-media { aspect-ratio: 9 / 16; max-height: 62vh; }
+.lv-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lv-card-play { position: absolute; inset: 0; margin: auto; width: 62px; height: 62px; border-radius: 50%; background: rgba(12,16,32,.62); border: 2px solid rgba(255,255,255,.85); }
+.lv-card-play::after { content: ''; position: absolute; inset: 0; margin: auto; width: 0; height: 0; border-inline-start: 16px solid #fff; border-block: 10px solid transparent; transform: translateX(2px); }
+.lv-card-body { display: block; padding: 14px 16px 16px; }
+.lv-card-badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: #f5b301; color: #1b1f30; font-size: 12px; font-weight: 700; }
+.lv-card-title { display: block; margin-top: 8px; font-size: 17px; font-weight: 700; line-height: 1.5; }
+.lv-card-sub { display: block; margin-top: 4px; font-size: 13px; color: #a9b0c7; }
+
+.lv-modal { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; background: rgba(6,8,16,.96); }
+.lv-modal-close { position: absolute; inset-block-start: calc(12px + env(safe-area-inset-top, 0px)); inset-inline-start: 12px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.14); color: #fff; font-size: 26px; line-height: 1; cursor: pointer; }
+.lv-modal-video, .lv-modal-frame { width: 100%; max-width: 520px; max-height: 70vh; border: 0; border-radius: 16px; background: #000; }
+.lv-modal-video { object-fit: contain; }
+.lv-modal-frame { height: 70vh; }
+.lv-modal-bar { width: 100%; max-width: 520px; }
+.lv-modal-seek { width: 100%; accent-color: #f5b301; }
+.lv-modal-row { display: flex; align-items: center; justify-content: center; gap: 26px; margin-top: 6px; }
+.lv-modal-btn { border: 0; background: transparent; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.lv-back10, .lv-fwd10 { width: 48px; height: 48px; border: 2px solid rgba(255,255,255,.7); border-radius: 50%; font-size: 13px; }
+.lv-play { width: 62px; height: 62px; border-radius: 50%; background: rgba(255,255,255,.16); font-size: 20px; }
+.lv-modal-time { margin-top: 6px; text-align: center; color: #b8bed2; font-size: 13px; }
+.lv-modal-foot { display: flex; align-items: center; gap: 12px; color: #d7dbe8; font-size: 13px; }
+.lv-modal-alt { color: #f5b301; text-decoration: none; }
 .lv-note { margin: 14px 0 18px; color: #5b6178; font-size: 15px; line-height: 1.9; }
 .lv-start { display: block; width: 100%; max-width: 420px; margin: 0 auto; padding: 15px 18px; border: 0; border-radius: 14px; background: #f5b301; color: #1b1f30; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; }
 .lv-start:hover { background: #e8a900; }
