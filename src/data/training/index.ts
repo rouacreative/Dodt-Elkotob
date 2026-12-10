@@ -34,11 +34,12 @@ import { SETS as sets29 } from './phy3s-t1';
 import { SETS as sets30 } from './pms3-t1';
 import { SETS as sets31 } from './psy2s-t1';
 import { SETS as sets32 } from './psy3s-t1';
-import { SETS as sets33 } from './st3s-t1';
+import { SETS as sets33 } from './sci1s-t1';
+import { SETS as sets34 } from './st3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26, ...sets27, ...sets28, ...sets29, ...sets30, ...sets31, ...sets32, ...sets33];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16, ...sets17, ...sets18, ...sets19, ...sets20, ...sets21, ...sets22, ...sets23, ...sets24, ...sets25, ...sets26, ...sets27, ...sets28, ...sets29, ...sets30, ...sets31, ...sets32, ...sets33, ...sets34];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
