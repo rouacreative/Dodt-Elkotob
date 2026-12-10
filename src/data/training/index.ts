@@ -10,17 +10,18 @@ import { SETS as sets5 } from './eng3s2-t1';
 import { SETS as sets6 } from './es3s-t1';
 import { SETS as sets7 } from './geo3s-t1';
 import { SETS as sets8 } from './history3s-t1';
-import { SETS as sets9 } from './isl3s-t1';
-import { SETS as sets10 } from './nat3s-t1';
-import { SETS as sets11 } from './phy2s-t1';
-import { SETS as sets12 } from './pms3-t1';
-import { SETS as sets13 } from './psy2s-t1';
-import { SETS as sets14 } from './psy3s-t1';
-import { SETS as sets15 } from './st3s-t1';
+import { SETS as sets9 } from './ict3s-t1';
+import { SETS as sets10 } from './isl3s-t1';
+import { SETS as sets11 } from './nat3s-t1';
+import { SETS as sets12 } from './phy2s-t1';
+import { SETS as sets13 } from './pms3-t1';
+import { SETS as sets14 } from './psy2s-t1';
+import { SETS as sets15 } from './psy3s-t1';
+import { SETS as sets16 } from './st3s-t1';
 
 export type TrainingSet = { bankId: string; unit: string; questions: Question[] };
 
-export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15];
+export const TRAINING_SETS: TrainingSet[] = [...sets0, ...sets1, ...sets2, ...sets3, ...sets4, ...sets5, ...sets6, ...sets7, ...sets8, ...sets9, ...sets10, ...sets11, ...sets12, ...sets13, ...sets14, ...sets15, ...sets16];
 
 export function trainingFor(bankId: string): TrainingSet[] {
     return TRAINING_SETS.filter((set) => set.bankId === bankId);
