@@ -242,26 +242,39 @@ if (!write) {
         lines.push('// بنك تدريب ' + bankId + ' — مولّد من كتاب الطالب ومتحقق منه. متعدّلش بإيدك.');
         lines.push("import type { TrainingSet } from './index';");
         lines.push('');
+        const chunkSize = 400;
+        let chunkIndex = 0;
+        const emitChunks = (qs) => {
+            const names = [];
+            for (let i = 0; i < qs.length; i += chunkSize) {
+                const name = 'Q' + (++chunkIndex);
+                lines.push('const ' + name + ": TrainingSet['questions'] = [");
+                for (const q of qs.slice(i, i + chunkSize)) lines.push('    ' + q + ',');
+                lines.push('];');
+                lines.push('');
+                names.push(name);
+            }
+            return names;
+        };
+        // كل سؤال قديم بيرجع لوحدته هو (مش بيتكرر في كل وحدات البنك)، والتقسيم لـchunks بيفضل زي ما هو.
+        const setChunks = sets.map((set) => emitChunks((keptByUnit.get(set.unit || '') || []).concat(set.questions.map((q) => JSON.stringify(q)))));
+        const orphanUnit = orphans.length ? (Array.from(keptByUnit.keys()).filter((u) => !placedUnits.has(u))[0] || '') : '';
+        const orphanChunks = orphans.length ? emitChunks(orphans) : [];
+        const exprOf = (names) => names.length === 0 ? '[]' : names.length === 1 ? names[0] : '[' + names.map((n) => '...' + n).join(', ') + ']';
         lines.push('export const SETS: TrainingSet[] = [');
-        for (const set of sets) {
+        sets.forEach((set, i) => {
             lines.push('    {');
             lines.push('        bankId: ' + JSON.stringify(set.bankId) + ',');
             lines.push('        unit: ' + JSON.stringify(set.unit) + ',');
-            lines.push('        questions: [');
-            for (const q of (keptByUnit.get(set.unit || '') || [])) lines.push('            ' + q + ',');
-            for (const q of set.questions) lines.push('            ' + JSON.stringify(q) + ',');
-            lines.push('        ],');
+            lines.push('        questions: ' + exprOf(setChunks[i]) + ',');
             lines.push('    },');
-        }
+        });
         if (orphans.length) {
-            // مفيش وحدة مطابقة: بنضيفهم لمجموعة واحدة جديدة باسم وحدتهم الأصلية بدل ما نرميهم.
-            const orphanUnit = Array.from(keptByUnit.keys()).filter((u) => !placedUnits.has(u))[0] || '';
+            // وحدة قديمة مالهاش مجموعة في التوليد الجديد: بنحفظها في مجموعة لوحدها بدل ما نرميها.
             lines.push('    {');
             lines.push('        bankId: ' + JSON.stringify(bankId) + ',');
             lines.push('        unit: ' + JSON.stringify(orphanUnit) + ',');
-            lines.push('        questions: [');
-            for (const q of orphans) lines.push('            ' + q + ',');
-            lines.push('        ],');
+            lines.push('        questions: ' + exprOf(orphanChunks) + ',');
             lines.push('    },');
             console.log('تحذير: ' + bankId + ' — ' + orphans.length + ' سؤال في وحدة مش موجودة في التوليد الجديد (' + orphanUnit + ')، اتحفظوا في مجموعة لوحدهم');
         }
