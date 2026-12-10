@@ -20,15 +20,28 @@ export function LessonVideoScreen({ video, lessonName, onStart, onHome, onBack }
                 </div>
                 <section className="lv-wrap">
                     <h1 className="lv-h">{video.title || lessonName}</h1>
-                    <div className="lv-frame">
-                        <iframe
-                            src={drivePreviewUrl(video.driveId)}
-                            title={video.title || lessonName}
-                            allow="autoplay; fullscreen"
-                            allowFullScreen
-                            loading="lazy"
-                        />
-                    </div>
+                    {video.src
+                        ? <video
+                            className="lv-player"
+                            src={video.src}
+                            poster={video.poster}
+                            controls
+                            playsInline
+                            preload="metadata"
+                            controlsList="nodownload"
+                            onContextMenu={(event) => event.preventDefault()}
+                        >متصفحك مش بيدعم تشغيل الفيديو.</video>
+                        : video.driveId
+                            ? <div className="lv-frame">
+                                <iframe
+                                    src={drivePreviewUrl(video.driveId)}
+                                    title={video.title || lessonName}
+                                    allow="autoplay; fullscreen"
+                                    allowFullScreen
+                                    loading="lazy"
+                                />
+                            </div>
+                            : null}
                     <p className="lv-note">اتفرّج على الدرس الأول، وبعد كده حل أسئلته، وفي آخر الدرس امتحان قصير.</p>
                     <button type="button" className="lv-start" onClick={onStart}>يلا نحل أسئلة الدرس</button>
                 </section>
