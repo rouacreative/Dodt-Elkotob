@@ -162,7 +162,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         ? <button type="button" className="ex-copy" aria-label="انسخ رابط النموذج" onClick={copyPaper}>⧉</button>
                         : null}
                     <div className="ex-bar-mid">
-                        <p className="ex-count">سؤال <b>{ar(pos + 1)}</b> من {ar(queue.length)}</p>
+                        <p className="ex-count">سؤال <b>{ar(pos + 1)}</b> من {ar(queue.length)}{q.source === 'predictions' ? <span className="ex-pred">توقعات</span> : null}</p>
                         <div className="ex-progress" role="progressbar" aria-valuemin={1} aria-valuemax={queue.length} aria-valuenow={pos + 1}>
                             <i style={{ width: `${progress}%` }} />
                         </div>

@@ -3340,3 +3340,6 @@ button.bwq-login {
     .lv-player { max-height: 60vh; border-radius: 12px; }
     .lv-frame { border-radius: 12px; }
 }
+
+/* شارة بنك التوقعات: يبان للطالب إن السؤال توقعات مش امتحان رسمي. */
+.ex-pred { display: inline-block; margin-inline-start: 8px; padding: 2px 8px; border-radius: 999px; background: #fdecc8; color: #7a4b00; font-size: 12px; font-weight: 700; vertical-align: middle; }

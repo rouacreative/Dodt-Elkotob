@@ -42,7 +42,7 @@ export type Question = {
     // سؤال من بنك توقعات: عليه وسم «توقعات» ومصدره فيديو مش كتاب وزاري
     tag?: string;
     // مصدر السؤال: فيديو توقعات، أو علامة 'training' لأسئلة بنك التدريب
-    source?: QuestionSource | 'training';
+    source?: QuestionSource | 'training' | 'predictions';
     // نوع سؤال التدريب وحمولته. الغياب معناه mcq (زي الـ٦١ سؤال الأولى).
     training?: TrainingPayload;
 };
