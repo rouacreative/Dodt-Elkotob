@@ -102,6 +102,12 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         : trainingUnits.length === 2 ? "وحدتين"
             : trainingUnits.length <= 10 ? `${ar(trainingUnits.length)} وحدات`
                 : `${ar(trainingUnits.length)} وحدة`;
+    // التوقعات جاية من فيديوهات مراجعة مش من كتاب الطالب، فالنص لازم يفرّق.
+    const hasPredictions = training.some((set) => set.questions.some((q) => q.source === 'predictions'));
+    const hasBookTraining = training.some((set) => set.questions.some((q) => q.source !== 'predictions'));
+    const trainingLabel = hasPredictions && hasBookTraining ? 'تدريب وتوقعات'
+        : hasPredictions ? 'توقعات من فيديوهات مراجعة'
+            : 'تدريب مولّدين من كتاب الطالب';
     const tabButton = (id: SubjectTab, label: string, count?: number) => <button
         type="button"
         className={tab === id ? 'bwq-tab is-on' : 'bwq-tab'}
@@ -256,7 +262,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                     <h2 className="bwq-sec-t">تدريب</h2>
                     <span className="bwq-sec-n">{ar(trainingTotal)} سؤال</span>
                 </div>
-                <p className="bwq-sec-note">{ar(trainingTotal)} سؤال تدريب مولّدين من كتاب الطالب، في {trainingUnitsPhrase}. دول زيادة على {ar(bank ? bank.questions.length : 0)} سؤال المنهج، ومش داخلين في عدّادهم.</p>
+                <p className="bwq-sec-note">{ar(trainingTotal)} سؤال {trainingLabel}، في {trainingUnitsPhrase}. دول زيادة على {ar(bank ? bank.questions.length : 0)} سؤال المنهج، ومش داخلين في عدّادهم.</p>
                 {trainingUnits.map((unit) => <div className="bwq-sec" key={`tr-${unit}`}>
                     <div className="bwq-sec-head">
                         <h2 className="bwq-sec-t">{unitOfficial.get(unit) || unit}</h2>
