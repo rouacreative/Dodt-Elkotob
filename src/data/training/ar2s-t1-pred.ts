@@ -10,7 +10,7 @@ const Q1: TrainingSet['questions'] = [
 
 export const SETS: TrainingSet[] = [
     {
-        bankId: "ar2s-t1-pred",
+        bankId: "ar2s-t1",
         unit: "",
         questions: Q1,
     },
