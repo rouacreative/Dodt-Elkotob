@@ -186,6 +186,9 @@ export function App() {
         if (!target) return;
         const pool = trainingQuestions(target.id, key);
         if (!pool.length) return;
+        // المقالي آخر الجلسة: الطالب يكمّل التدريب الموضوعي الأول.
+        const isEssayQ = (item: { training?: { type?: string } }) => (item.training && item.training.type === 'essay' ? 1 : 0);
+        pool.sort((a, b) => isEssayQ(a) - isEssayQ(b));
         setBank(target);
         setBankId(target.id);
         setLesson(key);

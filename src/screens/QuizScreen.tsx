@@ -290,7 +290,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         <button
                             type="button"
                             className="ex-next"
-                            disabled={mode !== 'exam' && !isOpen && (isTraining ? trainingValue === undefined : picked === null)}
+                            disabled={mode !== 'exam' && !isOpen && (isTraining ? (trainingValue === undefined && !isEssay) : picked === null)}
                             onClick={onNext}
                         >{nextLabel}</button>
                     </div>
