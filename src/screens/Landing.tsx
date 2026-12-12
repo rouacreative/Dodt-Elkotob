@@ -4,13 +4,13 @@
 
 import { useEffect, useState } from 'react';
 import {
-    BookOpen, CheckCircle2, Clock3, GraduationCap, Home, Layers, Play,
-    Sparkles, Star, User, Users, XCircle,
+    BookOpen, CheckCircle2, GraduationCap, Home, Layers, Play,
+    Sparkles, User, Users, XCircle,
 } from 'lucide-react';
 import logo from '../assets/photos/logo.jpg';
 import { ar } from '../lib/text';
-import { DEMO_COURSES, DEMO_TEACHERS, coursesOfTeacher, lessonCount, minutesOf, teacherById } from '../courses/seed';
-import { priceLabel } from '../courses/cards';
+import { STAGES } from '../data/curriculum';
+import { subjectPath } from '../lib/routes';
 import { PAPER_META } from '../data/papers';
 import { banks } from '../data/banks';
 import { Button } from '../components/ui/button';
@@ -25,15 +25,6 @@ const SAMPLE = {
     answer: 0,
     explain: 'الخلية النباتية ليها جدار خلوي من السليلوز، والخلية الحيوانية مفيهاش جدار خلوي.',
 };
-
-function Stars({ value, className }: { value: number; className?: string }) {
-    return <span className={cn('inline-flex items-center gap-1', className)}>
-        <span className="inline-flex items-center gap-0.5">
-            {[0, 1, 2, 3, 4].map((i) => <Star key={i} className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />)}
-        </span>
-        <b className="tnum text-[13px] font-extrabold text-ink">{ar(value)}</b>
-    </span>;
-}
 
 function SecHead({ kicker, title, action, onAction }: { kicker: string; title: string; action?: string; onAction?: () => void }) {
     return <div className="mb-3 flex items-end justify-between gap-3">
@@ -56,9 +47,17 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
     onStart: () => void;
 }) {
     const [picked, setPicked] = useState<number | null>(null);
-    // كارت الهيرو الأمامي: كورس بغلاف واضح وملوّن
-    const heroCourse = DEMO_COURSES.filter((c) => /math|chem|bio/.test(c.cover))[0] ?? DEMO_COURSES[0];
     const questions = banks.filter((bank) => bank.kind !== 'predictions').reduce((sum, bank) => sum + bank.total, 0);
+    // مواد حقيقية من بنوك الأسئلة — مفيش أرقام ولا مدرسين تجريبيين هنا.
+    const subjects = STAGES.flatMap((stage) => stage.years.flatMap((year) => year.subjects
+        .map((subject) => {
+            const bank = subject.bankId ? banks.filter((row) => row.id === subject.bankId)[0] : undefined;
+            return bank ? { yearId: year.id, subjectId: subject.id, name: subject.name, grade: year.short, total: bank.total } : undefined;
+        })
+        .filter((row): row is { yearId: string; subjectId: string; name: string; grade: string; total: number } => !!row)))
+        .filter((row) => row.total > 0)
+        .sort((a, b) => b.total - a.total);
+    const heroSubject = subjects[0];
 
     useEffect(() => {
         const nodes = Array.from(document.querySelectorAll('.rv'));
@@ -95,7 +94,7 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                 <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-accent/15 blur-3xl" />
                 <div className="pointer-events-none absolute -left-20 top-44 h-56 w-56 rounded-full bg-[#FFE0B2]/45 blur-3xl" />
                 <div className="relative">
-                    <Badge variant="soft"><Sparkles className="h-3.5 w-3.5" />+{ar(182)} بنك أسئلة على منهج الوزارة</Badge>
+                    <Badge variant="soft"><Sparkles className="h-3.5 w-3.5" />{ar(banks.length)} بنك أسئلة على منهج الوزارة</Badge>
                     <h1 className="mt-2.5 text-[29px] font-extrabold leading-[1.22] text-ink">
                         ذاكر من بنك أسئلة<br />على منهج الوزارة
                     </h1>
@@ -109,30 +108,30 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                         <Button size="lg" variant="outline" onClick={onCourses}>الكورسات</Button>
                     </div>
 
-                    {/* كارتين كورس متراكبين: الأمامي كبير والخلفي أصغر ومائل */}
+                    {/* كارت مادة حقيقي: عدد الأسئلة من البنك نفسه */}
                     <div className="relative mt-7">
-                        {(() => {
-                            const back = DEMO_COURSES.filter((c) => c.slug !== heroCourse.slug)[0];
-                            return back ? <div className="absolute -top-7 left-0 w-[84%] rotate-[6deg] overflow-hidden rounded-[18px] border border-line/70 bg-surface shadow-soft">
-                                <div className="aspect-[16/9] w-full overflow-hidden">
-                                    <img src={back.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
+                        <div className="relative overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
+                            <div className="flex items-center justify-between gap-3 px-4 pb-2.5 pt-4">
+                                <div className="min-w-0">
+                                    <p className="text-[11px] font-extrabold tracking-wide text-accent">{heroSubject ? heroSubject.grade : ''}</p>
+                                    <p className="mt-0.5 truncate text-[16px] font-extrabold leading-tight text-ink">{heroSubject ? heroSubject.name : 'بنك الأسئلة'}</p>
                                 </div>
-                            </div> : null;
-                        })()}
-                        <div className="relative mx-7 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
-                            <div className="relative aspect-[16/9] w-full overflow-hidden">
-                                <img src={heroCourse.cover} alt="" className="h-full w-full object-cover" />
-                                <Badge className="absolute right-2.5 top-2.5 shadow-soft">{priceLabel(heroCourse)}</Badge>
+                                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-accent-soft text-accent-2">
+                                    <GraduationCap className="h-5 w-5" />
+                                </span>
                             </div>
-                            <div className="px-3 py-2.5">
-                                <p className="truncate text-[13.5px] font-extrabold leading-tight text-ink">{heroCourse.title}</p>
-                                <div className="mt-1 flex items-center justify-between">
-                                    <span className="text-[11.5px] font-semibold text-muted">{teacherById(heroCourse.teacherId)?.name}</span>
-                                    <Stars value={heroCourse.rating} />
+                            <div className="grid grid-cols-2 divide-x divide-x-reverse divide-line border-t border-line">
+                                <div className="px-3 py-2.5 text-center">
+                                    <p className="tnum text-[17px] font-extrabold leading-none text-ink">{ar(heroSubject ? heroSubject.total : 0)}</p>
+                                    <p className="mt-1 text-[10.5px] font-semibold text-muted">سؤال</p>
+                                </div>
+                                <div className="px-3 py-2.5 text-center">
+                                    <p className="tnum text-[17px] font-extrabold leading-none text-ink">{ar(PAPER_META.length)}</p>
+                                    <p className="mt-1 text-[10.5px] font-semibold text-muted">نموذج امتحان</p>
                                 </div>
                             </div>
                         </div>
-                        <div className="absolute left-2 top-[92px] z-10 flex items-center gap-2 rounded-2xl border border-white/60 bg-surface/95 px-2.5 py-1.5 shadow-lift backdrop-blur">
+                        <div className="absolute -left-2 top-[104px] z-10 flex items-center gap-2 rounded-2xl border border-white/60 bg-surface/95 px-2.5 py-1.5 shadow-lift backdrop-blur">
                             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-ok/10 text-ok"><CheckCircle2 className="h-4 w-4" /></span>
                             <div>
                                 <p className="text-[11px] font-extrabold leading-tight text-ink">إجابة صح</p>
@@ -141,13 +140,10 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                         </div>
                     </div>
 
-                    {/* شريط وشوش المدرسين */}
+                    {/* شريط أرقام حقيقية من البنوك */}
                     <div className="mt-7 flex items-center gap-2.5 rounded-2xl border border-line/70 bg-surface/80 px-3 py-2 backdrop-blur">
-                        <div className="flex items-center">
-                            {DEMO_TEACHERS.map((teacher, i) => <img key={teacher.id} src={teacher.photo} alt="" loading="lazy"
-                                className={cn('h-7 w-7 rounded-full object-cover object-[center_18%] ring-2 ring-surface', i > 0 && '-ms-2')} />)}
-                        </div>
-                        <p className="text-[11.5px] font-semibold text-muted">+{ar(2400)} طالب · {ar(DEMO_TEACHERS.length)} مدرسين على المنهج</p>
+                        <span className="flex h-7 w-7 items-center justify-center rounded-full bg-accent-soft text-accent-2"><BookOpen className="h-4 w-4" /></span>
+                        <p className="text-[11.5px] font-semibold text-muted">{ar(banks.length)} بنك أسئلة · {ar(questions)} سؤال على منهج الوزارة</p>
                     </div>
                 </div>
             </section>
@@ -166,50 +162,41 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                     </div>
                     <span className="h-7 w-px bg-line" />
                     <div className="flex-1 text-center">
-                        <p className="tnum text-[16px] font-extrabold leading-none text-ink">{ar(DEMO_TEACHERS.length)}</p>
-                        <p className="mt-1 text-[10.5px] font-semibold text-muted">مدرسين</p>
+                        <p className="tnum text-[16px] font-extrabold leading-none text-ink">{ar(banks.length)}</p>
+                        <p className="mt-1 text-[10.5px] font-semibold text-muted">بنك أسئلة</p>
                     </div>
                 </div>
             </section>
 
-            {/* ===== الكورسات: سلايدر ===== */}
+            {/* ===== المواد: سلايدر من بنوك الأسئلة الحقيقية ===== */}
             <section className="rv mt-6 px-4">
-                <SecHead kicker="على منهج الوزارة" title="كورسات جاهزة" action="شوف الكل" onAction={onCourses} />
+                <SecHead kicker="على منهج الوزارة" title="مواد جاهزة" action="شوف الكل" onAction={onStart} />
                 <Carousel options={{ dragFree: true }}>
                     <CarouselContent>
-                        {DEMO_COURSES.map((course) => {
-                            const teacher = teacherById(course.teacherId);
-                            return <CarouselItem key={course.slug}>
-                                <a href={`/courses/${course.slug}`} className="block">
-                                    <Card className="relative rounded-[24px] transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
-                                        <div className="relative">
-                                            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-[24px] bg-paper">
-                                                <img src={course.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
-                                                <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
-                                                <Badge variant={course.price === null ? 'ok' : 'default'}
-                                                    className="absolute right-3 top-3 shadow-soft">{priceLabel(course)}</Badge>
-                                                <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-ink/70 px-2 py-1 text-[11px] font-bold text-white backdrop-blur">
-                                                    <GraduationCap className="h-3.5 w-3.5" />{course.gradeName}
-                                                </span>
+                        {subjects.slice(0, 12).map((subject) => <CarouselItem key={`${subject.yearId}-${subject.subjectId}`}>
+                            <a href={subjectPath(subject.yearId, subject.subjectId)} className="block"
+                                onClick={(e) => { e.preventDefault(); onStart(); }}>
+                                <Card className="relative rounded-[24px] transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
+                                    <div className="px-4 pb-3.5 pt-4">
+                                        <div className="flex items-start justify-between gap-2">
+                                            <div className="min-w-0">
+                                                <p className="text-[11px] font-extrabold tracking-wide text-accent">{subject.grade}</p>
+                                                <p className="mt-0.5 truncate text-[16px] font-extrabold leading-tight text-ink">{subject.name}</p>
                                             </div>
-                                            {teacher ? <img src={teacher.photo} alt="" loading="lazy"
-                                                className="absolute -bottom-4 left-3 h-11 w-11 rounded-full object-cover object-[center_18%] ring-[3px] ring-surface" /> : null}
+                                            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-accent-soft text-accent-2">
+                                                <GraduationCap className="h-[18px] w-[18px]" />
+                                            </span>
                                         </div>
-                                        <div className="px-3 pb-3 pt-3">
-                                            <p className="truncate text-[15px] font-extrabold leading-tight text-ink">{course.title}</p>
-                                            <p className="mt-1 text-[12px] font-semibold text-muted">{teacher ? teacher.name : ''}</p>
-                                            <div className="mt-2 flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
-                                                <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-muted">
-                                                    <BookOpen className="h-3.5 w-3.5" />{ar(lessonCount(course))} درس
-                                                    <Clock3 className="ms-1.5 h-3.5 w-3.5" />{ar(Math.round(minutesOf(course) / 60))} ساعة
-                                                </span>
-                                                <Stars value={course.rating} />
-                                            </div>
+                                        <div className="mt-3 flex items-center justify-between border-t border-line pt-2.5">
+                                            <span className="inline-flex items-center gap-1 text-[12px] font-semibold text-muted">
+                                                <BookOpen className="h-3.5 w-3.5" />{ar(subject.total)} سؤال
+                                            </span>
+                                            <span className="text-[12px] font-extrabold text-accent">ذاكر</span>
                                         </div>
-                                    </Card>
-                                </a>;
-                            </CarouselItem>;
-                        })}
+                                    </div>
+                                </Card>
+                            </a>
+                        </CarouselItem>)}
                     </CarouselContent>
                     <CarouselNav />
                 </Carousel>
@@ -253,21 +240,20 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                 </Card>
             </section>
 
-            {/* ===== المدرسين ===== */}
+            {/* ===== ليه دودة الكتب: حقائق من المحتوى نفسه، مش أرقام تسويق ===== */}
             <section className="rv mt-6 px-4">
-                <SecHead kicker="كل مادة ومدرّسها" title="المدرسين" action="شوف الكل" onAction={onTeachers} />
+                <SecHead kicker="من غير حساب" title="ليه دودة الكتب" />
                 <div className="grid grid-cols-2 gap-3">
-                    {DEMO_TEACHERS.map((teacher) => <a key={teacher.id} href={`/teachers/${teacher.id}`}>
-                        <Card className="flex h-full flex-col items-center rounded-[22px] px-3 py-4 text-center transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
-                            <img src={teacher.photo} alt="" loading="lazy" className="h-[76px] w-[76px] rounded-full object-cover object-[center_18%] ring-4 ring-paper" />
-                            <p className="mt-2 text-[14.5px] font-extrabold leading-tight text-ink">{teacher.name}</p>
-                            <p className="mt-0.5 text-[12px] font-semibold text-muted">{teacher.subject}</p>
-                            <div className="mt-2 flex items-center gap-1.5">
-                                <Badge variant="soft" className="px-2 py-0.5 text-[11px]">{ar(coursesOfTeacher(teacher.id).length)} كورس</Badge>
-                                <Stars value={teacher.rating} />
-                            </div>
-                        </Card>
-                    </a>)}
+                    {[
+                        { t: 'أسئلة على المنهج', b: 'كل سؤال معاه صفحته من كتاب الوزارة.', icon: <BookOpen className="h-4 w-4" /> },
+                        { t: 'تصحيح على طول', b: 'تعرف صح ولا غلط قبل ما تكمّل.', icon: <CheckCircle2 className="h-4 w-4" /> },
+                        { t: 'شرح لكل سؤال', b: 'السبب مكتوب، مش إجابة بس.', icon: <Sparkles className="h-4 w-4" /> },
+                        { t: 'من غير تسجيل', b: 'افتح الدرس وحل على طول.', icon: <Layers className="h-4 w-4" /> },
+                    ].map((item) => <Card key={item.t} className="rounded-[22px] px-3.5 py-3.5">
+                        <span className="flex h-9 w-9 items-center justify-center rounded-2xl bg-accent-soft text-accent-2">{item.icon}</span>
+                        <p className="mt-2 text-[14px] font-extrabold leading-tight text-ink">{item.t}</p>
+                        <p className="mt-1 text-[11.5px] font-semibold leading-relaxed text-muted">{item.b}</p>
+                    </Card>)}
                 </div>
             </section>
 
@@ -306,7 +292,7 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                     <img src={logo} alt="" className="h-6 w-6 rounded-full object-cover" />
                     <p className="text-[11.5px] font-semibold text-white/70">الدودة بالنظارة: أسئلة على المنهج، وتصحيح على طول.</p>
                 </div>
-                <p className="mt-4 text-[11px] leading-relaxed text-white/40">الصور والكورسات في الصفحة دي بيانات تجريبية للعرض، ومش بيانات مدرسين حقيقيين.</p>
+                <p className="mt-4 text-[11px] leading-relaxed text-white/40">كل الأرقام في الصفحة دي من بنوك أسئلة المنصة نفسها.</p>
             </footer>
         </div>
 
