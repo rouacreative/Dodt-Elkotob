@@ -150,6 +150,21 @@ export function App() {
         go('subject');
     };
 
+    // اختيار الصف والمادة من صفحة الهبوط: بنجهز السنة والمادة مع بعض قبل ما ننقل الشاشة،
+    // عشان الاختيار يحصل من غير ما الطالب يعدّي على صفحة الصف.
+    const openYearSubject = (yearId: string, subjectId: string) => {
+        const targetYear = STAGES.map((item) => item.years.filter((y) => y.id === yearId)[0]).filter(Boolean)[0];
+        const target = targetYear ? targetYear.subjects.filter((item) => item.id === subjectId)[0] : undefined;
+        const hasBank = !!(target && target.bankId);
+        const hasPapers = PAPER_META.some((p) => p.year === yearId && p.subject === (target ? target.name : subjectId));
+        const stageOf = STAGES.filter((item) => item.years.some((y) => y.id === yearId))[0];
+        if (stageOf) setStageId(stageOf.id);
+        setYearId(yearId);
+        setSubjectId(subjectId);
+        setSubjectTab(hasBank ? 'lessons' : hasPapers ? 'exams' : 'lessons');
+        go('subject');
+    };
+
     // «جلسة جديدة»: بيمسح الجلسة المحفوظة ويرجّع الطالب لصفحة المادة يبدأ من الأول.
     const startFreshSession = () => {
         if (!window.confirm('هتبدأ جلسة جديدة وتفقد إجاباتك في الجلسة دي. تمام؟')) return;
@@ -736,6 +751,7 @@ export function App() {
     if (screen === 'home') {
         return <HomeScreen
             onStage={openStage}
+            onYearSubject={openYearSubject}
             onBooks={() => { setYearId(''); go('books'); }}
             onJoin={() => { window.history.replaceState({}, '', joinPath()); go('join'); }}
         />;

@@ -1,0 +1,193 @@
+/* ==========================================================================
+   صفحة الهبوط — موبايل ٣٩٠ الأول، وبتتوسّع لسطح المكتب.
+   كل قيمة من توكنز tokens.css: مفيش لون أو مقاس مكتوب بالإيد.
+   تلات أنواع كروت بس: «ابدأ هنا» (كحلي) · محتوى (أبيض بحد) · بيانات (كريمي بدون حد وظل).
+   ========================================================================== */
+
+.lp {
+    background: var(--cream);
+    color: var(--ink);
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    padding-bottom: var(--sp-7);
+}
+
+.lp-hero {
+    padding: var(--sp-7) 0 var(--sp-6);
+    display: grid;
+    gap: var(--sp-3);
+    justify-items: start;
+}
+.lp-kicker {
+    margin: 0;
+    font-size: var(--fs-caption);
+    font-weight: var(--fw-sub);
+    color: var(--muted);
+}
+.lp-display {
+    margin: 0;
+    font-size: var(--fs-display);
+    font-weight: var(--fw-display);
+    line-height: var(--lh-head);
+    color: var(--navy);
+    max-width: 12ch;
+}
+.lp-lede {
+    margin: 0;
+    font-size: var(--fs-body);
+    color: var(--ink);
+    max-width: 34ch;
+}
+.lp-note { margin: 0; font-size: var(--fs-small); color: var(--muted); }
+
+.lp-sec { padding: var(--sp-6) 0 0; display: grid; gap: var(--sp-3); }
+.lp-h2 {
+    margin: 0;
+    font-size: var(--fs-h2);
+    font-weight: var(--fw-sub);
+    line-height: var(--lh-head);
+    color: var(--navy);
+}
+.lp-sub { margin: 0; font-size: var(--fs-small); color: var(--muted); }
+
+.lp-btn,
+.lp-btn-ghost {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: var(--btn-h);
+    border-radius: var(--rad-md);
+    font-family: inherit;
+    font-size: var(--fs-body);
+    font-weight: var(--fw-sub);
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+.lp-btn { background: var(--navy); color: #fff; border-color: var(--navy); }
+.lp-btn.is-on-dark { background: #fff; color: var(--navy); border-color: #fff; margin-top: var(--sp-2); }
+.lp-btn-ghost { background: transparent; color: var(--navy); border-color: var(--line); }
+.lp-btn:active, .lp-btn-ghost:active { transform: translateY(1px); }
+
+.lp-chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); }
+.lp-chip {
+    font-family: inherit;
+    font-size: var(--fs-small);
+    font-weight: var(--fw-sub);
+    color: var(--navy);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-pill);
+    padding: 10px 16px;
+    cursor: pointer;
+}
+.lp-chip.is-on { background: var(--navy); border-color: var(--navy); color: #fff; }
+.lp-subjects { display: grid; gap: var(--sp-3); margin-top: var(--sp-2); }
+.lp-subject {
+    display: grid;
+    gap: 2px;
+    text-align: start;
+    font-family: inherit;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-lg);
+    padding: var(--sp-4);
+    cursor: pointer;
+}
+.lp-subject-name { font-size: var(--fs-h3); font-weight: var(--fw-sub); color: var(--ink); }
+.lp-subject-meta { font-size: var(--fs-small); color: var(--muted); }
+
+.lp-start {
+    background: var(--navy);
+    color: #fff;
+    border-radius: var(--rad-lg);
+    padding: var(--sp-5);
+    box-shadow: var(--shadow-card);
+    display: grid;
+    gap: var(--sp-2);
+}
+.lp-start-t { margin: 0; font-size: var(--fs-h3); font-weight: var(--fw-sub); }
+.lp-start-b { margin: 0; font-size: var(--fs-small); color: rgba(255, 255, 255, .82); }
+
+.lp-q {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-lg);
+    padding: var(--sp-4);
+    display: grid;
+    gap: var(--sp-3);
+}
+.lp-q.is-loading { color: var(--muted); font-size: var(--fs-small); }
+.lp-q-text { margin: 0; font-size: var(--fs-body); font-weight: var(--fw-sub); }
+.lp-opts { display: grid; gap: var(--sp-2); margin: 0; padding: 0; list-style: none; }
+.lp-opt {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    min-height: 52px;
+    padding: var(--sp-2) var(--sp-3);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-md);
+    font-size: var(--fs-small);
+}
+.lp-opt-n {
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border-radius: var(--rad-pill);
+    background: var(--cream);
+    font-size: var(--fs-caption);
+    font-weight: var(--fw-sub);
+    color: var(--muted);
+    flex: none;
+}
+.lp-opt.is-right { border-color: var(--success); background: #f2f9f5; font-weight: var(--fw-sub); }
+.lp-opt.is-right .lp-opt-n { background: var(--success); color: #fff; }
+.lp-explain { margin: 0; font-size: var(--fs-small); color: var(--ink); }
+.lp-explain-t { color: var(--success); font-weight: var(--fw-sub); }
+
+.lp-cards { display: grid; gap: var(--sp-3); }
+.lp-card {
+    display: grid;
+    gap: 4px;
+    text-decoration: none;
+    color: inherit;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-lg);
+    padding: var(--sp-4);
+    text-align: start;
+    font-family: inherit;
+    cursor: pointer;
+}
+.lp-card.is-static { cursor: default; }
+.lp-card-t { font-size: var(--fs-h3); font-weight: var(--fw-sub); color: var(--ink); }
+.lp-card-b { font-size: var(--fs-small); color: var(--muted); }
+.lp-card-go {
+    margin-top: var(--sp-2);
+    font-family: inherit;
+    font-size: var(--fs-small);
+    font-weight: var(--fw-sub);
+    color: var(--navy);
+    background: none;
+    border: 0;
+    padding: 0;
+    text-align: start;
+    cursor: pointer;
+}
+
+.lp-data { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
+.lp-datum { background: var(--cream); border-radius: var(--rad-md); padding: var(--sp-3) var(--sp-4); display: grid; gap: 2px; }
+.lp-datum-n { font-size: var(--fs-h2); font-weight: var(--fw-display); color: var(--navy); }
+.lp-datum-l { font-size: var(--fs-caption); font-weight: var(--fw-sub); color: var(--muted); }
+
+@media (min-width: 720px) {
+    .lp-hero { padding-top: 64px; }
+    .lp-display { font-size: 44px; max-width: 16ch; }
+    .lp-btn, .lp-btn-ghost { width: auto; min-width: 260px; }
+    .lp-subjects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .lp-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .lp-data { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
