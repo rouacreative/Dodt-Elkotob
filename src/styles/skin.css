@@ -124,3 +124,17 @@ body { background: var(--nx-bg); }
 }
 .ex-prev { border-radius: 16px; border: 1px solid var(--nx-line); background: var(--nx-surface); color: var(--nx-ink); font-weight: 800; }
 .ex-next, .ex-foot-btns .ex-next { border-radius: 16px; font-weight: 800; }
+
+/* ---- الزرار الأساسي في آخر الشاشة + شيب الصفحة ---- */
+.ex-foot-btns > button:last-child,
+.ex-next {
+    background: var(--nx-accent) !important; color: #fff !important; border: 0 !important;
+    box-shadow: 0 12px 26px -10px rgba(255, 90, 60, .7);
+}
+.ex-foot-btns > button:first-child { background: var(--nx-surface); color: var(--nx-ink); border: 1px solid var(--nx-line); }
+.ex-page, .ex-src, .ex-badge { background: #FFEDE8 !important; color: var(--nx-accent-2) !important; border-color: transparent !important; }
+.ex-report { border-top-color: var(--nx-line) !important; color: var(--nx-muted); }
+.ex-progress { background: rgba(11, 18, 32, .08) !important; }
+.ex-progress i, .ex-progress span { background: var(--nx-accent) !important; }
+.ex-count { color: var(--nx-muted); font-weight: 700; }
+.ex-intro, .ex-time-note, .ex-listen-note { background: var(--nx-surface); border: 1px solid var(--nx-line); border-radius: 16px; color: var(--nx-muted); }
