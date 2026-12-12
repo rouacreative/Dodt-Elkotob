@@ -38,6 +38,21 @@ function evalTs(file) {
     return mod.exports;
 }
 
+// حالات اتفحصت بعين بشرية واتأكد إنها سليمة (إعادة صياغة أو اشتقاق أو عدّ ضمني).
+// الفحص الميكانيكي بيكرّر تعليمها كل مرة، فبنكتب الحكم هنا عشان التقرير يفضل مفيد.
+const REVIEWED = {
+    'prep-2--arabic--spec-paper-1|كم صندوقًا': 'سليم: النص بيقول «صندوق… صندوق آخر… صندوق ثالث» فالعدد ثلاثة',
+    'primary-2--arabic--spec-paper-2|لِمَاذَا قَالَ أَبُوهَا': 'سليم: النص «فساعدتها. قال أبوها: أنت بنت مهذبة»',
+    'primary-2--arabic--spec-paper-3|لِمَاذَا قَالَ الْمُعَلِّمُ': 'سليم: النص «سقط قلم صديقه، فأخذه سامي وأعطاه له. فقال المعلم: سامي طفل مهذب»',
+    'primary-3--arabic--spec-paper-2|مَاذَا غَرَسَ عُمَرُ': 'سليم: النص «ومعه نبات صغير… وغرس النبات»',
+    'primary-4--arabic--spec-paper-2|مَا الْفِكْرَةُ الرَّئِيسَةُ': 'سليم: إعادة صياغة لفكرة «لكل هدف طريق وخطوات»',
+    'primary-6--arabic--spec-paper-1|مَاذَا كَانَتْ تَفْعَلُ سَمَرُ': 'سليم: النص «وفي نهاية كل يوم تجلس مع نفسها وتقيّم ما أنجزته… ماذا يمكنني أن أفعل أفضل غدًا؟»',
+};
+const reviewedNote = (row) => {
+    const key = Object.keys(REVIEWED).find((k) => row.paper === k.split('|')[0] && row.question.startsWith(k.split('|')[1]));
+    return key ? REVIEWED[key] : '';
+};
+
 const files = fs.readdirSync(papersDir).filter((f) => f.endsWith('.ts') && !['index.ts', 'meta.ts', 'examInfo.ts'].includes(f));
 const report = { papers: 0, listeningQuestions: 0, supported: 0, unsupported: 0, contradicted: 0, fillerDistractors: 0, rows: [] };
 
@@ -72,6 +87,7 @@ for (const file of files) {
         if (contradicted) report.contradicted += 1;
         if (!supported) {
             report.rows.push({
+                reviewed: '',
                 paper: paper.id,
                 title: paper.title,
                 question: (q.text || '').slice(0, 90),
@@ -97,9 +113,12 @@ const md = [
     `- منها إجابة خيار تاني موجودة في النص بدل المعلّمة (زي حالة «يوم جميل»): **${report.contradicted}**`,
     `- اختيارات غلط مالهاش أي كلمة في النص (حشو محتمل): **${report.fillerDistractors}**`,
     '',
-    '| الورقة | السؤال | المعلّم | تغطية النص | إجابة أقرب للنص | حشو |',
-    '| --- | --- | --- | --- | --- | --- |',
-    ...report.rows.map((r) => `| ${r.paper} | ${r.question.replace(/\|/g, '/')} | ${String(r.marked).replace(/\|/g, '/')} | ${r.covered} | ${r.contradicted ? String(r.betterOption).replace(/\|/g, '/') : '—'} | ${r.fillerDistractors} |`),
+    '| الورقة | السؤال | المعلّم | تغطية النص | الحكم |',
+    '| --- | --- | --- | --- | --- |',
+    ...report.rows.map((r) => {
+        const note = reviewedNote(r);
+        return `| ${r.paper} | ${r.question.replace(/\|/g, '/')} | ${String(r.marked).replace(/\|/g, '/')} | ${r.covered} | ${note || (r.contradicted ? 'محتاج مراجعة: إجابة خيار تاني أقرب للنص' : 'محتاج مراجعة')} |`;
+    }),
     '',
 ].join('\n');
 

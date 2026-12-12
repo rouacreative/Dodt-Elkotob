@@ -1,12 +1,13 @@
 {
   "papers": 48,
   "listeningQuestions": 60,
-  "supported": 53,
-  "unsupported": 7,
-  "contradicted": 3,
-  "fillerDistractors": 80,
+  "supported": 54,
+  "unsupported": 6,
+  "contradicted": 2,
+  "fillerDistractors": 81,
   "rows": [
     {
+      "reviewed": "",
       "paper": "prep-2--arabic--spec-paper-1",
       "title": "اللغة العربية — الصف الثاني الإعدادي — ورقة على جدول المواصفات الرسمي",
       "question": "كم صندوقًا للقمامة المفصولة وُضع في الحي الجديد؟",
@@ -17,6 +18,7 @@
       "fillerDistractors": 0
     },
     {
+      "reviewed": "",
       "paper": "primary-2--arabic--spec-paper-2",
       "title": "اللغة العربية - الصف الثاني الابتدائي - الفصل الدراسي الأول - ورقة نموذجية ٢ على مواصفات الوزارة",
       "question": "لِمَاذَا قَالَ أَبُوهَا إِنَّهَا بِنْتٌ مُهَذَّبَةٌ؟",
@@ -27,26 +29,18 @@
       "fillerDistractors": 0
     },
     {
+      "reviewed": "",
       "paper": "primary-2--arabic--spec-paper-3",
       "title": "اللغة العربية - الصف الثاني الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
-      "question": "أَيْنَ ذَهَبَ خَالِدٌ مَعَ أُمِّهِ؟",
-      "marked": "الْمَكْتَبَة",
-      "covered": "0/1",
-      "contradicted": true,
-      "betterOption": "الْمَدْرَسَة",
-      "fillerDistractors": 2
-    },
-    {
-      "paper": "primary-2--arabic--spec-paper-3",
-      "title": "اللغة العربية - الصف الثاني الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
-      "question": "لِمَاذَا قَالَتْ أُمُّهُ إِنَّهُ وَلَدٌ رَحِيمٌ؟",
-      "marked": "لِأَنَّهُ أَخَذَ الْقِطَّةَ وَأَطْعَمَهَا",
+      "question": "لِمَاذَا قَالَ الْمُعَلِّمُ إِنَّ سَامِي طِفْلٌ مُهَذَّبٌ؟",
+      "marked": "لِأَنَّهُ أَعَادَ قَلَمَ صَدِيقِهِ إِلَيْهِ",
       "covered": "2/4",
       "contradicted": false,
       "betterOption": null,
       "fillerDistractors": 3
     },
     {
+      "reviewed": "",
       "paper": "primary-3--arabic--spec-paper-2",
       "title": "اللغة العربية - الصف الثالث الابتدائي - الفصل الدراسي الأول - ورقة نموذجية ٢ على مواصفات الوزارة",
       "question": "مَاذَا غَرَسَ عُمَرُ فِي الْحُفْرَةِ؟",
@@ -57,6 +51,7 @@
       "fillerDistractors": 3
     },
     {
+      "reviewed": "",
       "paper": "primary-4--arabic--spec-paper-2",
       "title": "اللغة العربية - الصف الرابع الابتدائي - الفصل الدراسي الأول - ورقة نموذجية ٢ على مواصفات الوزارة",
       "question": "مَا الْفِكْرَةُ الرَّئِيسَةُ لِنَصِّ الِاسْتِمَاعِ؟",
@@ -67,6 +62,7 @@
       "fillerDistractors": 3
     },
     {
+      "reviewed": "",
       "paper": "primary-6--arabic--spec-paper-1",
       "title": "اللغة العربية - الصف السادس الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
       "question": "مَاذَا كَانَتْ تَفْعَلُ سَمَرُ فِي نِهَايَةِ كُلِّ يَوْمٍ؟",
