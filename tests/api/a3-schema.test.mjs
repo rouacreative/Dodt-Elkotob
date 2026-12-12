@@ -94,7 +94,7 @@ test('الـrequest handlers مابتعملش DDL ومابتغيّرش السك�
 
     await call(authHandler, { body: { action: 'login', email: 'schema@test.eg', password: 'password123' }, ip: '10.1.0.1' });
     await call(authHandler, { body: { action: 'me' }, token, ip: '10.1.0.2' });
-    await call(reportHandler, { body: { bankId: 'ar3-t1', questionId: 'q1', kind: 'answer', note: 'الإجابة غلط' }, ip: '10.1.0.3' });
+    await call(reportHandler, { body: { bankId: 'am3s-t1-pred', questionId: 'am3s-t1-pred-1', kind: 'answer', note: 'الإجابة غلط' }, ip: '10.1.0.3' });
     await call(studentsHandler, { body: { action: 'list' }, token, ip: '10.1.0.4' });
     await call(booksHandler, { body: { action: 'list' }, token, ip: '10.1.0.5' });
 
@@ -115,11 +115,11 @@ test('auth وreport وstudents وbooks شغالين على السكيما الل
     assert.equal(me.body.user.id, teacher.id);
 
     const report = await call(loadApi('report').default, {
-        body: { bankId: 'ar3-t1', questionId: 'q1', kind: 'answer', note: 'في خطأ في الإجابة' }, ip: '10.2.0.3',
+        body: { bankId: 'am3s-t1-pred', questionId: 'am3s-t1-pred-1', kind: 'answer', note: 'في خطأ في الإجابة' }, ip: '10.2.0.3',
     });
     assert.equal(report.status, 200);
     const stored = await h.query(
-        "select bank_id, question_id from question_reports where bank_id = 'ar3-t1' and question_id = 'q1'",
+        "select bank_id, question_id from question_reports where bank_id = 'am3s-t1-pred' and question_id = 'am3s-t1-pred-1'",
     );
     assert.ok(stored.length >= 1, 'البلاغ ماتسجلش في question_reports');
 

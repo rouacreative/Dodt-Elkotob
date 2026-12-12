@@ -1,7 +1,7 @@
 // المسار اللي بيستخدم الطبقة المعزولة للمولّد. مخفي ورا علم (EXAM_GEN_ENABLED)
 // لحد ما محتواه يتراجع، ومابينشرش حاجة لوحده: بيرجّع مسودة للمدرس يراجعها.
 
-import { fail, readBody, requireApprovedTeacher, serverError, withTx, type Req, type Res } from './_lib.js';
+import { fail, readBody, requireApprovedTeacher, requireQuota, serverError, withTx, type Req, type Res } from './_lib.js';
 import { ExamGenError, examGenConfigured, examGenEnabled, generateExam, normalizeQuestions, type DraftQuestion } from './_examgen.js';
 
 export default async function handler(req: Req, res: Res) {
@@ -20,6 +20,8 @@ export default async function handler(req: Req, res: Res) {
 
     try {
         if (action === 'generate') {
+            // المولّد بينادي خدمة خارجية بتتكلف: كوتة لكل مدرس قبل النداء (A4).
+            if (!(await requireQuota(req, res, `generate:${user.id}`, 60 * 60, 30, 'وصلت لحد التوليد في الساعة، جرّب بعد شوية'))) return;
             const draft = await generateExam(body);
             return res.status(200).json({ draft });
         }

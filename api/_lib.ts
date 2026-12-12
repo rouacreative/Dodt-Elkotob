@@ -350,50 +350,68 @@ export function serverError(res: Res, error: unknown) {
     return fail(res, 500, 'حصل خطأ في السيرفر، جرّب تاني');
 }
 
-// IP العميل زي ما فيرسل بيبعته.
+// IP العميل من الهيدر اللي المنصة بتظبطه بنفسها.
+// قبل كده كنا بناخد أول قيمة في x-forwarded-for، واللي بيقدر العميل يزوّرها
+// (يقدر يحط IP مختلف في كل طلب ويلف على أي حد لكل IP). فيرسل بيحط x-real-ip،
+// ولو مش موجود بناخد آخر هوب في x-forwarded-for (اللي ضافه أقرب بروكسي).
 export function clientIp(req: Req): string {
-    const raw = req.headers['x-forwarded-for'];
-    const value = Array.isArray(raw) ? raw[0] : raw;
-    return String(value || '').split(',')[0].trim() || 'unknown';
+    const real = req.headers['x-real-ip'];
+    const realValue = Array.isArray(real) ? real[0] : real;
+    if (realValue && String(realValue).trim()) return String(realValue).trim();
+
+    const forwarded = req.headers['x-forwarded-for'];
+    const value = Array.isArray(forwarded) ? forwarded[0] : forwarded;
+    const hops = String(value || '').split(',').map((hop) => hop.trim()).filter(Boolean);
+    return hops.length ? hops[hops.length - 1] : 'unknown';
 }
 
-// عدّاد محاولات فاشلة في القاعدة (جدول rate_limits).
-// لو الجدول لسه مش موجود أو حصل خطأ، بنرجع صفر عشان الدخول مايقفش، والخطأ بيتسجل.
-export async function recentFailures(bucket: string, windowSeconds: number): Promise<number> {
+// ===== الكوتات (A4) =====
+// استهلاك ذرّي: أمر واحد (upsert ... returning) بيزوّد العدّاد ويرجّع القيمة
+// الجديدة، فمفيش نافذة بين القراءة والكتابة. الطلبات المتوازية مستحيل تعدّي
+// الحد، لأن كل واحد بياخد قفل الصف بتاعه.
+export type Quota = { allowed: boolean; count: number };
+
+export async function consumeQuota(bucket: string, windowSeconds: number, limit: number): Promise<Quota> {
+    const rows = await q<{ count: number }>(
+        `insert into rate_limits (key, count, window_start) values ($1, 1, now())
+         on conflict (key) do update set
+             count = case when rate_limits.window_start < now() - ($2 || ' seconds')::interval
+                          then 1 else rate_limits.count + 1 end,
+             window_start = case when rate_limits.window_start < now() - ($2 || ' seconds')::interval
+                                 then now() else rate_limits.window_start end
+         returning count`,
+        [bucket, String(windowSeconds)],
+    );
+    const count = Number(rows[0]?.count || 0);
+    return { allowed: count <= limit, count };
+}
+
+// استهلاك كوتة قبل أي شغل، مع رد واضح لو العدّاد نفسه مش شغال.
+// قبل كده أي خطأ في العدّاد كان بيعدّي الطلب (fail-open)، يعني تعطّل الجدول
+// كان بيفتح الباب مفتوح. دلوقتي 503.
+export async function requireQuota(
+    req: Req, res: Res, bucket: string, windowSeconds: number, limit: number, message?: string,
+): Promise<boolean> {
     try {
-        const rows = await q<{ count: number }>(
-            `select count from rate_limits
-             where key = $1 and window_start > now() - ($2 || ' seconds')::interval`,
-            [bucket, String(windowSeconds)],
-        );
-        return Number(rows[0]?.count || 0);
+        const { allowed } = await consumeQuota(bucket, windowSeconds, limit);
+        if (!allowed) {
+            fail(res, 429, message || 'محاولات كتير، استنى شوية وجرّب تاني');
+            return false;
+        }
+        return true;
     } catch (error) {
-        console.error('[rate-limit]', error instanceof Error ? error.message : error);
-        return 0;
+        console.error('[quota]', error instanceof Error ? error.message : error);
+        fail(res, 503, 'الخدمة مش متاحة دلوقتي، جرّب بعد شوية');
+        return false;
     }
 }
 
-export async function recordFailure(bucket: string, windowSeconds: number): Promise<void> {
-    try {
-        await q(
-            `insert into rate_limits (key, count, window_start) values ($1, 1, now())
-             on conflict (key) do update set
-                 count = case when rate_limits.window_start < now() - ($2 || ' seconds')::interval
-                              then 1 else rate_limits.count + 1 end,
-                 window_start = case when rate_limits.window_start < now() - ($2 || ' seconds')::interval
-                                     then now() else rate_limits.window_start end`,
-            [bucket, String(windowSeconds)],
-        );
-    } catch (error) {
-        console.error('[rate-limit]', error instanceof Error ? error.message : error);
-    }
-}
-
-export async function clearFailures(bucket: string): Promise<void> {
+// تصفير عدّاد (مثلاً بعد دخول ناجح).
+export async function clearQuota(bucket: string): Promise<void> {
     try {
         await q('delete from rate_limits where key = $1', [bucket]);
     } catch (error) {
-        console.error('[rate-limit]', error instanceof Error ? error.message : error);
+        console.error('[quota]', error instanceof Error ? error.message : error);
     }
 }
 

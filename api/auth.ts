@@ -2,9 +2,9 @@
 // الحساب والباسورد في قاعدة البيانات نفسها، والسيرفر بيكلمها مباشرة.
 
 import {
-    addTeamTeacher, bearer, clearFailures, clientIp, createSession, dropSession, fail,
+    addTeamTeacher, bearer, clearQuota, clientIp, createSession, dropSession, fail,
     linkStudentToTeacher, listTeam, loginStudent, loginWithPassword, normPhone, ownerIdOf, q, readBody,
-    recordFailure, recentFailures, registerStudent, registerTeacher, removeTeamTeacher, resetTeamPassword,
+    registerStudent, registerTeacher, removeTeamTeacher, requireQuota, resetTeamPassword,
     requireApprovedTeacher, requireStudent, serverError, tempPassword, unlinkStudentTeacher, userFromToken,
     validPhone, type Req, type Res,
 } from './_lib.js';
@@ -28,21 +28,15 @@ export default async function handler(req: Req, res: Res) {
             const email = String(body.email || '').trim().toLowerCase();
             const password = String(body.password || '');
             if (!email || !password) return fail(res, 400, 'الإيميل والباسورد مطلوبين');
+            // الكوتة بتتاخد قبل التحقق (استهلاك ذرّي)، والدخول الناجح بيصفّر عدّاد
+            // الحساب. كده التخمين المتوازي بيتحدد بالضبط عند الحد (A4).
             const ipKey = `login-ip:${clientIp(req)}`;
             const accountKey = `login:${email}`;
-            if (await recentFailures(ipKey, LOGIN_WINDOW) >= LOGIN_PER_IP) {
-                return fail(res, 429, 'محاولات كتير من الشبكة دي، استنى ربع ساعة وجرّب تاني');
-            }
-            if (await recentFailures(accountKey, LOGIN_WINDOW) >= LOGIN_PER_ACCOUNT) {
-                return fail(res, 429, 'محاولات كتير على الحساب ده، استنى ربع ساعة وجرّب تاني');
-            }
+            if (!(await requireQuota(req, res, ipKey, LOGIN_WINDOW, LOGIN_PER_IP, 'محاولات كتير من الشبكة دي، استنى ربع ساعة وجرّب تاني'))) return;
+            if (!(await requireQuota(req, res, accountKey, LOGIN_WINDOW, LOGIN_PER_ACCOUNT, 'محاولات كتير على الحساب ده، استنى ربع ساعة وجرّب تاني'))) return;
             const user = await loginWithPassword(email, password);
-            if (!user) {
-                await recordFailure(ipKey, LOGIN_WINDOW);
-                await recordFailure(accountKey, LOGIN_WINDOW);
-                return fail(res, 401, 'بيانات الدخول غلط');
-            }
-            await clearFailures(accountKey);
+            if (!user) return fail(res, 401, 'بيانات الدخول غلط');
+            await clearQuota(accountKey);
             // حساب المدرس مش بيتصدر له جلسة قبل الموافقة: الواجهة بتعرض حالته بس،
             // ومفيش توكن يفضل في إيده يقدر ينادي بيه أي مسار.
             if (user.role === 'teacher' && user.status !== 'approved') {
@@ -68,6 +62,8 @@ export default async function handler(req: Req, res: Res) {
             if (subject.length < 2) return fail(res, 400, 'اكتب المادة');
             if (stage.length < 2) return fail(res, 400, 'اختار المرحلة');
             if (!/^01[0125][0-9]{8}$/.test(whatsapp)) return fail(res, 400, 'اكتب رقم واتساب مصري صح (٠١…)');
+            // تسجيل المدرس كان من غير أي حد خالص (A4).
+            if (!(await requireQuota(req, res, `register-teacher-ip:${clientIp(req)}`, 60 * 60, 5, 'طلبات كتير من الشبكة دي — جرّب بعد شوية'))) return;
             const out = await registerTeacher(email, name, password, { school, subject, stage, whatsapp });
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             // مفيش جلسة هنا: الحساب مستني موافقة الإدارة.
@@ -98,19 +94,11 @@ export default async function handler(req: Req, res: Res) {
             if (!password) return fail(res, 400, 'اكتب كلمة السر');
             const ipKey = `login-ip:${clientIp(req)}`;
             const accountKey = `login-student:${phone}`;
-            if (await recentFailures(ipKey, LOGIN_WINDOW) >= LOGIN_PER_IP) {
-                return fail(res, 429, 'محاولات كتير من الشبكة دي، استنى ربع ساعة وجرّب تاني');
-            }
-            if (await recentFailures(accountKey, LOGIN_WINDOW) >= LOGIN_PER_ACCOUNT) {
-                return fail(res, 429, 'محاولات كتير على الحساب ده، استنى ربع ساعة وجرّب تاني');
-            }
+            if (!(await requireQuota(req, res, ipKey, LOGIN_WINDOW, LOGIN_PER_IP, 'محاولات كتير من الشبكة دي، استنى ربع ساعة وجرّب تاني'))) return;
+            if (!(await requireQuota(req, res, accountKey, LOGIN_WINDOW, LOGIN_PER_ACCOUNT, 'محاولات كتير على الحساب ده، استنى ربع ساعة وجرّب تاني'))) return;
             const user = await loginStudent(phone, password);
-            if (!user) {
-                await recordFailure(ipKey, LOGIN_WINDOW);
-                await recordFailure(accountKey, LOGIN_WINDOW);
-                return fail(res, 401, 'الرقم أو كلمة السر غلط');
-            }
-            await clearFailures(accountKey);
+            if (!user) return fail(res, 401, 'الرقم أو كلمة السر غلط');
+            await clearQuota(accountKey);
             // الحساب الموقوف/المرفوض مايفتحش جلسة جديدة؛ والجلسات القديمة بتتقفل من requireSession.
             if (user.status !== 'approved') return fail(res, 403, 'الحساب ده موقوف — كلّم الإدارة');
             const token = await createSession(user.id);
@@ -125,12 +113,10 @@ export default async function handler(req: Req, res: Res) {
             if (name.length < 2) return fail(res, 400, 'اكتب اسمك');
             if (!validPhone(phone)) return fail(res, 400, 'اكتب رقم موبايل مصري صح (١١ رقم)');
             if (password.length < 6) return fail(res, 400, 'كلمة السر ٦ حروف أو أكتر');
+            // كل محاولات التسجيل بتتحسب (ناجحة وفاشلة)، مش الفاشلة بس (A4).
             const ipKey = `register-ip:${clientIp(req)}`;
-            if (await recentFailures(ipKey, 60 * 60) >= 5) {
-                return fail(res, 429, 'حسابات كتير من الشبكة دي — جرّب بعد شوية');
-            }
+            if (!(await requireQuota(req, res, ipKey, 60 * 60, 5, 'حسابات كتير من الشبكة دي — جرّب بعد شوية'))) return;
             const out = await registerStudent({ phone, name, password, code: code || undefined });
-            if ('error' in out) await recordFailure(ipKey, 60 * 60);
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             const token = await createSession(out.user!.id);
             return res.status(200).json({ token, user: out.user });
@@ -140,11 +126,8 @@ export default async function handler(req: Req, res: Res) {
             const user = await requireStudent(req, res);
             if (!user) return;
             const userKey = `link-teacher:${user.id}`;
-            if (await recentFailures(userKey, 10 * 60) >= 10) {
-                return fail(res, 429, 'محاولات كتير على كود المدرس، استنى شوية');
-            }
+            if (!(await requireQuota(req, res, userKey, 10 * 60, 10, 'محاولات كتير على كود المدرس، استنى شوية'))) return;
             const out = await linkStudentToTeacher(user.id, String(body.code || ''));
-            if ('error' in out) await recordFailure(userKey, 10 * 60);
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json({ teacher: out.teacher });
         }

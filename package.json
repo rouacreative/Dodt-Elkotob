@@ -8,7 +8,7 @@
         "prebuild": "node scripts/check-banks.mjs && node scripts/check-excluded-pages.mjs && node --test tests/*.test.mjs",
         "check:banks": "node scripts/check-banks.mjs",
         "dev": "vite",
-        "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && node scripts/gen-data-meta.mjs && tsc --noEmit && vite build",
+        "build": "node scripts/gen-bank-meta.mjs && node scripts/gen-bank-index.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && node scripts/gen-data-meta.mjs && tsc --noEmit && vite build",
         "preview": "vite preview",
         "check:papers": "node scripts/check-papers.mjs",
         "audit:listening": "node scripts/listening-audit.mjs",

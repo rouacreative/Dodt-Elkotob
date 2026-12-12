@@ -127,8 +127,8 @@ export async function applyMigrations(db, { bootstrap = true } = {}) {
 }
 
 // ===== مساعدات الطلبات =====
-export function makeReq({ body = {}, token, ip = '10.0.0.1', url = '' } = {}) {
-    const headers = { 'x-forwarded-for': ip };
+export function makeReq({ body = {}, token, ip = '10.0.0.1', url = '', headers: extra = {} } = {}) {
+    const headers = { 'x-forwarded-for': ip, ...extra };
     if (token) headers.authorization = `Bearer ${token}`;
     return { method: 'POST', body, headers, url };
 }

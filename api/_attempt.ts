@@ -4,7 +4,7 @@
 
 import { randomBytes } from 'node:crypto';
 import {
-    bearer, clientIp, fail, q, readBody, recordFailure, recentFailures, requireStudent, serverError,
+    bearer, clearQuota, clientIp, consumeQuota, fail, q, readBody, requireQuota, requireStudent, serverError,
     userFromToken, withTx, type Req, type Res,
 } from './_lib.js';
 import { attemptResult, attemptSummary, submitResult } from './_serializers.js';
@@ -32,11 +32,19 @@ export default async function handler(req: Req, res: Res) {
             if (!examId && !code) return fail(res, 400, 'اكتب كود الامتحان');
             if (name.length < 2) return fail(res, 400, 'اكتب اسمك الأول');
 
-            // الكود ٦ حروف: بنحدد عدد المحاولات الغلط لكل IP عشان التخمين يبقى مكلف.
+            // كل بدء محاولة بياخد من كوتة الـIP، ناجح كان أو فاشل (A4).
+            // قبل كده كانت المحاولات الناجحة بكود صح من غير أي عدّاد.
+            const startKey = `attempt-start:${clientIp(req)}`;
+            if (!(await requireQuota(req, res, startKey, 60 * 60, 120, 'محاولات كتير من الشبكة دي، استنى شوية'))) return;
+            // كود الامتحان ٦ حروف: كوتة تخمين منفصلة بتتاخد على الأكواد الغلط بس.
             const codeKey = `exam-code:${clientIp(req)}`;
             if (code) {
-                if (await recentFailures(codeKey, 10 * 60) >= 20) {
-                    return fail(res, 429, 'محاولات كتير على كود الامتحان، استنى شوية');
+                try {
+                    const guess = await consumeQuota(codeKey, 10 * 60, 20);
+                    if (!guess.allowed) return fail(res, 429, 'محاولات كتير على كود الامتحان، استنى شوية');
+                } catch (error) {
+                    console.error('[quota]', error instanceof Error ? error.message : error);
+                    return fail(res, 503, 'الخدمة مش متاحة دلوقتي، جرّب بعد شوية');
                 }
             }
 
@@ -88,9 +96,12 @@ export default async function handler(req: Req, res: Res) {
             });
 
             if ('error' in out) {
-                if (code && Number(out.code) === 404) await recordFailure(codeKey, 10 * 60);
+                // الكود الغلط بياخد من كوتة التخمين كمان.
+                if (code && Number(out.code) === 404) await consumeQuota(codeKey, 10 * 60, 20).catch(() => undefined);
                 return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             }
+            // الكود الصح بيصفّر عدّاد التخمين.
+            if (code) await clearQuota(codeKey);
             return res.status(200).json(out);
         }
 
