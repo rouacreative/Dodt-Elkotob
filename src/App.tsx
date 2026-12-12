@@ -168,6 +168,15 @@ export function App() {
         go('home');
     };
 
+    // لو الرابط جاي بجلسة محفوظة، أول بدء تلقائي بيتخطى لحد ما الاسترجاع يخلص،
+    // وإلا الجلسة الجديدة هتكتب فوق المحفوظة وتمسح تقدم الطالب.
+    const pendingRestore = useRef<SessionState | null | undefined>(undefined);
+    if (pendingRestore.current === undefined) {
+        const bootId = sessionIdFromUrl();
+        pendingRestore.current = bootId ? loadSession(bootId) : null;
+    }
+    const hasPendingRestore = () => Boolean(pendingRestore.current);
+
     // جلسة جديدة: معرّف عشوائي بيتحط في الرابط، والحفظ بيحصل بعد كده مع كل تغيير.
     const openSession = () => {
         const id = newSessionId();
@@ -177,6 +186,7 @@ export function App() {
     };
 
     const start = async (nextMode: 'study' | 'exam', id?: string, key: string | null = null, minutes = 10) => {
+        if (hasPendingRestore()) return;
         openSession();
         const meta = banks.filter((b) => b.id === (id || bankId))[0];
         if (!meta) return;
@@ -213,6 +223,7 @@ export function App() {
 
     // التدريب: نفس بنك المادة، لكن الأسئلة بتيجي من بنك التدريب المنفصل.
     const startTraining = async (id: string, key: string | null) => {
+        if (hasPendingRestore()) return;
         openSession();
         const meta = banks.filter((b) => b.id === id)[0];
         if (!meta) return;
@@ -260,6 +271,7 @@ export function App() {
     const subjectPapers = year ? PAPER_META.filter((p) => p.subject === (subject ? subject.name : subjectId) && p.year === year.id) : [];
 
     const startPaper = async (id: string) => {
+        if (hasPendingRestore()) return;
         openSession();
         // الورقة نفسها (بأسئلتها وصورها) بتتحمّل هنا وقت الفتح، مش مع أول صفحة.
         const loaded = await loadPaper(id);
@@ -596,10 +608,9 @@ export function App() {
 
     // استرجاع الجلسة لو الرابط فيه معرّف وجلسة محفوظة على الجهاز ده.
     useEffect(() => {
-        const id = sessionIdFromUrl();
-        if (!id) return;
-        const saved = loadSession(id);
+        const saved = pendingRestore.current;
         if (!saved) return;
+        pendingRestore.current = null;
         setSessionId(saved.id);
         setSessionRestored(true);
         setBankId(saved.bankId);
