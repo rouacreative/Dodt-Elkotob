@@ -1,5 +1,6 @@
 import { PageShell } from '../components/PageShell';
 import { SiteHead } from '../components/SiteHead';
+import { AppHeader } from '../components/AppHeader';
 import { ZoomFig } from '../components/ZoomFig';
 import { useEffect, useRef, useState } from 'react';
 import { fmt, fmtBlocks, fmtMixed, mixedDir, ar, marksLabel } from '../lib/text';
@@ -194,7 +195,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     const nextLabel = isLast ? (mode === 'exam' ? 'خلّص واعرف درجتك' : 'شوف درجتك') : 'التالي';
     return <PageShell>
         <div className="bwq-shell bwq-exam">
-            <SiteHead onHome={onHome} />
+            <AppHeader onHome={onHome} />
             <div className="ex-wrap">
                 <div className="ex-bar">
                     <button type="button" className="ex-exit" onClick={onBack}>رجوع</button>

@@ -8,6 +8,7 @@ import './styles/courses.css';
 import './styles/directions.css';
 import './styles/next.css';
 import './styles/tw.css';
+import './styles/skin.css';
 import { Analytics } from '@vercel/analytics/react';
 import { siteVisits } from './lib/visits';
 

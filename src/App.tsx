@@ -883,6 +883,9 @@ export function App() {
             tab={subjectTab}
             onTab={setSubjectTab}
             onBooks={() => go('books')}
+            onCourses={() => go('courses')}
+            onTeachers={() => go('teachers')}
+            onLogin={() => go('teacher')}
             onTraining={(key) => subject && subject.bankId ? startTraining(subject.bankId, key) : undefined}
         />;
     }

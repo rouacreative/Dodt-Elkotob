@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { SiteLayout } from '../components/SiteLayout';
 import { SiteHead } from '../components/SiteHead';
+import { AppHeader } from '../components/AppHeader';
+import { BottomTabs } from '../components/BottomTabs';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar, arLessons } from '../lib/text';
@@ -58,6 +60,9 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     onPaper: (id: string) => void;
     onBooks: () => void;
     onTraining: (lesson: string | null) => void;
+    onCourses?: () => void;
+    onTeachers?: () => void;
+    onLogin?: () => void;
 }) {
     const books = subject ? subject.resources.filter((r) => r.kind === 'book') : [];
     const models = subject ? subject.resources.filter((r) => r.kind === 'models') : [];
@@ -107,7 +112,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         {count === undefined ? null : <span className="bwq-tab-n">{ar(count)}</span>}
     </button>;
     return <SiteLayout
-        head={<SiteHead variant="inner" onHome={onHome} onBooks={onBooks} />}
+        head={<AppHeader onHome={onHome} onLogin={onLogin} />}
         trail={<Crumb
             onBack={onBack}
             items={[
@@ -374,5 +379,11 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
             : null}
 
         {copied ? <p className="bwq-copied" role="status">{copied}</p> : null}
+            <BottomTabs
+            onHome={onHome}
+            onCourses={onCourses || onHome}
+            onTeachers={onTeachers || onHome}
+            onLogin={onLogin || onHome}
+        />
     </SiteLayout>;
 }

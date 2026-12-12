@@ -1,0 +1,111 @@
+/* ==========================================================================
+   سكين الهوية الجديدة على شاشات المادة والسؤال (bwq-* / ex-*).
+   الشكل بس — مفيش أي لوجيك هنا. الألوان من نفس توكنز الهوية.
+   ========================================================================== */
+
+.bwq-page, .bwq-shell, .ex-wrap { background: var(--nx-bg); color: var(--nx-ink); }
+.bwq-main { padding-bottom: 84px; }
+
+/* ---- رأس صفحة المادة ---- */
+.bwq-pagehead { padding: 18px 16px 6px; }
+.bwq-h1 { font-size: 24px; font-weight: 800; color: var(--nx-ink); letter-spacing: 0; }
+.bwq-headmeta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.bwq-chipx {
+    border-radius: 999px; border: 1px solid var(--nx-line); background: var(--nx-surface);
+    color: var(--nx-muted); font-size: 11.5px; font-weight: 700; padding: 4px 10px;
+}
+.bwq-chipx.is-solid { background: var(--nx-ink); border-color: var(--nx-ink); color: #fff; }
+.bwq-chipx.is-gold, .bwq-chipx.is-pred { background: #FFEDE8; border-color: transparent; color: var(--nx-accent-2); }
+
+/* ---- تابات المادة ---- */
+.bwq-tabsbar {
+    position: sticky; top: 53px; z-index: 20;
+    background: rgba(248, 246, 243, .95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--nx-line); padding: 8px 16px;
+}
+.bwq-tabs { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.bwq-tabs::-webkit-scrollbar { display: none; }
+.bwq-tab {
+    border-radius: 999px; border: 1px solid var(--nx-line); background: var(--nx-surface);
+    color: var(--nx-ink); font-size: 13px; font-weight: 800; padding: 8px 14px; white-space: nowrap;
+}
+.bwq-tab.is-on { background: var(--nx-ink); border-color: var(--nx-ink); color: #fff; }
+.bwq-tab-n { margin-inline-start: 6px; border-radius: 999px; background: rgba(11, 18, 32, .08); padding: 0 6px; font-size: 11px; }
+.bwq-tab.is-on .bwq-tab-n { background: rgba(255, 255, 255, .22); }
+
+/* ---- الكروت والدروس ---- */
+.bwq-sec { background: transparent; }
+.bwq-sec-head { padding: 0 16px; margin: 18px 0 8px; }
+.bwq-sec-t { font-size: 16px; font-weight: 800; color: var(--nx-ink); }
+.bwq-sec-n { font-size: 11.5px; font-weight: 700; color: var(--nx-muted); }
+.bwq-lessons { padding: 0 16px; display: grid; gap: 8px; }
+.bwq-lesson, .bwq-link, .ex-pcard, .bwq-passage {
+    background: var(--nx-surface); border: 1px solid var(--nx-line); border-radius: 18px;
+    box-shadow: 0 2px 10px rgba(11, 18, 32, .05);
+}
+.bwq-lesson { padding: 12px 14px; }
+.bwq-lesson-name { font-size: 14px; font-weight: 800; color: var(--nx-ink); }
+.bwq-note-line, .bwq-sec-note { color: var(--nx-muted); font-size: 12px; padding: 0 16px; }
+.bwq-terms { padding: 0 16px; display: flex; gap: 8px; }
+.bwq-term {
+    border-radius: 999px; border: 1px solid var(--nx-line); background: var(--nx-surface);
+    padding: 5px 12px; font-size: 11.5px; font-weight: 700; color: var(--nx-muted);
+}
+.bwq-term.is-on { background: var(--nx-ink); border-color: var(--nx-ink); color: #fff; }
+
+/* ---- الأزرار الكبيرة ---- */
+.bwq-actions { padding: 0 16px; display: grid; gap: 8px; }
+.bwq-big { min-height: 52px; border-radius: 18px; font-size: 15px; font-weight: 800; }
+.bwq-big-main {
+    background: var(--nx-accent); color: #fff; border: 0;
+    box-shadow: 0 12px 26px -10px rgba(255, 90, 60, .7);
+}
+.bwq-big-alt { background: var(--nx-surface); border: 1px solid var(--nx-line); color: var(--nx-ink); }
+
+/* ---- كارت النموذج ---- */
+.ex-pcard { border-radius: 20px; padding: 14px; text-align: start; }
+.ex-chip { border-radius: 999px; font-size: 10.5px; font-weight: 800; padding: 3px 9px; }
+.ex-chip.is-ours { background: #FFEDE8; color: var(--nx-accent-2); }
+.ex-chip.is-gov { background: rgba(11, 18, 32, .07); color: var(--nx-ink); }
+.ex-stat { color: var(--nx-muted); font-size: 11.5px; font-weight: 600; }
+.ex-stat b { color: var(--nx-ink); font-weight: 800; }
+
+/* ---- شاشة السؤال ---- */
+.ex-bar {
+    background: rgba(248, 246, 243, .96); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--nx-line);
+}
+.ex-exit, .ex-copy { border-radius: 999px; border: 1px solid var(--nx-line); background: var(--nx-surface); color: var(--nx-ink); font-weight: 700; font-size: 12px; }
+.ex-q {
+    background: var(--nx-surface); border: 1px solid var(--nx-line); border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(11, 18, 32, .08); padding: 16px;
+    font-size: 18px; font-weight: 800; line-height: 1.65; color: var(--nx-ink);
+}
+.ex-opts { display: grid; gap: 10px; }
+.ex-opt {
+    background: var(--nx-surface); border: 1px solid var(--nx-line); border-radius: 18px;
+    padding: 14px; font-size: 15px; font-weight: 700; color: var(--nx-ink);
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+.ex-opt:active { transform: scale(.99); }
+.ex-opt-n { border-radius: 999px; background: rgba(11, 18, 32, .06); color: var(--nx-ink); font-weight: 800; }
+.ex-opt.is-chosen { border-color: var(--nx-ink); box-shadow: inset 0 0 0 2px var(--nx-ink); }
+.ex-opt.is-chosen .ex-opt-n { background: var(--nx-ink); color: #fff; }
+.ex-opt.is-right { border-color: #12805C; background: #EAF7F1; box-shadow: inset 0 0 0 2px #12805C; }
+.ex-opt.is-right .ex-opt-n { background: #12805C; color: #fff; }
+.ex-opt.is-right .ex-opt-mark { color: #0B5F45; }
+.ex-opt.is-wrong { border-color: var(--nx-accent); background: #FFEDE8; box-shadow: inset 0 0 0 2px var(--nx-accent); }
+.ex-opt.is-wrong .ex-opt-n { background: var(--nx-accent); color: #fff; }
+.ex-opt.is-wrong .ex-opt-mark { color: var(--nx-accent-2); }
+
+/* ---- صندوق الشرح والتصحيح ---- */
+.ex-fb { background: var(--nx-surface); border: 1px solid var(--nx-line); border-radius: 18px; }
+.ex-fb-ok { border-color: rgba(18, 128, 92, .45); background: #EAF7F1; }
+.ex-fb-h { font-weight: 800; color: var(--nx-ink); }
+
+/* ---- شريط الأزرار تحت ---- */
+@media (max-width: 899px) {
+    .ex-foot.is-sticky { background: var(--nx-bg); border-top: 1px solid var(--nx-line); }
+}
+.ex-prev { border-radius: 16px; border: 1px solid var(--nx-line); background: var(--nx-surface); color: var(--nx-ink); font-weight: 800; }
+.ex-next, .ex-foot-btns .ex-next { border-radius: 16px; font-weight: 800; }
