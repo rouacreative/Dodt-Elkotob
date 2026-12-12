@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دودة الكتب | هيرو (معاينة)</title>
+<link rel="stylesheet" href="./hero.css">
+</head>
+<body>
+<section class="bh" id="hero">
+    <nav class="bh-nav">
+        <a class="bh-brand" href="/"><img src="./logo.jpg" alt="" width="34" height="34"><span>دودة الكتب</span></a>
+        <a class="bh-login" href="/student/login">دخول</a>
+    </nav>
+
+    <div class="bh-copy">
+        <h1 class="bh-title" id="bh-title">
+            <span class="bh-line"><span class="bh-mask"><span style="--i:0">حلّ</span></span> <span class="bh-mask"><span style="--i:1">أسئلة</span></span> <span class="bh-mask"><span style="--i:2">كتابك،</span></span></span>
+            <span class="bh-line"><span class="bh-mask"><span style="--i:3">واعرف</span></span> <span class="bh-mask"><span style="--i:4">غلطك</span></span> <span class="bh-mask"><span style="--i:5">في</span></span> <span class="bh-mask"><span style="--i:6">نفس</span></span> <span class="bh-mask"><span style="--i:7">اللحظة.</span></span></span>
+        </h1>
+        <p class="bh-sub">أسئلة على منهج الوزارة، وشرح لكل إجابة بعد ما تحل.</p>
+    </div>
+
+    <div class="bh-cta">
+        <a class="bh-btn bh-btn-student" href="/start" data-btn="student">
+            <span>أنا طالب</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+        </a>
+        <a class="bh-btn bh-btn-teacher" href="/teacher" data-btn="teacher"><span>أنا مدرس أو ولي أمر</span></a>
+    </div>
+
+    <div class="bh-strip-zone">
+        <div class="bh-strip" role="img" aria-label="شاشات من المنصة: سؤال، تصحيح وشرح، صفحة مادة، تدريب، وفيديو درس">
+            <div class="bh-card" style="--off:8px;--i:0"><span class="bh-card-in"><img src="./screens/q.png" alt="شاشة سؤال في بنك الأسئلة: الفعل المتعدي هو الفعل الذي: وأربع اختيارات" width="390" height="620"></span></div>
+            <div class="bh-card" style="--off:-6px;--i:1"><span class="bh-card-in"><img src="./screens/a.png" alt="شاشة إجابة صح مع الشرح ورقم صفحة كتاب الوزارة" width="390" height="620"></span></div>
+            <div class="bh-card" style="--off:10px;--i:2"><span class="bh-card-in"><img src="./screens/subj.png" alt="صفحة مادة اللغة العربية: تقدّمك، الأزرار، وقايمة الدروس" width="390" height="620"></span></div>
+            <div class="bh-card" style="--off:-10px;--i:3" data-extra><span class="bh-card-in"><img src="./screens/train.png" alt="تاب التدريب في المادة وقايمة دروس الوحدة" width="390" height="620"></span></div>
+            <div class="bh-card" style="--off:4px;--i:4" data-extra><span class="bh-card-in"><img src="./screens/video.png" alt="صفحة درس فيها فيديو الدرس قبل الأسئلة" width="390" height="620"></span></div>
+        </div>
+    </div>
+</section>
+
+<section class="bh-next">
+    <h2>اختار مادتك</h2>
+    <div class="bh-next-row">
+            <div class="bh-next-card"><b>الأحياء</b><span>الصف الثالث الثانوي · ٢٢٥٣ سؤال</span></div>
+            <div class="bh-next-card"><b>التاريخ</b><span>الصف الثالث الثانوي · ١٦٥٠ سؤال</span></div>
+            <div class="bh-next-card"><b>علم النفس والاجتماع</b><span>الصف الثاني الثانوي · ١٦٣٧ سؤال</span></div>
+    </div>
+</section>
+
+<div class="bh-cursor" aria-hidden="true"></div>
+<script src="./record.js"></script>
+</body>
+</html>
