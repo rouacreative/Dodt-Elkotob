@@ -1,6 +1,5 @@
 import { useState } from 'react';
 import { SiteLayout } from '../components/SiteLayout';
-import { SiteHead } from '../components/SiteHead';
 import { AppHeader } from '../components/AppHeader';
 import { BottomTabs } from '../components/BottomTabs';
 import { SiteFoot } from '../components/SiteFoot';

@@ -1,5 +1,4 @@
 import { PageShell } from '../components/PageShell';
-import { SiteHead } from '../components/SiteHead';
 import { AppHeader } from '../components/AppHeader';
 import { ZoomFig } from '../components/ZoomFig';
 import { useEffect, useRef, useState } from 'react';
