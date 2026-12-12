@@ -16,6 +16,9 @@ export type SessionState = {
     kind: SessionKind;
     // بنك المنهج أو التدريب اللي الجلسة جاية منه (فاضي في الأوراق)
     bankId: string;
+    // الصف والمادة اللي الجلسة جواهم، عشان الرابط يفضل صح بعد الاسترجاع
+    yearId?: string;
+    subjectId?: string;
     lessonKey: string | null;
     // الورقة اللي الجلسة بتاعت أسئلتها
     paperId: string | null;

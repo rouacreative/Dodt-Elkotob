@@ -593,6 +593,8 @@ export function App() {
             id: sessionId,
             kind: mode,
             bankId,
+            yearId,
+            subjectId,
             lessonKey: lesson,
             paperId: paperId || null,
             trainingMode,
@@ -616,6 +618,8 @@ export function App() {
         setSessionId(saved.id);
         setSessionRestored(true);
         setBankId(saved.bankId);
+        if (saved.yearId) setYearId(saved.yearId);
+        if (saved.subjectId) setSubjectId(saved.subjectId);
         setLesson(saved.lessonKey);
         setPaperId(saved.paperId || '');
         setMode(saved.kind);
