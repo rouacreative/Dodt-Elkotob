@@ -2,7 +2,7 @@
 // صورة كبيرة + شارة فوقها + كارت متراكب على حدها + كومة وشوش + تقييم + سلايدر.
 // الصور مؤقتة للعرض (public/demo) والبيانات من src/courses/seed.
 
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import {
     BookOpen, CheckCircle2, GraduationCap, Home, Layers, Play,
     Sparkles, User, Users, XCircle,
@@ -47,6 +47,23 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
     onStart: () => void;
 }) {
     const [picked, setPicked] = useState<number | null>(null);
+    const pageRef = useRef<HTMLDivElement>(null);
+    const tabsRef = useRef<HTMLElement>(null);
+
+    useEffect(() => {
+        const page = pageRef.current;
+        const tabs = tabsRef.current;
+        if (!page || !tabs) return;
+        const measure = () => page.style.setProperty('--landing-tabs-height', `${tabs.offsetHeight}px`);
+        measure();
+        if (typeof ResizeObserver === 'undefined') {
+            window.addEventListener('resize', measure);
+            return () => window.removeEventListener('resize', measure);
+        }
+        const observer = new ResizeObserver(measure);
+        observer.observe(tabs);
+        return () => observer.disconnect();
+    }, []);
     const questions = banks.filter((bank) => bank.kind !== 'predictions').reduce((sum, bank) => sum + bank.total, 0);
     // مواد حقيقية من بنوك الأسئلة — مفيش أرقام ولا مدرسين تجريبيين هنا.
     const subjects = STAGES.flatMap((stage) => stage.years.flatMap((year) => year.subjects
@@ -77,7 +94,7 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
         return () => io.disconnect();
     }, []);
 
-    return <div dir="rtl" lang="ar" className="tw min-h-dvh bg-paper pb-[92px] font-cairo text-ink">
+    return <div ref={pageRef} dir="rtl" lang="ar" className="tw min-h-dvh bg-paper pb-[calc(var(--landing-tabs-height,76px)+16px)] font-cairo text-ink">
         <div className="mx-auto w-full max-w-[560px]">
             {/* ===== هيدر رفيع ===== */}
             <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2.5 backdrop-blur-xl">
@@ -162,7 +179,7 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== المواد: سلايدر من بنوك الأسئلة الحقيقية ===== */}
-            <section className="rv mt-6 px-4">
+            <section className="rv mt-6 px-4 pb-[calc(var(--landing-tabs-height,76px)+16px)] scroll-mb-[calc(var(--landing-tabs-height,76px)+16px)]">
                 <SecHead kicker="على منهج الوزارة" title="مواد جاهزة" action="شوف الكل" onAction={onStart} />
                 <Carousel options={{ dragFree: true }}>
                     <CarouselContent>
@@ -290,7 +307,7 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
         </div>
 
         {/* ===== الشريط السفلي ===== */}
-        <nav aria-label="تنقل الموقع"
+        <nav ref={tabsRef} aria-label="تنقل الموقع"
             className="fixed inset-x-0 bottom-0 z-40 mx-auto flex max-w-[560px] items-stretch justify-between border-t border-line bg-surface/95 px-2 pb-[max(env(safe-area-inset-bottom),4px)] pt-1.5 backdrop-blur-xl">
             {[
                 { icon: <Home className="h-[22px] w-[22px]" />, label: 'الرئيسية', on: true, action: onHome },
