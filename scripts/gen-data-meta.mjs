@@ -36,7 +36,7 @@ for (const file of trainingFiles) {
   const ids = new Set(sets.map((s) => s.bankId));
   if (ids.size !== 1) throw new Error(`ملف تدريب فيه أكتر من بنك (${[...ids].join(', ')}): ${file}`);
   const bankId = [...ids][0];
-  const row = banks.get(bankId) || { bankId, unit: sets[0].unit || '', count: 0, lessons: new Map(), hasPredictions: false, hasBook: false };
+  const row = banks.get(bankId) || { bankId, unit: sets[0].unit || '', count: 0, predictions: 0, lessons: new Map(), hasPredictions: false, hasBook: false };
   for (const set of sets) {
     for (const q of set.questions || []) {
       const key = `${q.unit || ''}||${q.lesson || ''}`;
@@ -44,7 +44,7 @@ for (const file of trainingFiles) {
       lesson.count += 1;
       row.lessons.set(key, lesson);
       row.count += 1;
-      if (q.source === 'predictions') row.hasPredictions = true; else row.hasBook = true;
+      if (q.source === 'predictions') { row.hasPredictions = true; row.predictions += 1; } else row.hasBook = true;
     }
   }
   banks.set(bankId, row);
@@ -59,13 +59,14 @@ export type TrainingBankMeta = {
     bankId: string;
     unit: string;
     count: number;
+    predictions: number;
     hasPredictions: boolean;
     hasBook: boolean;
     lessons: TrainingLessonMeta[];
 };
 
 export const TRAINING_META: Record<string, TrainingBankMeta> = {
-${[...banks.values()].map((row) => `    ${JSON.stringify(row.bankId)}: ${JSON.stringify({ bankId: row.bankId, unit: row.unit, count: row.count, hasPredictions: row.hasPredictions, hasBook: row.hasBook, lessons: [...row.lessons.values()] })},`).join('\n')}
+${[...banks.values()].map((row) => `    ${JSON.stringify(row.bankId)}: ${JSON.stringify({ bankId: row.bankId, unit: row.unit, count: row.count, hasPredictions: row.hasPredictions, hasBook: row.hasBook, predictions: row.predictions, lessons: [...row.lessons.values()] })},`).join('\n')}
 };
 
 export const trainingLoaders: Record<string, () => Promise<TrainingSet[]>> = {

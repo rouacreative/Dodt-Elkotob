@@ -182,34 +182,11 @@ for (const file of files) {
     }
 }
 
+// الفهرس بقى خفيف: ملف meta.ts بيتولّد من scripts/gen-data-meta.mjs (وصف + loaders)،
+// وindex.ts بيفضل ثابت. الدالة هنا بتتأكد إن meta محدّث بعد أي دمج.
 function writeIndex() {
-    const names = fs.readdirSync(trainingDir).filter((f) => f.endsWith('.ts') && f !== 'index.ts').map((f) => f.replace('.ts', '')).sort();
-    const imports = names.map((n, i) => "import { SETS as sets" + i + " } from './" + n + "';").join('\n');
-    const spread = names.map((n, i) => '...sets' + i).join(', ');
-    const body = [
-        '// بنك التدريب: أسئلة مولّدة من كتاب الطالب، منفصلة تمامًا عن بنوك المنهج.',
-        '// ملف لكل بنك، وده الفهرس اللي بيجمعهم. متعدّلش بإيدك — استخدم scripts/merge-training.mjs.',
-        "import type { Question } from '../types';",
-        imports,
-        '',
-        'export type TrainingSet = { bankId: string; unit: string; questions: Question[] };',
-        '',
-        'export const TRAINING_SETS: TrainingSet[] = [' + spread + '];',
-        '',
-        'export function trainingFor(bankId: string): TrainingSet[] {',
-        '    return TRAINING_SETS.filter((set) => set.bankId === bankId);',
-        '}',
-        '',
-        '// أسئلة التدريب لدرس واحد بعينه',
-        'export function trainingQuestions(bankId: string, lessonKey: string | null): Question[] {',
-        '    const all = trainingFor(bankId).flatMap((set) => set.questions);',
-        '    if (!lessonKey) return all;',
-        "    return all.filter((q) => `${q.unit || ''}||${q.lesson}` === lessonKey);",
-        '}',
-        '',
-    ].join('\n');
-    fs.writeFileSync(path.join(trainingDir, 'index.ts'), body, 'utf8');
-    console.log('كتبت src/data/training/index.ts (' + names.length + ' بنك)');
+    const names = fs.readdirSync(trainingDir).filter((f) => f.endsWith('.ts') && !['index.ts', 'meta.ts'].includes(f));
+    console.log('بنوك التدريب في المجلد: ' + names.length + ' — شغّل node scripts/gen-data-meta.mjs لتحديث meta.ts');
 }
 
 if (!write) {
