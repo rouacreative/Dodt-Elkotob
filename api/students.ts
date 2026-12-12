@@ -2,7 +2,7 @@
 // التلميذ بيدخل برقم موبايله، والمدرس بيعرض كوده فيكتبه التلميذ فيتربط بيه.
 
 import {
-    addGroupMember, bearer, createGroup, deleteGroup, ensureStudentSchema, ensureTeacherCode, fail,
+    addGroupMember, bearer, createGroup, deleteGroup, ensureTeacherCode, fail,
     readBody, removeGroupMember, serverError, studentAccount, teacherGroups, teacherStudents, userFromToken,
     type Req, type Res,
 } from './_lib.js';
@@ -13,7 +13,6 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        await ensureStudentSchema();
         const user = await userFromToken(bearer(req));
         if (!user) return fail(res, 401, 'الجلسة باطلة');
 

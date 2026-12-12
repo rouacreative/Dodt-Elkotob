@@ -2,7 +2,7 @@
 // رقم إنستاباي بتاع المنصة بيتعدّل من هنا كمان (حساب الإدارة بس).
 
 import { randomBytes } from 'node:crypto';
-import { bearer, ensureStudentSchema, ensureTeacherCode, fail, hashPassword, one, q, readBody, serverError, tokenHash, userFromToken, verifyPassword, type Req, type Res } from './_lib.js';
+import { bearer, ensureTeacherCode, fail, hashPassword, one, q, readBody, serverError, tokenHash, userFromToken, verifyPassword, type Req, type Res } from './_lib.js';
 
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 const newCode = (len = 6) => {
@@ -18,7 +18,6 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        await ensureStudentSchema();
         const user = await userFromToken(bearer(req));
         if (!user) return fail(res, 401, 'الجلسة باطلة');
         if (user.role !== 'teacher' && !user.admin) return fail(res, 403, 'ده مش حساب مدرس');

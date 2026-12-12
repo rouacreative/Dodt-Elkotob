@@ -20,7 +20,8 @@
         "backfill:topics": "node scripts/backfill-topics.mjs",
         "gen:seo": "node scripts/gen-seo.mjs",
         "gen:data-meta": "node scripts/gen-data-meta.mjs",
-        "check:excluded": "node scripts/check-excluded-pages.mjs"
+        "check:excluded": "node scripts/check-excluded-pages.mjs",
+        "db:migrate": "node scripts/migrate.mjs"
     },
     "dependencies": {
         "@radix-ui/react-avatar": "^1.3.4",

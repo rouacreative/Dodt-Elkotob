@@ -35,6 +35,14 @@ export async function q<T = Record<string, unknown>>(text: string, params: unkno
     return result.rows as T[];
 }
 
+// قفل الاتصال (بيستخدم في سكربتات التشغيل والاختبارات).
+export async function closePool(): Promise<void> {
+    if (!pool) return;
+    const current = pool;
+    pool = null;
+    await current.end().catch(() => undefined);
+}
+
 export async function one<T = Record<string, unknown>>(text: string, params: unknown[] = []): Promise<T | null> {
     const rows = await q<T>(text, params);
     return rows[0] || null;
@@ -125,8 +133,6 @@ const toUser = (row: ProfileRow): ExamUser => ({
 // الجلسة: بناخد التوكن من الهيدر، بنبصم عليه، وندور على البصمة في جدول sessions.
 export async function userFromToken(token: string | null): Promise<ExamUser | null> {
     if (!token) return null;
-    // الأعمدة الجديدة بتتظبط هنا كمان، عشان أي مسار داخل بحساب يشتغل من أول مرة.
-    await ensureStudentSchema();
     const row = await one<ProfileRow>(
         `select p.id, p.role, p.full_name, p.email, p.phone, p.teacher_id, p.approval_status, p.is_admin
          from sessions s join profiles p on p.id = s.profile_id
@@ -314,139 +320,6 @@ export async function withTx<T>(fn: (run: <R = Record<string, unknown>>(text: st
     } finally {
         client.release();
     }
-}
-
-// ===== حساب التلميذ =====
-// الأعمدة دي بتتظبط أول مرة الحساب بيتستخدم، عشان النشرة تشتغل من غير خطوة يدوية على القاعدة.
-// كل الأوامر idempotent، والوعد بيتنفّذ مرة واحدة لكل نسخة من الفانكشن.
-let schemaReady: Promise<void> | null = null;
-
-export function ensureStudentSchema(): Promise<void> {
-    if (!schemaReady) {
-        schemaReady = (async () => {
-            await q('alter table profiles add column if not exists phone text');
-            await q('create unique index if not exists profiles_phone_key on profiles (phone) where phone is not null');
-            await q('alter table profiles add column if not exists teacher_code text');
-            await q('create unique index if not exists profiles_teacher_code_key on profiles (upper(teacher_code)) where teacher_code is not null');
-            await q('create index if not exists profiles_teacher_idx on profiles (teacher_id) where teacher_id is not null');
-            // بيانات طلب المعلم: المدرسة والمادة والمرحلة ورقم الواتساب اللي الإدارة بتبعت عليه.
-            await q('alter table profiles add column if not exists school text');
-            await q('alter table profiles add column if not exists subject text');
-            await q('alter table profiles add column if not exists stage text');
-            await q('alter table profiles add column if not exists whatsapp text');
-            await q('create index if not exists attempts_student_started_idx on attempts (student_id, started_at desc) where student_id is not null');
-            // مجموعات المدرس: اسم وكود، والطلبة بينضافوا للمجموعة بالموبايل.
-            await q(`create table if not exists student_groups (
-                id uuid primary key default gen_random_uuid(),
-                teacher_id uuid not null references profiles(id) on delete cascade,
-                name text not null,
-                code text not null,
-                created_at timestamptz not null default now()
-            )`);
-            await q('create unique index if not exists student_groups_code_key on student_groups (upper(code))');
-            await q('create index if not exists student_groups_teacher_idx on student_groups (teacher_id)');
-            // الملازم: نسخة من أسئلة درس أو بنك، المدرس بيطبعها PDF.
-            await q(`create table if not exists booklets (
-                id uuid primary key default gen_random_uuid(),
-                teacher_id uuid not null references profiles(id) on delete cascade,
-                title text not null,
-                subject text not null default '',
-                grade text not null default '',
-                lesson_key text not null default '',
-                mode text not null default 'booklet',
-                status text not null default 'draft',
-                questions jsonb not null default '[]'::jsonb,
-                created_at timestamptz not null default now()
-            )`);
-            // نوع المطبوع: ملزمة (أسئلة + مفتاح) أو مراجعة محلولة (الإجابة تحت كل سؤال).
-            await q("alter table booklets add column if not exists mode text not null default 'booklet'");
-            await q('create index if not exists booklets_teacher_idx on booklets (teacher_id, created_at desc)');
-            // الكتب: تجميع ملازم في كتاب واحد بفهرس وغلاف.
-            await q(`create table if not exists books (
-                id uuid primary key default gen_random_uuid(),
-                teacher_id uuid not null references profiles(id) on delete cascade,
-                title text not null,
-                subject text not null default '',
-                grade text not null default '',
-                status text not null default 'draft',
-                items jsonb not null default '[]'::jsonb,
-                created_at timestamptz not null default now()
-            )`);
-            await q('create index if not exists books_teacher_idx on books (teacher_id, created_at desc)');
-            // بلاغات الطلبة عن أسئلة فيها خطأ: بتتراجع من الإدارة.
-            await q(`create table if not exists question_reports (
-                id uuid primary key default gen_random_uuid(),
-                bank_id text not null,
-                question_id text not null,
-                kind text not null default 'other',
-                note text not null default '',
-                mode text not null default '',
-                page text not null default '',
-                ip text not null default '',
-                status text not null default 'new',
-                created_at timestamptz not null default now()
-            )`);
-            await q('create index if not exists question_reports_created_idx on question_reports (created_at desc)');
-            await q('create index if not exists question_reports_question_idx on question_reports (bank_id, question_id)');
-            // إعدادات المنصة (زي رقم إنستاباي) + رقم واتساب المدرس.
-            await q(`create table if not exists app_settings (
-                key text primary key,
-                value text not null default '',
-                updated_at timestamptz not null default now()
-            )`);
-            await q("insert into app_settings (key, value) values ('instapay_number', '01111011288') on conflict (key) do nothing");
-            // لحد ما الإدارة تأكد الرقم، تعليمات الدفع بتظهر «قيد التأكيد» ومش بنعرض الرقم للمدرس.
-            await q("insert into app_settings (key, value) values ('instapay_confirmed', '0') on conflict (key) do nothing");
-            await q("alter table profiles add column if not exists whatsapp text not null default ''");
-            // صاحب الفريق: المدرس اللي ضاف المدرس ده. المدرس اللي مالوش صاحب هو راس الفريق.
-            await q('alter table profiles add column if not exists owner_id uuid');
-            // الاشتراك والمدفوعات: اشتراك المدرس + فواتير إنستاباي بتتأكد يدوي من الإدارة.
-            await q(`create table if not exists subscriptions (
-                teacher_id uuid primary key references profiles(id) on delete cascade,
-                status text not null default 'trial',
-                amount integer not null default 149,
-                started_at timestamptz not null default now(),
-                renews_at timestamptz
-            )`);
-            await q(`create table if not exists invoices (
-                id uuid primary key default gen_random_uuid(),
-                teacher_id uuid not null references profiles(id) on delete cascade,
-                amount integer not null default 149,
-                method text not null default 'instapay',
-                reference text not null default '',
-                note text not null default '',
-                status text not null default 'pending',
-                created_at timestamptz not null default now(),
-                decided_at timestamptz
-            )`);
-            await q('create index if not exists invoices_teacher_idx on invoices (teacher_id, created_at desc)');
-            // عدّاد محاولات الدخول والتخمين (rate limiting).
-            await q(`create table if not exists rate_limits (
-                key text primary key,
-                count integer not null default 0,
-                window_start timestamptz not null default now()
-            )`);
-            // الجداول اللي بتتعمل هنا مش في الميجريشنز، فلازم RLS يتقفل عليها هنا كمان:
-            // من غير كده أي مفتاح anon يتسرب = قراءة/كتابة مباشرة على الفواتير والإعدادات.
-            for (const table of ['student_groups', 'booklets', 'books', 'app_settings', 'subscriptions',
-                'invoices', 'student_group_members', 'rate_limits']) {
-                await q(`alter table ${table} enable row level security`);
-            }
-            // تنظيف العدادات القديمة (أقدم من يومين) — بيتنفذ مرة واحدة لكل نسخة من الفانكشن.
-            await q("delete from rate_limits where window_start < now() - interval '2 days'");
-            await q(`create table if not exists student_group_members (
-                group_id uuid not null references student_groups(id) on delete cascade,
-                student_id uuid not null references profiles(id) on delete cascade,
-                joined_at timestamptz not null default now(),
-                primary key (group_id, student_id)
-            )`);
-        })().catch((error) => {
-            // لو فشلت مرة، بنحاول تاني في الطلب الجاي بدل ما نقفل الميزة خالص.
-            schemaReady = null;
-            throw error;
-        });
-    }
-    return schemaReady;
 }
 
 // التلميذ بيدخل برقم موبايله وكلمة سر. الرقم بيتخزّن بشكل واحد ثابت

@@ -3,7 +3,7 @@
 // الحساب الإداري بس اللي بيوصل هنا؛ أي حساب تاني بياخد 403.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, ensureStudentSchema, fail, hashPassword, q, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, fail, hashPassword, q, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 // باسورد مؤقت مقروء: حروف وأرقام من غير ما يتلخبط (بدون 0/O و1/l/I).
 function tempPassword(length = 12) {
@@ -96,7 +96,6 @@ export default async function handler(req: Req, res: Res) {
 
         // ===== التلاميذ: قايمة حسابات التلاميذ وإعادة تعيين كلمة سرهم =====
         if (action === 'students' || action === 'resetStudentPassword' || action === 'deleteStudent') {
-            await ensureStudentSchema();
         }
 
         if (action === 'students') {
@@ -148,7 +147,6 @@ export default async function handler(req: Req, res: Res) {
 
         // بلاغات الطلبة عن الأسئلة: الأحدث الأول، والإدارة بتقفل البلاغ بعد ما تراجعه.
         if (action === 'reports' || action === 'reportStatus') {
-            await ensureStudentSchema();
             if (action === 'reports') {
                 const status = String(body.status || '');
                 const rows = await q(

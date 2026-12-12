@@ -1,7 +1,7 @@
 // الكتب: المدرس بيجمع ملازمه في كتاب واحد بفهرس وغلاف، والطباعة PDF من المتصفح.
 // الكتاب نسخة كاملة من محتوى الملازم وقت الإنشاء، فلو الملزمة اتغيرت بعدين الكتاب مايتأثرش.
 
-import { bearer, ensureStudentSchema, fail, q, readBody, serverError, userFromToken, type Req, type Res } from './_lib.js';
+import { bearer, fail, q, readBody, serverError, userFromToken, type Req, type Res } from './_lib.js';
 
 type BookletItem = { title: string; questions: unknown[] };
 
@@ -11,7 +11,6 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        await ensureStudentSchema();
         const user = await userFromToken(bearer(req));
         if (!user) return fail(res, 401, 'الجلسة باطلة');
         if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');

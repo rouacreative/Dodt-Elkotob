@@ -1,7 +1,7 @@
 // الاشتراك والمدفوعات: خطة المدرس (١٤٩ج/شهر)، تحويل إنستاباي، وفواتير بتتأكد يدوي من الإدارة.
 // مفيش أي بوابة دفع هنا — التأكيد يدوي، والاشتراك بيتفعّل بعد التأكيد بس.
 
-import { bearer, ensureStudentSchema, fail, one, q, readBody, userFromToken, type Req, type Res } from './_lib.js';
+import { bearer, fail, one, q, readBody, userFromToken, type Req, type Res } from './_lib.js';
 
 const PRICE = 149;
 
@@ -16,7 +16,6 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        await ensureStudentSchema();
         const user = await userFromToken(bearer(req));
         if (!user) return fail(res, 401, 'الجلسة باطلة');
 

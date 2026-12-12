@@ -2,7 +2,7 @@
 // الحساب والباسورد في قاعدة البيانات نفسها، والسيرفر بيكلمها مباشرة.
 
 import {
-    addTeamTeacher, bearer, clearFailures, clientIp, createSession, dropSession, ensureStudentSchema, fail,
+    addTeamTeacher, bearer, clearFailures, clientIp, createSession, dropSession, fail,
     linkStudentToTeacher, listTeam, loginStudent, loginWithPassword, normPhone, ownerIdOf, q, readBody,
     recordFailure, recentFailures, registerStudent, registerTeacher, removeTeamTeacher, resetTeamPassword,
     serverError, tempPassword, unlinkStudentTeacher, userFromToken, validPhone, type Req, type Res,
@@ -22,7 +22,6 @@ export default async function handler(req: Req, res: Res) {
     try {
         // جدول عدّاد المحاولات وجداول التلميذ بتتظبط هنا كمان،
         // عشان حد الدخول يشتغل من أول طلب حتى على نشر جديد.
-        await ensureStudentSchema();
 
         if (action === 'login') {
             const email = String(body.email || '').trim().toLowerCase();
@@ -88,7 +87,7 @@ export default async function handler(req: Req, res: Res) {
         // ===== التلميذ: دخول وتأسيس حساب بالموبايل =====
         if (action === 'student_login' || action === 'student_register' || action === 'link_teacher'
             || action === 'unlink_teacher' || action === 'claim_attempts') {
-            await ensureStudentSchema();
+            // الحسابات بتتقرأ من السكيما اللي جاية من الميجريشنز (supabase/migrations).
         }
 
         if (action === 'student_login') {

@@ -4,7 +4,7 @@
 
 import { randomBytes } from 'node:crypto';
 import {
-    bearer, clientIp, ensureStudentSchema, fail, q, readBody, recordFailure, recentFailures, serverError,
+    bearer, clientIp, fail, q, readBody, recordFailure, recentFailures, serverError,
     userFromToken, withTx, type Req, type Res,
 } from './_lib.js';
 
@@ -31,7 +31,6 @@ export default async function handler(req: Req, res: Res) {
             // الكود ٦ حروف: بنحدد عدد المحاولات الغلط لكل IP عشان التخمين يبقى مكلف.
             const codeKey = `exam-code:${clientIp(req)}`;
             if (code) {
-                await ensureStudentSchema();
                 if (await recentFailures(codeKey, 10 * 60) >= 20) {
                     return fail(res, 429, 'محاولات كتير على كود الامتحان، استنى شوية');
                 }
@@ -39,7 +38,6 @@ export default async function handler(req: Req, res: Res) {
 
             // الجلسة بتتقرأ قبل المعاملة: قراءة الحساب مش جزء من حفظ المحاولة.
             const sessionUser = await userFromToken(bearer(req));
-            if (sessionUser && sessionUser.role === 'student') await ensureStudentSchema();
             const studentId = sessionUser && sessionUser.role === 'student' ? sessionUser.id : null;
 
             const out = await withTx(async (run) => {
@@ -202,7 +200,6 @@ export default async function handler(req: Req, res: Res) {
 
         // محاولات التلميذ المسجّل: بتتقرأ من الحساب مش من الجهاز.
         if (action === 'mine') {
-            await ensureStudentSchema();
             const user = await userFromToken(bearer(req));
             if (!user) return fail(res, 401, 'الجلسة باطلة');
             if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');

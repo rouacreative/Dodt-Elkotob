@@ -1,6 +1,6 @@
 // بلاغ عن خطأ في سؤال: الطالب بيقول إن السؤال أو الإجابة فيها مشكلة، والبلاغ بيتخزن
 // في القاعدة عشان الإدارة تراجعه. مفيش أي بيانات شخصية غير نص البلاغ نفسه.
-import { clientIp, fail, readBody, recordFailure, recentFailures, serverError, q, ensureStudentSchema, type Req, type Res } from './_lib.js';
+import { clientIp, fail, readBody, recordFailure, recentFailures, serverError, q, type Req, type Res } from './_lib.js';
 
 const KINDS = new Set(['answer', 'text', 'page', 'options', 'other']);
 // سقف بسيط لكل IP: ٢٠ بلاغ في الساعة. كفاية لطالب بيلاحظ أخطاء، وقليل على حد بيسبم.
@@ -20,7 +20,6 @@ export default async function handler(req: Req, res: Res) {
     if (note.length < 3) return fail(res, 400, 'اكتب وصف قصير للمشكلة');
 
     try {
-        await ensureStudentSchema();
         const bucket = `report:${ip}`;
         if (await recentFailures(bucket, 3600) >= MAX_PER_HOUR) {
             return fail(res, 429, 'وصلت لحد البلاغات في الساعة. جرّب بعد شوية.');

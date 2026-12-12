@@ -1,7 +1,7 @@
 // التقارير والتحليلات: أداء كل طالب، الدروس الأكثر أخطاءً، وتقرير أسبوعي لولي الأمر.
 // كل رقم هنا محسوب من القاعدة وقت الطلب — مفيش أي أرقام ثابتة.
 
-import { bearer, ensureStudentSchema, fail, q, readBody, serverError, teacherStudents, userFromToken, type Req, type Res } from './_lib.js';
+import { bearer, fail, q, readBody, serverError, teacherStudents, userFromToken, type Req, type Res } from './_lib.js';
 
 type TopicRow = { topic: string; asked: number; wrong: number };
 type WeekRow = { attempts: number; students: number; avg: string | null };
@@ -14,7 +14,6 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        await ensureStudentSchema();
         const user = await userFromToken(bearer(req));
         if (!user) return fail(res, 401, 'الجلسة باطلة');
         if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
