@@ -45,9 +45,25 @@ export function sslOptions(connectionString: string) {
 export function assertEnvironmentSeparated(): void {
     const env = process.env.VERCEL_ENV;
     const current = process.env.DATABASE_URL;
-    const production = process.env.PRODUCTION_DATABASE_URL;
     if (!current) return;
-    if (env && env !== 'production' && production && databaseIdentity(production) === databaseIdentity(current)) {
+    if (!env || env === 'production') return;
+
+    // أي بيئة مش production لازم تعلن صراحةً إن قاعدتها مش قاعدة الإنتاج.
+    // الحاجز الأول كان بيقارن بـPRODUCTION_DATABASE_URL، والمتغير ده محدش بيظبطه
+    // على فيرسل، فماكانش بيفحص أي حاجة — وده اللي خلّى preview يكتب على
+    // production من غير ما حد ياخد باله.
+    const declared = (process.env.DATABASE_ENV || '').trim().toLowerCase();
+    if (!declared) {
+        throw new Error(
+            `البيئة ${env} مالهاش DATABASE_ENV: حدد قاعدة بياناتها (preview/staging) `
+            + 'أو شيل DATABASE_URL من البيئة دي',
+        );
+    }
+    if (declared === 'production' || declared === 'prod') {
+        throw new Error(`البيئة ${env} معلّمة إنها بتشاور على قاعدة production — ممنوع`);
+    }
+    const production = process.env.PRODUCTION_DATABASE_URL;
+    if (production && databaseIdentity(production) === databaseIdentity(current)) {
         throw new Error('البيئة دي مش منفصلة: DATABASE_URL بيشاور على قاعدة الإنتاج');
     }
 }

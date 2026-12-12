@@ -36,19 +36,26 @@ test('هوية القاعدة من غير أي سر', () => {
     assert.equal(lib.databaseIdentity('not a url'), 'unknown');
 });
 
-test('preview على نفس قاعدة الإنتاج بيترفض', () => {
+test('preview من غير إعلان قاعدة بيترفض (fail-closed)', () => {
     const saved = { ...process.env };
     try {
         process.env.VERCEL_ENV = 'preview';
         process.env.DATABASE_URL = 'postgresql://u:p@db.example.com:5432/dodt';
+        delete process.env.DATABASE_ENV;
+        delete process.env.PRODUCTION_DATABASE_URL;
+        assert.throws(() => lib.assertEnvironmentSeparated(), /DATABASE_ENV/);
+
+        process.env.DATABASE_ENV = 'production';
+        assert.throws(() => lib.assertEnvironmentSeparated(), /production/);
+
+        process.env.DATABASE_ENV = 'preview';
+        assert.doesNotThrow(() => lib.assertEnvironmentSeparated());
+
         process.env.PRODUCTION_DATABASE_URL = 'postgresql://u:p@db.example.com:5432/dodt';
         assert.throws(() => lib.assertEnvironmentSeparated(), /مش منفصلة/);
 
-        process.env.DATABASE_URL = 'postgresql://u:p@staging.example.com:5432/dodt_staging';
-        assert.doesNotThrow(() => lib.assertEnvironmentSeparated());
-
         process.env.VERCEL_ENV = 'production';
-        process.env.DATABASE_URL = 'postgresql://u:p@db.example.com:5432/dodt';
+        delete process.env.DATABASE_ENV;
         assert.doesNotThrow(() => lib.assertEnvironmentSeparated());
     } finally {
         process.env = saved;
