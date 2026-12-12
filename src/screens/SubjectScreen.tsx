@@ -43,7 +43,7 @@ function PaperCard({ paper, onPaper }: { paper: PaperMeta; onPaper: (id: string)
     </button>;
 }
 
-export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks, onTraining }: {
+export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, tab, onTab, onHome, onBack, onStudy, onExam, onFullExam, onPaper, onBooks, onTraining, onCourses, onTeachers, onLogin }: {
     subject?: Subject;
     yearId: string;
     yearName?: string;
