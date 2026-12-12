@@ -1,7 +1,7 @@
 // الكتب: المدرس بيجمع ملازمه في كتاب واحد بفهرس وغلاف، والطباعة PDF من المتصفح.
 // الكتاب نسخة كاملة من محتوى الملازم وقت الإنشاء، فلو الملزمة اتغيرت بعدين الكتاب مايتأثرش.
 
-import { bearer, fail, q, readBody, serverError, userFromToken, type Req, type Res } from './_lib.js';
+import { fail, q, readBody, requireApprovedTeacher, serverError, type Req, type Res } from './_lib.js';
 
 type BookletItem = { title: string; questions: unknown[] };
 
@@ -11,11 +11,8 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        const user = await userFromToken(bearer(req));
-        if (!user) return fail(res, 401, 'الجلسة باطلة');
-        if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
-        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
-        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
+        const user = await requireApprovedTeacher(req, res);
+        if (!user) return;
 
         if (action === 'list') {
             const rows = await q<{

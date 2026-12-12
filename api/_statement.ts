@@ -2,7 +2,7 @@
 // الترتيب: النسبة الأعلى الأول، وبعدها الأسرع في الحل.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { fail, readBody, requireApprovedTeacher, serverError, withTx, type Req, type Res } from './_lib.js';
 
 type AttemptRow = {
     student_name: string;
@@ -120,10 +120,9 @@ export default async function handler(req: Req, res: Res) {
             return res.status(200).json(out);
         }
 
-        const user = await userFromToken(bearer(req));
-        if (!user) return fail(res, 401, 'الجلسة باطلة');
-        if (user.role !== 'teacher') return fail(res, 403, 'الصفحة دي للمدرسين بس');
-        if (user.status !== 'approved') return fail(res, 403, 'حسابك لسه مستني موافقة الإدارة');
+        // البيان نفسه عام (capability بالسلَج)، لكن إنشاؤه وعرض قايمة بياناته للمدرس المعتمد بس.
+        const user = await requireApprovedTeacher(req, res);
+        if (!user) return;
 
         if (action === 'create') {
             const examIds = (Array.isArray(body.examIds) ? body.examIds : []).map((id: unknown) => String(id)).filter(Boolean);

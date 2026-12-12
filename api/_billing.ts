@@ -1,7 +1,7 @@
 // الاشتراك والمدفوعات: خطة المدرس (١٤٩ج/شهر)، تحويل إنستاباي، وفواتير بتتأكد يدوي من الإدارة.
 // مفيش أي بوابة دفع هنا — التأكيد يدوي، والاشتراك بيتفعّل بعد التأكيد بس.
 
-import { bearer, fail, one, q, readBody, userFromToken, type Req, type Res } from './_lib.js';
+import { fail, one, q, readBody, requireAdmin, requireApprovedTeacher, type Req, type Res } from './_lib.js';
 
 const PRICE = 149;
 
@@ -16,12 +16,11 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        const user = await userFromToken(bearer(req));
-        if (!user) return fail(res, 401, 'الجلسة باطلة');
-
         // ===== المدرس =====
         if (action === 'status') {
-            if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+            // الاشتراك والفواتير بيانات مالية: مدرس معتمد بس.
+            const user = await requireApprovedTeacher(req, res);
+            if (!user) return;
             const sub = await q<{ status: string; amount: number; started_at: string; renews_at: string | null }>(
                 'select status, amount, started_at, renews_at from subscriptions where teacher_id = $1',
                 [user.id],
@@ -44,7 +43,8 @@ export default async function handler(req: Req, res: Res) {
 
         // المدرس بيقول إنه حوّل: بنسجّل الفاتورة «مستنية تأكيد» ومش بنفعّل حاجة.
         if (action === 'submitPayment') {
-            if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
+            const user = await requireApprovedTeacher(req, res);
+            if (!user) return;
             const reference = String(body.reference || '').trim();
             if (reference.length < 4) return fail(res, 400, 'اكتب رقم عملية التحويل');
             const open = await q<{ id: string }>(
@@ -63,7 +63,8 @@ export default async function handler(req: Req, res: Res) {
 
         // ===== الإدارة: تأكيد أو رفض يدوي =====
         if (action === 'pending') {
-            if (!user.admin) return fail(res, 403, 'الصفحة دي للإدارة بس');
+            const user = await requireAdmin(req, res);
+            if (!user) return;
             const rows = await q<Invoice & { teacher_name: string; teacher_email: string }>(
                 `select i.id, i.amount, i.method, i.reference, i.note, i.status, i.created_at, i.decided_at,
                         coalesce(p.full_name, '') as teacher_name, coalesce(p.email, '') as teacher_email
@@ -74,7 +75,8 @@ export default async function handler(req: Req, res: Res) {
         }
 
         if (action === 'decide') {
-            if (!user.admin) return fail(res, 403, 'الصفحة دي للإدارة بس');
+            const user = await requireAdmin(req, res);
+            if (!user) return;
             const id = String(body.id || '');
             const ok = body.confirmed === true;
             if (!id) return fail(res, 400, 'الفاتورة مش محددة');

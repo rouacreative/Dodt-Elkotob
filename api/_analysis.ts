@@ -1,7 +1,7 @@
 // تحليل مستوى الطالب من إجاباته: دقة كل درس/محور، أضعف ٣ دروس، و«ركّز على».
 // الطالب بيتعرف بكود جلسته (توكن محفوظ في متصفحه)، والمدرس بيفتح نفس التحليل بمحاولة في امتحانه.
 
-import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { fail, readBody, requireApprovedTeacher, serverError, withTx, type Req, type Res } from './_lib.js';
 
 type AnswerRow = {
     question_id: string;
@@ -77,6 +77,15 @@ export default async function handler(req: Req, res: Res) {
             const attemptId = String(body.attemptId || '');
             if (!token && !attemptId) return fail(res, 400, 'المحاولة مش محددة');
 
+            // المسار بالتوكن capability (الطالب نفسه)، والمسار بالـattemptId للمدرس.
+            // المدرس لازم يكون معتمد: قبل كده كان مدرس موقوف/مرفوض بيقرأ تحليل طلبته.
+            let teacher: { id: string } | null = null;
+            if (!token) {
+                const user = await requireApprovedTeacher(req, res);
+                if (!user) return;
+                teacher = user;
+            }
+
             const out = await withTx(async (run) => {
                 if (token) {
                     // امتحان الدرجة فيه مخفية: التحليل ميرجعش أرقام تكشف الدرجة.
@@ -89,12 +98,10 @@ export default async function handler(req: Req, res: Res) {
                     if (!rows.length) return { error: 'مفيش إجابات على المحاولة دي', code: 404 };
                     return { studentName: rows[0].student_name, attempts: 1, ...summarize(bucketize(rows)) };
                 }
-                const user = await userFromToken(bearer(req));
-                if (!user) return { error: 'الجلسة باطلة', code: 401 };
                 const owned = await run<{ id: string; student_name: string }>(
                     `select a.id, a.student_name from attempts a join exams e on e.id = a.exam_id
                      where a.id = $1 and e.teacher_id = $2`,
-                    [attemptId, user.id],
+                    [attemptId, teacher!.id],
                 );
                 if (!owned[0]) return { error: 'المحاولة مش موجودة', code: 404 };
                 const rows = await run<AnswerRow>(

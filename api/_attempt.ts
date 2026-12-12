@@ -4,7 +4,7 @@
 
 import { randomBytes } from 'node:crypto';
 import {
-    bearer, clientIp, fail, q, readBody, recordFailure, recentFailures, serverError,
+    bearer, clientIp, fail, q, readBody, recordFailure, recentFailures, requireStudent, serverError,
     userFromToken, withTx, type Req, type Res,
 } from './_lib.js';
 
@@ -200,9 +200,8 @@ export default async function handler(req: Req, res: Res) {
 
         // محاولات التلميذ المسجّل: بتتقرأ من الحساب مش من الجهاز.
         if (action === 'mine') {
-            const user = await userFromToken(bearer(req));
-            if (!user) return fail(res, 401, 'الجلسة باطلة');
-            if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');
+            const user = await requireStudent(req, res);
+            if (!user) return;
             const rows = await q<{
                 token: string; title: string; status: string; score: string | null;
                 max_score: string | null; submitted_at: string | null; started_at: string;

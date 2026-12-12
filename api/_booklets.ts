@@ -1,7 +1,7 @@
 // الملازم: المدرس بيعمل ملزمة من أسئلة درس أو بنك، وبتتخزن كنسخة كاملة من الأسئلة.
 // الطباعة PDF بتحصل في المتصفح (صفحة طباعة)، فمفيش أي مكتبة PDF على السيرفر.
 
-import { bearer, fail, q, readBody, serverError, userFromToken, type Req, type Res } from './_lib.js';
+import { fail, q, readBody, requireApprovedTeacher, serverError, type Req, type Res } from './_lib.js';
 
 type BookletQuestion = {
     text?: string; options?: unknown; answer?: unknown; explain?: unknown; page?: unknown;
@@ -48,11 +48,8 @@ export default async function handler(req: Req, res: Res) {
     const action = String(body.action || '');
 
     try {
-        const user = await userFromToken(bearer(req));
-        if (!user) return fail(res, 401, 'الجلسة باطلة');
-        if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
-        // حساب موقوف أو مرفوض مايشوفش بيانات طلبته ولا تقاريره.
-        if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
+        const user = await requireApprovedTeacher(req, res);
+        if (!user) return;
 
         if (action === 'list') {
             const rows = await q<{

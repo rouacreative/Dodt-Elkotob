@@ -93,7 +93,8 @@ export function verifyPassword(password: string, stored: string | null): boolean
 
 export const tokenHash = (token: string) => createHash('sha256').update(token).digest('hex');
 
-export type Approval = 'pending' | 'approved' | 'rejected';
+// 'suspended' = إيقاف مؤقت من الإدارة (نفس الحالة اللي في قيد 0004 في القاعدة).
+export type Approval = 'pending' | 'approved' | 'rejected' | 'suspended';
 
 export type ExamUser = {
     id: string;
@@ -241,6 +242,93 @@ export async function removeTeamTeacher(ownerId: string, teacherId: string): Pro
         [teacherId, ownerId],
     );
     return Boolean(rows[0]);
+}
+
+
+// ===== الصلاحيات المركزية (A1) =====
+// كل مسار محمي بيدخل من هنا. المشكلة اللي كانت قبل كده إن كل handler كان بيعمل
+// الشيك لوحده، فبعضهم (الإعدادات، الفواتير، التحليل) كان بيقبل أي توكن غير منتهي
+// مهما كانت حالة الحساب. القاعدة دلوقتي واحدة:
+//   - مفيش جلسة صالحة = 401
+//   - جلسة صالحة لحساب مش معتمد (pending/rejected/suspended) = 403 والجلسة بتتقفل
+//   - الدور/الأدمن بيتشيك في المسار اللي محتاجه.
+// المسارات العامة المقصودة (بدء/تسليم محاولة، بيان عام، بلاغ سؤال) مش بتستدعي
+// الحاجات دي أصلاً، لأنها capability مش حساب.
+
+export const SESSION_INVALID = 'الجلسة باطلة';
+export const ACCOUNT_NOT_APPROVED = 'حسابك مش معتمد — كلّم الإدارة';
+
+export const accountActive = (user: ExamUser) => user.status === 'approved';
+
+export async function requireSession(req: Req, res: Res): Promise<ExamUser | null> {
+    const token = bearer(req);
+    const user = await userFromToken(token);
+    if (!user) {
+        fail(res, 401, SESSION_INVALID);
+        return null;
+    }
+    // الحساب اللي اتوقف/اترفض بعد ما الجلسة اتفتحت: الجلسة بتتقفل هنا كمان
+    // غير الإلغاء اللي بيحصل وقت تغيير الحالة، عشان أي توكن قديم يبقى ميت.
+    if (!accountActive(user)) {
+        await dropSession(token);
+        fail(res, 403, ACCOUNT_NOT_APPROVED);
+        return null;
+    }
+    return user;
+}
+
+// مدرس معتمد (أو حساب إدارة، اللي هو مدرس بصلاحية إضافية).
+export async function requireApprovedTeacher(req: Req, res: Res): Promise<ExamUser | null> {
+    const user = await requireSession(req, res);
+    if (!user) return null;
+    if (user.role !== 'teacher' && !user.admin) {
+        fail(res, 403, 'ده مش حساب مدرس');
+        return null;
+    }
+    return user;
+}
+
+export async function requireAdmin(req: Req, res: Res): Promise<ExamUser | null> {
+    const user = await requireSession(req, res);
+    if (!user) return null;
+    if (!user.admin) {
+        fail(res, 403, 'الصفحة دي للإدارة بس');
+        return null;
+    }
+    return user;
+}
+
+export async function requireStudent(req: Req, res: Res): Promise<ExamUser | null> {
+    const user = await requireSession(req, res);
+    if (!user) return null;
+    if (user.role !== 'student') {
+        fail(res, 403, 'ده مش حساب تلميذ');
+        return null;
+    }
+    return user;
+}
+
+// إيقاف/رفض مدرس: الحالة + إلغاء كل جلساته + قفل امتحاناته المنشورة في معاملة واحدة.
+// قبل كده الحالة كانت بتتغير في معاملة، والجلسات وامتحاناته في معاملة تانية،
+// فمدرس مرفوض كان بيفضل داخل بجلسة شغالة وامتحاناته مفتوحة للطلبة.
+export async function setTeacherStatus(adminId: string, teacherId: string, status: Approval) {
+    return withTx(async (run) => {
+        const rows = await run<{ id: string; full_name: string | null; email: string | null; approval_status: string }>(
+            `update profiles
+             set approval_status = $2,
+                 approved_at = case when $2 = 'approved' then now() else approved_at end,
+                 approved_by = $3
+             where id = $1 and role = 'teacher' and is_admin = false
+             returning id, full_name, email, approval_status`,
+            [teacherId, status, adminId],
+        );
+        if (!rows[0]) return { missing: true as const };
+        if (status !== 'approved') {
+            await run('delete from sessions where profile_id = $1', [teacherId]);
+            await run("update exams set status = 'closed' where teacher_id = $1 and status = 'published'", [teacherId]);
+        }
+        return { teacher: rows[0] };
+    });
 }
 
 export function fail(res: Res, code: number, error: string) {

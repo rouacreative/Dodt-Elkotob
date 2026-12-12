@@ -2,7 +2,7 @@
 // كل إجراء بيتأكد إن المستخدم مدرس وإن الامتحان بتاعه هو.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { fail, readBody, requireApprovedTeacher, serverError, withTx, type Req, type Res } from './_lib.js';
 
 // كود دخول قصير: حروف وأرقام من غير اللي بيتلخبط في الكتابة (0/O، 1/I).
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -17,10 +17,8 @@ type Question = { type?: string; text?: string; options?: string[]; answer?: num
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
-    const user = await userFromToken(bearer(req));
-    if (!user) return fail(res, 401, 'الجلسة باطلة');
-    if (user.role !== 'teacher') return fail(res, 403, 'الصفحة دي للمدرسين بس');
-    if (user.status !== 'approved') return fail(res, 403, 'حسابك لسه مستني موافقة الإدارة');
+    const user = await requireApprovedTeacher(req, res);
+    if (!user) return;
 
     const body = await readBody(req);
     const action = String(body.action || '');

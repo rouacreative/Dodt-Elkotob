@@ -1,7 +1,7 @@
 // تصحيح الأسئلة المقالية: المدرس يشوف المحاولات، يشوف اقتراح الدرجة،
 // يوافق أو يعدّل، والدرجة النهائية بتتحسب من جديد.
 
-import { bearer, fail, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { fail, readBody, requireApprovedTeacher, serverError, withTx, type Req, type Res } from './_lib.js';
 import { suggestMarks } from './_grade.js';
 
 type Row = Record<string, unknown>;
@@ -13,10 +13,8 @@ async function ownedExam(run: (text: string, params?: unknown[]) => Promise<Row[
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
-    const user = await userFromToken(bearer(req));
-    if (!user) return fail(res, 401, 'الجلسة باطلة');
-    if (user.role !== 'teacher') return fail(res, 403, 'الصفحة دي للمدرسين بس');
-    if (user.status !== 'approved') return fail(res, 403, 'حسابك لسه مستني موافقة الإدارة');
+    const user = await requireApprovedTeacher(req, res);
+    if (!user) return;
 
     const body = await readBody(req);
     const action = String(body.action || '');

@@ -5,7 +5,8 @@
 
 export type ExamRole = 'teacher' | 'student';
 
-export type ApprovalStatus = 'pending' | 'approved' | 'rejected';
+// 'suspended' = إيقاف مؤقت من الإدارة (نفس الحالة اللي في الباك وفي قيد 0004).
+export type ApprovalStatus = 'pending' | 'approved' | 'rejected' | 'suspended';
 
 export type ExamUser = {
     id: string;

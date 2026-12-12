@@ -5,7 +5,8 @@ import {
     addTeamTeacher, bearer, clearFailures, clientIp, createSession, dropSession, fail,
     linkStudentToTeacher, listTeam, loginStudent, loginWithPassword, normPhone, ownerIdOf, q, readBody,
     recordFailure, recentFailures, registerStudent, registerTeacher, removeTeamTeacher, resetTeamPassword,
-    serverError, tempPassword, unlinkStudentTeacher, userFromToken, validPhone, type Req, type Res,
+    requireApprovedTeacher, requireStudent, serverError, tempPassword, unlinkStudentTeacher, userFromToken,
+    validPhone, type Req, type Res,
 } from './_lib.js';
 
 // حدود المحاولات: ١٠ محاولات فاشلة على نفس الحساب في ١٥ دقيقة،
@@ -110,7 +111,8 @@ export default async function handler(req: Req, res: Res) {
                 return fail(res, 401, 'الرقم أو كلمة السر غلط');
             }
             await clearFailures(accountKey);
-            if (user.status === 'rejected') return fail(res, 403, 'الحساب ده موقوف — كلّم الإدارة');
+            // الحساب الموقوف/المرفوض مايفتحش جلسة جديدة؛ والجلسات القديمة بتتقفل من requireSession.
+            if (user.status !== 'approved') return fail(res, 403, 'الحساب ده موقوف — كلّم الإدارة');
             const token = await createSession(user.id);
             return res.status(200).json({ token, user });
         }
@@ -135,9 +137,8 @@ export default async function handler(req: Req, res: Res) {
         }
 
         if (action === 'link_teacher') {
-            const user = await userFromToken(bearer(req));
-            if (!user) return fail(res, 401, 'الجلسة باطلة');
-            if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');
+            const user = await requireStudent(req, res);
+            if (!user) return;
             const userKey = `link-teacher:${user.id}`;
             if (await recentFailures(userKey, 10 * 60) >= 10) {
                 return fail(res, 429, 'محاولات كتير على كود المدرس، استنى شوية');
@@ -149,18 +150,16 @@ export default async function handler(req: Req, res: Res) {
         }
 
         if (action === 'unlink_teacher') {
-            const user = await userFromToken(bearer(req));
-            if (!user) return fail(res, 401, 'الجلسة باطلة');
-            if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');
+            const user = await requireStudent(req, res);
+            if (!user) return;
             await unlinkStudentTeacher(user.id);
             return res.status(200).json({ ok: true });
         }
 
         // محاولات التلميذ اللي عملها قبل ما يسجّل: بتتنقل على حسابه من نفس الجهاز.
         if (action === 'claim_attempts') {
-            const user = await userFromToken(bearer(req));
-            if (!user) return fail(res, 401, 'الجلسة باطلة');
-            if (user.role !== 'student') return fail(res, 403, 'ده مش حساب تلميذ');
+            const user = await requireStudent(req, res);
+            if (!user) return;
             const tokens = (Array.isArray(body.tokens) ? body.tokens : [])
                 .map((value) => String(value || ''))
                 .filter(Boolean)
@@ -178,10 +177,8 @@ export default async function handler(req: Req, res: Res) {
         // ===== فريق المدرس: إضافة مدرسين تحت الحساب =====
         // كل مدرس بيشوف مادته ومراجعاته وطلابه بس، وكلهم بيفضلوا تحت راس الفريق.
         if (action === 'team_list' || action === 'team_add' || action === 'team_reset' || action === 'team_remove') {
-            const user = await userFromToken(bearer(req));
-            if (!user) return fail(res, 401, 'الجلسة باطلة');
-            if (user.role !== 'teacher') return fail(res, 403, 'ده مش حساب مدرس');
-            if (user.status !== 'approved') return fail(res, 403, 'حسابك مش معتمد — كلّم الإدارة');
+            const user = await requireApprovedTeacher(req, res);
+            if (!user) return;
             const ownerId = await ownerIdOf(user.id);
 
             if (action === 'team_list') {

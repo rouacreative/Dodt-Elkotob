@@ -3,7 +3,7 @@
 // الحساب الإداري بس اللي بيوصل هنا؛ أي حساب تاني بياخد 403.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, fail, hashPassword, q, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { fail, hashPassword, q, readBody, requireAdmin, serverError, setTeacherStatus, withTx, type Req, type Res } from './_lib.js';
 
 // باسورد مؤقت مقروء: حروف وأرقام من غير ما يتلخبط (بدون 0/O و1/l/I).
 function tempPassword(length = 12) {
@@ -16,9 +16,8 @@ function tempPassword(length = 12) {
 
 export default async function handler(req: Req, res: Res) {
     if (req.method !== 'POST') return fail(res, 405, 'POST بس');
-    const user = await userFromToken(bearer(req));
-    if (!user) return fail(res, 401, 'الجلسة باطلة');
-    if (!user.admin) return fail(res, 403, 'الصفحة دي للإدارة بس');
+    const user = await requireAdmin(req, res);
+    if (!user) return;
 
     const body = await readBody(req);
     const action = String(body.action || '');
@@ -44,23 +43,11 @@ export default async function handler(req: Req, res: Res) {
             const teacherId = String(body.teacherId || '');
             if (!teacherId) return fail(res, 400, 'المدرس مش محدد');
             const status = action === 'approve' || action === 'activate' ? 'approved' : action === 'reject' ? 'rejected' : 'suspended';
-            const rows = await withTx((run) =>
-                run(
-                    `update profiles
-                     set approval_status = $2,
-                         approved_at = case when $2 = 'approved' then now() else approved_at end,
-                         approved_by = $3
-                     where id = $1 and role = 'teacher' and is_admin = false
-                     returning id, full_name, email, approval_status`,
-                    [teacherId, status, user.id],
-                ),
-            );
-            if (!rows[0]) return fail(res, 404, 'المدرس مش موجود أو إنه حساب إداري');
-            // الإيقاف بيقفل امتحاناته المنشورة كمان، عشان الطلبة مايقدموش فيها.
-            if (status !== 'approved') {
-                await withTx((run) => run("update exams set status = 'closed' where teacher_id = $1 and status = 'published'", [teacherId]));
-            }
-            return res.status(200).json({ teacher: rows[0] });
+            // الحالة + إلغاء جلساته + قفل امتحاناته المنشورة في معاملة واحدة (A1):
+            // قبل كده كانوا تلات معاملات، فمدرس مرفوض كان بيفضل داخل بجلسة شغالة.
+            const out = await setTeacherStatus(user.id, teacherId, status);
+            if ('missing' in out) return fail(res, 404, 'المدرس مش موجود أو إنه حساب إداري');
+            return res.status(200).json({ teacher: out.teacher });
         }
 
         if (action === 'deleteTeacher') {
