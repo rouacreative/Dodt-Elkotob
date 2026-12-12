@@ -628,6 +628,11 @@ export function App() {
         setAnswers(saved.answers);
         setTAnswers(saved.trainingAnswers as typeof tAnswers);
         setPos(saved.pos);
+        // الإجابة المحفوظة للسؤال اللي الطالب واقف عليه لازم تظهر زي ما كانت.
+        const currentQ = saved.queue[saved.pos];
+        const savedPick = currentQ ? saved.answers[currentQ.id] : undefined;
+        setPicked(typeof savedPick === 'number' ? savedPick : null);
+        recorded.current = new Set(Object.keys(saved.answers || {}));
         setDeadline(saved.deadlineAt ?? undefined);
         setSpanMin(saved.spanMin);
         setTimedOut(saved.timedOut);
