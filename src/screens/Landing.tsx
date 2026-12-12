@@ -151,6 +151,26 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                 </div>
             </section>
 
+            {/* ===== شريط الأرقام: دليل رقمي قبل قائمة المنتجات ===== */}
+            <section className="rv mt-5 px-4">
+                <div className="flex items-center justify-between gap-1 rounded-2xl border border-line bg-surface px-2 py-2.5 shadow-card">
+                    <div className="flex-1 text-center">
+                        <p className="tnum text-[16px] font-extrabold leading-none text-ink">{ar(questions)}</p>
+                        <p className="mt-1 text-[10.5px] font-semibold text-muted">سؤال على المنهج</p>
+                    </div>
+                    <span className="h-7 w-px bg-line" />
+                    <div className="flex-1 text-center">
+                        <p className="tnum text-[16px] font-extrabold leading-none text-ink">{ar(PAPER_META.length)}</p>
+                        <p className="mt-1 text-[10.5px] font-semibold text-muted">نموذج امتحان</p>
+                    </div>
+                    <span className="h-7 w-px bg-line" />
+                    <div className="flex-1 text-center">
+                        <p className="tnum text-[16px] font-extrabold leading-none text-ink">{ar(DEMO_TEACHERS.length)}</p>
+                        <p className="mt-1 text-[10.5px] font-semibold text-muted">مدرسين</p>
+                    </div>
+                </div>
+            </section>
+
             {/* ===== الكورسات: سلايدر ===== */}
             <section className="rv mt-6 px-4">
                 <SecHead kicker="على منهج الوزارة" title="كورسات جاهزة" action="شوف الكل" onAction={onCourses} />
@@ -247,19 +267,6 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                             </div>
                         </Card>
                     </a>)}
-                </div>
-            </section>
-
-            {/* ===== شريط الأرقام ===== */}
-            <section className="rv mt-6 px-4">
-                <div className="relative overflow-hidden rounded-[28px] bg-ink px-4 py-6 shadow-soft">
-                    <div className="pointer-events-none absolute -left-10 -top-14 h-40 w-40 rounded-full bg-accent/25 blur-2xl" />
-                    <div className="pointer-events-none absolute -bottom-16 right-0 h-40 w-40 rounded-full bg-accent/10 blur-2xl" />
-                    <div className="relative grid grid-cols-3 divide-x divide-x-reverse divide-white/10 text-center text-white">
-                        <div><p className="tnum text-[24px] font-extrabold leading-none">{ar(questions)}</p><p className="mt-1.5 text-[11px] font-semibold text-white/60">سؤال على المنهج</p></div>
-                        <div><p className="tnum text-[24px] font-extrabold leading-none">{ar(PAPER_META.length)}</p><p className="mt-1.5 text-[11px] font-semibold text-white/60">نموذج امتحان</p></div>
-                        <div><p className="tnum text-[24px] font-extrabold leading-none">{ar(DEMO_TEACHERS.length)}</p><p className="mt-1.5 text-[11px] font-semibold text-white/60">مدرس</p></div>
-                    </div>
                 </div>
             </section>
 
