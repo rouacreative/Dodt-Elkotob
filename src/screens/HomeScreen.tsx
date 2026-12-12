@@ -152,7 +152,9 @@ export function HomeScreen({ onYearSubject, onBooks, onJoin }: {
                 <div className="lp-cards">
                     {papers.map((paper) => <a key={paper.id} className="lp-card" href={paperPath(paper.id)}>
                         <span className="lp-card-t">{paper.title}</span>
-                        <span className="lp-card-b">{paper.subject} · {ar(paper.questionCount)} سؤال</span>
+                        <span className="lp-card-b">
+                            {ar(paper.questionCount)} سؤال{paper.minutes ? ` · ${ar(paper.minutes)} دقيقة` : ''}
+                        </span>
                         <span className="lp-card-go">افتح الورقة</span>
                     </a>)}
                 </div>
