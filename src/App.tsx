@@ -374,7 +374,7 @@ export function App() {
             go('teachers');
             return;
         }
-        if (route.kind === 'teacher') {
+        if (route.kind === 'teacher-page') {
             setProfileTeacherId(route.teacherId);
             go('teacher-profile');
             return;
@@ -709,7 +709,7 @@ export function App() {
     }, [screen, sessionId]);
 
     if (screen === 'courses') {
-        return <CoursesScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} onTeachers={() => go('teachers')} />;
+        return <CoursesScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} />;
     }
 
     if (screen === 'course') {

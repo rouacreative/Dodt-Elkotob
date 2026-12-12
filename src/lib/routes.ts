@@ -27,7 +27,7 @@ export type Route =
     | { kind: 'courses' }
     | { kind: 'course'; slug: string }
     | { kind: 'teachers' }
-    | { kind: 'teacher'; teacherId: string }
+    | { kind: 'teacher-page'; teacherId: string }
     | { kind: 'admin' }
     | { kind: 'take'; examId: string }
     | { kind: 'join' }
@@ -189,7 +189,7 @@ export function parsePath(pathname: string): Route {
     }
     if (head === 'help' && a === 'password') return { kind: 'help' };
     if (head === 'courses') return a ? { kind: 'course', slug: a } : { kind: 'courses' };
-    if (head === 'teachers') return a ? { kind: 'teacher', teacherId: a } : { kind: 'teachers' };
+    if (head === 'teachers') return a ? { kind: 'teacher-page', teacherId: a } : { kind: 'teachers' };
     if (head === 'student' && a === 'login') return { kind: 'student-login' };
     if (head === 'student' && a === 'register') return { kind: 'student-register' };
     if (head === 'student') return { kind: 'student' };
@@ -281,7 +281,7 @@ export function routePath(route: Route): string {
         case 'courses': return coursesPath();
         case 'course': return coursePath(route.slug);
         case 'teachers': return teachersPath();
-        case 'teacher': return teacherProfilePath(route.teacherId);
+        case 'teacher-page': return teacherProfilePath(route.teacherId);
         case 'study': return route.lessonKey
             ? lessonPath(route.yearId, route.subjectId, route.lessonKey, false)
             : route.slug ? lessonSlugPath(route.yearId, route.subjectId, route.slug, false) : studyPath(route.yearId, route.subjectId);

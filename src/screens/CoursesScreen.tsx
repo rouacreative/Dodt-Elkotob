@@ -14,11 +14,7 @@ const SORTS = [
     { id: 'lessons', label: 'الأكثر دروساً' },
 ] as const;
 
-export function CoursesScreen({ onHome, onBooks, onTeachers }: {
-    onHome: () => void;
-    onBooks: () => void;
-    onTeachers: () => void;
-}) {
+export function CoursesScreen({ onHome, onBooks }: { onHome: () => void; onBooks: () => void }) {
     const [stage, setStage] = useState(STAGES[0]);
     const [grade, setGrade] = useState('كل الصفوف');
     const [subject, setSubject] = useState('كل المواد');
