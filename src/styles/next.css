@@ -118,7 +118,8 @@
 .nx-hero-avatar { width: 52px; height: 52px; border-radius: 999px; object-fit: cover; flex: none; border: 2px solid #fff; box-shadow: 0 4px 12px rgba(11,18,32,.16); }
 .nx-hero-card-name { font-size: 18px; font-weight: 800; color: var(--nx-ink); }
 .nx-hero-card-sub { font-size: 13px; color: var(--nx-muted); font-weight: 600; }
-.nx-stars { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 800; color: var(--nx-ink); }
+.nx-stars { display: inline-flex; align-items: center; gap: 2px; font-size: 13px; font-weight: 800; color: var(--nx-ink); }
+.nx-stars b { font-weight: 800; margin-inline-start: 4px; }
 .nx-stars svg { width: 15px; height: 15px; fill: #F5A524; stroke: none; }
 .nx-studentline { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--nx-muted); font-weight: 600; }
 

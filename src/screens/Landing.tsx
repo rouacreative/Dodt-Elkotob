@@ -86,7 +86,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                         <div className="nx-hero-card-name">{hero.name}</div>
                         <div className="nx-hero-card-sub">{hero.subject} · {ar(heroCourses.length)} كورس</div>
                     </div>
-                    <span className="nx-stars"><StarIcon />{ar(hero.rating)}</span>
+                    <span className="nx-stars">{[0,1,2,3,4].map((i) => <StarIcon key={i} />)}<b>{ar(hero.rating)}</b></span>
                 </div>
                 <div className="nx-studentline">
                     <span className="nx-faces">
@@ -121,7 +121,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                             <span className="nx-ccard-meta">{teacher ? teacher.name : ''}</span>
                             <span className="nx-ccard-meta">{ar(lessonCount(course))} درس · {ar(Math.round(minutesOf(course) / 60))} ساعة · {course.gradeName}</span>
                             <span className="nx-ccard-foot">
-                                <span className="nx-stars"><StarIcon />{ar(course.rating)}</span>
+                                <span className="nx-stars">{[0,1,2,3,4].map((i) => <StarIcon key={i} />)}<b>{ar(course.rating)}</b></span>
                                 <span className="nx-ccard-meta">+{ar(course.students)} طالب</span>
                             </span>
                         </div>
