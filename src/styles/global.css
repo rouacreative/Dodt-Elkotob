@@ -3363,7 +3363,7 @@ button.bwq-login {
     background: #fdf9ee;
 }
 .ex-transcript-t { margin: 0 0 6px; font-weight: 700; font-size: 13px; color: #7a6a3a; }
-.ex-transcript-b { margin: 0; font-size: 15px; line-height: 1.9; }
+.ex-transcript-b { margin: 0; font-size: 15px; line-height: 1.9; white-space: pre-line; }
 .ex-listen-note { background: #fff4e5; color: #7a4a12; border-radius: 10px; padding: 8px 12px; }
 .ex-report { margin: 18px 0 6px; border-top: 1px dashed #dcd6c8; padding-top: 10px; }
 .ex-report summary { cursor: pointer; font-size: 13px; color: #6b6f83; }
