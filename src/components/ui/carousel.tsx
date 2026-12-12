@@ -32,13 +32,14 @@ export function CarouselItem({ className, children }: { className?: string; chil
 export function CarouselNav() {
     const ctx = useContext(CarouselCtx);
     if (!ctx || !ctx.api) return null;
-    return <div className="mt-2 flex items-center gap-2">
+    // الأسهم فوق السلايدر نفسه — مش بلوك تحته، عشان مفيش فراغ بين الأقسام
+    return <div className="pointer-events-none absolute inset-y-0 -inset-x-1 flex items-center justify-between">
         <button type="button" aria-label="السابق" onClick={() => ctx.api?.scrollPrev()}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface text-ink shadow-card transition hover:bg-paper active:scale-95">
+            className="pointer-events-auto flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface/95 text-ink shadow-soft backdrop-blur transition hover:bg-surface active:scale-95">
             <ChevronRight className="h-4 w-4" />
         </button>
         <button type="button" aria-label="التالي" onClick={() => ctx.api?.scrollNext()}
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface text-ink shadow-card transition hover:bg-paper active:scale-95">
+            className="pointer-events-auto flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface/95 text-ink shadow-soft backdrop-blur transition hover:bg-surface active:scale-95">
             <ChevronLeft className="h-4 w-4" />
         </button>
     </div>;
