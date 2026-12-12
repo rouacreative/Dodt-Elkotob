@@ -8,7 +8,7 @@
         "prebuild": "node scripts/check-banks.mjs && node scripts/check-excluded-pages.mjs",
         "check:banks": "node scripts/check-banks.mjs",
         "dev": "vite",
-        "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && tsc --noEmit && vite build",
+        "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && node scripts/gen-data-meta.mjs && tsc --noEmit && vite build",
         "preview": "vite preview",
         "check:papers": "node scripts/check-papers.mjs",
         "export:banks": "node scripts/export-banks.mjs",
@@ -17,6 +17,7 @@
         "bank:report": "node scripts/bank-report.mjs",
         "backfill:topics": "node scripts/backfill-topics.mjs",
         "gen:seo": "node scripts/gen-seo.mjs",
+        "gen:data-meta": "node scripts/gen-data-meta.mjs",
         "check:excluded": "node scripts/check-excluded-pages.mjs"
     },
     "dependencies": {

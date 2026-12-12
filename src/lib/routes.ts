@@ -1,5 +1,5 @@
 import { STAGES } from '../data/curriculum';
-import { PAPERS } from '../data/papers';
+import { PAPER_META } from '../data/papers';
 import { banks } from '../data/banks';
 import { subjectSlug, slugMatchesSubject } from './slugs';
 import type { Bank } from '../data/types';
@@ -67,7 +67,7 @@ export function subjectOf(yearId: string, subjectId: string) {
 export function subjectPapersOf(yearId: string, subjectId: string) {
     const target = subjectOf(yearId, subjectId);
     const name = target ? target.name : subjectId;
-    return PAPERS.filter((paper) => paper.year === yearId && paper.subject === name);
+    return PAPER_META.filter((paper) => paper.year === yearId && paper.subject === name);
 }
 
 export function bankOf(yearId: string, subjectId: string) {
@@ -182,7 +182,7 @@ export function parsePath(pathname: string): Route {
         return { kind: 'teacher' };
     }
     if (head === 'papers' && a) {
-        return PAPERS.some((paper) => paper.id === a) ? { kind: 'paper', paperId: a } : { kind: 'home' };
+        return PAPER_META.some((paper) => paper.id === a) ? { kind: 'paper', paperId: a } : { kind: 'home' };
     }
     if (head === 'lessons' && a && b && c && stageOfYear(a)) {
         return { kind: 'study', yearId: a, subjectId: b, lessonKey: null, slug: c };
@@ -203,7 +203,7 @@ export function legacyPath(hash: string): string | null {
     const parts = raw.split('/').map(decode);
     const head = parts[0];
     if (head === 'paper' && parts[1]) {
-        return PAPERS.some((paper) => paper.id === parts[1]) ? paperPath(parts[1]) : null;
+        return PAPER_META.some((paper) => paper.id === parts[1]) ? paperPath(parts[1]) : null;
     }
     if (head === 'year' && parts[1] && stageOfYear(parts[1])) return yearPath(parts[1]);
     if (head === 'subject' && parts[1] && parts[2] && stageOfYear(parts[1])) {

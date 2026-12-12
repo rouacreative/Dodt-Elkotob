@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { STAGES } from './data/curriculum';
 import { banks, loadBank } from './data/banks';
 import { trainingQuestions } from './data/training';
-import { PAPERS, MODEL_IMAGES } from './data/papers';
+import { PAPER_META, loadPaper } from './data/papers';
 import { prepare, paperQuestions, questionsForLesson, paperTime, EXAM_SIZE, FULL_EXAM_SIZE, LESSON_EXAM_SIZE, LESSON_EXAM_MINUTES } from './lib/quiz';
 import type { QuizQ } from './lib/quiz';
 import { HomeScreen } from './screens/HomeScreen';
@@ -46,7 +46,7 @@ import {
     bookPrintPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
-import type { Bank } from './data/types';
+import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
 type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
@@ -73,6 +73,8 @@ export function App() {
     // جلسة تدريب: بتتحسب في النقاط والستريك، لكن مش في إتقان دروس المنهج
     const [trainingMode, setTrainingMode] = useState(false);
     const [paperId, setPaperId] = useState('');
+    // الورقة المحمّلة كاملة (أسئلة + صور) بعد فتحها؛ القوايم بتستخدم PAPER_META الخفيف.
+    const [loadedPaper, setLoadedPaper] = useState<ModelPaper | undefined>(undefined);
     const [takeExamId, setTakeExamId] = useState('');
     // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
     const [resultToken, setResultToken] = useState('');
@@ -133,7 +135,7 @@ export function App() {
     const openSubject = (id: string, wanted?: SubjectTab) => {
         const target = year.subjects.filter((s) => s.id === id)[0];
         const hasBank = !!(target && target.bankId);
-        const hasPapers = PAPERS.some((p) => p.year === year.id && p.subject === (target ? target.name : id));
+        const hasPapers = PAPER_META.some((p) => p.year === year.id && p.subject === (target ? target.name : id));
         setSubjectId(id);
         setSubjectTab(wanted || (hasBank ? 'lessons' : hasPapers ? 'exams' : 'lessons'));
         go('subject');
@@ -184,7 +186,7 @@ export function App() {
         if (!meta) return;
         const target = bank && bank.id === meta.id ? bank : await loadBank(meta.id);
         if (!target) return;
-        const pool = trainingQuestions(target.id, key);
+        const pool = await trainingQuestions(target.id, key);
         if (!pool.length) return;
         // المقالي آخر الجلسة: الطالب يكمّل التدريب الموضوعي الأول.
         const isEssayQ = (item: { training?: { type?: string } }) => (item.training && item.training.type === 'essay' ? 1 : 0);
@@ -223,15 +225,18 @@ export function App() {
     };
 
     // مادة من «مواد أخرى» مالهاش كائن في المنهج، فبنطابق باسمها اللي جاي في المسار.
-    const subjectPapers = year ? PAPERS.filter((p) => p.subject === (subject ? subject.name : subjectId) && p.year === year.id) : [];
+    const subjectPapers = year ? PAPER_META.filter((p) => p.subject === (subject ? subject.name : subjectId) && p.year === year.id) : [];
 
-    const startPaper = (id: string) => {
-        const paper = PAPERS.filter((p) => p.id === id)[0];
-        if (!paper) return;
+    const startPaper = async (id: string) => {
+        // الورقة نفسها (بأسئلتها وصورها) بتتحمّل هنا وقت الفتح، مش مع أول صفحة.
+        const loaded = await loadPaper(id);
+        if (!loaded) return;
+        const paper = loaded.paper;
         setPaperId(paper.id);
+        setLoadedPaper(paper);
         setMode('paper');
         setTrainingMode(false);
-        setQueue(paperQuestions(paper, MODEL_IMAGES));
+        setQueue(paperQuestions(paper, loaded.images));
         const paperClock = paperTime(paper);
         setSpanMin(paperClock.minutes);
         setDeadline(paperClock.minutes > 0 ? Date.now() + paperClock.minutes * 60 * 1000 : 0);
@@ -399,7 +404,7 @@ export function App() {
     const officialBanks = banks.filter((row) => row.kind !== 'predictions');
     const allQuestions = officialBanks.reduce((sum, row) => sum + row.total, 0);
     const lessonName = lesson ? (lesson.split('||')[1] || lesson) : '';
-    const paperRow = paperId ? PAPERS.filter((row) => row.id === paperId)[0] : undefined;
+    const paperRow = paperId ? PAPER_META.filter((row) => row.id === paperId)[0] : undefined;
     const seoTitle = (main: string) => `${main} | دودة الكتب`;
     const subjectLabel = subject ? subject.name : '';
     const crumb = (extra?: { name: string; path: string }) => {
@@ -635,7 +640,7 @@ export function App() {
     }
 
     if (screen === 'done' && mode === 'paper') {
-        const paper = PAPERS.filter((p) => p.id === paperId)[0];
+        const paper = loadedPaper;
         return <PaperDoneScreen
             queue={queue}
             answers={answers}
@@ -753,7 +758,7 @@ export function App() {
         setPicked(pickedAt(pos - 1));
     };
 
-    const currentPaper = mode === 'paper' ? PAPERS.filter((p) => p.id === paperId)[0] : undefined;
+    const currentPaper = mode === 'paper' ? loadedPaper : undefined;
 
     return <QuizScreen
         queue={queue}

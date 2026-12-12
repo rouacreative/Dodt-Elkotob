@@ -4,24 +4,22 @@ import { SiteHead } from '../components/SiteHead';
 import { SiteFoot } from '../components/SiteFoot';
 import { Crumb } from '../components/Crumb';
 import { ar, arLessons } from '../lib/text';
-import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons, paperMarks } from '../lib/quiz';
-import { PAPER_HEADERS } from '../data/papers/examInfo';
-import { paperEstimateMinutes } from '../lib/quiz';
+import { EXAM_SIZE, FULL_EXAM_SIZE, FULL_MINUTES, LESSON_EXAM_SIZE, examVariants, groupLessons } from '../lib/quiz';
 import { subjectSections } from '../data/subjectSections';
-import type { Bank, ModelPaper } from '../data/types';
+import type { Bank } from '../data/types';
+import type { PaperMeta } from '../data/papers';
 import type { Subject } from '../data/curriculum';
 import { absoluteUrl, copyText, lessonPath } from '../lib/routes';
 import { LessonMeter, SubjectProgressCard } from '../components/ProgressUI';
-import { trainingFor } from '../data/training';
+import { trainingMetaFor } from '../data/training';
 
 export type SubjectTab = 'lessons' | 'exams' | 'books' | 'training';
 
 // كارت النموذج: المصدر، العنوان، وتلات أرقام الطالب بيدور عليها (أسئلة / وقت / درجة).
-function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string) => void }) {
+function PaperCard({ paper, onPaper }: { paper: PaperMeta; onPaper: (id: string) => void }) {
     const ours = paper.kind === 'ours';
-    const header = PAPER_HEADERS[paper.id];
-    const minutes = paper.minutes || (header ? header.minutes : undefined);
-    const auto = paperMarks(paper);
+    const minutes = paper.minutes || undefined;
+    const auto = paper.marks;
     const secTotal = (paper.sections || []).reduce((sum, sec) => sum + (sec.marks || 0), 0);
     // مجموع الأقسام هو إجمالي الورقة بس لو مش أقل من المحسوب آليًا؛ أقل منه معناه إن الترويسة ناقصة
     const printed = secTotal > 0 && secTotal >= auto ? secTotal : 0;
@@ -31,8 +29,8 @@ function PaperCard({ paper, onPaper }: { paper: ModelPaper; onPaper: (id: string
             <span className={ours ? 'ex-chip is-ours' : 'ex-chip is-gov'}>{ours ? 'إعداد دودة الكتب' : 'ورقة وزارة'}</span>
         </span>
         <span className="ex-pcard-stats">
-            <span className="ex-stat"><b>{ar(paper.questions.length)}</b> سؤال</span>
-            {minutes ? <span className="ex-stat"><b>{ar(minutes)}</b> دقيقة</span> : <span className="ex-stat is-none"><b>{ar(paperEstimateMinutes(paper))}</b> دقيقة تقديرية</span>}
+            <span className="ex-stat"><b>{ar(paper.questionCount)}</b> سؤال</span>
+            {minutes ? <span className="ex-stat"><b>{ar(minutes)}</b> دقيقة</span> : <span className="ex-stat is-none"><b>{ar(paper.estimateMinutes)}</b> دقيقة تقديرية</span>}
             {printed > 0
                 ? <span className="ex-stat"><b>{ar(printed)}</b> درجة الورقة</span>
                 : <span className="ex-stat"><b>{ar(auto)}</b> درجة محسوبة</span>}
@@ -82,18 +80,9 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     const hasExams = readyPapers.length > 0;
     const hasBooks = books.length > 0 || models.length > 0;
     // بنك التدريب: أسئلة مولّدة من كتاب الطالب، منفصلة عن بنك المنهج وعن عدّاده.
-    const training = bank ? trainingFor(bank.id) : [];
-    const trainingTotal = training.reduce((n, set) => n + set.questions.length, 0);
-    const trainingLessons = (() => {
-        const map = new Map<string, { unit: string; lesson: string; count: number }>();
-        training.forEach((set) => set.questions.forEach((q) => {
-            const key = `${q.unit || ''}||${q.lesson}`;
-            const row = map.get(key) || { unit: q.unit || set.unit, lesson: q.lesson, count: 0 };
-            row.count += 1;
-            map.set(key, row);
-        }));
-        return Array.from(map.entries()).map((entry) => ({ key: entry[0], unit: entry[1].unit, lesson: entry[1].lesson, count: entry[1].count }));
-    })();
+    const trainingMeta = bank ? trainingMetaFor(bank.id) : undefined;
+    const trainingTotal = trainingMeta ? trainingMeta.count : 0;
+    const trainingLessons = trainingMeta ? trainingMeta.lessons : [];
     const trainingUnits = Array.from(new Set(trainingLessons.map((item) => item.unit)));
     // اسم الوحدة المطبوع في الكتاب لو البنك معرّفه في جدول units — المفتاح بيفضل زي ما هو.
     const unitOfficial = new Map((bank && bank.units ? bank.units : []).map((row) => [row.unit, row.official]));
@@ -103,8 +92,8 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
             : trainingUnits.length <= 10 ? `${ar(trainingUnits.length)} وحدات`
                 : `${ar(trainingUnits.length)} وحدة`;
     // التوقعات جاية من فيديوهات مراجعة مش من كتاب الطالب، فالنص لازم يفرّق.
-    const hasPredictions = training.some((set) => set.questions.some((q) => q.source === 'predictions'));
-    const hasBookTraining = training.some((set) => set.questions.some((q) => q.source !== 'predictions'));
+    const hasPredictions = Boolean(trainingMeta && trainingMeta.hasPredictions);
+    const hasBookTraining = Boolean(trainingMeta && trainingMeta.hasBook);
     const trainingLabel = hasPredictions && hasBookTraining ? 'تدريب وتوقعات'
         : hasPredictions ? 'توقعات من فيديوهات مراجعة'
             : 'تدريب مولّدين من كتاب الطالب';

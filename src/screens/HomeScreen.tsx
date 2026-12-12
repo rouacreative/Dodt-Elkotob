@@ -7,7 +7,7 @@ import { scrollToId } from '../lib/quiz';
 import { ar } from '../lib/text';
 import { STAGES } from '../data/curriculum';
 import { banks } from '../data/banks';
-import { PAPERS } from '../data/papers';
+import { PAPER_META } from '../data/papers';
 import logo from '../assets/photos/logo.jpg';
 
 export function HomeScreen({ onStage, onBooks, onJoin }: {
@@ -51,7 +51,7 @@ export function HomeScreen({ onStage, onBooks, onJoin }: {
                 <span className="bwq-stat-l">سؤال على المنهج</span>
             </div>
             <div className="bwq-stat">
-                <span className="bwq-stat-n">{ar(PAPERS.length)}</span>
+                <span className="bwq-stat-n">{ar(PAPER_META.length)}</span>
                 <span className="bwq-stat-l">نموذج امتحان</span>
             </div>
             <VisitStat />

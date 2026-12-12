@@ -91,7 +91,7 @@ export function BookletsPanel() {
         let alive = true;
         setLessons([]);
         setLessonKey('');
-        void loadBank(subject.bankId).then((bank) => {
+        void loadBank(subject.bankId).then(async (bank) => {
             if (!alive || !bank) return;
             const seen = new Map<string, string>();
             for (const question of bank.questions) {
@@ -99,7 +99,7 @@ export function BookletsPanel() {
                 if (!seen.has(key)) seen.set(key, question.officialLesson || question.lesson);
             }
             // دروس ليها أسئلة مقالية بس لازم تظهر في القايمة كمان.
-            for (const question of trainingFor(subject.bankId).flatMap((set) => set.questions) as BankQuestion[]) {
+            for (const question of (await trainingFor(subject.bankId)).flatMap((set) => set.questions) as BankQuestion[]) {
                 if (question.training && question.training.type !== 'essay') continue;
                 const key = `${question.unit || ''}||${question.lesson}`;
                 if (!seen.has(key)) seen.set(key, question.officialLesson || question.lesson || '');
@@ -124,7 +124,7 @@ export function BookletsPanel() {
             // كل الأنواع: اختياري من بنك المنهج + صح/خطأ وأكمل ومطابقة وترتيب من بنك التدريب.
             // فورمات الامتحان: اختياري + مقالي بس. الأنواع التانية (صح/خطأ، أكمل، وصّل، رتّب)
             // مش من فورمات أي صف، فمش بتدخل المراجعة ولا الملزمة.
-            const trainingAll = (trainingFor(subject.bankId).flatMap((set) => set.questions) as BankQuestion[])
+            const trainingAll = ((await trainingFor(subject.bankId)).flatMap((set) => set.questions) as BankQuestion[])
                 .filter((question) => question.training && question.training.type === 'essay');
             const trainingPicked = lessonKey === WHOLE_SUBJECT
                 ? trainingAll

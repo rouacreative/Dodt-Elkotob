@@ -5,7 +5,7 @@ import { Crumb } from '../components/Crumb';
 import { ChevronEnd } from '../components/Icon';
 import { ar } from '../lib/text';
 import { banks } from '../data/banks';
-import { PAPERS } from '../data/papers';
+import { PAPER_META } from '../data/papers';
 import type { Year } from '../data/curriculum';
 
 export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }: {
@@ -20,7 +20,7 @@ export function YearScreen({ year, onHome, onBack, onSubject, onBooks, onExams }
         const found = banks.filter((b) => b.id === bankId)[0];
         return found ? found.total : 0;
     };
-    const yearPapers = PAPERS.filter((paper) => paper.year === year.id);
+    const yearPapers = PAPER_META.filter((paper) => paper.year === year.id);
     const paperSubjects: { name: string; count: number; ministry: number; ours: number }[] = [];
     yearPapers.forEach((paper) => {
         // مواد «مواد أخرى» ليها قسم لوحدها تحت، فمش بتتكرر في قائمة النماذج فوق.
