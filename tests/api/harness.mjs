@@ -75,6 +75,7 @@ const lib = loadApi('_lib');
 
 export async function setup() {
     let stop;
+    let isPglite = false;
 
     if (process.env.TEST_DATABASE_URL) {
         process.env.DATABASE_URL = process.env.TEST_DATABASE_URL;
@@ -91,6 +92,7 @@ export async function setup() {
                 + 'أو سطّب @electric-sql/pglite و@electric-sql/pglite-socket للتشغيل المحلي.',
             );
         }
+        isPglite = true;
         const db = new PGlite();
         const port = 41000 + Math.floor(Math.random() * 15000);
         const server = new PGLiteSocketServer({ db, port, host: '127.0.0.1', maxConnections: 4 });
@@ -105,7 +107,9 @@ export async function setup() {
 
     const query = (text, params) => lib.q(text, params);
     await applyMigrations({ query });
-    return { query, stop };
+    // PGlite محرك واحد (connection واحدة) مهما اتفتح من سوكيت، فاختبارات التزامن
+    // الحقيقية بتتقيس على Postgres في CI (TEST_DATABASE_URL) وبتتخطى محلياً.
+    return { query, stop, isPglite };
 }
 
 export const migrationsDir = path.join(root, 'supabase', 'migrations');

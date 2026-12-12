@@ -73,13 +73,16 @@ export default async function handler(req: Req, res: Res) {
         if (action === 'suggest') {
             const attemptId = String(body.attemptId || '');
             const out = await withTx(async (run) => {
-                const rows = await run(
-                    `select a.id, a.exam_id, e.teacher_id from attempts a join exams e on e.id = a.exam_id where a.id = $1`,
+                // قفل المحاولة قبل أي كتابة تصحيح (A5).
+                const rows = await run<{ id: string; exam_id: string; teacher_id: string; status: string }>(
+                    `select a.id, a.exam_id, a.status, e.teacher_id
+                     from attempts a join exams e on e.id = a.exam_id where a.id = $1 for update of a`,
                     [attemptId],
                 );
                 const attempt = rows[0];
                 if (!attempt) return { error: 'المحاولة مش موجودة', code: 404 };
                 if (attempt.teacher_id !== user.id) return { error: 'المحاولة دي مش امتحانك', code: 403 };
+                if (attempt.status === 'in_progress') return { error: 'المحاولة دي لسه متسلّمتش', code: 409 };
 
                 const items = await run(
                     `select q.id, q.text, q.marks, k.model_answer, an.text as answer_text, an.awarded_marks
@@ -120,13 +123,17 @@ export default async function handler(req: Req, res: Res) {
             if (!Number.isFinite(marks) || marks < 0) return fail(res, 400, 'الدرجة غلط');
 
             const out = await withTx(async (run) => {
-                const rows = await run(
-                    `select a.id, a.exam_id, e.teacher_id from attempts a join exams e on e.id = a.exam_id where a.id = $1`,
+                // قفل صف المحاولة قبل قراءة الدرجات وكتابتها: التصحيح اليدوي
+                // والتسليم بيعدّلوا نفس المجموع، فلازم يتسلسلوا (A5).
+                const rows = await run<{ id: string; exam_id: string; teacher_id: string; status: string }>(
+                    `select a.id, a.exam_id, a.status, e.teacher_id
+                     from attempts a join exams e on e.id = a.exam_id where a.id = $1 for update of a`,
                     [attemptId],
                 );
                 const attempt = rows[0];
                 if (!attempt) return { error: 'المحاولة مش موجودة', code: 404 };
                 if (attempt.teacher_id !== user.id) return { error: 'المحاولة دي مش امتحانك', code: 403 };
+                if (attempt.status === 'in_progress') return { error: 'المحاولة دي لسه متسلّمتش', code: 409 };
 
                 const qrows = await run('select marks, type from questions where id = $1 and exam_id = $2', [questionId, attempt.exam_id]);
                 const question = qrows[0];

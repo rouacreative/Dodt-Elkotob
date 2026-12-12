@@ -13,6 +13,9 @@ type QuestionRow = { id: string; n: number; type: string; text: string; options:
 type ExamRow = { id: string; title: string; minutes: number | null; status: string; hide_score: boolean };
 
 const newToken = () => randomBytes(24).toString('hex');
+// حدود الإجابات في التسليم الواحد.
+const MAX_ANSWERS = 500;
+const MAX_ANSWER_TEXT = 5000;
 // مهلة صغيرة بعد آخر الوقت عشان النت البطيء مايضيّعش إجابة الطالب.
 const GRACE_MS = 2 * 60 * 1000;
 
@@ -94,20 +97,34 @@ export default async function handler(req: Req, res: Res) {
         if (action === 'submit') {
             const raw = String(body.token || '');
             if (!raw) return fail(res, 400, 'المحاولة مش محددة');
-            const answers = (body.answers || []) as { questionId?: string; chosen?: number | null; text?: string }[];
+            // الإجابات لازم تكون مصفوفة بعدد وأطوال محدودة: قبل كده كان أي شكل
+            // بيتمرر كـcast، وده كان بيدي للعميل يبعت payload مفتوح (A5).
+            if (!Array.isArray(body.answers)) return fail(res, 400, 'الإجابات لازم تكون قايمة');
+            if (body.answers.length > MAX_ANSWERS) return fail(res, 400, 'عدد الإجابات أكبر من المسموح');
+            const answers = body.answers as { questionId?: string; chosen?: number | null; text?: string }[];
+            for (const answer of answers) {
+                if (answer && typeof answer === 'object' && typeof answer.text === 'string' && answer.text.length > MAX_ANSWER_TEXT) {
+                    return fail(res, 400, 'نص الإجابة أطول من المسموح');
+                }
+            }
 
             const out = await withTx(async (run) => {
+                // القفل على صف المحاولة نفسه: ترانزاكشن لوحده مش بيسلسل
+                // قراءة-قبل-كتابة. تسليمين متوازيين كانوا بيعدّوا الاتنين من
+                // الشيك ويكتبوا الإجابات فوق بعض (A5).
                 const attempts = await run<{
                     id: string; exam_id: string; status: string; started_at: string;
                     minutes: number | null; hide_score: boolean;
                 }>(
                     `select a.id, a.exam_id, a.status, a.started_at, e.minutes, e.hide_score
                      from attempts a join exams e on e.id = a.exam_id
-                     where a.token = $1`,
+                     where a.token = $1
+                     for update of a`,
                     [raw],
                 );
                 const attempt = attempts[0];
                 if (!attempt) return { error: 'المحاولة مش موجودة', code: 404 };
+                // إعادة الفحص بعد القفل: الطلب اللي كان مستني القفل بيلاقي الحالة اتغيرت.
                 if (attempt.status !== 'in_progress') return { error: 'المحاولة دي اتسلّمت قبل كده', code: 409 };
 
                 const late = attempt.minutes
@@ -151,10 +168,14 @@ export default async function handler(req: Req, res: Res) {
                     perQuestion.push({ id: question.id, n: question.n, autoMarks: auto, marks });
                 }
 
-                await run(
-                    "update attempts set status = 'submitted', submitted_at = now(), score = $2, max_score = $3, late = $4 where id = $1",
+                // التحويل النهائي بشرط الحالة: لو الحالة اتغيرت (مش المفروض مع القفل)
+                // مفيش كتابة بتحصل بدل ما نكتب فوق تسليم تاني.
+                const closed = await run<{ id: string }>(
+                    `update attempts set status = 'submitted', submitted_at = now(), score = $2, max_score = $3, late = $4
+                     where id = $1 and status = 'in_progress' returning id`,
                     [attempt.id, score, maxScore, late],
                 );
+                if (!closed.length) return { error: 'المحاولة دي اتسلّمت قبل كده', code: 409 };
 
                 // الرد بيمر على serializer: لو hide_score مفتوح، مفيش مجموع
                 // ولا درجة سؤال بترجع للطالب (A2).
