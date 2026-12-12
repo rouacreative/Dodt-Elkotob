@@ -8,6 +8,7 @@ import { copyText } from '../lib/routes';
 import { loadDraft, saveDraft } from '../lib/drafts';
 import { TrainingBody } from '../components/TrainingBody';
 import { gradeTraining, isScored, trainingCorrectText, type TrainingAnswerValue } from '../lib/training';
+import { isListeningQuestion } from '../lib/flags';
 import type { Question } from '../data/types';
 
 // ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
@@ -77,6 +78,38 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     const q = queue[pos];
     // سؤال تدريب من نوع غير الاختيار من متعدد: بيتعرض ويتصحح بجسمه الخاص
     const isTraining = !!q.training;
+    // بلاغ عن خطأ في السؤال: بيتخزن في القاعدة وبيتراجع من الإدارة.
+    const [reportKind, setReportKind] = useState('answer');
+    const [reportNote, setReportNote] = useState('');
+    const [reportBusy, setReportBusy] = useState(false);
+    const [reportDone, setReportDone] = useState('');
+    const sendReport = async (event: React.FormEvent) => {
+        event.preventDefault();
+        if (reportBusy) return;
+        setReportBusy(true);
+        setReportDone('');
+        try {
+            const res = await fetch('/api/report', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    bankId: draftScope || '',
+                    questionId: q.id,
+                    kind: reportKind,
+                    note: reportNote,
+                    mode,
+                    page: q.page || '',
+                }),
+            });
+            const data = await res.json().catch(() => ({}));
+            if (!res.ok) setReportDone(data.error || 'مش قادرين نبعت البلاغ دلوقتي.');
+            else { setReportDone('وصل البلاغ، شكرًا. هنراجعه.'); setReportNote(''); }
+        } catch {
+            setReportDone('مش قادرين نبعت البلاغ دلوقتي. جرّب تاني بعد شوية.');
+        } finally {
+            setReportBusy(false);
+        }
+    };
     const docText = documentText;
     void docText;
     // سؤال mrq: الطالب بيختار اختيارين من خمسة، والاختيار بيتخزن كبت-ماسك في نفس الحقل الرقمي.
@@ -199,6 +232,15 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             <span className="ex-chip is-page">صفحة {pageLabel(q.page)} من كتاب الوزارة</span>
                         </p>
                         : null}
+                    {q.transcript
+                        ? <section className="ex-transcript">
+                            <p className="ex-transcript-t">نص الاستماع — اقرأه الأول</p>
+                            <p className="ex-transcript-b">{q.transcript}</p>
+                        </section>
+                        : null}
+                    {isListeningQuestion(q as Question) && !q.transcript
+                        ? <p className="ex-time-note ex-listen-note">سؤال استماع: النص الصوتي مش متاح على المنصة لسه، والسؤال مش محسوب في أي امتحان.</p>
+                        : null}
                     <section className="ex-paper">
                         {q.passage
                             ? <details className="bwq-passage">
@@ -291,6 +333,32 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                             {mode === 'paper' ? <p className="ex-fb-by">إجابة دودة الكتب{q.scored === false ? ' · السؤال ده مش محسوب في الدرجة' : ''}</p> : null}
                         </div>
                         : null}
+                    <details className="ex-report">
+                        <summary>بلّغ عن خطأ في السؤال</summary>
+                        <form onSubmit={sendReport}>
+                            <label>
+                                المشكلة في
+                                <select value={reportKind} onChange={(event) => setReportKind(event.target.value)}>
+                                    <option value="answer">الإجابة الصح</option>
+                                    <option value="text">نص السؤال</option>
+                                    <option value="options">الاختيارات</option>
+                                    <option value="page">رقم الصفحة</option>
+                                    <option value="other">حاجة تانية</option>
+                                </select>
+                            </label>
+                            <textarea
+                                value={reportNote}
+                                onChange={(event) => setReportNote(event.target.value)}
+                                placeholder="اكتب بالتفصيل إيه الغلط، والصفحة اللي في الكتاب لو تعرفها"
+                                rows={3}
+                                maxLength={800}
+                            />
+                            <button type="submit" disabled={reportBusy || reportNote.trim().length < 3}>
+                                {reportBusy ? 'بنبعت…' : 'ابعت البلاغ'}
+                            </button>
+                            {reportDone ? <p className="ex-report-note">{reportDone}</p> : null}
+                        </form>
+                    </details>
                 </main>
                 <footer className="ex-foot is-sticky">
                     <div className="ex-foot-btns">

@@ -366,6 +366,21 @@ export function ensureStudentSchema(): Promise<void> {
                 created_at timestamptz not null default now()
             )`);
             await q('create index if not exists books_teacher_idx on books (teacher_id, created_at desc)');
+            // بلاغات الطلبة عن أسئلة فيها خطأ: بتتراجع من الإدارة.
+            await q(`create table if not exists question_reports (
+                id uuid primary key default gen_random_uuid(),
+                bank_id text not null,
+                question_id text not null,
+                kind text not null default 'other',
+                note text not null default '',
+                mode text not null default '',
+                page text not null default '',
+                ip text not null default '',
+                status text not null default 'new',
+                created_at timestamptz not null default now()
+            )`);
+            await q('create index if not exists question_reports_created_idx on question_reports (created_at desc)');
+            await q('create index if not exists question_reports_question_idx on question_reports (bank_id, question_id)');
             // إعدادات المنصة (زي رقم إنستاباي) + رقم واتساب المدرس.
             await q(`create table if not exists app_settings (
                 key text primary key,

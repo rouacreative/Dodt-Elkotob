@@ -47,6 +47,7 @@ import {
 } from './lib/routes';
 import type { Route } from './lib/routes';
 import { clearSession, loadSession, newSessionId, saveSession, sessionIdFromUrl, type SessionState } from './lib/session';
+import { isUnanswerableListening, listeningEnabled } from './lib/flags';
 import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
@@ -187,7 +188,9 @@ export function App() {
         setLesson(key);
         setMode(nextMode);
         setTrainingMode(false);
-        const pool = questionsForLesson(target.questions, key);
+        // أسئلة الاستماع اللي ملهاش نص مش بتدخل امتحان محسوب (الممارسة بتفضل زي ما هي).
+        const lessonPool = questionsForLesson(target.questions, key);
+        const pool = nextMode === 'exam' && !listeningEnabled ? lessonPool.filter((q) => !isUnanswerableListening(q)) : lessonPool;
         // امتحان الدرس بياخد كل أسئلة الدرس لحد ٢٠، وبمؤقت دقيقة لكل سؤال زي الشامل.
         const lessonExam = nextMode === 'exam' && key !== null;
         const size = nextMode === 'exam'
