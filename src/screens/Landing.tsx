@@ -90,7 +90,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </header>
 
             {/* ===== الشاشة الأولى: عنوان + كروت كورسات متراكبة + شريط وشوش ===== */}
-            <section className="relative overflow-hidden px-4 pb-1 pt-4">
+            <section className="relative overflow-hidden px-4 pb-1 pt-3">
                 <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-accent/15 blur-3xl" />
                 <div className="pointer-events-none absolute -left-20 top-44 h-56 w-56 rounded-full bg-[#FFE0B2]/45 blur-3xl" />
                 <div className="relative">
@@ -108,16 +108,17 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                         <Button size="lg" variant="outline" onClick={onCourses}>الكورسات</Button>
                     </div>
 
-                    {/* ٣ كروت كورسات متراكبة: الكارتين الخلفيتين بيبانوا من الجنب */}
-                    <div className="relative mt-6">
-                        {DEMO_COURSES.filter((c) => c.slug !== heroCourse.slug).slice(0, 2).map((course, i) => <div key={course.slug}
-                            className={cn('absolute w-[74%] overflow-hidden rounded-[18px] border border-line/70 bg-surface shadow-soft',
-                                i === 0 ? '-top-3 right-0 -rotate-[7deg]' : '-top-2 left-0 rotate-[6deg]')}>
-                            <div className="aspect-[16/9] w-full overflow-hidden">
-                                <img src={course.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
-                            </div>
-                        </div>)}
-                        <div className="relative mx-5 mt-5 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
+                    {/* كارتين كورس متراكبين: الأمامي كبير والخلفي أصغر ومائل */}
+                    <div className="relative mt-7">
+                        {(() => {
+                            const back = DEMO_COURSES.filter((c) => c.slug !== heroCourse.slug)[0];
+                            return back ? <div className="absolute -top-5 left-1 w-[78%] rotate-[5deg] overflow-hidden rounded-[18px] border border-line/70 bg-surface shadow-soft">
+                                <div className="aspect-[16/9] w-full overflow-hidden">
+                                    <img src={back.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
+                                </div>
+                            </div> : null;
+                        })()}
+                        <div className="relative mx-4 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
                             <div className="relative aspect-[16/9] w-full overflow-hidden">
                                 <img src={heroCourse.cover} alt="" className="h-full w-full object-cover" />
                                 <Badge className="absolute right-2.5 top-2.5 shadow-soft">{priceLabel(heroCourse)}</Badge>
@@ -130,7 +131,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                                 </div>
                             </div>
                         </div>
-                        <div className="absolute left-3 top-[86px] z-10 flex items-center gap-2 rounded-2xl border border-line/70 bg-surface px-2.5 py-1.5 shadow-lift">
+                        <div className="absolute -bottom-4 left-1 z-10 flex items-center gap-2 rounded-2xl border border-line/70 bg-surface px-2.5 py-1.5 shadow-lift">
                             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-ok/10 text-ok"><CheckCircle2 className="h-4 w-4" /></span>
                             <div>
                                 <p className="text-[11px] font-extrabold leading-tight text-ink">إجابة صح</p>
@@ -140,7 +141,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                     </div>
 
                     {/* شريط وشوش المدرسين */}
-                    <div className="mt-8 flex items-center gap-2.5 rounded-2xl border border-line/70 bg-surface/80 px-3 py-2 backdrop-blur">
+                    <div className="mt-7 flex items-center gap-2.5 rounded-2xl border border-line/70 bg-surface/80 px-3 py-2 backdrop-blur">
                         <div className="flex items-center">
                             {DEMO_TEACHERS.map((teacher, i) => <img key={teacher.id} src={teacher.photo} alt="" loading="lazy"
                                 className={cn('h-7 w-7 rounded-full object-cover object-[center_18%] ring-2 ring-surface', i > 0 && '-ms-2')} />)}
@@ -151,7 +152,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== الكورسات: سلايدر ===== */}
-            <section className="rv px-4 pt-7">
+            <section className="rv mt-6 px-4">
                 <SecHead kicker="على منهج الوزارة" title="كورسات جاهزة" action="شوف الكل" onAction={onCourses} />
                 <Carousel options={{ dragFree: true }}>
                     <CarouselContent>
@@ -194,7 +195,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== جرّب سؤال ===== */}
-            <section className="rv px-4 pt-5">
+            <section className="rv mt-6 px-4">
                 <SecHead kicker="بدون حساب" title="جرّب سؤال دلوقتي" />
                 <Card className="rounded-[26px] p-4">
                     <div className="flex items-start gap-2">
@@ -232,7 +233,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== المدرسين ===== */}
-            <section className="rv px-4 pt-7">
+            <section className="rv mt-6 px-4">
                 <SecHead kicker="كل مادة ومدرّسها" title="المدرسين" action="شوف الكل" onAction={onTeachers} />
                 <div className="grid grid-cols-2 gap-3">
                     {DEMO_TEACHERS.map((teacher) => <a key={teacher.id} href={`/teachers/${teacher.id}`}>
@@ -250,7 +251,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== شريط الأرقام ===== */}
-            <section className="rv px-4 pt-7">
+            <section className="rv mt-6 px-4">
                 <div className="relative overflow-hidden rounded-[28px] bg-ink px-4 py-6 shadow-soft">
                     <div className="pointer-events-none absolute -left-10 -top-14 h-40 w-40 rounded-full bg-accent/25 blur-2xl" />
                     <div className="pointer-events-none absolute -bottom-16 right-0 h-40 w-40 rounded-full bg-accent/10 blur-2xl" />
@@ -263,7 +264,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== إزاي تذاكر ===== */}
-            <section className="rv px-4 pt-7">
+            <section className="rv mt-6 px-4">
                 <SecHead kicker="٣ خطوات" title="إزاي تذاكر" />
                 <div className="space-y-2.5">
                     {[
@@ -281,7 +282,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== الفوتر ===== */}
-            <footer className="mt-8 rounded-t-[32px] bg-ink px-5 pb-8 pt-7 text-white">
+            <footer className="mt-6 rounded-t-[32px] bg-ink px-5 pb-8 pt-7 text-white">
                 <div className="flex items-center gap-2 text-[17px] font-extrabold">
                     <img src={logo} alt="" className="h-9 w-9 rounded-full object-cover ring-1 ring-white/20" />
                     دودة الكتب
