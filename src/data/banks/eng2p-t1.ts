@@ -18,12 +18,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "According to the text, why are Gen Alpha called digital natives?",
             "options": [
+                "Because they learn to use technology before they can read",
                 "Because they were born before the internet",
                 "Because they only watch television",
-                "Because they never use social media",
-                "Because they learn to use technology before they can read"
+                "Because they never use social media"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "النص بيقول إنهم بيتعلموا يستخدموا التكنولوجيا قبل ما يعرفوا يقرأوا، وعشان كده سموهم digital natives."
         },
         {
@@ -35,12 +35,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Why do many Gen Alpha children use social media, according to the text?",
             "options": [
-                "To stop using technology",
                 "To sell their old toys online",
                 "To learn about the world and to connect with others",
-                "To avoid talking to their families"
+                "To avoid talking to their families",
+                "To stop using technology"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الفقرة بتقول إنهم بيستخدموا السوشيال ميديا عشان يتعلموا عن العالم ويتواصلوا مع غيرهم."
         },
         {
@@ -52,12 +52,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why do Gen Alpha sometimes send emojis instead of words?",
             "options": [
+                "Because they cannot write words",
                 "Because emojis are the only thing on the internet",
                 "Because they like showing emotions in a creative, fun way",
-                "Because their teachers ask them to",
-                "Because they cannot write words"
+                "Because their teachers ask them to"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الكتاب بيقول إنهم بيحبوا يعبروا عن مشاعرهم بطريقة مبتكرة ومسلية، فبيستخدموا الإيموجي."
         },
         {
@@ -69,12 +69,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What are many parents doing right now, according to the text?",
             "options": [
-                "Limiting screen time and encouraging useful digital skills",
                 "Buying more tablets for their children",
                 "Stopping their children from using technology completely",
-                "Ignoring what their children do online"
+                "Ignoring what their children do online",
+                "Limiting screen time and encouraging useful digital skills"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص بيقول إن الأهل بيحاولوا يقللوا وقت الشاشة وفي نفس الوقت يشجعوا المهارات الرقمية المفيدة."
         },
         {
@@ -86,12 +86,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Look! The birds ___ in the sky.",
             "options": [
+                "are flying",
                 "flew",
                 "fly",
-                "is flying",
-                "are flying"
+                "is flying"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "المضارع المستمر بيتكون من am أو is أو are مع الفعل مضاف له ing، ومع birds بنستخدم are flying."
         },
         {
@@ -103,12 +103,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "We use the present continuous to talk about ___.",
             "options": [
-                "things that will never happen",
                 "habits that never change",
                 "actions happening right now, temporary actions and future arrangements",
-                "actions that finished in the past"
+                "actions that finished in the past",
+                "things that will never happen"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المضارع المستمر بنستخدمه للحاجات اللي بتحصل دلوقتي، والحاجات المؤقتة، والترتيبات المستقبلية."
         },
         {
@@ -120,12 +120,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Nader ___ to help his classmates today.",
             "options": [
+                "volunteers",
                 "volunteer",
                 "is volunteering",
-                "are volunteering",
-                "volunteers"
+                "are volunteering"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "كلمة today بتدل على حاجة مؤقتة، فنستخدم المضارع المستمر is volunteering."
         },
         {
@@ -137,12 +137,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which sentence is correct?",
             "options": [
-                "Listen! The children are singing in their room.",
                 "Listen! The children are sing in their room.",
                 "Listen! The children singing in their room.",
-                "Listen! The children is singing in their room."
+                "Listen! The children is singing in their room.",
+                "Listen! The children are singing in their room."
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "بعد are لازم الفعل ياخد ing، والفاعل children جمع فنستخدم are singing."
         },
         {
@@ -154,12 +154,12 @@ export const bank: Bank = {
             "level": "صعب",
             "text": "Which sentence expresses a future arrangement?",
             "options": [
+                "The ship is sailing on Monday next week.",
                 "The ship is sail on Monday next week.",
                 "The ship sails every Monday.",
-                "The ship sailed last Monday.",
-                "The ship is sailing on Monday next week."
+                "The ship sailed last Monday."
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "المضارع المستمر مع تعبير زمني مستقبلي بيعبر عن ترتيب مؤكد، زي is sailing on Monday."
         },
         {
@@ -171,12 +171,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is the passage about Gen Z and Gen Alpha mostly about?",
             "options": [
-                "Travelling to different countries",
                 "How to build a bridge over a river",
                 "Digital trends that connect the two generations",
-                "Why older people hate technology"
+                "Why older people hate technology",
+                "Travelling to different countries"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الفقرة كلها بتتكلم عن الترندات الرقمية اللي بتقرب بين جيل Z وجيل ألفا."
         },
         {
@@ -188,12 +188,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What do Gen Z and Gen Alpha both enjoy?",
             "options": [
+                "Playing only board games",
                 "Reading newspapers",
                 "Using digital devices and apps",
-                "Riding bikes all day",
-                "Playing only board games"
+                "Riding bikes all day"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إن الجيلين بيستخدموا الموبايلات والتابلت والكمبيوتر كل يوم."
         },
         {
@@ -205,12 +205,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What do these two generations care about?",
             "options": [
-                "The environment and fairness",
                 "Pets and animals only",
                 "Nothing at all",
-                "Only video games"
+                "Only video games",
+                "The environment and fairness"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "الفقرة ذكرت إنهم بيهتموا بالبيئة واللطف والعدل بين الناس."
         },
         {
@@ -222,12 +222,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the text, the phrase in common means ___.",
             "options": [
+                "having similar ideas or interests",
                 "being completely different",
                 "living in distant places",
-                "living in the same house",
-                "having similar ideas or interests"
+                "living in the same house"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "in common معناها إن عندهم حاجات متشابهة أو اهتمامات مشتركة."
         },
         {
@@ -239,12 +239,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "The phrase far apart means ___.",
             "options": [
-                "joining two things together",
                 "having the same ideas",
                 "being in distant places",
-                "being very close to each other"
+                "being very close to each other",
+                "joining two things together"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "far apart معناها إنهم بعيد عن بعض في المكان."
         },
         {
@@ -256,12 +256,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Why did the other children call Amal strange?",
             "options": [
+                "Because she never talked to anyone",
                 "Because she was lazy at school",
                 "Because she loved building things and her room was full of old toys and machines",
-                "Because she copied other children's work",
-                "Because she never talked to anyone"
+                "Because she copied other children's work"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الأطفال حسوها غريبة لأنها كانت بتحب تعمل حاجات وأوضتها مليانة ألعاب قديمة وأسلاك وماكينات صغيرة."
         },
         {
@@ -273,12 +273,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Amal's parents always tell her?",
             "options": [
-                "Your identity is what makes you special, so never be afraid to express who you are",
                 "You should hide your ideas from everyone",
                 "You should stop building things",
-                "You must be exactly like the other children"
+                "You must be exactly like the other children",
+                "Your identity is what makes you special, so never be afraid to express who you are"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "أهلها كانوا بيقولوا لها إن هويتها هي اللي بتميزها، ومتخافيش تعبري عن نفسك."
         },
         {
@@ -290,12 +290,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What did Amal decide to build for the Creative Fair?",
             "options": [
+                "A talking robot",
                 "A big kite",
                 "A paper boat",
-                "A wooden car",
-                "A talking robot"
+                "A wooden car"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "أمل قررت تعمل روبوت بيتكلم تعرضه في المعرض الإبداعي."
         },
         {
@@ -307,12 +307,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did Amal use the internet safely while looking for ideas?",
             "options": [
-                "She shared her address with her friends online",
                 "She downloaded everything she found",
                 "She asked for permission before downloading anything and never shared her personal information",
-                "She gave her password to a stranger"
+                "She gave her password to a stranger",
+                "She shared her address with her friends online"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "القصة بتقول إنها استأذنت قبل ما تنزل أي حاجة، ومشاركتش معلوماتها الشخصية."
         },
         {
@@ -324,12 +324,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the story, the word encouraged means ___.",
             "options": [
+                "warned someone about danger",
                 "punished someone",
                 "gave someone support and confidence",
-                "laughed at someone",
-                "warned someone about danger"
+                "laughed at someone"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "encouraged معناها شجعت، يعني أدت حد دعم وثقة عشان يكمل."
         },
         {
@@ -341,12 +341,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What does Saja use her smartphone for?",
             "options": [
-                "Doing her homework, researching, chatting and watching short videos",
                 "Taking photos of her teachers",
                 "Only playing games all day",
-                "Shopping online all night"
+                "Shopping online all night",
+                "Doing her homework, researching, chatting and watching short videos"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "سجى قالت إنها بتستخدم الموبايل في الواجب والبحث والشات ومشاهدة فيديوهات قصيرة."
         },
         {
@@ -358,12 +358,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Saja do to balance her screen time?",
             "options": [
+                "She puts her phone away during meals and limits screen time before bed",
                 "She uses her phone while she is eating",
                 "She keeps her phone next to her bed all night",
-                "She never uses her phone at all",
-                "She puts her phone away during meals and limits screen time before bed"
+                "She never uses her phone at all"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "سجى بتبعد الموبايل وقت الأكل وبتقلل وقت الشاشة قبل النوم عشان توازن حياتها."
         },
         {
@@ -375,12 +375,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is Saja's advice to other students?",
             "options": [
-                "Screen time is never a problem",
                 "You should stop using the internet completely",
                 "It is okay to enjoy your screen, but do not let it control you",
-                "You should use your phone all day"
+                "You should use your phone all day",
+                "Screen time is never a problem"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "نصيحتها كانت إنه عادي تستمتع بالشاشة بس متسيبهاش تتحكم فيك."
         },
         {
@@ -392,12 +392,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Which phrase shows polite disagreement?",
             "options": [
+                "That is a silly idea.",
                 "You are completely wrong.",
                 "That's true, but in my opinion...",
-                "I do not want to talk to you.",
-                "That is a silly idea."
+                "I do not want to talk to you."
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "عبارة That's true, but in my opinion بتوافق جزء بعدين تعرض رأي مختلف بأدب."
         },
         {
@@ -409,12 +409,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The expression digital habits means ___.",
             "options": [
-                "the things you usually do online",
                 "the friends you meet in person",
                 "the number of phones in your house",
-                "the games you play at school"
+                "the games you play at school",
+                "the things you usually do online"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "digital habits هي العادات اللي بنعملها على الإنترنت بشكل متكرر."
         },
         {
@@ -426,12 +426,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The word trends in the unit means ___.",
             "options": [
+                "popular new ideas or styles that spread quickly",
                 "old stories that nobody reads",
                 "school lessons about history",
-                "private messages between two friends",
-                "popular new ideas or styles that spread quickly"
+                "private messages between two friends"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "trends هي الأفكار أو الموضة الجديدة اللي بتنتشر بسرعة بين الناس."
         },
         {
@@ -443,12 +443,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In a blog about A Day in the Life of a Gen Alpha Teen, which tense should you use most?",
             "options": [
-                "The future perfect for plans",
                 "The present perfect for experiences",
                 "The present continuous for actions happening now and arranged future",
-                "The past simple for finished actions"
+                "The past simple for finished actions",
+                "The future perfect for plans"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المطلوب في الكتابة وصف يوم، فبنستخدم المضارع المستمر للحاجات اللي بتحصل دلوقتي والمرتبة للمستقبل."
         },
         {
@@ -460,12 +460,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Which group of words belongs to the target vocabulary of the unit?",
             "options": [
+                "doctor, nurse, hospital, medicine",
                 "train, airport, ticket, luggage",
                 "trends, emojis, screen time, balance",
-                "kitchen, spoon, oven, plate",
-                "doctor, nurse, hospital, medicine"
+                "kitchen, spoon, oven, plate"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "مفردات الوحدة كلها عن الحياة الرقمية زي trends وemojis وscreen time وbalance."
         },
         {
@@ -479,10 +479,10 @@ export const bank: Bank = {
             "options": [
                 "The number of friends you have at school",
                 "The books you read at home",
-                "The websites you visit and the things you post online",
-                "The shoes you wear when you use a computer"
+                "The shoes you wear when you use a computer",
+                "The websites you visit and the things you post online"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "الأثر الرقمي هو كل حاجة بتعملها على الإنترنت، زي المواقع اللي بتزورها والحاجات اللي بتنزلها."
         },
         {
@@ -494,12 +494,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What should a strong password include?",
             "options": [
-                "Only numbers that are easy to guess",
                 "Letters, numbers and symbols",
+                "Only numbers that are easy to guess",
                 "Only your birth date",
                 "Only your name"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إن كلمة السر القوية فيها حروف وأرقام ورموز، ومينفعش تكون كلمة سهلة زي اسمك."
         },
         {
@@ -511,12 +511,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why is it important to have a strong password?",
             "options": [
-                "It keeps your information safe",
-                "It deletes your old posts",
                 "It gives you more followers",
-                "It makes the internet faster"
+                "It keeps your information safe",
+                "It makes the internet faster",
+                "It deletes your old posts"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "كلمة السر القوية بتحمي معلوماتك من إن حد تاني يوصلها."
         },
         {
@@ -528,12 +528,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why should you check the privacy settings of websites and apps?",
             "options": [
-                "To make your phone faster",
-                "To download music for free",
                 "To change the language of the site",
-                "To control who sees your information"
+                "To make your phone faster",
+                "To control who sees your information",
+                "To download music for free"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "إعدادات الخصوصية بتخليك تتحكم مين يشوف معلوماتك، ولو مظبطتهاش ممكن ناس غريبة تشوفها."
         },
         {
@@ -547,10 +547,10 @@ export const bank: Bank = {
             "options": [
                 "The name of your school subject",
                 "Your favourite cartoon",
-                "Your address and your phone number",
-                "Your favourite colour"
+                "Your favourite colour",
+                "Your address and your phone number"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النص نبه إنك متشاركش بيانات شخصية زي العنوان ورقم التليفون مع حد."
         },
         {
@@ -562,12 +562,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Passwords ___ by users often.",
             "options": [
-                "change",
                 "should be changed",
+                "change",
                 "should change",
                 "are changing"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "مع should بنستخدم المبني للمجهول should be changed، يعني لازم المستخدمين يغيروها."
         },
         {
@@ -579,12 +579,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Important data ___ by the system every hour.",
             "options": [
-                "is saved",
-                "have saved",
                 "are saving",
-                "saves"
+                "is saved",
+                "saves",
+                "have saved"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "data كلمة مفردة هنا، فبنستخدم is saved في المبني للمجهول للزمن المضارع البسيط."
         },
         {
@@ -596,12 +596,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Online profiles ___ carefully.",
             "options": [
-                "should design",
-                "are design",
                 "designed",
-                "should be designed"
+                "should design",
+                "should be designed",
+                "are design"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "لما مفيش فاعل معروف بنستخدم should be designed، يعني لازم تصمم بعناية."
         },
         {
@@ -615,10 +615,10 @@ export const bank: Bank = {
             "options": [
                 "have not shared",
                 "should not share",
-                "should not be shared",
-                "not shared"
+                "not shared",
+                "should not be shared"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النفي في المبني للمجهول مع should بيكون should not be shared، يعني مينفعش تتنشر بدون إذن."
         },
         {
@@ -630,12 +630,12 @@ export const bank: Bank = {
             "level": "صعب",
             "text": "Which is the passive form of: You should keep your passwords secret?",
             "options": [
-                "Your passwords are keeping secret",
                 "Your passwords should be kept secret",
+                "Your passwords are keeping secret",
                 "Your passwords should keep secret",
                 "You should be kept your passwords secret"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "مع should في المبني للمجهول بنقول should be kept، يعني كلمات السر لازم تتخلى سرية."
         },
         {
@@ -647,12 +647,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is an active digital footprint?",
             "options": [
-                "It happens when you choose to share something online",
-                "It happens when a website collects information without your knowing",
                 "It happens when you turn off your phone",
-                "It happens only when you read a book"
+                "It happens when you choose to share something online",
+                "It happens only when you read a book",
+                "It happens when a website collects information without your knowing"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "الأثر النشط هو اللي بيحصل لما تختار انت تنشر حاجة على الإنترنت."
         },
         {
@@ -664,12 +664,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is a passive digital footprint?",
             "options": [
-                "It happens when you post a photo yourself",
-                "It happens only at school",
                 "It happens when you delete your account",
-                "It happens without your knowing, when websites collect information about you"
+                "It happens when you post a photo yourself",
+                "It happens without your knowing, when websites collect information about you",
+                "It happens only at school"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "الأثر السلبي بيحصل من غير ما تعرف، زي المواقع اللي بتجمع معلومات عن اللي بتدور عليه."
         },
         {
@@ -683,10 +683,10 @@ export const bank: Bank = {
             "options": [
                 "Because it deletes your old comments",
                 "Because it stops people from using the internet",
-                "Friends, teachers or even future schools may look at your posts",
-                "Because it makes your phone work faster"
+                "Because it makes your phone work faster",
+                "Friends, teachers or even future schools may look at your posts"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "الفقرة قالت إن الناس زي أصحابك ومدرسينك وحتى المدارس اللي جاية ممكن يشوفوا اللي بتنزله."
         },
         {
@@ -698,12 +698,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "True or false: your digital footprint only happens when you post something online.",
             "options": [
-                "True, because browsing leaves no trace",
                 "False, because websites also collect information about you without your knowing",
+                "True, because browsing leaves no trace",
                 "False, because your footprint disappears quickly",
                 "True, because posting is the only way"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "العبارة غلط، لأن فيه أثر سلبي بيحصل من غير ما تنشر حاجة، لما المواقع تجمع معلومات عنك."
         },
         {
@@ -715,12 +715,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "The word clue means ___.",
             "options": [
-                "a small piece of information that helps you solve a problem",
-                "a large amount of money",
                 "a place where people live",
-                "a game played on a phone"
+                "a small piece of information that helps you solve a problem",
+                "a game played on a phone",
+                "a large amount of money"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "clue معناها دليل أو معلومة صغيرة تساعدك تحل مشكلة."
         },
         {
@@ -732,12 +732,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "The word forever means ___.",
             "options": [
-                "for a very short time",
-                "only at night",
                 "never again",
-                "for all time; always"
+                "for a very short time",
+                "for all time; always",
+                "only at night"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "forever معناها للأبد، يعني لكل الوقت."
         },
         {
@@ -751,10 +751,10 @@ export const bank: Bank = {
             "options": [
                 "the number of hours you sleep",
                 "the name of your school",
-                "the way a person presents themselves on the internet",
-                "the password of your account"
+                "the password of your account",
+                "the way a person presents themselves on the internet"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "الهوية على الإنترنت هي الطريقة اللي بتقدم بيها نفسك للناس على الشبكة."
         },
         {
@@ -766,12 +766,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What problems did Amal face as the fair day came closer?",
             "options": [
-                "The robot was too heavy to carry",
                 "The robot would not talk and the wires kept breaking",
+                "The robot was too heavy to carry",
                 "Her teacher refused to let her join the fair",
                 "She lost her robot in the street"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "في الفصل الثاني الروبوت كان مش بيتكلم والأسلاك بتتكسر، والأطفال ضحكوا عليها."
         },
         {
@@ -783,12 +783,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When Amal felt like giving up, what did she decide to do?",
             "options": [
-                "She decided to persevere and fix the problem",
-                "She decided to copy her friend's robot",
                 "She decided to go home and forget the fair",
-                "She decided to hide her robot from everyone"
+                "She decided to persevere and fix the problem",
+                "She decided to hide her robot from everyone",
+                "She decided to copy her friend's robot"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "أمل افتكرت كلام أهلها وقررت تكمل وتصلح المشكلة، يعني persevere."
         },
         {
@@ -800,12 +800,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did Yara help Amal?",
             "options": [
-                "She built the whole robot for her",
-                "She laughed at Amal's mistakes",
                 "She told her to stop trying",
-                "She gave her ideas and showed empathy when Amal felt frustrated"
+                "She built the whole robot for her",
+                "She gave her ideas and showed empathy when Amal felt frustrated",
+                "She laughed at Amal's mistakes"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "يارا ساعدتها بأفكار وواسيتها لما كانت متضايقة، وده معناه empathy."
         },
         {
@@ -819,10 +819,10 @@ export const bank: Bank = {
             "options": [
                 "Check her sources online",
                 "Ask her parents for advice",
-                "Copy other people's work without permission",
-                "Fix her robot at night"
+                "Fix her robot at night",
+                "Copy other people's work without permission"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "القصة قالت إنها حافظت على قيمها وعمرها ما نسخت شغل حد بدون إذن."
         },
         {
@@ -834,12 +834,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the story, the word persevere means ___.",
             "options": [
-                "forget the problem quickly",
                 "keep trying and never give up",
+                "forget the problem quickly",
                 "stop working and rest",
                 "ask someone else to do the work"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "persevere معناها تستمر وتحاول ومتستسلمش."
         },
         {
@@ -851,12 +851,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What does Salma check regularly?",
             "options": [
-                "Her privacy settings",
-                "Her phone battery",
                 "Her school timetable",
-                "Her email password"
+                "Her privacy settings",
+                "Her email password",
+                "Her phone battery"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "سلمى قالت إنها بتراجع إعدادات الخصوصية بتاعتها باستمرار."
         },
         {
@@ -868,12 +868,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why was Hana's cousin's account hacked?",
             "options": [
-                "Because she never used the internet",
-                "Because she changed her password every week",
                 "Because she shared her photos with friends",
-                "Because her passwords were too simple"
+                "Because she never used the internet",
+                "Because her passwords were too simple",
+                "Because she changed her password every week"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "هنا قالت إن حساب بنت خالتها اتهكر لأن كلمات السر كانت بسيطة جدًا."
         },
         {
@@ -887,10 +887,10 @@ export const bank: Bank = {
             "options": [
                 "Because updates make the phone heavier",
                 "Because updates delete your photos",
-                "Because old software can be used to steal your data",
-                "Because updates stop the internet"
+                "Because updates stop the internet",
+                "Because old software can be used to steal your data"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "سلمى قرأت إن البرامج القديمة ممكن حد يستخدمها عشان يسرق بياناتك."
         },
         {
@@ -902,12 +902,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What does Hana always say about posting online?",
             "options": [
-                "Post as much as you can every day",
                 "Think before you post, because once it is online it stays forever",
+                "Post as much as you can every day",
                 "Post only when you are with friends",
                 "Never post anything at all"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "هنا بتقول فكر قبل ما تنشر، لأن اللي بيتنشر على الإنترنت بيفضل موجود للأبد."
         },
         {
@@ -919,12 +919,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Rody uses his name and birth year as his ___. His teacher says that is very easy to guess.",
             "options": [
-                "password",
-                "trace",
                 "account",
-                "privacy"
+                "password",
+                "privacy",
+                "trace"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "اللي بيستخدمه للدخول على الحساب هو كلمة السر password، والاسم وسنة الميلاد سهل تخمينهم."
         },
         {
@@ -936,12 +936,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Mr. Aziz advises Rody to use a more complex password to keep his account ___.",
             "options": [
-                "scary",
-                "famous",
                 "public",
-                "secure"
+                "scary",
+                "secure",
+                "famous"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "كلمة السر المعقدة بتخلي الحساب secure، يعني آمن."
         },
         {
@@ -955,10 +955,10 @@ export const bank: Bank = {
             "options": [
                 "A description of your school",
                 "A story about a detective",
-                "Tips to protect your online privacy",
-                "A letter to your teacher"
+                "A letter to your teacher",
+                "Tips to protect your online privacy"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "المطلوب في الكتابة هو نصائح لحماية خصوصيتك على الإنترنت."
         },
         {
@@ -970,12 +970,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which of these is a good tip for staying safe online?",
             "options": [
-                "You should share your password with your friends",
                 "Your full name, address or school should not be shared online",
+                "You should share your password with your friends",
                 "You should accept every message from strangers",
                 "Your address should be posted on your profile"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من أهم النصائح إن الاسم الكامل والعنوان والمدرسة ميتنشرش على الإنترنت."
         },
         {
@@ -987,10 +987,10 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What challenge did Soha face in her English class?",
             "options": [
-                "She had no friends in the class",
-                "Grammar lessons became very difficult, especially the passive voice",
                 "She could not find her English book",
-                "She forgot how to read English words"
+                "Grammar lessons became very difficult, especially the passive voice",
+                "She forgot how to read English words",
+                "She had no friends in the class"
             ],
             "answer": 1,
             "explain": "سها اتحدت صعوبة في دروس القواعد وخصوصًا المبني للمجهول."
@@ -1004,12 +1004,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "How did Soha feel after she failed a quiz?",
             "options": [
-                "She felt discouraged",
+                "She felt very confident",
                 "She felt bored",
-                "She felt proud of herself",
-                "She felt very confident"
+                "She felt discouraged",
+                "She felt proud of herself"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "النص بيقول إنها حسّت بالإحباط discouraged بعد ما رسبت في الكويز."
         },
         {
@@ -1038,12 +1038,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did Soha show determination?",
             "options": [
+                "She watched videos, practised with a friend and made grammar posters",
                 "She asked her teacher to make the quiz easier",
                 "She stopped going to her English class",
-                "She watched videos, practised with a friend and made grammar posters",
                 "She decided to change her school"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "سها اشتغلت على نفسها أكتر، شافت فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد."
         },
         {
@@ -1055,10 +1055,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which word best describes Soha's feeling after she passed her next quiz?",
             "options": [
-                "Lazy",
-                "Proud",
                 "Sorry",
-                "Careless"
+                "Proud",
+                "Careless",
+                "Lazy"
             ],
             "answer": 1,
             "explain": "بعد ما نجحت في الكويز اللي بعده حسّت بالفخر proud."
@@ -1072,12 +1072,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "An obstacle is ___.",
             "options": [
-                "something that blocks your path",
+                "a prize that you win at school",
                 "a difficult situation that you enjoy",
-                "a person who helps you study",
-                "a prize that you win at school"
+                "something that blocks your path",
+                "a person who helps you study"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "obstacle معناها عقبة، يعني حاجة بتسد طريقك."
         },
         {
@@ -1106,12 +1106,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "We ___ dinner when the phone ___.",
             "options": [
+                "were eating / rang",
                 "were eating / was ringing",
                 "ate / was ringing",
-                "were eating / rang",
                 "ate / rang"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "كنا بنتعشى والحدث مستمر، فبنقول were eating، والتليفون رن فجأة فنستخدم rang."
         },
         {
@@ -1123,10 +1123,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "My brother ___ while I ___ my homework.",
             "options": [
-                "was arriving / did",
-                "arrived / was doing",
                 "was arriving / was doing",
-                "arrived / did"
+                "arrived / was doing",
+                "arrived / did",
+                "was arriving / did"
             ],
             "answer": 1,
             "explain": "أخويا وصل فجأة في الماضي البسيط arrived، وأنا كنت بعمل الواجب فبنستخدم was doing."
@@ -1140,12 +1140,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "It ___ when we ___ the house.",
             "options": [
-                "was raining / left",
+                "was raining / were leaving",
                 "rained / were leaving",
-                "rained / left",
-                "was raining / were leaving"
+                "was raining / left",
+                "rained / left"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "المطر كان مستمر فنستخدم was raining، وإحنا خرجنا في الماضي البسيط left."
         },
         {
@@ -1174,12 +1174,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What is one result of traffic jams in Cairo, according to the text?",
             "options": [
+                "Pollution",
                 "Clean air",
                 "Empty streets",
-                "Pollution",
                 "Less travel"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "النص بيقول إن الزحمة بتسبب تلوث pollution وبتخلي الهوا غير نضيف."
         },
         {
@@ -1191,10 +1191,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which of these bridges helps solve traffic problems in Egypt?",
             "options": [
-                "Peace Bridge",
-                "Tahya Misr Bridge",
                 "Nile River Bridge",
-                "Freedom Bridge"
+                "Tahya Misr Bridge",
+                "Freedom Bridge",
+                "Peace Bridge"
             ],
             "answer": 1,
             "explain": "النص ذكر كوبري تحيا مصر Tahya Misr Bridge كأحد المشروعات اللي بتسهل حركة العربيات."
@@ -1208,12 +1208,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why does Egypt want more metro lines and roads?",
             "options": [
-                "To make travel easier and cleaner",
+                "To sell more cars",
                 "To stop people from walking",
-                "To make the streets narrower",
-                "To sell more cars"
+                "To make travel easier and cleaner",
+                "To make the streets narrower"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الهدف إن السفر يبقى أسهل والقاهرة أنضف."
         },
         {
@@ -1242,12 +1242,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "A monorail is ___.",
             "options": [
+                "a train that runs on a single rail, usually above the ground",
                 "a tunnel under the mountain",
                 "a bus that carries many people",
-                "a train that runs on a single rail, usually above the ground",
                 "a road that passes over another road"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "المونوريل قطار بيمشي على قضيب واحد وعادة بيكون فوق الشوارع."
         },
         {
@@ -1259,10 +1259,10 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "The word stressed means ___.",
             "options": [
-                "feeling very relaxed",
-                "feeling worried, nervous or under pressure",
                 "feeling hungry",
-                "feeling proud"
+                "feeling worried, nervous or under pressure",
+                "feeling proud",
+                "feeling very relaxed"
             ],
             "answer": 1,
             "explain": "stressed معناها إنك متوتر أو تحت ضغط."
@@ -1276,12 +1276,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why did Amal feel proud at the end of the fair?",
             "options": [
-                "Because she expressed herself honestly and used digital tools responsibly",
+                "Because she won the first prize",
                 "Because the children bought her robot",
-                "Because her robot was the biggest one",
-                "Because she won the first prize"
+                "Because she expressed herself honestly and used digital tools responsibly",
+                "Because her robot was the biggest one"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "أمل حسّت بالفخر مش عشان كسبت جائزة، لكن لأنها عبرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية."
         },
         {
@@ -1310,12 +1310,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did the children who once laughed at Amal do at the fair?",
             "options": [
+                "They admired her hard work and creativity",
                 "They asked her to stop building robots",
                 "They laughed at her again",
-                "They admired her hard work and creativity",
                 "They left the fair early"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "الأطفال اللي كانوا بيضحكوا عليها بقوا معجبين بشغلها وإبداعها."
         },
         {
@@ -1327,10 +1327,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The teacher told Amal that she showed determination and ___.",
             "options": [
-                "a bad attitude",
-                "honesty",
                 "great humor",
-                "sadness"
+                "honesty",
+                "sadness",
+                "a bad attitude"
             ],
             "answer": 1,
             "explain": "المعلمة قالت إن أمل أظهرت الإصرار determination والصدق honesty."
@@ -1344,12 +1344,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the story, the word inspire means ___.",
             "options": [
-                "to be a role model for others in doing good things",
+                "to stop someone from trying",
                 "to make someone feel afraid",
-                "to copy someone's work",
-                "to stop someone from trying"
+                "to be a role model for others in doing good things",
+                "to copy someone's work"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "inspire معناها تلهم الناس وتكون قدوة لهم في عمل الحاجات الحلوة."
         },
         {
@@ -1378,12 +1378,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why did Hany feel discouraged while he was speaking?",
             "options": [
+                "Because he made a mistake while he was speaking",
                 "Because the teacher stopped him",
                 "Because his friends were not listening",
-                "Because he made a mistake while he was speaking",
                 "Because he forgot his name"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "هاني حسّ بالإحباط لأنه غلط وهو بيتكلم."
         },
         {
@@ -1395,10 +1395,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did Hany keep going during the difficult moment?",
             "options": [
-                "He started crying",
-                "He told himself to stay calm and was sure he could do it",
                 "He asked his friend to speak instead of him",
-                "He left the classroom quickly"
+                "He told himself to stay calm and was sure he could do it",
+                "He left the classroom quickly",
+                "He started crying"
             ],
             "answer": 1,
             "explain": "هاني قال لنفسه يفضل هادي وكان واثق إنه يقدر يكمل."
@@ -1412,12 +1412,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Hany do when he was asked a question he was not sure of?",
             "options": [
-                "He said honestly that he was not sure and that he would do more research",
+                "He asked the teacher for the answer",
                 "He refused to answer and sat down",
-                "He guessed any answer",
-                "He asked the teacher for the answer"
+                "He said honestly that he was not sure and that he would do more research",
+                "He guessed any answer"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "هاني قال بصراحة إنه مش متأكد وإنه هيعمل بحث أكتر، وده اللي وصفه سامي بالشجاعة."
         },
         {
@@ -1446,12 +1446,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Mr. Shaker tell Fatma to do?",
             "options": [
+                "Take a deep breath, relax and remember that she has prepared well",
                 "Ask a friend to speak for her",
                 "Stay at home and rest",
-                "Take a deep breath, relax and remember that she has prepared well",
                 "Cancel her presentation"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "أبوها قال لها تاخد نفس عميق وتهدى وتفتكر إنها متحضرة كويس."
         },
         {
@@ -1463,10 +1463,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is a topic sentence?",
             "options": [
-                "A sentence that asks the reader a question",
-                "A clear sentence that tells the reader what the paragraph is about",
                 "The last sentence of the paragraph",
-                "A sentence that gives an example only"
+                "A clear sentence that tells the reader what the paragraph is about",
+                "A sentence that gives an example only",
+                "A sentence that asks the reader a question"
             ],
             "answer": 1,
             "explain": "الجملة الافتتاحية topic sentence بتقول للقارئ موضوع الفقرة."
@@ -1480,12 +1480,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does a concluding sentence do?",
             "options": [
-                "It summarizes the idea or shares the writer's opinion or feeling",
+                "It gives new unrelated information",
                 "It repeats the topic sentence word for word",
-                "It lists all the vocabulary words",
-                "It gives new unrelated information"
+                "It summarizes the idea or shares the writer's opinion or feeling",
+                "It lists all the vocabulary words"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الجملة الختامية بتلخص الفكرة أو بتعرض رأي الكاتب."
         },
         {
@@ -1497,12 +1497,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What is an artwork?",
             "options": [
-                "Anything an artist makes to express ideas and emotions",
                 "A room where artists work",
                 "Any picture that is printed in a book",
-                "A tool that artists use to paint"
+                "A tool that artists use to paint",
+                "Anything an artist makes to express ideas and emotions"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "العمل الفني هو أي حاجة الفنان بيعملها عشان يعبر عن أفكاره ومشاعره."
         },
         {
@@ -1514,12 +1514,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why is creativity considered an important life skill?",
             "options": [
+                "It helps us solve problems, think in new ways and express ourselves",
                 "It stops us from making mistakes",
                 "It makes us spend more money on art",
-                "It helps us copy other artists' work",
-                "It helps us solve problems, think in new ways and express ourselves"
+                "It helps us copy other artists' work"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبر عن نفسنا."
         },
         {
@@ -1531,12 +1531,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What else can you see in some galleries besides paintings?",
             "options": [
-                "Only books about art",
                 "Nothing at all",
                 "Exciting performances in lively places",
-                "Only old machines"
+                "Only old machines",
+                "Only books about art"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النص ذكر إن بعض الجاليري فيها عروض حية ومثيرة للاهتمام غير اللوحات."
         },
         {
@@ -1548,12 +1548,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What message does every artwork carry, according to the passage?",
             "options": [
+                "Instructions on how to make art",
                 "A copy of the artist's previous work",
                 "A hidden story or a strong feeling",
-                "A historical fact or date",
-                "Instructions on how to make art"
+                "A historical fact or date"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي."
         },
         {
@@ -1565,12 +1565,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "A sculpture is ___.",
             "options": [
-                "an object made by shaping materials like stone or wood",
                 "a song about art",
                 "a book about artists",
-                "a painting made with bright colours"
+                "a painting made with bright colours",
+                "an object made by shaping materials like stone or wood"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "التمثال sculpture بيتعمل من تشكيل مواد زي الحجر أو الخشب."
         },
         {
@@ -1582,12 +1582,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The word original means ___.",
             "options": [
+                "the first copy of its kind",
                 "more important than usual",
                 "very old and broken",
-                "worth a lot of money",
-                "the first copy of its kind"
+                "worth a lot of money"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "original معناها إن الحاجة أول نسخة من نوعها، يعني مبتكرة ومش مقلدة."
         },
         {
@@ -1599,12 +1599,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "I failed my first test, ___ I didn't give up.",
             "options": [
-                "because",
                 "so",
                 "but",
-                "although"
+                "although",
+                "because"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الرابط but بيوضح التناقض: رسبت بس مااستسلمتش."
         },
         {
@@ -1616,12 +1616,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "___ he was afraid of speaking, he still gave the presentation.",
             "options": [
+                "But",
                 "Because",
                 "Although",
-                "So",
-                "But"
+                "So"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "Although بتوضع في أول الجملة للتناقض: رغم إنه كان خايف بس قدم العرض."
         },
         {
@@ -1633,12 +1633,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "He showed great effort, ___ the teacher was proud of him.",
             "options": [
-                "so",
                 "although",
                 "because",
-                "but"
+                "but",
+                "so"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "so بتوضح النتيجة: بذل مجهود كبير فالمدرس بقى فخور بيه."
         },
         {
@@ -1650,12 +1650,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "I was nervous ___ it was my first time on stage.",
             "options": [
+                "because",
                 "so",
                 "but",
-                "although",
-                "because"
+                "although"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "because بتوضح السبب: كنت متوتر لأنها أول مرة أقف على المسرح."
         },
         {
@@ -1667,12 +1667,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "I felt tired ___ I went to bed early.",
             "options": [
-                "but",
                 "because",
                 "so",
-                "although"
+                "although",
+                "but"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النتيجة إنه نام بدري، فالرابط المناسب هو so."
         },
         {
@@ -1684,12 +1684,12 @@ export const bank: Bank = {
             "level": "صعب",
             "text": "Rahma was smiling ___ she wasn't feeling well.",
             "options": [
+                "because",
                 "so",
                 "although",
-                "but",
-                "because"
+                "but"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "هنا بنستخدم although لأن الجملة فيها تناقض: كانت بتضحك رغم إنها تعبانة."
         },
         {
@@ -1701,12 +1701,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Where did Mahmoud Mokhtar go to art schools?",
             "options": [
-                "In Egypt and Paris",
                 "Only in Cairo",
                 "In London and Rome",
-                "In Alexandria and Athens"
+                "In Alexandria and Athens",
+                "In Egypt and Paris"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص بيقول إنه اتعلم في مدارس فنية في مصر وباريس."
         },
         {
@@ -1718,12 +1718,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What is Mokhtar's most famous work?",
             "options": [
+                "Nahdat Misr Statue",
                 "The Sphinx Mask",
                 "A museum in Cairo",
-                "Al-Khamaseen",
-                "Nahdat Misr Statue"
+                "Al-Khamaseen"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "أشهر أعمال محمود مختار هو تمثال نهضة مصر."
         },
         {
@@ -1735,12 +1735,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does the Nahdat Misr statue show?",
             "options": [
-                "A peasant woman in a storm",
                 "Two soldiers on horses",
                 "A woman and a Sphinx",
-                "A group of children at school"
+                "A group of children at school",
+                "A peasant woman in a storm"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "التمثال بيوضح ست وأبو الهول، وده بيرمز لتاريخ مصر وزراعتها."
         },
         {
@@ -1752,12 +1752,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Mokhtar's sculpture al-Khamaseen show?",
             "options": [
+                "A famous singer in Paris",
                 "A woman and a Sphinx",
                 "A peasant woman battling sandstorms",
-                "An art school in Cairo",
-                "A famous singer in Paris"
+                "An art school in Cairo"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "تمثال الخماسين بيوضح فلاحة بتقاوم العواصف الرملية."
         },
         {
@@ -1769,12 +1769,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What kind of art did Mokhtar mix together?",
             "options": [
-                "Ancient Egyptian art and modern European art",
                 "Only modern European art",
                 "African and Asian art",
-                "Old Roman and Greek art"
+                "Old Roman and Greek art",
+                "Ancient Egyptian art and modern European art"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص قال إنه خلط الفن المصري القديم بالفن الأوروبي الحديث."
         },
         {
@@ -1786,12 +1786,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the article, recognition means ___.",
             "options": [
+                "attention and praise for your work",
                 "a kind of sculpture",
                 "a school exam",
-                "money paid for a ticket",
-                "attention and praise for your work"
+                "money paid for a ticket"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "recognition معناها إن الناس تعترف بشغلك وتقدره."
         },
         {
@@ -1803,12 +1803,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What did the group of friends find one sunny morning?",
             "options": [
-                "A treasure box in the sand",
                 "A big boat on the beach",
                 "An old map that showed a Hidden Island across the sea",
-                "A compass inside a cave"
+                "A compass inside a cave",
+                "A treasure box in the sand"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الأصدقاء لقوا خريطة قديمة بتوضح جزيرة مخفية في البحر."
         },
         {
@@ -1820,12 +1820,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What rule did the friends agree on?",
             "options": [
+                "Everyone must travel alone",
                 "The bravest friend decides everything",
                 "No one is the boss; they work together and listen to everyone's ideas",
-                "They must not talk while sailing",
-                "Everyone must travel alone"
+                "They must not talk while sailing"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "اتفقوا إن مفيش حد رئيس، وبيشتغلوا مع بعض ويسمعوا أفكار بعض."
         },
         {
@@ -1837,12 +1837,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What did Malik enjoy doing as they sailed?",
             "options": [
-                "Drawing the scenery",
                 "Cooking food",
                 "Fishing in the sea",
-                "Singing songs"
+                "Singing songs",
+                "Drawing the scenery"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "مالك كان بيحب يرسم المناظر وهو بيحب الرسم."
         },
         {
@@ -1854,12 +1854,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Although they were all different, the friends ___ each other's thoughts.",
             "options": [
+                "respected",
                 "forgot",
                 "criticized",
-                "ignored",
-                "respected"
+                "ignored"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "رغم إنهم مختلفين، كانوا بيحترموا أفكار بعض."
         },
         {
@@ -1871,12 +1871,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The word appreciate means ___.",
             "options": [
-                "to buy something quickly",
                 "to destroy something",
                 "to understand and enjoy the value of something",
-                "to forget something"
+                "to forget something",
+                "to buy something quickly"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "appreciate معناها تقدّر قيمة الحاجة وتستمتع بيها."
         },
         {
@@ -1888,12 +1888,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What did the student see in the modern art section?",
             "options": [
+                "A painting made of sand",
                 "A statue made of gold",
                 "A sculpture made from paper and metal",
-                "A photograph of a museum",
-                "A painting made of sand"
+                "A photograph of a museum"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الطالب شاف تمثال معمول من الورق والمعدن."
         },
         {
@@ -1905,12 +1905,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why doesn't all art receive recognition immediately?",
             "options": [
-                "Because it can take time for people to connect with an artist's style",
                 "Because artists hide their work",
                 "Because museums never show new art",
-                "Because good art is always ugly"
+                "Because good art is always ugly",
+                "Because it can take time for people to connect with an artist's style"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "المعلمة قالت إن الاعتراف بالفنان ممكن ياخد وقت لحد ما الناس تتصل بأسلوبه."
         },
         {
@@ -1922,12 +1922,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does the tourist believe about simple art?",
             "options": [
+                "It can still have a powerful message",
                 "It is never shown in museums",
                 "It is always boring",
-                "It must be perfect",
-                "It can still have a powerful message"
+                "It must be perfect"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "الزائر شايف إن الفن البسيط ممكن تكون له رسالة قوية."
         },
         {
@@ -1939,12 +1939,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "The artist used different ___ like fabric and metal.",
             "options": [
-                "messages",
                 "deserves",
                 "materials",
-                "recognition"
+                "recognition",
+                "messages"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المواد اللي الفنان بيستخدمها اسمها materials زي القماش والمعدن."
         },
         {
@@ -1956,12 +1956,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "He is not very famous yet, but I think he ___ more recognition.",
             "options": [
+                "discovers",
                 "describes",
                 "deserves",
-                "decides",
-                "discovers"
+                "decides"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "deserves معناها يستاهل، فهو يستاهل اعتراف أكتر بشغله."
         },
         {
@@ -1973,12 +1973,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "How should you start an email to a friend about art?",
             "options": [
-                "Hi, then your friend's name",
                 "Dear Sir or Madam",
                 "Once upon a time",
-                "To the manager"
+                "To the manager",
+                "Hi, then your friend's name"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "الإيميل لصاحبك بيبدأ بتحية بسيطة زي Hi وبعدها اسمه."
         },
         {
@@ -1990,12 +1990,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Which sentence is a good way to close an email to a friend?",
             "options": [
+                "Write back soon!",
                 "This email is finished now.",
                 "Yours faithfully, the manager",
-                "Please send me money.",
-                "Write back soon!"
+                "Please send me money."
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "من طرق إغلاق الإيميل الودي إنك تقول Write back soon."
         },
         {
@@ -2007,12 +2007,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Which two countries did Rokaya visit last year?",
             "options": [
-                "Egypt and Jordan",
                 "Iceland and Peru",
+                "Japan and Morocco",
                 "Italy and Spain",
-                "Japan and Morocco"
+                "Egypt and Jordan"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "البلوجر رقبة زارت اليابان والمغرب، وهما في قارتين مختلفتين."
         },
         {
@@ -2024,10 +2024,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Rokaya think of Tokyo?",
             "options": [
+                "It is the quietest city in the world",
                 "It is full of empty streets",
-                "It has the smallest population in Asia",
                 "It is one of the most organized places she has ever seen",
-                "It is the quietest city in the world"
+                "It has the smallest population in Asia"
             ],
             "answer": 2,
             "explain": "رقبة وصفت طوكيو بأنها من أكتر الأماكن المنظمة اللي شافتها."
@@ -2042,11 +2042,11 @@ export const bank: Bank = {
             "text": "What tradition did Rokaya join in Japan?",
             "options": [
                 "A football match",
-                "A tea ceremony",
                 "A cooking class",
-                "A wedding ceremony"
+                "A wedding ceremony",
+                "A tea ceremony"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيقول إنها حضرت حفل شاي tea ceremony اللي بيعبر عن الهدوء واللطف."
         },
         {
@@ -2075,12 +2075,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Which landmark did Rokaya see in Japan?",
             "options": [
-                "The Koutoubia Mosque",
                 "The Blue Lagoon",
+                "Mount Fuji",
                 "The Treasury",
-                "Mount Fuji"
+                "The Koutoubia Mosque"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "شافت جبل فوجي Mount Fuji في اليابان."
         },
         {
@@ -2092,10 +2092,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "A landmark is ___.",
             "options": [
+                "a group of countries on one land area",
                 "a kind of traditional food",
-                "the main city of a country",
                 "a famous place or building that people visit",
-                "a group of countries on one land area"
+                "the main city of a country"
             ],
             "answer": 2,
             "explain": "landmark هو معلم مشهور الناس بتزوره."
@@ -2110,11 +2110,11 @@ export const bank: Bank = {
             "text": "The population in Marrakech is ___ than Tokyo's.",
             "options": [
                 "smallest",
-                "smaller",
                 "more small",
-                "the smallest"
+                "the smallest",
+                "smaller"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "بنقارن بين مدينتين فبنستخدم المقارنة smaller + than."
         },
         {
@@ -2143,12 +2143,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Cairo is the ___ city in Egypt.",
             "options": [
-                "big",
                 "bigger",
+                "biggest",
                 "more big",
-                "biggest"
+                "big"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "بنستخدم التفضيل the biggest لأن القاهرة أكبر مدينة في مصر."
         },
         {
@@ -2160,10 +2160,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Mount Fuji is ___ impressive than any mountain I have visited before.",
             "options": [
+                "much more than",
                 "most",
-                "the most",
                 "more",
-                "much more than"
+                "the most"
             ],
             "answer": 2,
             "explain": "الصفة impressive طويلة فبنستخدم more قبلها في المقارنة مع than."
@@ -2178,11 +2178,11 @@ export const bank: Bank = {
             "text": "Salma is ___ intelligent girl in the class.",
             "options": [
                 "most",
-                "the most",
                 "much",
-                "more"
+                "more",
+                "the most"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "بنقول the most intelligent لأنها الأذكى بين كل البنات في الفصل."
         },
         {
@@ -2211,12 +2211,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is Petra famous for?",
             "options": [
-                "It is a modern city with tall towers",
                 "It is a small lake near the sea",
+                "It is an ancient city carved into red rocks",
                 "It is the capital of Morocco",
-                "It is an ancient city carved into red rocks"
+                "It is a modern city with tall towers"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "البترا مدينة قديمة منحوتة في الصخور الحمراء وفيها الخزنة الشهيرة."
         },
         {
@@ -2228,10 +2228,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How can visitors reach Machu Picchu?",
             "options": [
+                "Only by plane",
                 "By boat across the sea",
-                "By car through the desert",
                 "By train or by hiking the Inca Trail",
-                "Only by plane"
+                "By car through the desert"
             ],
             "answer": 2,
             "explain": "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي في طريق الإنكا."
@@ -2246,11 +2246,11 @@ export const bank: Bank = {
             "text": "Why is the city of Chefchaouen special?",
             "options": [
                 "It is under the sea",
-                "It is famous for its blue streets and houses",
                 "It is the largest city in Africa",
-                "It has the tallest building in the world"
+                "It has the tallest building in the world",
+                "It is famous for its blue streets and houses"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "شفشاون مشهورة بشوارعها وبيوتها الزرقاء."
         },
         {
@@ -2279,12 +2279,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "A glacier is ___.",
             "options": [
-                "a path for walking in the mountains",
                 "a warm pool of water",
+                "a large mass of ice that moves slowly",
                 "a small lake near the sea",
-                "a large mass of ice that moves slowly"
+                "a path for walking in the mountains"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الجلاسير هو كتلة كبيرة من التلج بتتحرك ببطء."
         },
         {
@@ -2296,10 +2296,10 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What did the friends find when they reached the Hidden Island?",
             "options": [
+                "Tall buildings and busy streets",
                 "A big city with cars",
-                "An old school and a library",
                 "Strange plants, colorful birds and mysterious caves",
-                "Tall buildings and busy streets"
+                "An old school and a library"
             ],
             "answer": 2,
             "explain": "لما وصلوا الجزيرة المخفية لقوا نباتات غريبة وطيور ملونة وكهوف غامضة."
@@ -2314,11 +2314,11 @@ export const bank: Bank = {
             "text": "What did Hany suggest they do on the island?",
             "options": [
                 "Stay in one place all day",
-                "Split into pairs to explore, but stay close and safe",
                 "Explore alone without any rules",
-                "Go back to the boat immediately"
+                "Go back to the boat immediately",
+                "Split into pairs to explore, but stay close and safe"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "هاني اقترح إنهم يتقسموا لمجموعات صغيرة يستكشفوا بس يفضلوا قريبين وآمنين."
         },
         {
@@ -2347,12 +2347,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Sami share with the group?",
             "options": [
-                "A book about islands",
                 "A new song he wrote",
+                "His discovery of a hidden cave",
                 "A map of the sea",
-                "His discovery of a hidden cave"
+                "A book about islands"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "سامي شارك اكتشافه لكهف مخفي، وده كان أول مرة يعبر عن أفكاره بحرية."
         },
         {
@@ -2364,10 +2364,10 @@ export const bank: Bank = {
             "level": "صعب",
             "text": "What did the friends learn about freedom?",
             "options": [
+                "It means doing whatever you want without rules",
                 "It means travelling alone without friends",
-                "It means staying at home",
                 "It is not about doing anything you want, but about respecting one another and working together",
-                "It means doing whatever you want without rules"
+                "It means staying at home"
             ],
             "answer": 2,
             "explain": "الأصدقاء فهموا إن الحرية مش إنك تعمل أي حاجة، لكن إنك تحترم غيرك وتسمعه وتشتغل معاه."
@@ -2382,11 +2382,11 @@ export const bank: Bank = {
             "text": "Which continent has Noura visited?",
             "options": [
                 "Australia",
-                "Europe",
                 "Asia",
-                "Africa"
+                "Africa",
+                "Europe"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "نورة زارت أوروبا وتحديدًا إيطاليا."
         },
         {
@@ -2415,12 +2415,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What souvenir did Nada buy in London?",
             "options": [
-                "A postcard",
                 "A blue cup",
+                "A necklace",
                 "A small statue",
-                "A necklace"
+                "A postcard"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "ندى اشترت عقد necklace ووصفته بأنه أجمل تذكار عندها."
         },
         {
@@ -2432,10 +2432,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Noura think is one of the best ways to learn about the world?",
             "options": [
+                "Watching television",
                 "Playing video games",
-                "Sleeping early",
                 "Travelling",
-                "Watching television"
+                "Sleeping early"
             ],
             "answer": 2,
             "explain": "نورة قالت إن السفر من أحسن الطرق اللي نتعلم بيها عن العالم."
@@ -2450,11 +2450,11 @@ export const bank: Bank = {
             "text": "I bought a small statue of Horus as a ___.",
             "options": [
                 "glacier",
-                "souvenir",
                 "ceremony",
-                "tradition"
+                "tradition",
+                "souvenir"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "التذكار اللي بتشتريه عشان تفتكر الرحلة اسمه souvenir."
         },
         {
@@ -2483,12 +2483,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What is a social media post?",
             "options": [
-                "A school exam",
                 "A long book about a country",
+                "A short message people share online about their ideas, feelings or activities",
                 "A letter sent by post",
-                "A short message people share online about their ideas, feelings or activities"
+                "A school exam"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "البوست على السوشيال ميديا رسالة قصيرة بتشارك بيها أفكارك ومشاعرك."
         },
         {
@@ -2500,10 +2500,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How should you start a social media post?",
             "options": [
+                "With a complaint about the weather",
                 "With a long list of dates",
-                "With your school address",
                 "With a catchy intro that catches attention",
-                "With a complaint about the weather"
+                "With your school address"
             ],
             "answer": 2,
             "explain": "بنبدأ البوست بمقدمة جذابة تلفت الانتباه."
@@ -2519,10 +2519,10 @@ export const bank: Bank = {
             "options": [
                 "Showing it to other people",
                 "Making a plan",
-                "Finding a problem",
-                "Building a model"
+                "Building a model",
+                "Finding a problem"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "أول خطوة إنك تلاقي مشكلة محتاجة حل، وبعدها تبدأ تفكر في طرق لحلها."
         },
         {
@@ -2534,12 +2534,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is a model of an idea used for?",
             "options": [
-                "Drawing a picture of the invention",
                 "Testing if the idea works",
+                "Drawing a picture of the invention",
                 "Selling the invention quickly",
                 "Finding a problem to solve"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "بنعمل نموذج بسيط من الفكرة عشان نختبره ونشوف بيشتغل ولا لأ."
         },
         {
@@ -2551,12 +2551,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is the final step mentioned in the text?",
             "options": [
-                "Showing or selling the invention",
-                "Thinking of ways to solve the problem",
                 "Making a plan",
-                "Testing the model again"
+                "Showing or selling the invention",
+                "Testing the model again",
+                "Thinking of ways to solve the problem"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "آخر خطوة إنك تعرض الاختراع على الناس أو تحاول تبيعه."
         },
         {
@@ -2568,12 +2568,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the text, what is the most important thing about an invention?",
             "options": [
-                "Who made it",
-                "How big it is",
                 "How difficult it is",
-                "The impact it has on people"
+                "Who made it",
+                "The impact it has on people",
+                "How big it is"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "النص قال إن المهم مش حجم الاختراع، لكن تأثيره في حياة الناس."
         },
         {
@@ -2587,10 +2587,10 @@ export const bank: Bank = {
             "options": [
                 "something very easy and simple",
                 "something that is very cheap",
-                "something that has many parts and may be difficult to understand",
-                "something that is very old"
+                "something that is very old",
+                "something that has many parts and may be difficult to understand"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "complex معناها حاجة فيها أجزاء كتير وصعب تفهمها بسهولة."
         },
         {
@@ -2602,12 +2602,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "The word impact means ___.",
             "options": [
-                "a short story about an inventor",
                 "a strong effect that something has on someone or something",
+                "a short story about an inventor",
                 "a kind of machine",
                 "a small mistake in a plan"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "impact معناها التأثير القوي اللي بيعمله حاجة في الناس أو في حاجة تانية."
         },
         {
@@ -2619,12 +2619,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "If it rained tomorrow, we ___ at home.",
             "options": [
-                "would stay",
-                "stay",
                 "will stay",
-                "would stayed"
+                "would stay",
+                "would stayed",
+                "stay"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "الحالة التانية (second conditional) بتستخدم would مع الفعل الأساسي: would stay."
         },
         {
@@ -2636,12 +2636,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "If I ___ a plane, I would fly around the world.",
             "options": [
-                "will have",
-                "have",
                 "would have",
-                "had"
+                "will have",
+                "had",
+                "have"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "في الحالة التانية بنستخدم الماضي البسيط بعد if، فبنقول If I had a plane."
         },
         {
@@ -2655,10 +2655,10 @@ export const bank: Bank = {
             "options": [
                 "passed",
                 "would pass",
-                "will pass",
-                "will passed"
+                "will passed",
+                "will pass"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "الحالة الأولى بتستخدم will مع الفعل في النتيجة: will pass."
         },
         {
@@ -2670,12 +2670,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "If you help me, I ___ faster.",
             "options": [
-                "finished",
                 "will finish",
+                "finished",
                 "would finish",
                 "will finishing"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الحالة الأولى بتتكلم عن موقف حقيقي محتمل، فالنتيجة بتبقى will finish."
         },
         {
@@ -2687,12 +2687,12 @@ export const bank: Bank = {
             "level": "صعب",
             "text": "If I ___ a bird, I would fly to school.",
             "options": [
-                "were",
-                "am",
                 "would be",
-                "will be"
+                "were",
+                "will be",
+                "am"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "مع I في الحالة التانية الخيالية بنستخدم were: If I were a bird."
         },
         {
@@ -2704,12 +2704,12 @@ export const bank: Bank = {
             "level": "صعب",
             "text": "Which sentence is correct?",
             "options": [
-                "If it rained tomorrow, we will cancel the picnic.",
-                "If it will rain tomorrow, we will cancel the picnic.",
                 "If it rain tomorrow, we would cancel the picnic.",
-                "If it rains tomorrow, we will cancel the picnic."
+                "If it rained tomorrow, we will cancel the picnic.",
+                "If it rains tomorrow, we will cancel the picnic.",
+                "If it will rain tomorrow, we will cancel the picnic."
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "بعد if في الحالة الأولى بنستخدم المضارع البسيط rains، والنتيجة بـ will cancel."
         },
         {
@@ -2723,10 +2723,10 @@ export const bank: Bank = {
             "options": [
                 "Ahmed Idris, a soldier",
                 "Ahmed Zewail, a scientist",
-                "Hany Azer, a famous Egyptian engineer",
-                "Mahmoud Mokhtar, a sculptor"
+                "Mahmoud Mokhtar, a sculptor",
+                "Hany Azer, a famous Egyptian engineer"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النص عن هاني عازر المهندس المصري الشهير."
         },
         {
@@ -2738,12 +2738,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What big project did Hany Azer work on in Germany?",
             "options": [
-                "A hospital in Berlin",
                 "The Berlin Main Station",
+                "A hospital in Berlin",
                 "The Cairo Metro",
                 "A bridge in Tanta"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "هو اشتغل المهندس الرئيسي لمحطة برلين المركزية، وهي من أكبر محطات القطر في أوروبا."
         },
         {
@@ -2755,12 +2755,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What do Hany Azer and his relative believe in?",
             "options": [
-                "Using science and technology to help people live better lives",
-                "Working only outside Egypt",
                 "Building the tallest buildings in the world",
-                "Travelling to every country"
+                "Using science and technology to help people live better lives",
+                "Travelling to every country",
+                "Working only outside Egypt"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "هو وقريبه بيؤمنوا إن العلم والتكنولوجيا لازم يساعدوا الناس يعيشوا حياة أحسن."
         },
         {
@@ -2772,12 +2772,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What do biomedical engineers use to help patients?",
             "options": [
-                "Trains",
-                "Paintings",
                 "Bridges",
-                "Sensors"
+                "Trains",
+                "Sensors",
+                "Paintings"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "مهندسي الطب الحيوي بيستخدموا حساسات sensors تساعد الناس اللي عندهم مشاكل في السمع أو الحركة."
         },
         {
@@ -2791,10 +2791,10 @@ export const bank: Bank = {
             "options": [
                 "Because he only builds train stations",
                 "Because he stopped working in Egypt",
-                "Because he supports science and young inventors",
-                "Because he won a football match"
+                "Because he won a football match",
+                "Because he supports science and young inventors"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "هو قدوة لأنه بيدعم العلم والمخترعين الصغيرين، مش بس بسبب مبانيه."
         },
         {
@@ -2806,12 +2806,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "What did the children agree on as they prepared to leave the island?",
             "options": [
-                "They would never come back to the sea",
                 "Their friendship grew stronger",
+                "They would never come back to the sea",
                 "They wanted to stay on the island for ever",
                 "They had lost their map"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الأطفال اتفقوا إن صداقتهم بقت أقوى بعد الرحلة."
         },
         {
@@ -2823,12 +2823,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to Hany, what is leadership about?",
             "options": [
-                "Caring for others and helping them shine",
-                "Being the loudest person in the group",
                 "Giving orders to everyone",
-                "Doing everything alone"
+                "Caring for others and helping them shine",
+                "Doing everything alone",
+                "Being the loudest person in the group"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "هاني قال إن القيادة مش إنك تكون أعلى صوت، لكن إنك تهتم بالناس وتساعدهم ينجحوا."
         },
         {
@@ -2840,12 +2840,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "They sailed back home under the ___ sky.",
             "options": [
-                "dark",
-                "gray",
                 "cloudy",
-                "pink"
+                "dark",
+                "pink",
+                "gray"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "النص بيقول إنهم رجعوا بالمركب تحت سما وردية pink."
         },
         {
@@ -2859,10 +2859,10 @@ export const bank: Bank = {
             "options": [
                 "The Island Builders",
                 "The Island Teachers",
-                "The Island Explorers",
-                "The Island Chiefs"
+                "The Island Chiefs",
+                "The Island Explorers"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "من يومها الأصدقاء الأربعة اتعرفوا باسم Island Explorers."
         },
         {
@@ -2874,12 +2874,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Lina say they might do if they brainstormed together?",
             "options": [
-                "Travel to another country",
                 "Come up with a great idea",
+                "Travel to another country",
                 "Win a football match",
                 "Finish school early"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "لينا قالت إنهم لو فكروا مع بعض (brainstorm) ممكن يطلعوا بفكرة عظيمة."
         },
         {
@@ -2891,12 +2891,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What innovation helped a town last year?",
             "options": [
-                "A water-saving device",
-                "A talking robot",
                 "A new kind of bread",
-                "A solar-powered car"
+                "A water-saving device",
+                "A solar-powered car",
+                "A talking robot"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "طالبة عملت جهاز لتوفير المياه، وده كان له تأثير كبير على مدينتها."
         },
         {
@@ -2908,12 +2908,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What would Lina design if she had more time?",
             "options": [
-                "A water-saving pump",
-                "A new school bus",
                 "A talking robot",
-                "A solar-powered backpack"
+                "A water-saving pump",
+                "A solar-powered backpack",
+                "A new school bus"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "لينا قالت إنها لو كان عندها وقت أكتر كانت هتعمل شنطة تشتغل بالطاقة الشمسية."
         },
         {
@@ -2927,10 +2927,10 @@ export const bank: Bank = {
             "options": [
                 "It changes the problem you are solving",
                 "It makes the model bigger",
-                "It helps you know how to improve the model",
-                "It stops people from testing"
+                "It stops people from testing",
+                "It helps you know how to improve the model"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "التقييم والملاحظات (feedback) بيوريك إزاي تحسن النموذج بتاعك."
         },
         {
@@ -2942,12 +2942,12 @@ export const bank: Bank = {
             "level": "سهل",
             "text": "Asmaa is designing a ___ water pump for farms in dry areas.",
             "options": [
-                "deadline",
                 "water saving",
+                "deadline",
                 "solar-powered",
                 "feedback"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المضخة اللي بتوفر الميه اسمها water saving، وده اللي أسماء بتصممه للمزارع في المناطق الجافة."
         },
         {
@@ -2959,12 +2959,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Asmaa needs to get some ___ from her science teacher before the final model.",
             "options": [
-                "feedback",
-                "deadline",
                 "enemy",
-                "victory"
+                "feedback",
+                "victory",
+                "deadline"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "محتاجة تاخد ملاحظات feedback من مدرس العلوم قبل النموذج النهائي."
         },
         {
@@ -2976,12 +2976,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "If you do not manage your time carefully, you may miss the ___.",
             "options": [
-                "impact",
-                "sensor",
                 "feedback",
-                "deadline"
+                "impact",
+                "deadline",
+                "sensor"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "deadline هو آخر ميعاد لتسليم الشغل، ولو مظبطتش وقتك ممكن يعدي عليك."
         },
         {
@@ -2995,10 +2995,10 @@ export const bank: Bank = {
             "options": [
                 "Building a new bridge",
                 "Teaching soldiers English",
-                "Using the Nubian language as a secret code for the army",
-                "Writing a book about Nubia"
+                "Writing a book about Nubia",
+                "Using the Nubian language as a secret code for the army"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "أحمد إدريس اقترح استخدام اللغة النوبية كشفرة سرية للجيش لأنها لغة مش مكتوبة ويعرفها النوبيين بس."
         },
         {
@@ -3010,12 +3010,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did President Abdel Fattah El-Sisi give Ahmed Idris?",
             "options": [
-                "A gold medal for sport",
                 "The Order of the Sinai Star",
+                "A gold medal for sport",
                 "A new house in Cairo",
                 "A university degree"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الرئيس منحه وسام نجمة سيناء تقديرًا لدوره الكبير في الحرب."
         },
         {
@@ -3027,12 +3027,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the text, Gen Alpha were born from around ...",
             "options": [
-                "2010 to the mid-2020s",
-                "1997 to 2012",
                 "1980 to 1995",
-                "2000 to 2005"
+                "2010 to the mid-2020s",
+                "2000 to 2005",
+                "1997 to 2012"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "النص بيقول إن Gen Alpha اتولدوا من حوالي 2010 لحد نص العشرينيات. (ص١٤)"
         },
         {
@@ -3044,12 +3044,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The text describes Gen Alpha as \"digital natives\" because ...",
             "options": [
+                "they never use social media",
                 "they only watch television",
                 "they learn to use technology before they can read",
-                "they were born before the internet",
-                "they never use social media"
+                "they were born before the internet"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إنهم digital natives لأنهم بيتعلموا يستخدموا التكنولوجيا قبل ما يعرفوا يقرأوا. (ص١٣)"
         },
         {
@@ -3062,11 +3062,11 @@ export const bank: Bank = {
             "text": "What do Gen Alpha children like creating online?",
             "options": [
                 "Printed newspapers",
-                "Short videos to show their hobbies or opinions",
                 "Long written reports",
-                "Handmade toys only"
+                "Handmade toys only",
+                "Short videos to show their hobbies or opinions"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيقول إنهم بيحبوا يعملوا فيديوهات قصيرة يعرضوا بيها هواياتهم أو آراءهم. (ص١٣)"
         },
         {
@@ -3078,12 +3078,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the passage, new trends spread quickly across ...",
             "options": [
-                "their school classrooms",
                 "their digital communities",
+                "their school classrooms",
                 "their family gatherings",
                 "printed newspapers"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إنهم بيكتشفوا تريندات جديدة بتنتشر بسرعة في مجتمعاتهم الرقمية. (ص١٤)"
         },
         {
@@ -3095,12 +3095,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What are many parents trying to do at the moment?",
             "options": [
-                "Limit screen time while encouraging useful digital skills",
-                "Stop their children from using technology completely",
                 "Buy more digital devices",
-                "Teach their children to read before using technology"
+                "Limit screen time while encouraging useful digital skills",
+                "Teach their children to read before using technology",
+                "Stop their children from using technology completely"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "النص بيقول إن الأهل بيحاولوا يحددوا وقت الشاشة وفي نفس الوقت يشجعوا المهارات الرقمية المفيدة. (ص١٤)"
         },
         {
@@ -3112,12 +3112,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the passage, Gen Alpha rarely ...",
             "options": [
+                "watches short videos",
                 "shares memes with friends",
                 "spends a day without using technology",
-                "uses social media",
-                "watches short videos"
+                "uses social media"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إن Gen Alpha نادرًا ما يعدّي عليهم يوم من غير استخدام التكنولوجيا، بس بيتعلموا يوازنوا بين الأنشطة الأونلاين والعلاقات الحقيقية. (ص١٤)"
         },
         {
@@ -3131,10 +3131,10 @@ export const bank: Bank = {
             "options": [
                 "copy older generations",
                 "express themselves and create their identity",
-                "avoid their teachers",
-                "study without technology"
+                "study without technology",
+                "avoid their teachers"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النص بيقول إنهم دايمًا بيدوروا على طرق جديدة يعبروا بيها عن نفسهم ويعملوا هويتهم باستخدام الأدوات الرقمية. (ص١٤)"
         },
         {
@@ -3146,12 +3146,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, \"digital natives\" means ...",
             "options": [
+                "a group of people born around the same time",
                 "popular new developments seen in digital content",
                 "individuals who have grown up with technology, such as computers, the internet and mobile devices",
-                "the amount of time spent looking at a screen",
-                "a group of people born around the same time"
+                "the amount of time spent looking at a screen"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "كلمة digital natives معناها ناس اتربت واتولدت وسط التكنولوجيا زي الكمبيوتر والإنترنت والموبايل. (ص١٥)"
         },
         {
@@ -3163,12 +3163,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "\"Screen time\" means ...",
             "options": [
-                "the amount of time spent looking at a screen",
-                "small digital images used to express emotions",
                 "a group of people born around the same time",
-                "popular new developments in social behaviour"
+                "the amount of time spent looking at a screen",
+                "popular new developments in social behaviour",
+                "small digital images used to express emotions"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "كلمة screen time معناها مقدار الوقت اللي الواحد بيقضيه قدام الشاشة. (ص١٥)"
         },
         {
@@ -3180,12 +3180,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which word means \"popular new developments, often seen in digital content or social behaviour\"?",
             "options": [
+                "screen time",
                 "generation",
                 "trends",
-                "emojis",
-                "screen time"
+                "emojis"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "كلمة trends معناها تطورات جديدة شائعة، بانت في المحتوى الرقمي أو السلوك الاجتماعي. (ص٨)"
         },
         {
@@ -3199,10 +3199,10 @@ export const bank: Bank = {
             "options": [
                 "small digital images used in messages",
                 "a situation in which different things are of equal or proper weight or amount",
-                "a group of people born around the same time",
-                "popular new developments in digital content"
+                "popular new developments in digital content",
+                "a group of people born around the same time"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "كلمة balance معناها إن حاجات مختلفة تكون متساوية أو بنسبة مناسبة، زي الموازنة بين الأونلاين والحياة الحقيقية. (ص٨)"
         },
         {
@@ -3214,12 +3214,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which sentence uses the present continuous for a future arrangement?",
             "options": [
-                "The baby is sleeping.",
                 "The ship is sailing on Monday next week.",
+                "The baby is sleeping.",
                 "I am not watching TV now.",
                 "The students are studying now."
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية المؤكدة، زي: The ship is sailing on Monday next week. (ص١٧)"
         },
         {
@@ -3231,12 +3231,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The rule for the present continuous is: Subject + ...",
             "options": [
-                "am / is / are + verb + ing",
-                "have / has + past participle",
                 "did + verb",
-                "will + verb + ing"
+                "am / is / are + verb + ing",
+                "will + verb + ing",
+                "have / has + past participle"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "القاعدة اللي في الدرس: Subject + am/is/are + verb + ing. (ص١٧)"
         },
         {
@@ -3248,12 +3248,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which time adverb is used with the present continuous?",
             "options": [
+                "last week",
                 "two years ago",
                 "at the moment",
-                "yesterday",
-                "last week"
+                "yesterday"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من ظروف الزمن اللي بتستخدم مع المضارع المستمر: now, at the moment, today, this week, right now. (ص١٦)"
         },
         {
@@ -3266,11 +3266,11 @@ export const bank: Bank = {
             "text": "Find the mistake: \"Ali doesn't visit his cousins at this moment.\" The correct sentence is ...",
             "options": [
                 "Ali isn't visit his cousins at this moment",
-                "Ali isn't visiting his cousins at this moment",
                 "Ali doesn't visited his cousins at this moment",
-                "Ali not visiting his cousins at this moment"
+                "Ali not visiting his cousins at this moment",
+                "Ali isn't visiting his cousins at this moment"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "مع at this moment بنستخدم المضارع المستمر، فالصح: Ali isn't visiting his cousins at this moment. (ص١٧)"
         },
         {
@@ -3282,12 +3282,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete: \"He ... his posts in English now.\"",
             "options": [
-                "writes",
                 "is writing",
+                "writes",
                 "wrote",
                 "has written"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "مع now بنستخدم المضارع المستمر: He is writing his posts in English now. (ص١٧)"
         },
         {
@@ -3299,12 +3299,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the negative sentence: \"I ... TV now.\"",
             "options": [
-                "am not watching",
-                "do not watch",
                 "did not watch",
-                "will not watch"
+                "am not watching",
+                "will not watch",
+                "do not watch"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "الجملة في الدرس: I am not watching TV now، والنفي في المضارع المستمر بيبقى am/is/are + not + verb + ing. (ص١٦)"
         },
         {
@@ -3316,12 +3316,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete: \"Now, they ... a new project on how to use the internet safely.\"",
             "options": [
+                "did",
                 "will do",
                 "are doing",
-                "do",
-                "did"
+                "do"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "مع Now بنستخدم المضارع المستمر: they are doing a new project. (ص٩)"
         },
         {
@@ -3334,11 +3334,11 @@ export const bank: Bank = {
             "text": "Find the mistake: \"He plays online games next week.\" The correct sentence is ...",
             "options": [
                 "He is play online games next week",
-                "He is playing online games next week",
                 "He play online games next week",
-                "He played online games next week"
+                "He played online games next week",
+                "He is playing online games next week"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الترتيب المستقبلي بيتقال بالمضارع المستمر، فالصح: He is playing online games next week. (ص١٧)"
         },
         {
@@ -3350,12 +3350,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In \"I am traveling to Luxor tomorrow at 9 p.m.\", the present continuous expresses ...",
             "options": [
-                "an action happening at this moment",
                 "a future arrangement that is already arranged and confirmed",
+                "an action happening at this moment",
                 "a habit in the past",
                 "a completed action"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الدرس بيقول إن المضارع المستمر بيستخدم للترتيبات المستقبلية اللي اتقررت واتأكدت، زي السفر بكرة الساعة ٩. (ص١٧)"
         },
         {
@@ -3367,12 +3367,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Find the mistake: \"Rahma eats apples at the moment.\" The correct sentence is ...",
             "options": [
-                "Rahma is eating apples at the moment",
-                "Rahma ate apples at the moment",
                 "Rahma has eaten apples at the moment",
-                "Rahma will eat apples at the moment"
+                "Rahma is eating apples at the moment",
+                "Rahma will eat apples at the moment",
+                "Rahma ate apples at the moment"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "مع at the moment لازم مضارع مستمر، فالصح: Rahma is eating apples at the moment. (ص١٧)"
         },
         {
@@ -3384,12 +3384,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the passage, Gen Z includes people born between ...",
             "options": [
+                "1980 and 1990",
                 "2005 and 2015",
                 "1997 and 2012",
-                "2010 and 2025",
-                "1980 and 1990"
+                "2010 and 2025"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إن Gen Z هم الناس اللي اتولدوا بين 1997 و 2012. (ص١٨)"
         },
         {
@@ -3403,10 +3403,10 @@ export const bank: Bank = {
             "options": [
                 "before 1990",
                 "from 2010 till now",
-                "between 1997 and 2012",
-                "only in 2020"
+                "only in 2020",
+                "between 1997 and 2012"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النص بيقول إن Gen Alpha هم الأطفال اللي اتولدوا من 2010 لحد دلوقتي. (ص١٨)"
         },
         {
@@ -3418,12 +3418,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What do both generations use every day?",
             "options": [
+                "Nothing digital",
                 "Only printed books",
                 "Smartphones, tablets and computers",
-                "Only televisions",
-                "Nothing digital"
+                "Only televisions"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "النص بيقول إن الجيلين بيستخدموا الموبايلات والتابلت والكمبيوتر كل يوم. (ص١٩)"
         },
         {
@@ -3435,12 +3435,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is the passage mostly about?",
             "options": [
-                "Digital trends connecting Gen Z and Gen Alpha",
-                "How to repair computers",
                 "Travelling to different countries",
-                "Playing board games"
+                "Digital trends connecting Gen Z and Gen Alpha",
+                "Playing board games",
+                "How to repair computers"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "السؤال في الكتاب عن الفكرة العامة، والإجابة إن النص بيتكلم عن التريندات الرقمية اللي بتربط الجيلين. (ص١٨)"
         },
         {
@@ -3452,12 +3452,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Both generations care about ...",
             "options": [
+                "money and shopping only",
                 "nothing except school",
                 "the environment, being kind and treating people with fairness",
-                "video games only",
-                "money and shopping only"
+                "video games only"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إن الاتنين يهتموا بالبيئة واللطف والتعامل بعدل مع الناس. (ص١٨)"
         },
         {
@@ -3471,10 +3471,10 @@ export const bank: Bank = {
             "options": [
                 "to be part of something",
                 "having similar ideas and interests",
-                "being in distant places",
-                "to join two things together"
+                "to join two things together",
+                "being in distant places"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "كلمة in common معناها إن عندهم أفكار واهتمامات متشابهة. (ص١٩)"
         },
         {
@@ -3486,12 +3486,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, \"far apart\" means ...",
             "options": [
-                "having similar ideas",
                 "being in distant places",
+                "having similar ideas",
                 "to be part of something",
                 "to join or link"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "كلمة far apart معناها إنهم في أماكن بعيدة عن بعض. (ص١٩)"
         },
         {
@@ -3503,12 +3503,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which word means \"to join or link with someone or something\"?",
             "options": [
-                "connect",
-                "include",
                 "balance",
-                "trend"
+                "connect",
+                "trend",
+                "include"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "كلمة connect معناها يوصل أو يربط بشخص أو شيء. (ص١٩)"
         },
         {
@@ -3520,12 +3520,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the passage, technology helps the two generations ...",
             "options": [
+                "stop using social media",
                 "live without meeting anyone",
                 "understand each other and work together to make the world a better place",
-                "forget their own languages",
-                "stop using social media"
+                "forget their own languages"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إن التكنولوجيا بتساعدهم يفهموا بعض ويشتغلوا مع بعض عشان يخلوا العالم أحسن. (ص١٨)"
         },
         {
@@ -3539,10 +3539,10 @@ export const bank: Bank = {
             "options": [
                 "Radio and cassette tapes",
                 "Short videos, emojis and memes",
-                "Printed books and newspapers",
-                "Letters and postcards"
+                "Letters and postcards",
+                "Printed books and newspapers"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النص بيقول إن الفيديوهات القصيرة والإيموجي والميمز شائعة عند الجيلين. (ص١٧)"
         },
         {
@@ -3554,12 +3554,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The story describes Amal as a girl who ...",
             "options": [
+                "wanted to be a teacher",
                 "hated school and reading",
                 "loved to build things and was very curious",
-                "never used the internet",
-                "wanted to be a teacher"
+                "never used the internet"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "القصة بتقول إن عمال كانت بنت فضولية بتحب تبني حاجات، وأوضتها مليانة ألعاب قديمة وأسلاك وماكينات صغيرة. (ص١٩)"
         },
         {
@@ -3571,12 +3571,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Amal's parents always advised her to ...",
             "options": [
-                "express who she is and never be afraid of it",
-                "stop building machines",
                 "copy what other children do",
-                "hide her ideas from everyone"
+                "express who she is and never be afraid of it",
+                "hide her ideas from everyone",
+                "stop building machines"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "أهل عمال قالولها: هويتك هي اللي بتخليكي مميزة، وعمرك ما تخافي تعبري عن نفسك. (ص٢٠)"
         },
         {
@@ -3588,12 +3588,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Yara, Amal's best friend, ... her to be herself.",
             "options": [
+                "punished",
                 "teased",
                 "encouraged",
-                "warned",
-                "punished"
+                "warned"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "صاحبتها يارا شجعتها وقالتلها: Just be yourself, Amal. We believe in you. (ص٢٠)"
         },
         {
@@ -3607,10 +3607,10 @@ export const bank: Bank = {
             "options": [
                 "in",
                 "for",
-                "on",
-                "at"
+                "at",
+                "on"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "القصة بتقول إنها كانت بتطلب الإذن قبل ما تنزّل أي حاجة من الإنترنت. (ص١٩)"
         },
         {
@@ -3622,12 +3622,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "For the Creative Fair, Amal planned to present ...",
             "options": [
-                "a wooden boat",
                 "a talking robot she built herself",
+                "a wooden boat",
                 "a paper kite",
                 "a small garden"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المدرسة أعلنت عن معرض إبداعي، وعمال قررت تبني روبوت بيتكلم. (ص٢٠)"
         },
         {
@@ -3639,12 +3639,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did the other children in the village treat Amal?",
             "options": [
-                "They annoyed her and told her that she was strange",
-                "They helped her build her machines",
                 "They invited her to present at the fair",
-                "They praised everything she made"
+                "They annoyed her and told her that she was strange",
+                "They praised everything she made",
+                "They helped her build her machines"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "الأطفال كانوا بيضايقوها ويقولوا لها غريبة، لأنها كانت بتحب تبني حاجات وأوضتها مليانة ألعاب قديمة وأسلاك. (ص٢٠)"
         },
         {
@@ -3656,12 +3656,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which word means \"wanting to know or learn something\"?",
             "options": [
+                "special",
                 "fair",
                 "curious",
-                "passionate",
-                "special"
+                "passionate"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "كلمة curious معناها إن الواحد عايز يعرف أو يتعلم حاجة. (ص٢١)"
         },
         {
@@ -3674,11 +3674,11 @@ export const bank: Bank = {
             "text": "Amal's parents told her that her ... is what makes her special.",
             "options": [
                 "fair",
-                "identity",
                 "permission",
-                "curiosity"
+                "curiosity",
+                "identity"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "كلمة identity معناها هويتك، يعني مين انت. (ص٢٠)"
         },
         {
@@ -3690,12 +3690,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which word from the story means \"being allowed to do something\"?",
             "options": [
-                "identity",
                 "permission",
+                "identity",
                 "passionate",
                 "curious"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "كلمة permission معناها إن حد مسموح له يعمل حاجة. (ص١١٠)"
         },
         {
@@ -3707,12 +3707,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "While looking for ideas on the internet, Amal remembered her digital responsibility. This means she ...",
             "options": [
-                "asked for permission before downloading and never shared her personal information",
-                "copied everything she found without asking",
                 "shared her address and phone number online",
-                "stopped using the internet completely"
+                "asked for permission before downloading and never shared her personal information",
+                "stopped using the internet completely",
+                "copied everything she found without asking"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "القصة بتقول إنها كانت بتستخدم الإنترنت بأمان، وتطلب الإذن قبل التنزيل، وعمرها ما تشارك معلوماتها الشخصية. (ص٢٠)"
         },
         {
@@ -3724,12 +3724,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Who is being interviewed in the dialogue?",
             "options": [
-                "Saja, a 14-year-old student",
+                "Nader, a football player",
                 "Amal, a young inventor",
-                "Yara, a teacher",
-                "Nader, a football player"
+                "Saja, a 14-year-old student",
+                "Yara, a teacher"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الحوار بين مذيع و سجى، طالبة عندها 14 سنة، بيتكلموا عن عاداتها الرقمية. (ص٢٢)"
         },
         {
@@ -3742,11 +3742,11 @@ export const bank: Bank = {
             "text": "How much screen time does Saja usually have each day?",
             "options": [
                 "She does not use screens at all",
-                "Around 5 to 6 hours including homework",
                 "Less than one hour",
-                "About 12 hours"
+                "About 12 hours",
+                "Around 5 to 6 hours including homework"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "سجى قالت إنها بتقعد حوالي 5 لـ6 ساعات قدام الشاشة، وده شامل الواجب. (ص٢٢)"
         },
         {
@@ -3758,12 +3758,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to Saja, her smartphone is used for homework, researching, chatting and ...",
             "options": [
-                "driving a car",
                 "watching memes or short videos",
+                "driving a car",
                 "cooking and cleaning",
                 "teaching in a school"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "سجى بتستخدم الموبايل في الواجب والبحث والدردشة ومشاهدة الميمز والفيديوهات القصيرة. (ص٢٢)"
         },
         {
@@ -3775,12 +3775,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is Saja's opinion about emojis and memes?",
             "options": [
-                "They are always a waste of time",
                 "They can be funny and creative",
+                "They are only for adults",
                 "They should be banned in schools",
-                "They are only for adults"
+                "They are always a waste of time"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "سجى قالت إن استخدام الإيموجي والميمز ممكن يكون مضحك ومبدع. (ص٢١)"
         },
         {
@@ -3792,12 +3792,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How does Saja try to balance real life and screen time?",
             "options": [
-                "She puts her phone away during meals",
+                "She only uses her phone at night",
                 "She turns off her phone all day",
-                "She deletes all her social media accounts",
-                "She only uses her phone at night"
+                "She puts her phone away during meals",
+                "She deletes all her social media accounts"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "سجى بتقول إنها بتحط الموبايل بعيد وقت الأكل، وبتحدد وقت الشاشة قبل النوم. (ص٢٢)"
         },
         {
@@ -3810,11 +3810,11 @@ export const bank: Bank = {
             "text": "According to Saja, what should we limit before bed?",
             "options": [
                 "Family meals",
-                "Screen time",
                 "Homework",
-                "Sport"
+                "Sport",
+                "Screen time"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "سجى رأيها إننا لازم نحدد وقت الشاشة قبل النوم. (ص٢١)"
         },
         {
@@ -3826,12 +3826,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Saja do instead of spending more time on screens?",
             "options": [
+                "She sleeps all afternoon",
                 "She studies all night",
                 "She spends more time outside with friends or does sports",
-                "She sleeps all afternoon",
                 "She watches more videos"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "سجى بتحاول تقضي وقت أكتر برة مع أصحابها أو تعمل رياضة. (ص٢١)"
         },
         {
@@ -3843,12 +3843,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Saja warns other students not to let their screen ...",
             "options": [
-                "break down",
                 "control them",
+                "help them learn",
                 "go offline",
-                "help them learn"
+                "break down"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "نصيحة سجى: عادي تستمتع بالشاشة، بس ما تسيبهاش تتحكم فيك. (ص٢١)"
         },
         {
@@ -3860,12 +3860,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the dialogue, the host describes Saja's generation as ...",
             "options": [
-                "digital natives",
+                "offline students",
                 "the lost generation",
-                "slow learners",
-                "offline students"
+                "digital natives",
+                "slow learners"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "المذيع وصف جيلها بأنه digital natives، يعني اللي اتربوا وسط التكنولوجيا. (ص٢٢)"
         },
         {
@@ -3878,11 +3878,11 @@ export const bank: Bank = {
             "text": "The \"Real Talk Tip\" in the lesson is about ...",
             "options": [
                 "interrupting your partner",
-                "using polite disagreement to express your opinion",
                 "speaking as fast as possible",
-                "avoiding eye contact"
+                "avoiding eye contact",
+                "using polite disagreement to express your opinion"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الـReal Talk Tip بيقول استخدم اعتراض مؤدب عشان تعبر عن رأيك. (ص٢٣)"
         },
         {
@@ -3894,12 +3894,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which phrase shows polite disagreement according to the Real Talk Tip?",
             "options": [
-                "I will not listen to you",
                 "That's true, but in my opinion ...",
+                "I will not listen to you",
                 "You are completely wrong",
                 "Stop talking, please"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من العبارات اللي بيوصي بيها الدرس: That's true, but in my opinion... و I understand, but I prefer... (ص٢٣)"
         },
         {
@@ -3911,12 +3911,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the dialogue, Saja says her screen time includes ...",
             "options": [
-                "sports training",
                 "homework",
+                "sleeping hours",
                 "family visits",
-                "sleeping hours"
+                "sports training"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "سجى حسبت الـ5 لـ6 ساعات شاملة الواجب. (ص٢٢)"
         },
         {
@@ -3928,12 +3928,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Student A think about their screen time?",
             "options": [
-                "That it is fine because they are digital natives",
+                "That screens are useless for learning",
                 "That it is too long and unhealthy",
-                "That it should be doubled",
-                "That screens are useless for learning"
+                "That it is fine because they are digital natives",
+                "That it should be doubled"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الطالب A بيقول إن وقت الشاشة بتاعهم كويس لأنهم digital natives وبيتعلموا ويتكلموا ويتسلوا بيه. (ص١٠)"
         },
         {
@@ -3946,11 +3946,11 @@ export const bank: Bank = {
             "text": "What is Student B's opinion in the role-play?",
             "options": [
                 "Learning online is impossible",
-                "Too much time on smartphones can be unhealthy and we need more balance",
                 "Screen time does not affect anyone",
-                "Students should use phones all day"
+                "Students should use phones all day",
+                "Too much time on smartphones can be unhealthy and we need more balance"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الطالب B بيقول: That's true, but too much time on smartphones can be unhealthy. I think we need more balance. (ص٢٣)"
         },
         {
@@ -3962,12 +3962,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which phrase does Student B use to disagree politely?",
             "options": [
-                "I refuse",
                 "That's true, but ...",
+                "I refuse",
                 "You are wrong",
                 "Nonsense"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الطالب B استخدم That's true, but ... عشان يعترض بأدب. (ص٢٣)"
         },
         {
@@ -3979,12 +3979,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Student A love doing online?",
             "options": [
-                "Reading long articles",
                 "Checking social media and sending emojis and funny memes",
+                "Watching the news only",
                 "Writing formal emails",
-                "Watching the news only"
+                "Reading long articles"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الطالب A بيقول إنه بيحب يتصفح السوشيال ميديا ويبعت إيموجي وميمز مضحكة. (ص١٠)"
         },
         {
@@ -3996,12 +3996,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Student B says we should also enjoy life ...",
             "options": [
-                "offline",
+                "on social media",
                 "online only",
-                "at night only",
-                "on social media"
+                "offline",
+                "at night only"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الطالب B قال: I get it, but we should also enjoy life offline. (ص٢٣)"
         },
         {
@@ -4014,11 +4014,11 @@ export const bank: Bank = {
             "text": "\"I get it, but ...\" is used to ...",
             "options": [
                 "end the conversation",
-                "show that you understand the other person and then give a different opinion",
                 "agree completely with the speaker",
-                "change the subject"
+                "change the subject",
+                "show that you understand the other person and then give a different opinion"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "التعبير I get it, but ... معناه إني فاهمك، بس عندي رأي مختلف. (ص٢٢)"
         },
         {
@@ -4030,12 +4030,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which set of words is in the Target Vocabulary box of the lesson?",
             "options": [
-                "run, jump, swim, climb",
                 "balance, connect, digital habits, generation, smartphone, trends",
+                "run, jump, swim, climb",
                 "apple, banana, orange, grape",
                 "teacher, doctor, engineer, farmer"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "صندوق المفردات فيه: balance - connect - digital habits - generation - smartphone - trends وعبارات الاعتراض المؤدب. (ص٢٣)"
         },
         {
@@ -4047,12 +4047,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Target Vocabulary, \"digital habits\" refers to ...",
             "options": [
-                "the number of devices a school owns",
                 "the regular way a person uses digital devices and the internet",
+                "a type of computer game",
                 "the speed of an internet connection",
-                "a type of computer game"
+                "the number of devices a school owns"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "digital habits يعني عاداتك اليومية في استخدام الأجهزة الرقمية والإنترنت. (ص٢٢)"
         },
         {
@@ -4064,12 +4064,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Target Vocabulary, \"connect\" means ...",
             "options": [
-                "to join or link with someone",
+                "to write a long text",
                 "to disconnect the internet",
-                "to delete an account",
-                "to write a long text"
+                "to join or link with someone",
+                "to delete an account"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "connect معناها توصل أو تربط بشخص. (ص٢٢)"
         },
         {
@@ -4082,11 +4082,11 @@ export const bank: Bank = {
             "text": "Which vocabulary word means \"a group of people born around the same time\"?",
             "options": [
                 "trends",
-                "generation",
                 "balance",
-                "connect"
+                "connect",
+                "generation"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "generation يعني مجموعة ناس اتولدوا في نفس الفترة الزمنية. (ص٨)"
         },
         {
@@ -4098,12 +4098,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Student A supports his opinion by saying ...",
             "options": [
-                "It's how we cook at home",
                 "It's how we learn, chat, and have fun",
+                "It's how we cook at home",
                 "It's how we sleep and rest",
                 "It's how we travel abroad"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الطالب A قال: We're digital natives! It's how we learn, chat, and have fun. (ص٢٣)"
         },
         {
@@ -4115,12 +4115,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The role-play task asks you to read the conversation, then ...",
             "options": [
-                "translate it into Arabic",
                 "switch roles and create your own using the words in bold",
+                "memorise it without speaking",
                 "copy it three times",
-                "memorise it without speaking"
+                "translate it into Arabic"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "تعليمات الـRole-Play: اقرأ الحوار بوضوح واحترام، بعدين بدّل الأدوار واعمل حوارك باستخدام الكلمات الغامقة. (ص١٠)"
         },
         {
@@ -4132,12 +4132,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the lesson tip, a blog is ...",
             "options": [
-                "like an online journal or website where someone writes regularly about a topic",
+                "a short video on social media",
                 "a printed school magazine",
-                "a private letter to a friend",
-                "a short video on social media"
+                "like an online journal or website where someone writes regularly about a topic",
+                "a private letter to a friend"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الدرس بيقول إن المدونة blog زي مجلة أونلاين أو موقع حد بيكتب فيه بانتظام عن موضوع. (ص٢٤)"
         },
         {
@@ -4150,11 +4150,11 @@ export const bank: Bank = {
             "text": "A person who writes a blog is called a ...",
             "options": [
                 "translator",
-                "blogger",
                 "reporter",
-                "novelist"
+                "novelist",
+                "blogger"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "اللي بيكتب مدونة اسمه blogger. (ص٢٤)"
         },
         {
@@ -4166,12 +4166,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the tip, blogs often include ...",
             "options": [
-                "only advertisements",
                 "photos, links and even videos",
+                "only advertisements",
                 "only long paragraphs",
                 "only comments from readers"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المدونات كتير بتحتوي على صور ولينكات وحتى فيديوهات. (ص٢٤)"
         },
         {
@@ -4183,10 +4183,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the blog completion exercise, Gen Alpha are described as true ... because they grow up using technology.",
             "options": [
-                "digital habits",
-                "digital natives",
                 "screen times",
-                "bloggers"
+                "digital natives",
+                "bloggers",
+                "digital habits"
             ],
             "answer": 1,
             "explain": "نص المدونة بيقول إنهم true digital natives لأنهم اتربوا على التكنولوجيا من سن صغير. (ص٢٤)"
@@ -4200,12 +4200,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the blog exercise, Gen Alpha follow the latest ... like watching short videos.",
             "options": [
-                "trends",
+                "emojis",
                 "games",
-                "smartphones",
-                "emojis"
+                "trends",
+                "smartphones"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الجملة في المدونة: They follow the latest trends like watching short videos. (ص٢٤)"
         },
         {
@@ -4218,11 +4218,11 @@ export const bank: Bank = {
             "text": "In the blog exercise, Gen Alpha use ... to express their feelings.",
             "options": [
                 "videos",
-                "emojis",
                 "links",
-                "photos"
+                "photos",
+                "emojis"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "المدونة بتكمل: using emojis، لأنهم بيعبروا بيها عن مشاعرهم. (ص٢٣)"
         },
         {
@@ -4234,12 +4234,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the blog exercise, Gen Alpha play online ...",
             "options": [
-                "music",
                 "games",
+                "music",
                 "sports",
                 "cards"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المدونة بتقول إنهم بيلعبوا online games. (ص١٠٣)"
         },
         {
@@ -4251,10 +4251,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the blog exercise, Gen Alpha spend a lot of ... on their smartphones, tablets and computers.",
             "options": [
-                "homework",
-                "screen time",
                 "money",
-                "holidays"
+                "screen time",
+                "holidays",
+                "homework"
             ],
             "answer": 1,
             "explain": "المدونة بتكمل: They spend a lot of screen time on their smartphones, tablets and computers. (ص٢٣)"
@@ -4268,12 +4268,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the blog exercise, this digital life makes Gen Alpha ... with others and learn new things.",
             "options": [
-                "connect",
+                "travel",
                 "compete",
-                "argue",
-                "travel"
+                "connect",
+                "argue"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الجملة: This makes them connect with others and learn new things. (ص٢٤)"
         },
         {
@@ -4286,11 +4286,11 @@ export const bank: Bank = {
             "text": "In the blog exercise, many Gen Alpha kids have things ... with Generation Z.",
             "options": [
                 "in balance",
-                "in common",
                 "far apart",
-                "in order"
+                "in order",
+                "in common"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "المدونة بتكمل: have things in common with Generation Z، زي الاهتمام بالبيئة. (ص٢٤)"
         },
         {
@@ -4302,12 +4302,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The target language in the writing lesson says today's young generation is changing the way we ...",
             "options": [
-                "work and travel",
                 "live and communicate",
+                "work and travel",
                 "eat and sleep",
                 "read and write"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من جمل الدرس: Today's young generation is changing the way we live and communicate. (ص٢٤)"
         },
         {
@@ -4319,10 +4319,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The second target language sentence says Gen Alpha rarely spends a day without ...",
             "options": [
-                "going to school",
-                "using technology",
                 "meeting friends",
-                "eating sweets"
+                "using technology",
+                "eating sweets",
+                "going to school"
             ],
             "answer": 1,
             "explain": "الجملة التانية في الدرس: Gen Alpha rarely spends a day without using technology. (ص٢٤)"
@@ -4336,12 +4336,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The writing task at the end of the unit asks you to write a blog about ...",
             "options": [
-                "\"A Day in the Life of a Gen Alpha Teen\"",
+                "\"A Trip to the Museum\"",
                 "\"My Favourite Football Team\"",
-                "\"How to Repair a Computer\"",
-                "\"A Trip to the Museum\""
+                "\"A Day in the Life of a Gen Alpha Teen\"",
+                "\"How to Repair a Computer\""
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من صفحة التقييم الذاتي: I can write a blog about \\\"A Day in the Life of a Gen Alpha Teen\\\". (ص٢٤)"
         },
         {
@@ -4353,12 +4353,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the text, everything you do online leaves ...",
             "options": [
-                "a trace, like a footprint",
                 "a photo on your phone",
                 "a letter in the post",
-                "a message on paper"
+                "a message on paper",
+                "a trace, like a footprint"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتسيب أثر، زي بصمة أو footprint. (ص٢٨)"
         },
         {
@@ -4370,12 +4370,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why should you be careful about what you post online?",
             "options": [
-                "Because it is always private",
                 "Because it can be hard to remove later",
+                "Because it is always private",
                 "Because nobody can see it",
                 "Because it disappears in a minute"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيحذر إن اللي بتpostه ممكن يكون صعب تحذفه بعدين، فخلي بالك من الـdigital footprint. (ص٢٨)"
         },
         {
@@ -4387,10 +4387,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "A strong password should include ...",
             "options": [
-                "only numbers",
-                "letters, numbers and symbols",
                 "only your name",
-                "your birthday"
+                "letters, numbers and symbols",
+                "your birthday",
+                "only numbers"
             ],
             "answer": 1,
             "explain": "النص بيقول إن الباسورد القوي فيه حروف وأرقام ورموز. (ص٢٧)"
@@ -4404,12 +4404,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the text, you should NOT use ... as a password.",
             "options": [
-                "symbols",
-                "easy words like your name",
                 "a mix of numbers and letters",
-                "long phrases"
+                "symbols",
+                "long phrases",
+                "easy words like your name"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "النص بيقول ما تستخدمش كلمات سهلة زي اسمك كباسورد. (ص٢٧)"
         },
         {
@@ -4421,12 +4421,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What should you do with your passwords?",
             "options": [
-                "Change them every now and then and never share them",
                 "Write them on your desk",
                 "Share them with your friends",
-                "Use the same one for years"
+                "Use the same one for years",
+                "Change them every now and then and never share them"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص بينصح بتغيير الباسورد من وقت للتاني وعدم مشاركته مع أي حد. (ص٢٨)"
         },
         {
@@ -4438,12 +4438,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What can happen if you do not check the privacy settings of websites and apps?",
             "options": [
-                "You will lose your internet connection",
                 "Your data might be seen by people you do not know",
+                "You will lose your internet connection",
                 "Your phone will stop working",
                 "Your password will change itself"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إن المواقع والتطبيقات عندها إعدادات تتحكم مين يشوف معلوماتك، ولو مراجعتهاش ممكن ناس ما تعرفهاش تشوف بياناتك. (ص٢٨)"
         },
         {
@@ -4455,10 +4455,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which personal data should you avoid sharing online?",
             "options": [
-                "Your favourite football team",
-                "Your address and phone number",
                 "Your favourite colour",
-                "The name of your school subject"
+                "Your address and phone number",
+                "The name of your school subject",
+                "Your favourite football team"
             ],
             "answer": 1,
             "explain": "النص بيقول ما تشاركش بيانات شخصية زي العنوان ورقم التليفون. (ص٢٨)"
@@ -4472,12 +4472,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The word \"digital footprint\" in the passage refers to ...",
             "options": [
-                "a mark left by your shoe",
-                "the path or history of your activities online",
                 "a secret word used to log in",
-                "the state of being free from public attention"
+                "a mark left by your shoe",
+                "the state of being free from public attention",
+                "the path or history of your activities online"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "digital footprint معناها مسار أو تاريخ أنشطتك على الإنترنت. (ص٢٩)"
         },
         {
@@ -4489,12 +4489,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which word from the lesson means \"free from danger or risk\"?",
             "options": [
-                "secure",
                 "private",
                 "data",
-                "trace"
+                "trace",
+                "secure"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "كلمة secure معناها آمن، يعني بعيد عن الخطر. (ص٢٩)"
         },
         {
@@ -4506,12 +4506,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the passage, \"privacy\" is closest in meaning to ...",
             "options": [
-                "leaving a mark behind",
                 "being free from public attention",
+                "leaving a mark behind",
                 "being connected to everyone",
                 "storing data on a computer"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "كلمة privacy معناها إن حياتك بعيدة عن أنظار الناس. (ص٢٩)"
         },
         {
@@ -4523,10 +4523,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In \"A digital trail is created by people\", the sentence is in ...",
             "options": [
-                "the imperative",
-                "the passive voice",
                 "the active voice",
-                "the past continuous"
+                "the passive voice",
+                "the past continuous",
+                "the imperative"
             ],
             "answer": 1,
             "explain": "الجملة دي passive، لأن اللي بيعمل الفعل مش هو الفاعل، والفعل بصيغة is + past participle. (ص٣١)"
@@ -4540,12 +4540,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The structure of the present simple passive is ...",
             "options": [
+                "subject + am / is / are + verb + ing",
                 "object + modal + be + past participle",
                 "object + am / is / are + past participle",
-                "subject + verb + object",
-                "subject + am / is / are + verb + ing"
+                "subject + verb + object"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "قاعدة الـPresent Simple Passive: object + am/is/are + p.p. (ص٣١)"
         },
         {
@@ -4557,12 +4557,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "To form the passive with a modal verb such as \"should\", we use: modal + ...",
             "options": [
-                "be + past participle",
                 "am / is / are + past participle",
                 "been + past participle",
-                "being + past participle"
+                "being + past participle",
+                "be + past participle"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "قاعدة الـModal Passive: object + Modal + be + p.p. (ص٣٠)"
         },
         {
@@ -4574,12 +4574,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Change into the passive: \"People share photos online.\"",
             "options": [
-                "Photos were shared online by people are",
                 "Photos are shared online",
+                "Photos were shared online by people are",
                 "Photos shared online",
                 "Photos are sharing online"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المثال في الدرس: People share photos online → Photos are shared online. (ص٣١)"
         },
         {
@@ -4591,10 +4591,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Change into the passive: \"You should keep your passwords safe.\"",
             "options": [
-                "Your passwords are keep safe",
-                "Your passwords should be kept safe",
                 "Your passwords should kept safe",
-                "Your passwords should keeping safe"
+                "Your passwords should be kept safe",
+                "Your passwords should keeping safe",
+                "Your passwords are keep safe"
             ],
             "answer": 1,
             "explain": "في المودال باسيف بنستخدم modal + be + p.p.: Your passwords should be kept safe. (ص١٠٤)"
@@ -4608,12 +4608,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Change into the passive: \"People upload videos on social media.\"",
             "options": [
+                "Videos were uploaded by social media",
                 "Videos are uploading on social media",
                 "Videos are uploaded on social media",
-                "Videos upload on social media",
-                "Videos were uploaded by social media"
+                "Videos upload on social media"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب الدرس: People upload videos on social media → Videos are uploaded on social media. (ص٣١)"
         },
         {
@@ -4625,12 +4625,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Change into the passive: \"You should protect your privacy on the internet.\"",
             "options": [
-                "Your privacy should be protected on the internet",
                 "Your privacy should protected on the internet",
                 "Your privacy is protect on the internet",
-                "Your privacy should protecting on the internet"
+                "Your privacy should protecting on the internet",
+                "Your privacy should be protected on the internet"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "من تدريب الدرس: Your privacy should be protected on the internet. (ص٢٨)"
         },
         {
@@ -4642,12 +4642,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Change into the passive: \"Teachers explain the rules of behavior in the classroom.\"",
             "options": [
-                "The rules of behavior are explaining by teachers",
                 "The rules of behavior are explained by teachers in the classroom",
+                "The rules of behavior are explaining by teachers",
                 "The rules of behavior explain by teachers",
                 "The rules of behavior is explained by teachers"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الدرس: The rules of behavior are explained by teachers in the classroom. (ص٣١)"
         },
         {
@@ -4659,12 +4659,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When we change an active sentence into the passive, the object of the active sentence becomes ...",
             "options": [
-                "the modal verb",
                 "the subject of the passive sentence",
                 "the past participle",
-                "the adverb of time"
+                "the adverb of time",
+                "the modal verb"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "في المبني للمجهول بنبدأ بالمفعول، فالـobject في الجملة المبنية للمعلوم بيبقى subject في المبنية للمجهول. (ص٣٠)"
         },
         {
@@ -4676,12 +4676,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which of these sentences is in the active voice?",
             "options": [
+                "Photos are shared online.",
                 "A digital trail is created by people.",
                 "People create a digital trail.",
-                "The use of social media should be limited.",
-                "Photos are shared online."
+                "The use of social media should be limited."
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "People create a digital trail جملة مبنية للمعلوم (Active)، والدرج بيحولها لـ A digital trail is created by people. (ص٣١)"
         },
         {
@@ -4693,12 +4693,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When you post pictures, write comments or like videos on social media, you leave behind ...",
             "options": [
-                "clues about what you like, what you think and who you are",
                 "only your password",
                 "nothing that anyone can see",
-                "a copy of your school books"
+                "a copy of your school books",
+                "clues about what you like, what you think and who you are"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص بيقول إن البوست والتعليقات واللايكات بتسيب وراها clues عن اللي بتحبه وتفكيرك وشخصيتك. (ص٣٢)"
         },
         {
@@ -4710,12 +4710,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Active footprints happen when ...",
             "options": [
-                "you delete your account",
                 "you choose to share something online",
+                "you delete your account",
                 "websites collect information without your knowing",
                 "you turn off your phone"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الـActive footprints بتحصل لما انت تختار تشارك حاجة أونلاين بنفسك. (ص٣٢)"
         },
         {
@@ -4727,12 +4727,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Passive footprints happen ...",
             "options": [
-                "when you write a comment",
                 "without your knowing, like when websites collect information about what you look for",
                 "only when you post a photo",
-                "when you like a video"
+                "when you like a video",
+                "when you write a comment"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الـPassive footprints بتحصل من غير ما تعرف، زي لما المواقع تجمع معلومات عن اللي بتدور عليه. (ص٣٢)"
         },
         {
@@ -4744,12 +4744,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Everything you do online helps build ...",
             "options": [
+                "your phone battery",
                 "your school timetable",
                 "your online identity",
-                "your password",
-                "your phone battery"
+                "your password"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إن كل حاجة بتعملها أونلاين بتساعد تبني الـonline identity بتاعتك. (ص٣٢)"
         },
         {
@@ -4761,12 +4761,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the text, who might look at your posts and get an idea of who you are?",
             "options": [
-                "Friends, teachers or even future schools",
                 "Only strangers from other countries",
                 "Nobody at all",
-                "Only your parents"
+                "Only your parents",
+                "Friends, teachers or even future schools"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص بيقول إن صحابك ومدرسينك وحتى مدارس مستقبلية ممكن يبصوا على بوستاتك. (ص٣٢)"
         },
         {
@@ -4778,12 +4778,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why is it important to think before you share anything online?",
             "options": [
-                "Because posts cannot be traced",
                 "Because social media is forever, so a post can stay online",
+                "Because posts cannot be traced",
                 "Because posts disappear in one hour",
                 "Because only your friends can see them"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيأكد إن السوشيال ميديا fun بس كمان forever، فلازم تفكر قبل ما تشارك. (ص٣٢)"
         },
         {
@@ -4795,10 +4795,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, \"online identity\" means ...",
             "options": [
-                "to gather items over time",
-                "the way a person presents themselves on the internet",
                 "a small piece of information that helps you solve a problem",
-                "for all time; always"
+                "the way a person presents themselves on the internet",
+                "for all time; always",
+                "to gather items over time"
             ],
             "answer": 1,
             "explain": "من تدريب المفردات: online identity هي الطريقة اللي الشخص بيقدّم بيها نفسه على الإنترنت. (ص٣٢)"
@@ -4812,12 +4812,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, a \"clue\" is ...",
             "options": [
-                "the way a person presents themselves online",
-                "a small piece of information that helps you solve a problem",
                 "to gather items over time",
-                "for all time"
+                "the way a person presents themselves online",
+                "for all time",
+                "a small piece of information that helps you solve a problem"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "من تدريب المفردات: clue = معلومة صغيرة تساعدك تحل مشكلة. (ص٣٢)"
         },
         {
@@ -4829,12 +4829,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "As the fair day came closer, Amal faced many problems, such as the robot didn't talk and the wires ...",
             "options": [
-                "kept breaking",
                 "changed colours",
                 "kept warm",
-                "got shorter"
+                "got shorter",
+                "kept breaking"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "من أسئلة القصة: من مشاكل أمل إن الروبوت ما كانش بيتكلم والأسلاك كانت بتفضل تتقطع. (ص٣٥)"
         },
         {
@@ -4846,12 +4846,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When Amal felt like giving up, she remembered her parents' words and decided to ...",
             "options": [
-                "cry",
                 "persevere",
+                "cry",
                 "go home",
                 "hide"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "أمل افتكرت كلام والديها وقررت persevere، يعني تكمّل وما تستسلمش. (ص٣٥)"
         },
         {
@@ -4863,10 +4863,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Yara helped Amal by giving ideas, and she showed ... when Amal felt frustrated.",
             "options": [
-                "surprise",
-                "empathy",
                 "anger",
-                "confusion"
+                "empathy",
+                "confusion",
+                "surprise"
             ],
             "answer": 1,
             "explain": "يارا ساعدت أمل بالأفكار وأظهرت empathy لما أمل اتضايقت. (ص٣٥)"
@@ -4880,12 +4880,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Amal made sure she never copied others' work without ...",
             "options": [
+                "asking a question",
                 "thinking",
                 "permission",
-                "trying",
-                "asking a question"
+                "trying"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "أمل اتأكدت إنها ما تنسخش شغل حد من غير permission. (ص٣٥)"
         },
         {
@@ -4897,12 +4897,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Yara tell Amal to encourage her?",
             "options": [
-                "\"It's okay to make mistakes. You can do it.\"",
                 "\"You should stop and rest.\"",
                 "\"The robot will never work.\"",
-                "\"Ask your parents to fix it.\""
+                "\"Ask your parents to fix it.\"",
+                "\"It's okay to make mistakes. You can do it.\""
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "يارا قالت لأمل إن الغلط عادي وإنها تقدر تعملها. (ص٣٥)"
         },
         {
@@ -4914,12 +4914,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did Amal check her sources online?",
             "options": [
-                "She stopped using the internet",
                 "She made sure she was learning from safe, trustworthy places",
+                "She stopped using the internet",
                 "She copied the first website she found",
                 "She asked her friends to write the report"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "القصة بتقول إنها كانت بتتأكد إنها بتتعلم من أماكن آمنة وموثوقة. (ص٣٤)"
         },
         {
@@ -4931,10 +4931,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did the robot do on the night before the fair?",
             "options": [
-                "It started to fly",
-                "It blinked its eyes and said, \"Hello!\"",
                 "It broke into pieces",
-                "It refused to switch on"
+                "It blinked its eyes and said, \"Hello!\"",
+                "It refused to switch on",
+                "It started to fly"
             ],
             "answer": 1,
             "explain": "في آخر جزء من الفصل، الروبوت رمش بعينيه وقال Hello. (ص٣٤)"
@@ -4948,12 +4948,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Some children laughed behind Amal's back. What did she do about it?",
             "options": [
+                "She gave the robot to them",
                 "She laughed back at them",
                 "She felt like giving up at first, then decided to persevere",
-                "She left the school fair",
-                "She gave the robot to them"
+                "She left the school fair"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "ضحك الأطفال ورا ضهرها خلّاها تحس إنها عايزة تستسلم، بس بعدين قررت تكمّل. (ص٣٤)"
         },
         {
@@ -4965,12 +4965,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Choose the meaning of \"persevere\" as it is used in Chapter Two:",
             "options": [
-                "to keep trying and not give up",
                 "to stop working for a while",
                 "to ask someone else to help",
-                "to change your idea completely"
+                "to change your idea completely",
+                "to keep trying and not give up"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "persevere معناها إنك تفضل تحاول وما تستسلمش، وده عنوان الفصل التاني Never Stop Trying. (ص٣٣)"
         },
         {
@@ -4982,12 +4982,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The title of Chapter Two of the story is ...",
             "options": [
-                "Yara's Idea",
                 "Never Stop Trying",
+                "Yara's Idea",
                 "The Robot Speaks",
                 "A Day at the Fair"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "عنوان الفصل التاني من القصة هو Never Stop Trying. (ص٣٤)"
         },
         {
@@ -4999,10 +4999,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the conversation, Salma says that everything we do online leaves ...",
             "options": [
-                "a message in the inbox",
-                "a mark that can be traced",
                 "a photo on the screen",
-                "a paper copy"
+                "a mark that can be traced",
+                "a paper copy",
+                "a message in the inbox"
             ],
             "answer": 1,
             "explain": "سلمى بتقول إن كل حاجة بنعملها أونلاين بتسيب mark ويمكن تتعقّب. (ص٣٦)"
@@ -5016,12 +5016,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why does Hana try to stay secure online?",
             "options": [
-                "She never uses the internet",
-                "She uses strong passwords and does not share her personal data",
                 "She changes her phone every year",
-                "She shares her password with her friends"
+                "She never uses the internet",
+                "She shares her password with her friends",
+                "She uses strong passwords and does not share her personal data"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "هنا بتقول إنها بتحاول تفضل secure، وبتستخدم باسوردات قوية وما بتشاركش بياناتها الشخصية. (ص٣٦)"
         },
         {
@@ -5033,12 +5033,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to Salma, what does she check on a regular basis?",
             "options": [
-                "Her privacy settings",
                 "Her school marks",
                 "Her phone battery",
-                "Her email inbox"
+                "Her email inbox",
+                "Her privacy settings"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "سلمى بتقول إنها بتراجع الـprivacy settings بانتظام. (ص٣٦)"
         },
         {
@@ -5050,12 +5050,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What can happen if your privacy settings are not set properly?",
             "options": [
-                "Your password will become stronger",
                 "Your information can be seen and shared by others",
+                "Your password will become stronger",
                 "Your phone will turn off",
                 "Your posts will be deleted"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "سلمى: لو الإعدادات مش مظبوطة، معلوماتك ممكن تبان وتتشارك مع ناس تانية. (ص٣٦)"
         },
         {
@@ -5067,12 +5067,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Hana mentions that her cousin's account was hacked. Why did that happen?",
             "options": [
-                "She shared her photos with her family",
                 "Her passwords were too simple",
                 "She never used social media",
-                "She forgot her username"
+                "She forgot her username",
+                "She shared her photos with her family"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "هنا بتقول إن حساب ابنة خالتها اتهكّ لأن الباسوردات بتاعتها كانت سهلة جدًا. (ص٣٦)"
         },
         {
@@ -5084,12 +5084,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Salma make sure her apps have?",
             "options": [
+                "New names",
                 "More followers",
                 "The latest updates",
-                "Larger screens",
-                "New names"
+                "Larger screens"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "سلمى بتتأكد إن التطبيقات عندها أحدث التحديثات، لأن من غيرها الجهاز بيبقى في خطر. (ص٣٥)"
         },
         {
@@ -5101,12 +5101,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to Hana, what can old software be used for?",
             "options": [
-                "To steal your data",
                 "To clean your screen",
                 "To speed up your phone",
-                "To translate your posts"
+                "To translate your posts",
+                "To steal your data"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "هنا قرأت إن البرامج القديمة ممكن تُستخدم لسرقة بياناتك. (ص٣٦)"
         },
         {
@@ -5118,12 +5118,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which piece of advice does Hana repeat in the conversation?",
             "options": [
-                "Never post photos",
                 "Think before you post",
+                "Never post photos",
                 "Post as much as you can",
                 "Only post at night"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "هنا دايمًا بتقول: فكّر قبل ما تنشر. (ص٣٦)"
         },
         {
@@ -5135,12 +5135,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete Hana's sentence: \"Once it's online, it stays online ...\"",
             "options": [
-                "until you close the app",
                 "forever",
                 "for a day",
-                "for an hour"
+                "for an hour",
+                "until you close the app"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "هنا بتكمل: اللي بيوصل أونلاين بيفضل أونلاين للأبد. (ص٣٦)"
         },
         {
@@ -5152,12 +5152,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Conversation Tip, which expressions are used to give strong advice about online habits?",
             "options": [
+                "\"I forgot to ...\" and \"I didn't ...\"",
                 "\"I am happy to ...\" and \"I like ...\"",
                 "\"It's important to ...\" and \"We should ...\"",
-                "\"Maybe next time ...\" and \"Perhaps ...\"",
-                "\"I forgot to ...\" and \"I didn't ...\""
+                "\"Maybe next time ...\" and \"Perhaps ...\""
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "صندوق Conversation Tip بيقول إننا نستخدم \\\"It's important to ...\\\" و \\\"We should ...\\\" لتقديم نصيحة قوية. (ص٣٦)"
         },
         {
@@ -5169,12 +5169,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Conversation Tip example, the opinion is expressed as ...",
             "options": [
-                "\"I believe we should always check our privacy settings\"",
                 "\"I checked my privacy settings yesterday\"",
                 "\"Check your privacy settings now!\"",
-                "\"Privacy settings are not useful\""
+                "\"Privacy settings are not useful\"",
+                "\"I believe we should always check our privacy settings\""
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "المثال في نصيحة المحادثة: I believe we should always check our privacy settings. (ص٣٦)"
         },
         {
@@ -5203,10 +5203,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Student B think about having fun online?",
             "options": [
-                "Data online can never be traced",
-                "We can have fun, but we should all take care because our data can be traced",
                 "Having fun online is dangerous, so we should stop",
-                "Only children need to take care"
+                "We can have fun, but we should all take care because our data can be traced",
+                "Only children need to take care",
+                "Data online can never be traced"
             ],
             "answer": 1,
             "explain": "الطالب B بيوافق إننا نستمتع، بس بيضيف إن لازم كلنا ناخد بالنا لأن بياناتنا ممكن تتعقّب وتُستخدم. (ص١٠٩)"
@@ -5220,10 +5220,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Student A says he only uses a few simple passwords. What does Student B advise him to do?",
             "options": [
+                "Share them with a friend",
                 "Use the same password for years",
-                "Make them strong and always check his privacy settings",
                 "Write them on a piece of paper",
-                "Share them with a friend"
+                "Make them strong and always check his privacy settings"
             ],
             "answer": 2,
             "explain": "الطالب B بينصحه إنه يخلي الباسوردات قوية ويراجع الـprivacy settings على طول. (ص٦٧)"
@@ -5238,11 +5238,11 @@ export const bank: Bank = {
             "text": "In the Target Vocabulary dialogue, Rody says people can see his social media ... and what he posts.",
             "options": [
                 "password",
-                "account",
                 "privacy",
-                "trace"
+                "trace",
+                "account"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "رودي بيقول إن اللي بيبان عنه أونلاين هو الـaccount بتاعه على السوشيال ميديا واللي بينشره. (ص٣٦)"
         },
         {
@@ -5271,10 +5271,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Rody asks Mr. Aziz: \"You mean like trying to ... into my account?\"",
             "options": [
-                "collect",
-                "hack",
                 "trace",
-                "share"
+                "hack",
+                "share",
+                "collect"
             ],
             "answer": 1,
             "explain": "رودي بيسأل إذا كان المقصود إن حد يحاول يعمل hack على حسابه. (ص٣٧)"
@@ -5288,10 +5288,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Mr. Aziz says: \"... to use strong, special passwords and not share them with anyone.\"",
             "options": [
+                "It is easy",
                 "It is scary",
-                "It is important",
                 "I believe",
-                "It is easy"
+                "It is important"
             ],
             "answer": 2,
             "explain": "الأستاذ بيقول إنه مهم جدًا نستخدم باسوردات قوية ومميزة وما نشاركهاش مع حد. (ص٣٦)"
@@ -5339,10 +5339,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Mr. Aziz also says: \"Always check your account's ... settings.\"",
             "options": [
-                "writing",
-                "privacy",
                 "password",
-                "updates"
+                "privacy",
+                "updates",
+                "writing"
             ],
             "answer": 1,
             "explain": "الأستاذ بينصح رودي إنه يراجع الـprivacy settings بتاعة حسابه. (ص٣٦)"
@@ -5356,12 +5356,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Rody ends the dialogue with: \"..., we should think twice before posting or clicking anything online.\"",
             "options": [
+                "I collect",
                 "It is scary",
                 "I believe",
-                "It is important",
-                "I collect"
+                "It is important"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "رودي ختم الحوار بـ I believe we should think twice before posting or clicking anything online. (ص٣٧)"
         },
         {
@@ -5374,11 +5374,11 @@ export const bank: Bank = {
             "text": "According to Mr. Aziz, your online identity can shape ...",
             "options": [
                 "how fast your phone works",
-                "how others see you",
                 "how many passwords you have",
-                "how long you sleep"
+                "how long you sleep",
+                "how others see you"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الأستاذ بيقول إن هويتك الأونلاين بتأثر في نظرة الناس ليك، وممكن تسيب أثر دائم. (ص٣٧)"
         },
         {
@@ -5407,10 +5407,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is the main writing task in \"Digital Detectives\"?",
             "options": [
-                "To describe your school",
-                "To write 5-7 tips to protect your online privacy",
                 "To write a story about a detective",
-                "To send an email to a friend"
+                "To write 5-7 tips to protect your online privacy",
+                "To send an email to a friend",
+                "To describe your school"
             ],
             "answer": 1,
             "explain": "الـYour Task بيطلب إنك تكتب من ٥ لـ٧ نصائح لحماية الخصوصية أونلاين. (ص٣٨)"
@@ -5424,12 +5424,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The sentence \"Passwords should be changed often\" is an example of ...",
             "options": [
+                "the comparative",
                 "the imperative",
                 "the modal passive",
-                "the present continuous",
-                "the comparative"
+                "the present continuous"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من صندوق Target Language: Passwords should be changed often، ودي صيغة modal passive. (ص٣١)"
         },
         {
@@ -5475,10 +5475,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The first writing tip in the lesson is ...",
             "options": [
-                "use as many words as you can",
-                "know your purpose of writing",
                 "use long sentences",
-                "write without a plan"
+                "know your purpose of writing",
+                "write without a plan",
+                "use as many words as you can"
             ],
             "answer": 1,
             "explain": "أول نصيحة في Writing Tips هي إنك تعرف هدفك من الكتابة. (ص٣٨)"
@@ -5492,10 +5492,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the writing tips, before you write you should ...",
             "options": [
+                "read a story",
                 "ask a friend to write",
-                "plan",
                 "delete your first idea",
-                "read a story"
+                "plan"
             ],
             "answer": 2,
             "explain": "النصيحة التانية: خطط قبل ما تكتب. (ص٣٧)"
@@ -5543,10 +5543,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What should you check at the end of your writing, according to the tips?",
             "options": [
-                "The number of pages",
-                "Your grammar and spelling",
                 "Your handwriting size",
-                "The colour of the paper"
+                "Your grammar and spelling",
+                "The colour of the paper",
+                "The number of pages"
             ],
             "answer": 1,
             "explain": "آخر نصيحة: راجع القواعد والإملاء. (ص٣٧)"
@@ -5560,10 +5560,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the dangers and tips table, the example given for \"Sharing personal information\" is ...",
             "options": [
+                "\"Tell everyone your password\"",
                 "\"Post your photos every day\"",
-                "\"Full name, address or school shouldn't be shared online\"",
                 "\"Use the same password everywhere\"",
-                "\"Tell everyone your password\""
+                "\"Full name, address or school shouldn't be shared online\""
             ],
             "answer": 2,
             "explain": "الجدول بيحط مثال: الاسم الكامل والعنوان والمدرسة ما لازمش تتشارك أونلاين. (ص٢٨)"
@@ -5611,10 +5611,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "After writing the tips, the second part of your task is to ...",
             "options": [
-                "read your tips to your family only",
-                "present one tip from the list to the class and identify the best tip",
                 "translate the tips into Arabic",
-                "copy the list from a website"
+                "present one tip from the list to the class and identify the best tip",
+                "copy the list from a website",
+                "read your tips to your family only"
             ],
             "answer": 1,
             "explain": "الجزء التاني من الـYour Task: تقدّم نصيحة للفصل وتحدد أفضل نصيحة. (ص٣٨)"
@@ -5628,12 +5628,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the passage, Soha's new challenge this year was ...",
             "options": [
-                "Grammar lessons became very difficult",
+                "She had no English book",
                 "She could not find the classroom",
-                "Her teacher left the school",
-                "She had no English book"
+                "Grammar lessons became very difficult",
+                "Her teacher left the school"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "النص بيقول إن دروس القواعد بقت صعبة جدًا عليها السنة دي. (ص٤٢)"
         },
         {
@@ -5646,11 +5646,11 @@ export const bank: Bank = {
             "text": "Which part of English did Soha especially struggle with?",
             "options": [
                 "Listening to songs",
-                "The passive voice",
                 "Reading stories",
-                "Writing emails"
+                "Writing emails",
+                "The passive voice"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيقول إنها كانت بتتعب خصوصًا مع الـpassive voice. (ص٤٢)"
         },
         {
@@ -5662,12 +5662,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "After failing a quiz, Soha felt ...",
             "options": [
-                "Excited",
                 "Discouraged",
+                "Excited",
                 "Proud",
                 "Bored"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "بعد ما رسبت في كويز حسّت إنها discouraged (اتحطمت). (ص٤٢)"
         },
         {
@@ -5679,10 +5679,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The advice Soha's teacher gave her was to ...",
             "options": [
-                "Stop studying English and rest",
-                "Take it step by step, focus on one rule at a time and ask for help",
                 "Copy the answers from a friend",
-                "Change to another subject"
+                "Take it step by step, focus on one rule at a time and ask for help",
+                "Change to another subject",
+                "Stop studying English and rest"
             ],
             "answer": 1,
             "explain": "المدرسة نصحت صفا تمشي خطوة بخطوة وتركز على قاعدة واحدة وما تخافش تطلب مساعدة. (ص٤٢)"
@@ -5696,12 +5696,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which actions show that Soha was determined?",
             "options": [
-                "She watched videos, practised with a friend and made grammar posters",
+                "She asked her parents to do the work",
                 "She gave up on English",
-                "She stopped doing her homework",
-                "She asked her parents to do the work"
+                "She watched videos, practised with a friend and made grammar posters",
+                "She stopped doing her homework"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "صفا اتفرجت على فيديوهات واتدربت مع صاحبتها وعملت بوسترات للقواعد في أوضتها. (ص٤٢)"
         },
         {
@@ -5714,11 +5714,11 @@ export const bank: Bank = {
             "text": "How did Soha feel after she passed her next quiz?",
             "options": [
                 "Afraid of the next quiz",
-                "Proud of herself",
                 "Angry with her teacher",
-                "Sorry for her friend"
+                "Sorry for her friend",
+                "Proud of herself"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيقول إنها نجحت في الكويز اللي بعده وحسّت بالفخر. (ص٤٢)"
         },
         {
@@ -5730,12 +5730,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, which word means \"being brave when facing difficulties\"?",
             "options": [
-                "obstacle",
                 "courage",
+                "obstacle",
                 "challenge",
                 "determination"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب المفردات: courage = إنك تكون شجاع في مواجهة الصعاب. (ص٤٣)"
         },
         {
@@ -5747,10 +5747,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "A thing that blocks your path is called a/an ...",
             "options": [
-                "courage",
-                "obstacle",
                 "determination",
-                "challenge"
+                "obstacle",
+                "challenge",
+                "courage"
             ],
             "answer": 1,
             "explain": "من تدريب المفردات: obstacle = حاجة بتسد طريقك. (ص٤٣)"
@@ -5764,12 +5764,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which expression from the speaking box is used for suggesting a solution?",
             "options": [
-                "How about ...?",
+                "It's difficult to ...",
                 "The problem is ...",
-                "I have trouble with ...",
-                "It's difficult to ..."
+                "How about ...?",
+                "I have trouble with ..."
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "صندوق Suggesting Solutions فيه How about...? و Maybe we should... و I suggest... أما الباقي فلتعبيرات المشاكل. (ص٤٢)"
         },
         {
@@ -5782,11 +5782,11 @@ export const bank: Bank = {
             "text": "We use the Past Simple to talk about actions that ...",
             "options": [
                 "happen every day",
-                "started and finished in the past",
                 "were in progress at a specific moment",
-                "will happen later"
+                "will happen later",
+                "started and finished in the past"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "قاعدة الدرس: الـPast Simple للأحداث اللي بدأت وخلصت في الماضي. (ص٤٥)"
         },
         {
@@ -5798,12 +5798,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "We use the Past Continuous to describe ...",
             "options": [
-                "a habit in the present",
                 "an action that was in progress at a specific moment in the past",
+                "a habit in the present",
                 "an action that finished long ago",
                 "a plan for the future"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "قاعدة الدرس: الـPast Continuous لفعل كان شغّال في لحظة معينة في الماضي. (ص٤٥)"
         },
         {
@@ -5815,10 +5815,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Choose the correct forms: \"While I ... to school, I ... my friend.\"",
             "options": [
-                "walked / was seeing",
-                "was walking / saw",
                 "was walking / was seeing",
-                "walked / saw"
+                "was walking / saw",
+                "walked / saw",
+                "walked / was seeing"
             ],
             "answer": 1,
             "explain": "من تدريب الدرس: While I was walking to school, I saw my friend. (ص٤٥)"
@@ -5832,12 +5832,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Choose the correct forms: \"We ... dinner when the phone ...\"",
             "options": [
-                "were eating / rang",
+                "ate / rang",
                 "ate / was ringing",
-                "were eating / was ringing",
-                "ate / rang"
+                "were eating / rang",
+                "were eating / was ringing"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب الدرس: We were eating dinner when the phone rang. (ص٤٥)"
         },
         {
@@ -5850,11 +5850,11 @@ export const bank: Bank = {
             "text": "Choose the correct forms: \"My brother ... while I ... my homework.\"",
             "options": [
                 "was arriving / was doing",
-                "arrived / was doing",
                 "was arriving / did",
-                "arrived / did"
+                "arrived / did",
+                "arrived / was doing"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الدرس: My brother arrived while I was doing my homework. (ص٤٥)"
         },
         {
@@ -5866,12 +5866,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Choose the correct forms: \"It ... when we ... the house.\"",
             "options": [
-                "was raining / were leaving",
                 "was raining / left",
+                "was raining / were leaving",
                 "rained / was leaving",
                 "rained / left"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الدرس: It was raining when we left the house. (ص٤٥)"
         },
         {
@@ -5883,10 +5883,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with the correct tenses: \"I ... my arm while I ... my bike.\"",
             "options": [
-                "was breaking / rode",
-                "broke / was riding",
                 "broke / rode",
-                "was breaking / was riding"
+                "broke / was riding",
+                "was breaking / was riding",
+                "was breaking / rode"
             ],
             "answer": 1,
             "explain": "من تدريب الدرس: I broke my arm while I was riding my bike، الحدث اللي قطع الحدث المستمر بيبقى past simple. (ص٥٦)"
@@ -5900,12 +5900,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with the correct form of \"begin\": \"While I was walking to school, it ... to rain.\"",
             "options": [
-                "began",
+                "beginning",
                 "was beginning",
-                "begins",
-                "beginning"
+                "began",
+                "begins"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب الدرس: While I was walking to school, it began to rain، والفعل اللي قطع الحدث في الماضي بيجي past simple. (ص٤٥)"
         },
         {
@@ -5918,11 +5918,11 @@ export const bank: Bank = {
             "text": "Complete with the correct form of \"cook\": \"She ... dinner when the phone rang.\"",
             "options": [
                 "were cooking",
-                "was cooking",
                 "cooked",
-                "cooks"
+                "cooks",
+                "was cooking"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الدرس: She was cooking dinner when the phone rang، الحدث المستمر في الماضي بيبقى past continuous. (ص٤٥)"
         },
         {
@@ -5934,12 +5934,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with the correct form of \"have\": \"He was driving to work when he ... a flat tire.\"",
             "options": [
+                "was having",
                 "has",
                 "had",
-                "was having",
                 "having"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "من تدريب الدرس: He was driving to work when he had a flat tire. (ص٤٥)"
         },
         {
@@ -5951,10 +5951,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "A direct result of the traffic jams in Cairo is ...",
             "options": [
-                "Clean air",
-                "Pollution",
                 "Less travel",
-                "Empty streets"
+                "Pollution",
+                "Empty streets",
+                "Clean air"
             ],
             "answer": 1,
             "explain": "النص بيقول إن الزحمة بتسبب pollution وتخلي الهوا ملوّث. (ص٤٦)"
@@ -5968,12 +5968,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which of the bridges mentioned in the text was built to help traffic move faster?",
             "options": [
-                "Tahya Misr Bridge",
+                "Freedom Bridge",
                 "Nile River Bridge",
-                "Peace Bridge",
-                "Freedom Bridge"
+                "Tahya Misr Bridge",
+                "Peace Bridge"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "النص بيذكر Tahya Misr Bridge و6th of October Bridge كحلول للزحمة. (ص٤٦)"
         },
         {
@@ -5986,11 +5986,11 @@ export const bank: Bank = {
             "text": "What public transport projects are being built in Egypt now?",
             "options": [
                 "Highway cameras",
-                "An electric train and a monorail",
                 "New airports",
-                "More taxis"
+                "More taxis",
+                "An electric train and a monorail"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيقول إن مصر بتبني electric train وmonorail عشان تدّي الناس طرق تنقّل أكتر. (ص٤٦)"
         },
         {
@@ -6002,12 +6002,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Egypt is planning more roads, bridges and train lines so that Cairo will be ...",
             "options": [
-                "quieter and smaller",
                 "cleaner and easier to move around",
+                "quieter and smaller",
                 "busier and more crowded",
                 "faster but more polluted"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الهدف إن القاهرة تبقى أنضف وأسهل في التنقل، يعني travel easier and cleaner. (ص٤٦)"
         },
         {
@@ -6019,12 +6019,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How do traffic jams affect people, according to the text?",
             "options": [
-                "They make people happier",
                 "They make people feel stressed and tired from waiting",
+                "They make the air cleaner",
                 "They help people sleep more",
-                "They make the air cleaner"
+                "They make people happier"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "النص بيقول إن الزحمة بتخلي الناس تحس بالتوتر والتعب من الانتظار. (ص٤٦)"
         },
         {
@@ -6036,12 +6036,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "A road that passes over another road on a bridge is called a ...",
             "options": [
-                "flyover",
+                "traffic jam",
                 "tunnel",
-                "monorail",
-                "traffic jam"
+                "flyover",
+                "monorail"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب المفردات: flyover = طريق بيعدّي فوق طريق تاني على كوبري. (ص٤٧)"
         },
         {
@@ -6054,11 +6054,11 @@ export const bank: Bank = {
             "text": "To travel under the ground or through a mountain, cars use a ...",
             "options": [
                 "highway",
-                "tunnel",
                 "flyover",
-                "monorail"
+                "monorail",
+                "tunnel"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: tunnel = نفق تحت الأرض أو في الجبل. (ص٤٧)"
         },
         {
@@ -6070,12 +6070,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which kind of train runs on a single rail, usually above the ground?",
             "options": [
-                "A taxi",
                 "A monorail",
+                "A taxi",
                 "A metro",
                 "A flyover"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب المفردات: monorail = قطار بيمشي على قضيب واحد وغالبًا فوق الأرض. (ص٤٧)"
         },
         {
@@ -6087,10 +6087,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete: \"I was late for school because we got stuck in a ...\"",
             "options": [
-                "tunnel",
-                "traffic jam",
                 "flyover",
-                "monorail"
+                "traffic jam",
+                "monorail",
+                "tunnel"
             ],
             "answer": 1,
             "explain": "من تدريب المفردات: got stuck in a traffic jam، يعني اتزنقنا في الزحمة. (ص٤٧)"
@@ -6104,12 +6104,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "On the day of the fair, when Amal presented her robot, the robot ...",
             "options": [
-                "spoke",
+                "fell over",
                 "sang a song",
-                "made a noise",
-                "fell over"
+                "spoke",
+                "made a noise"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من أسئلة القصة: الروبوت اتكلم وقال Be yourself. Never give up! (ص٤٨)"
         },
         {
@@ -6122,11 +6122,11 @@ export const bank: Bank = {
             "text": "The children who once laughed at Amal now ... her hard work and creativity.",
             "options": [
                 "criticized",
-                "admired",
                 "ignored",
-                "questioned"
+                "questioned",
+                "admired"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الأطفال اللي كانوا بيضحكوا عليها بقوا admired مجهودها وإبداعها. (ص٤٩)"
         },
         {
@@ -6138,12 +6138,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the teacher, Amal showed both determination and ...",
             "options": [
-                "sadness",
                 "honesty",
+                "sadness",
                 "a bad attitude",
                 "great humor"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المدرسة قالت لأمل إنها أظهرت determination و honesty. (ص٤٨)"
         },
         {
@@ -6155,10 +6155,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Amal felt proud because she had expressed herself honestly, used digital tools responsibly and showed ... to others.",
             "options": [
-                "anger",
-                "empathy",
                 "indifference",
-                "fear"
+                "empathy",
+                "fear",
+                "anger"
             ],
             "answer": 1,
             "explain": "أمل حسّت بالفخر لأنها عبّرت عن نفسها بصدق واستخدمت الأدوات الرقمية بمسؤولية وأظهرت empathy للناس. (ص٤٩)"
@@ -6172,12 +6172,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "At the fair, the robot's words to the audience were ...",
             "options": [
-                "\"Be yourself. Never give up!\"",
+                "\"Goodbye, everyone!\"",
                 "\"Buy my robot now!\"",
-                "\"I am the best robot.\"",
-                "\"Goodbye, everyone!\""
+                "\"Be yourself. Never give up!\"",
+                "\"I am the best robot.\""
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الروبوت قال: Be yourself. Never give up! (ص٤٨)"
         },
         {
@@ -6190,11 +6190,11 @@ export const bank: Bank = {
             "text": "Amal's pride at the end of the fair came from ...",
             "options": [
                 "the new robot her teacher bought",
-                "expressing herself honestly and using digital tools responsibly, not winning a prize",
                 "winning the first prize at the fair",
-                "the children who laughed at her"
+                "the children who laughed at her",
+                "expressing herself honestly and using digital tools responsibly, not winning a prize"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "القصة بتقول إنها ما افتخرتش بجائزة، لكن لأنها عبّرت عن نفسها بصدق واستخدمت أدواتها الرقمية بمسؤولية. (ص٤٨)"
         },
         {
@@ -6206,12 +6206,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The teacher said Amal worked hard without giving up and stayed true to ...",
             "options": [
+                "her teacher",
                 "the other children",
                 "who she is",
-                "her teacher",
                 "her prize"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "المدرسة قالت إن أمل اشتغلت بجد من غير ما تستسلم وفضلت أمينة على نفسها. (ص٤٨)"
         },
         {
@@ -6223,12 +6223,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "From that day on, Amal ... others to follow their dreams.",
             "options": [
-                "ordered",
                 "inspired",
+                "forced",
                 "asked",
-                "forced"
+                "ordered"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "من يومها أمل ألهمت غيرها إنهم يتبعوا أحلامهم ويعبّروا عن نفسهم ويساعدوا بعض. (ص٤٧)"
         },
         {
@@ -6240,12 +6240,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, which word means \"coming up with new and original ideas\"?",
             "options": [
-                "creativity",
+                "display",
                 "determination",
-                "honesty",
-                "display"
+                "creativity",
+                "honesty"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب المفردات: creativity = إنك تجيب أفكار جديدة وأصلية. (ص٤٩)"
         },
         {
@@ -6258,11 +6258,11 @@ export const bank: Bank = {
             "text": "Which word means \"to be a role model for others in doing good things\"?",
             "options": [
                 "express",
-                "inspire",
                 "display",
-                "admire"
+                "admire",
+                "inspire"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: inspire = تكون قدوة للناس في عمل الخير. (ص٤٩)"
         },
         {
@@ -6274,12 +6274,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Hany do at school that made him happy?",
             "options": [
-                "He got a new phone",
                 "He gave a short speech to his class about facing problems",
+                "He got a new phone",
                 "He won a football match",
                 "He travelled with his family"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "هاني قال إنه قدّم كلمة قصيرة لفصله عن مواجهة المشاكل وإنه مبسوط إنه عملها. (ص٥٠)"
         },
         {
@@ -6291,12 +6291,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did Hany feel at the beginning of his speech?",
             "options": [
-                "Very bored",
                 "Very nervous",
+                "Very sleepy",
                 "Very angry",
-                "Very sleepy"
+                "Very bored"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "هاني قال إنه كان متوتر جدًا في الأول. (ص٤٩)"
         },
         {
@@ -6308,12 +6308,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Hany's discouragement during the speech was caused by ...",
             "options": [
-                "Because he made a mistake while he was speaking",
+                "Because he forgot his name",
                 "Because nobody listened to him",
-                "Because the class laughed at him",
-                "Because he forgot his name"
+                "Because he made a mistake while he was speaking",
+                "Because the class laughed at him"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "هاني حسّ إنه اتحطم لأنه غلط وهو بيتكلم. (ص٥٠)"
         },
         {
@@ -6326,11 +6326,11 @@ export const bank: Bank = {
             "text": "How did Hany keep going during his speech?",
             "options": [
                 "He read from a paper",
-                "He told himself to stay calm and was sure he could do it",
                 "He left the classroom",
-                "He asked Samy to finish the speech"
+                "He asked Samy to finish the speech",
+                "He told himself to stay calm and was sure he could do it"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "هاني قال لنفسه يفضل هادي وكان متأكد إنه يقدر يعملها. (ص٥٠)"
         },
         {
@@ -6342,12 +6342,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Hany was asked a question he could not answer with certainty. How did he deal with it?",
             "options": [
+                "He guessed an answer",
                 "He changed the subject",
                 "He said honestly that he was not sure and would do more research",
-                "He guessed an answer",
                 "He said he did not hear the question"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "هاني قال بصراحة إنه مش متأكد من الإجابة وإنه هيعمل بحث أكتر. (ص٥٠)"
         },
         {
@@ -6359,12 +6359,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Samy think about Hany's answer to the difficult question?",
             "options": [
-                "That it was a silly answer",
                 "That it was very brave and took a lot of courage",
+                "That the teacher would be angry",
                 "That he should have guessed",
-                "That the teacher would be angry"
+                "That it was a silly answer"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "سامي قال إن ده شجاع جدًا وإنه محتاج courage عشان تقول كده. (ص٤٩)"
         },
         {
@@ -6376,12 +6376,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete Hany's words: \"Sometimes, an obstacle can surprise you, but with honesty and determination, you can ...\"",
             "options": [
-                "get through it",
+                "hide from it",
                 "give it up",
-                "forget about it",
-                "hide from it"
+                "get through it",
+                "forget about it"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "هاني ختم: بالصدق والإصرار تقدر تعدّي المشكلة (get through it). (ص٥٠)"
         },
         {
@@ -6394,11 +6394,11 @@ export const bank: Bank = {
             "text": "Samy agrees with Hany that facing challenges helps us ...",
             "options": [
                 "travel",
-                "grow",
                 "rest",
-                "sleep"
+                "sleep",
+                "grow"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "سامي وافق: مواجهة التحديات بتساعدنا نكبر ونتطور. (ص٥٠)"
         },
         {
@@ -6410,12 +6410,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the Conversation Tip, connectors like because, so and although are used to ...",
             "options": [
+                "make sentences longer",
                 "ask questions",
                 "explain ideas clearly",
-                "make sentences longer",
                 "change the subject"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "نصيحة المحادثة: استخدم because و so و although عشان توضّح أفكارك بوضوح. (ص٧٠)"
         },
         {
@@ -6427,10 +6427,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Conversation Tip example, the connector that gives a reason is ...",
             "options": [
-                "although",
-                "because",
                 "so",
-                "then"
+                "because",
+                "then",
+                "although"
             ],
             "answer": 1,
             "explain": "المثال: I felt discouraged because I made a mistake، وكلمة because بتوضح السبب. (ص٤٩)"
@@ -6444,12 +6444,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why did Samy say that Hany looked really happy that day?",
             "options": [
-                "Because Hany was glad he had faced the challenge of giving a speech",
+                "Because Hany won a competition",
                 "Because Hany had a new book",
-                "Because Hany did not go to school",
-                "Because Hany won a competition"
+                "Because Hany was glad he had faced the challenge of giving a speech",
+                "Because Hany did not go to school"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "سامي لاحظ إن هاني مبسوط، وهاني فسّر ده إنه كان مبسوط إنه قدّم الكلمة رغم إنها كانت تحدي كبير. (ص٥٠)"
         },
         {
@@ -6462,11 +6462,11 @@ export const bank: Bank = {
             "text": "In the Role-Play, Student A's big challenge happened ...",
             "options": [
                 "at a football match",
-                "during the end of year school party",
                 "during a maths exam",
-                "in the school library"
+                "in the school library",
+                "during the end of year school party"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الطالب A بيقول إنه واجه تحدي كبير الأسبوع اللي فات في حفلة آخر السنة. (ص٥١)"
         },
         {
@@ -6478,12 +6478,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Student A forget during the school party?",
             "options": [
-                "His books",
                 "What to say",
+                "His books",
                 "His friend's name",
                 "The way to school"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الطالب A قال بصراحة إنه نسي يقول إيه. (ص٥١)"
         },
         {
@@ -6495,12 +6495,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Even though he forgot what to say, Student A was determined to ...",
             "options": [
-                "leave the party",
                 "keep going",
+                "stop speaking for ever",
                 "ask for a new part",
-                "stop speaking for ever"
+                "leave the party"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "الطالب A كان مصمم يكمّل رغم إنه نسي. (ص٢٢)"
         },
         {
@@ -6512,12 +6512,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Student B says it takes courage to ...",
             "options": [
-                "stay calm like that",
+                "speak very fast",
                 "forget your part",
-                "leave the party",
-                "speak very fast"
+                "stay calm like that",
+                "leave the party"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الطالب B قال إنه محتاج شجاعة إنك تفضل هادي بالشكل ده. (ص٥١)"
         },
         {
@@ -6530,11 +6530,11 @@ export const bank: Bank = {
             "text": "Student A says: \"I didn't expect that to happen because ...\"",
             "options": [
                 "his teacher was absent",
-                "he knew his part very well",
                 "he never practised",
-                "the party was cancelled"
+                "the party was cancelled",
+                "he knew his part very well"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الطالب A قال إنه ما كانش متوقع ده يحصل لأنه كان عارف دوره كويس جدًا. (ص٥١)"
         },
         {
@@ -6546,12 +6546,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "With determination, Student A was able to finish his part even though ...",
             "options": [
+                "the party ended early",
                 "nobody was listening",
                 "there were many obstacles",
-                "the party ended early",
                 "he lost his notes"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "بالإصرار قدر يخلص دوره رغم إن فيه عقبات كتير. (ص٥١)"
         },
         {
@@ -6563,10 +6563,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the Real Talk Tip, which phrases make a personal story feel real?",
             "options": [
-                "\"In my opinion ...\" and \"Furthermore ...\"",
-                "\"To be honest ...\" and \"I didn't expect that, but ...\"",
                 "\"First ...\" and \"Finally ...\"",
-                "\"However ...\" and \"Therefore ...\""
+                "\"To be honest ...\" and \"I didn't expect that, but ...\"",
+                "\"However ...\" and \"Therefore ...\"",
+                "\"In my opinion ...\" and \"Furthermore ...\""
             ],
             "answer": 1,
             "explain": "نصيحة Real Talk بتقول استخدم تعبيرات زي To be honest و I didn't expect that, but عشان قصتك تبان حقيقية. (ص٥١)"
@@ -6580,12 +6580,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Target Vocabulary dialogue, Fatma begins with: \"... , Dad. I have to stand in front of the whole class tomorrow.\"",
             "options": [
-                "To be honest",
+                "I don't expect that",
                 "Really",
-                "I agree",
-                "I don't expect that"
+                "To be honest",
+                "I agree"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "فاتن بدأت بـ To be honest، يعني بصراحة يا بابا. (ص٥١)"
         },
         {
@@ -6598,11 +6598,11 @@ export const bank: Bank = {
             "text": "Mr. Shaker answers Fatma's worry with: \"...? Just take a deep breath and try to relax.\"",
             "options": [
                 "I don't expect that",
-                "Really",
                 "To be honest",
-                "I agree"
+                "I agree",
+                "Really"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الأب رد بـ Really? يعني بجد؟ وبعدها نصحها تاخد نفس عميق وتهدى. (ص٥١)"
         },
         {
@@ -6614,12 +6614,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When Fatma asks what happens if she makes a mistake, Mr. Shaker says: \"... . But anyway, the important thing is not to be scared.\"",
             "options": [
-                "Really",
                 "I don't expect that",
+                "Really",
                 "To be honest",
                 "I agree"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الأب قال I don't expect that، وبعدها أكد إن المهم إنها ما تخافش. (ص٥١)"
         },
         {
@@ -6631,10 +6631,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Fatma ends the dialogue with: \"... , that's not easy. But I'm proud of how you're handling everything.\"",
             "options": [
-                "Really",
-                "I agree",
                 "To be honest",
-                "I don't expect that"
+                "I agree",
+                "I don't expect that",
+                "Really"
             ],
             "answer": 1,
             "explain": "فاتن وافقت بكلمة I agree إن الموضوع مش سهل. (ص٥١)"
@@ -6648,12 +6648,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why is Fatma upset at the beginning of the dialogue?",
             "options": [
-                "She has to stand in front of the whole class tomorrow and she is nervous",
+                "She forgot her homework",
                 "She lost her science project",
-                "She had a fight with her friend",
-                "She forgot her homework"
+                "She has to stand in front of the whole class tomorrow and she is nervous",
+                "She had a fight with her friend"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "فاتن قالت إنها مضطرة تقف قدام الفصل كله بكرة وإنها متوترة جدًا. (ص٥١)"
         },
         {
@@ -6666,11 +6666,11 @@ export const bank: Bank = {
             "text": "Mr. Shaker advises Fatma to ...",
             "options": [
                 "ask a friend to present instead",
-                "take a deep breath, relax and not be scared",
                 "cancel her presentation",
-                "study all night"
+                "study all night",
+                "take a deep breath, relax and not be scared"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "نصيحة الأب: تاخد نفس عميق وتحاول تهدى، والمهم إنها ما تخافش. (ص٥١)"
         },
         {
@@ -6699,10 +6699,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which sentence is the concluding sentence of the model paragraph?",
             "options": [
-                "\"Even when it feels hard, not giving up makes us braver.\"",
-                "\"In the end, facing challenges makes us better prepared for the future.\"",
                 "\"Facing challenges helps us grow stronger and more confident.\"",
-                "\"When we deal with problems, we learn new skills.\""
+                "\"In the end, facing challenges makes us better prepared for the future.\"",
+                "\"When we deal with problems, we learn new skills.\"",
+                "\"Even when it feels hard, not giving up makes us braver.\""
             ],
             "answer": 1,
             "explain": "الجملة الأخيرة بتلخص الفكرة، فهي الـconcluding sentence. (ص٥٢)"
@@ -6716,12 +6716,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the writing tip, how many supporting sentences should a paragraph have?",
             "options": [
+                "None",
                 "At least ten",
                 "Two to four",
-                "Exactly one",
-                "None"
+                "Exactly one"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "نصيحة الكتابة بتقول ضيف ٢ إلى ٤ جمل داعمة بمعلومات وتفاصيل وأمثلة. (ص٥٢)"
         },
         {
@@ -6767,10 +6767,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which linking words does the writing tip suggest for supporting sentences?",
             "options": [
-                "and, but and or",
-                "because, for example, then and also",
                 "however, therefore and moreover",
-                "firstly and lastly only"
+                "because, for example, then and also",
+                "firstly and lastly only",
+                "and, but and or"
             ],
             "answer": 1,
             "explain": "نصيحة الكتابة بتقترح روابط زي because و for example و then و also. (ص٥٢)"
@@ -6784,12 +6784,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Your writing task is to write a paragraph of 90-100 words about ...",
             "options": [
+                "\"My school day\"",
                 "\"A trip to Alexandria\"",
                 "\"A challenge you faced and overcame\"",
-                "\"My favourite hobby\"",
-                "\"My school day\""
+                "\"My favourite hobby\""
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الـYour Task بيطلب فقرة من ٩٠ لـ١٠٠ كلمة عن تحدي واجهته وتغلبت عليه. (ص٥٢)"
         },
         {
@@ -6835,10 +6835,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The sentence \"Basma was watching TV at 6 yesterday\" is an example of ...",
             "options": [
-                "the imperative",
-                "the past continuous",
                 "the past simple",
-                "the present simple"
+                "the past continuous",
+                "the present simple",
+                "the imperative"
             ],
             "answer": 1,
             "explain": "Basma was watching TV at 6 yesterday بتوصف حدث كان مستمر في وقت معين في الماضي، يعني past continuous. (ص٤٥)"
@@ -6852,12 +6852,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In \"While they were playing online games, the lights went out\", the past continuous verb is ...",
             "options": [
+                "the lights",
                 "playing online",
                 "were playing",
-                "went out",
-                "the lights"
+                "went out"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الحدث المستمر هو were playing، أما went out فهو الحدث اللي قطعه في الماضي البسيط. (ص٥٢)"
         },
         {
@@ -6870,11 +6870,11 @@ export const bank: Bank = {
             "text": "One of the Extra Tips for writing a paragraph is to stick to ...",
             "options": [
                 "as many ideas as possible",
-                "one main idea in each paragraph",
                 "long, complicated sentences",
-                "the same word in every sentence"
+                "the same word in every sentence",
+                "one main idea in each paragraph"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من النصائح الإضافية: التزم بفكرة رئيسية واحدة في كل فقرة. (ص٥٢)"
         },
         {
@@ -6903,12 +6903,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "An artwork is anything an artist makes to ...",
             "options": [
-                "express their ideas and emotions",
-                "sell to a museum",
                 "copy from a book",
-                "decorate a classroom"
+                "express their ideas and emotions",
+                "decorate a classroom",
+                "sell to a museum"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "النص بيقول إن العمل الفني أي حاجة الفنان بيعملها عشان يعبّر عن أفكاره ومشاعره. (ص٥٩)"
         },
         {
@@ -6920,12 +6920,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which of the following best describes the main goal of an artwork?",
             "options": [
+                "To follow artistic traditions and styles",
                 "To copy other famous artists' works",
                 "To express personal thoughts and feelings",
-                "To match the colours in a room",
-                "To follow artistic traditions and styles"
+                "To match the colours in a room"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من أسئلة النص: الهدف الأساسي للعمل الفني إنه يعبّر عن أفكار ومشاعر صاحبه. (ص٥٩)"
         },
         {
@@ -6939,10 +6939,10 @@ export const bank: Bank = {
             "options": [
                 "Instructions on how to make artwork",
                 "A hidden story or emotional meaning",
-                "A copy of the artist's previous work",
-                "A historical fact or date"
+                "A historical fact or date",
+                "A copy of the artist's previous work"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النص بيقول إن كل عمل فني فيه رسالة خاصة، زي قصة مخفية أو إحساس قوي. (ص٥٩)"
         },
         {
@@ -6954,12 +6954,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Creativity matters outside art because it helps us ...",
             "options": [
+                "follow old artistic traditions only",
                 "copy the work of famous artists",
                 "solve problems, think in new and original ways and express ourselves",
-                "buy expensive materials for galleries",
-                "follow old artistic traditions only"
+                "buy expensive materials for galleries"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "النص بيقول إن الإبداع بيساعدنا نحل مشاكل ونفكر بطرق جديدة ونعبّر عن نفسنا، وده بيخليه مهارة حياتية مهمة. (ص٥٩)"
         },
         {
@@ -6971,12 +6971,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What can you discover when you look closely at a piece of art?",
             "options": [
-                "What the artist wants to tell us",
-                "The price of the artwork",
                 "The name of the museum guard",
-                "The artist's phone number"
+                "What the artist wants to tell us",
+                "The artist's phone number",
+                "The price of the artwork"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "النص بيقول إنك لو بصّيت قريب هتكتشف اللي الفنان عايز يقوله. (ص٥٩)"
         },
         {
@@ -6988,12 +6988,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, an \"artwork\" is ...",
             "options": [
+                "the first copy of its kind",
                 "worth a lot of money",
                 "a piece of creative work",
-                "objects made by shaping stone or wood",
-                "the first copy of its kind"
+                "objects made by shaping stone or wood"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب المفردات: artwork = عمل إبداعي/قطعة فنية. (ص٦٠)"
         },
         {
@@ -7007,10 +7007,10 @@ export const bank: Bank = {
             "options": [
                 "galleries",
                 "sculptures",
-                "artworks",
-                "materials"
+                "materials",
+                "artworks"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "من تدريب المفردات: sculpture = حاجة معمولة من تشكيل مواد زي الحجر والخشب. (ص٦٠)"
         },
         {
@@ -7022,12 +7022,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, which word means \"worth a lot of money\"?",
             "options": [
-                "original",
                 "valuable",
+                "original",
                 "special",
                 "amazing"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب المفردات: valuable = ليه قيمة كبيرة/غالي. (ص٦٠)"
         },
         {
@@ -7039,12 +7039,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with a word from the box: \"We went to the art ... to see the new paintings.\"",
             "options": [
-                "gallery",
-                "materials",
                 "imagination",
-                "amazing"
+                "gallery",
+                "amazing",
+                "materials"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "من تدريب المفردات: بنروح الـgallery (صالة العرض) عشان نشوف اللوحات الجديدة. (ص٦٠)"
         },
         {
@@ -7056,12 +7056,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which connector is used to show a cause?",
             "options": [
+                "but",
                 "although",
                 "because",
-                "so",
-                "but"
+                "so"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من صندوق Tip: السبب (Cause) بيتبني بكلمة because. (ص٦١)"
         },
         {
@@ -7075,10 +7075,10 @@ export const bank: Bank = {
             "options": [
                 "a contrast",
                 "a result",
-                "a cause",
-                "an example"
+                "an example",
+                "a cause"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "صندوق Tip بيقول إن so بتوضح النتيجة: اجتهدت فالنتيجة إن مهاراتي اتحسنت. (ص٦٢)"
         },
         {
@@ -7090,12 +7090,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which connectors are used to show contrast?",
             "options": [
-                "because and so",
                 "although and but",
+                "because and so",
                 "so and although",
                 "because and but"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من صندوق Tip: التناقض (Contrast) بيتبني بـ although / but. (ص٦٢)"
         },
         {
@@ -7107,12 +7107,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which connector fits the gap? \"She got high marks ... the exam was difficult.\"",
             "options": [
-                "although",
-                "so",
                 "because",
-                "or"
+                "although",
+                "or",
+                "so"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "من تدريب الدرس: She got high marks although the exam was difficult، الامتحان كان صعب ورغم كده جابت درجات عالية. (ص٦٢)"
         },
         {
@@ -7124,12 +7124,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which connector fits the gap? \"Omar didn't study, ... he failed the test.\"",
             "options": [
+                "but",
                 "or",
                 "so",
-                "although",
-                "but"
+                "although"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب الدرس: Omar didn't study, so he failed the test، النتيجة ظهرت بـ so. (ص٦٢)"
         },
         {
@@ -7142,11 +7142,11 @@ export const bank: Bank = {
             "text": "Join the two ideas with \"but\": \"They were nervous. They behaved quietly.\"",
             "options": [
                 "But they were nervous they behaved quietly",
-                "They were nervous, but they behaved quietly",
                 "They were nervous, but they behaved quietly although",
-                "They were nervous but although quiet"
+                "They were nervous but although quiet",
+                "They were nervous, but they behaved quietly"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الدرس: They were nervous, but they behaved quietly. (ص٦٢)"
         },
         {
@@ -7158,12 +7158,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Join the two ideas with \"so\": \"I was hungry. I made a sandwich.\"",
             "options": [
-                "I was hungry so made a sandwich",
                 "I was hungry, so I made a sandwich",
+                "I was hungry so made a sandwich",
                 "So I was hungry, I made a sandwich",
                 "I was hungry, so I making a sandwich"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الدرس: I was hungry, so I made a sandwich. (ص٦٢)"
         },
         {
@@ -7175,12 +7175,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Join the two ideas with \"Although\": \"Basem felt sick. He went to school.\"",
             "options": [
-                "Although Basem felt sick, he went to school",
-                "Basem felt sick although he went to school",
                 "Although Basem felt sick he went to school although",
-                "Basem although felt sick, he went to school"
+                "Although Basem felt sick, he went to school",
+                "Basem although felt sick, he went to school",
+                "Basem felt sick although he went to school"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "من تدريب الدرس: Although Basem felt sick, he went to school. (ص٦٢)"
         },
         {
@@ -7192,12 +7192,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Join the two ideas with \"because\": \"Rodayna stayed home. She was unwell.\"",
             "options": [
+                "Because Rodayna stayed home, she was unwell",
                 "Rodayna stayed home, because of she was unwell",
                 "Rodayna stayed home because she was unwell",
-                "Rodayna stayed home because unwell she was",
-                "Because Rodayna stayed home, she was unwell"
+                "Rodayna stayed home because unwell she was"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب الدرس: Rodayna stayed home because she was unwell. (ص٦٢)"
         },
         {
@@ -7211,10 +7211,10 @@ export const bank: Bank = {
             "options": [
                 "a contrast with not giving up",
                 "the reason for not giving up",
-                "the result of not giving up",
-                "an example of not giving up"
+                "an example of not giving up",
+                "the result of not giving up"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "because بتيجي قبل السبب، وهنا السبب إنه كان واثق في نفسه. (ص٦٢)"
         },
         {
@@ -7243,10 +7243,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Mokhtar's style was a mixture of ...",
             "options": [
-                "Only modern European art",
-                "Ancient Egyptian and modern European art",
                 "Old Roman and Greek art",
-                "African and Asian art"
+                "Ancient Egyptian and modern European art",
+                "African and Asian art",
+                "Only modern European art"
             ],
             "answer": 1,
             "explain": "النص بيقول إنه خلط الفن المصري القديم بالأساليب الأوروبية الحديثة. (ص٦٤)"
@@ -7260,10 +7260,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which of Mokhtar's pieces shows a peasant woman battling sandstorms?",
             "options": [
+                "a portrait of a singer",
                 "the Sphinx",
-                "al-Khamaseen",
                 "Nahdat Misr",
-                "a portrait of a singer"
+                "al-Khamaseen"
             ],
             "answer": 2,
             "explain": "من أسئلة النص: تمثال الخماسين بيوضح فلاحة بتصارع العواصف الرملية، يعني ست وعاصفة. (ص٦٣)"
@@ -7311,10 +7311,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The Nahdat Misr Statue shows ...",
             "options": [
-                "a soldier on a horse",
-                "a woman and a Sphinx, symbolizing Egypt's history and agriculture",
                 "a peasant woman battling sandstorms",
-                "a group of children playing"
+                "a woman and a Sphinx, symbolizing Egypt's history and agriculture",
+                "a group of children playing",
+                "a soldier on a horse"
             ],
             "answer": 1,
             "explain": "التمثال بيوضح ست وأبو الهول، وده رمز لتاريخ مصر والزراعة. (ص٦٣)"
@@ -7328,10 +7328,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Besides Egypt, Mokhtar continued his art studies in ...",
             "options": [
+                "Athens",
                 "London",
-                "Paris",
                 "Rome",
-                "Athens"
+                "Paris"
             ],
             "answer": 2,
             "explain": "النص بيقول إنه دخل مدارس فنية في مصر وبعدين باريس. (ص٦٢)"
@@ -7346,11 +7346,11 @@ export const bank: Bank = {
             "text": "Complete with a word from the box: \"The ... used clay to create a statue that showed the life of ordinary people.\"",
             "options": [
                 "recognition",
-                "sculptor",
                 "participate",
-                "promote"
+                "promote",
+                "sculptor"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: الـsculptor (النحات) هو اللي بيستخدم الطين لعمل التمثال. (ص٦٤)"
         },
         {
@@ -7379,10 +7379,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "While exploring one sunny morning, the group discovered ...",
             "options": [
-                "A lost notebook",
-                "An old map that showed a \"Hidden Island\" across the sea",
                 "A small boat on the beach",
-                "A box of gold coins"
+                "An old map that showed a \"Hidden Island\" across the sea",
+                "A box of gold coins",
+                "A lost notebook"
             ],
             "answer": 1,
             "explain": "القصة بتبدأ إنهم لقوا خريطة قديمة فيها جزيرة مخفية عبر البحر. (ص٦٥)"
@@ -7396,10 +7396,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Who were the four friends in the story?",
             "options": [
+                "Malik, Salma, Hana and Fatma",
                 "Faris, Basem, Omar and Rody",
-                "Hany, Faris, Malik and Sami",
                 "Hany, Samy, Yara and Amal",
-                "Malik, Salma, Hana and Fatma"
+                "Hany, Faris, Malik and Sami"
             ],
             "answer": 2,
             "explain": "أسماء الأصدقاء في الفصل الأول: هاني وفارس ومالك وسامي. (ص٥٧)"
@@ -7447,10 +7447,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did the friends pack for the trip?",
             "options": [
-                "Books and a lamp",
-                "Food, water, a compass and notebooks",
                 "Only a camera",
-                "Clothes and a football"
+                "Food, water, a compass and notebooks",
+                "Clothes and a football",
+                "Books and a lamp"
             ],
             "answer": 1,
             "explain": "جهزوا الأكل والمية والبوصلة ودفاتر عشان يرسموا اللي بيكتشفوه. (ص٦٥)"
@@ -7464,12 +7464,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which rule did the group set before they started?",
             "options": [
+                "They must not talk while sailing",
                 "Only Hany can speak",
                 "No one is the boss; they work together and listen to everyone's ideas",
-                "The oldest friend gives all the orders",
-                "They must not talk while sailing"
+                "The oldest friend gives all the orders"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "اتفقوا على قاعدة: مفيش حد رئيس، بنشتغل مع بعض ونسمع أفكار كل واحد. (ص٦٥)"
         },
         {
@@ -7515,10 +7515,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Sami, who was shy, felt free to ... for the first time.",
             "options": [
-                "cook the food",
-                "share his ideas",
                 "lead the group",
-                "draw the map"
+                "share his ideas",
+                "draw the map",
+                "cook the food"
             ],
             "answer": 1,
             "explain": "سامي الخجول حسّ إنه حر يشارك أفكاره لأول مرة. (ص٦٥)"
@@ -7532,10 +7532,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Although the friends were all different, they ...",
             "options": [
+                "refused to listen to Sami",
                 "sailed back home at once",
-                "respected each other's thoughts",
                 "argued about the map",
-                "refused to listen to Sami"
+                "respected each other's thoughts"
             ],
             "answer": 2,
             "explain": "القصة بتقول إنهم كانوا مختلفين بس بيحترموا أفكار بعض، وده معنى عنوان الفصل. (ص٦٤)"
@@ -7549,12 +7549,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Where did the student just walk?",
             "options": [
-                "Through the modern art section in the museum",
                 "Through the school library",
                 "Through a new gallery in Paris",
-                "Through the science museum"
+                "Through the science museum",
+                "Through the modern art section in the museum"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "الطالب بيقول إنه لسه ماشي في قسم الفن الحديث في المتحف. (ص٦٧)"
         },
         {
@@ -7566,12 +7566,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did the student see made from paper and metal?",
             "options": [
-                "A poster",
                 "A sculpture",
+                "A poster",
                 "A painting",
                 "A photograph"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الطالب شاف sculpture معمول من الورق والمعدن. (ص٦٧)"
         },
         {
@@ -7583,12 +7583,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the art teacher, artists use their imagination to ...",
             "options": [
-                "sell their work quickly",
                 "express ideas and emotions in new ways",
                 "copy famous paintings",
-                "teach children to draw"
+                "teach children to draw",
+                "sell their work quickly"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "مدرس الفن بيقول إن الفنانين بيستخدموا خيالهم عشان يعبّروا عن أفكارهم ومشاعرهم بطرق جديدة. (ص٥٩)"
         },
         {
@@ -7600,12 +7600,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What reason does the art teacher give for recognition coming late?",
             "options": [
-                "Because artists hide their work",
-                "Because it can take time for people to connect with an artist's style",
                 "Because museums are closed",
-                "Because art is not important"
+                "Because artists hide their work",
+                "Because art is not important",
+                "Because it can take time for people to connect with an artist's style"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "المدرس بيشرح إن التقدير (recognition) ساعات بييجي متأخر لأن الناس بتحتاج وقت عشان تتواصل مع أسلوب الفنان. (ص١٠٦)"
         },
         {
@@ -7617,12 +7617,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The student thinks that simple art ...",
             "options": [
-                "Even simple art can have a powerful message",
                 "Simple art has no meaning",
                 "Simple art is always famous",
-                "Simple art is not real art"
+                "Simple art is not real art",
+                "Even simple art can have a powerful message"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "الطالب قال إن حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٧)"
         },
         {
@@ -7634,12 +7634,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the teacher, every piece is original in its own way, even if it ...",
             "options": [
-                "is not in a museum",
                 "isn't perfect",
+                "is not in a museum",
                 "is very cheap",
                 "is very old"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المدرس قال إن كل عمل أصلي بطريقته حتى لو مش كامل (not perfect). (ص٦٧)"
         },
         {
@@ -7651,10 +7651,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What makes art special, according to the teacher?",
             "options": [
-                "Every piece is made of metal",
-                "Every piece is original in its own way",
                 "Every piece costs a lot of money",
-                "Every piece is famous"
+                "Every piece is original in its own way",
+                "Every piece is famous",
+                "Every piece is made of metal"
             ],
             "answer": 1,
             "explain": "المدرس ختم إن ده اللي بيخلي الفن مميز: كل عمل أصلي بطريقته. (ص٦٧)"
@@ -7668,12 +7668,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why did the student say the sculpture looked special?",
             "options": [
+                "Because the teacher made it",
                 "Because it was very small",
                 "Because he had never seen anything like it",
-                "Because it was made of gold",
-                "Because the teacher made it"
+                "Because it was made of gold"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الطالب قال إن التمثال شكله مميز لأنه ما شافش حاجة زي كده قبل كده. (ص٦٧)"
         },
         {
@@ -7685,12 +7685,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The teacher describes the paper and metal sculpture as a great example of ...",
             "options": [
-                "creativity",
                 "history",
                 "science",
-                "sport"
+                "sport",
+                "creativity"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "المدرس وصف التمثال بأنه مثال عظيم على الإبداع (creativity). (ص٦٧)"
         },
         {
@@ -7702,12 +7702,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the Conversation Tip, what makes a conversation more interesting?",
             "options": [
-                "Saying only yes or no",
                 "Sharing your opinion and asking for the other person's",
+                "Saying only yes or no",
                 "Speaking very fast",
                 "Changing the subject often"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "نصيحة المحادثة: شارك رأيك واسأل الطرف التاني عن رأيه عشان المحادثة تبقى أمتع. (ص٦٧)"
         },
         {
@@ -7719,12 +7719,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Conversation Tip example, the speaker says \"This piece is so special. Do you like this style of art?\" This shows ...",
             "options": [
-                "asking a question about the price",
                 "giving an opinion and then asking the other person's",
                 "refusing to give an opinion",
-                "changing the topic of art"
+                "changing the topic of art",
+                "asking a question about the price"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "المثال بيوضح إنك تقول رأيك وبعدين تسأل الطرف التاني، وده بيساعدك تتعلم وجهات نظر مختلفة. (ص٦٧)"
         },
         {
@@ -7736,12 +7736,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The teacher says the student is right because art can have a powerful message even when it is ...",
             "options": [
-                "expensive",
-                "simple",
                 "famous",
-                "modern"
+                "expensive",
+                "modern",
+                "simple"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "المدرس وافق الطالب: حتى الفن البسيط ممكن يكون فيه رسالة قوية. (ص٦٧)"
         },
         {
@@ -7753,12 +7753,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Target Vocabulary dialogue, the tourist says: \"This painting is so ... . I love its bright colors.\"",
             "options": [
-                "amazing",
                 "fabric",
                 "recognition",
-                "original"
+                "original",
+                "amazing"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "السائح بيقول إن اللوحة amazing (مذهلة) وبتبهره ألوانها. (ص٦٨)"
         },
         {
@@ -7770,12 +7770,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The tour guide says the artist used different ... like fabric and metal.",
             "options": [
-                "deserves",
                 "materials",
+                "deserves",
                 "creativity",
                 "recognition"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "المرشد بيقول إن الفنان استخدم materials (خامات) مختلفة زي القماش والمعدن. (ص٦٨)"
         },
         {
@@ -7787,10 +7787,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the guide's sentence: \"The artist used different materials like ... and metal.\"",
             "options": [
-                "imagination",
-                "fabric",
                 "recognition",
-                "amazing"
+                "fabric",
+                "amazing",
+                "imagination"
             ],
             "answer": 1,
             "explain": "من صندوق المفردات: fabric يعني القماش، وهو واحد من الخامات اللي استخدمها الفنان. (ص٦٨)"
@@ -7804,12 +7804,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the guide's sentence: \"His work is ... .\"",
             "options": [
+                "recognition",
                 "fabric",
                 "original",
-                "materials",
-                "recognition"
+                "materials"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "المرشد بيوصف الشغل بأنه original، يعني أصلي ومبتكر. (ص٦٧)"
         },
         {
@@ -7821,12 +7821,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The guide says the artist used a lot of imagination and ...",
             "options": [
-                "creativity",
                 "recognition",
                 "fabric",
-                "metal"
+                "metal",
+                "creativity"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "المرشد بيقول إن الفنان استخدم خيال وإبداع (creativity) كتير. (ص٦٨)"
         },
         {
@@ -7838,12 +7838,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The tourist ends the dialogue by saying the artist is not very famous yet but he ... more ...",
             "options": [
-                "makes / metal",
                 "deserves / recognition",
+                "makes / metal",
                 "needs / fabric",
                 "wants / materials"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "السائح قال إن الفنان لسه مش مشهور بس يستاهل تقدير أكتر: he deserves more recognition. (ص٦٨)"
         },
         {
@@ -7855,10 +7855,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which section of the museum does the tour guide welcome the tourist to?",
             "options": [
-                "The science section",
-                "The modern art section",
                 "The ancient history section",
-                "The children's section"
+                "The modern art section",
+                "The children's section",
+                "The science section"
             ],
             "answer": 1,
             "explain": "المرشد رحّب بالسائح في قسم الفن الحديث اللي مليان أعمال حديثة. (ص٦٨)"
@@ -7872,12 +7872,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The tourist says the visit made him think about art ...",
             "options": [
-                "as a waste of time",
-                "in a new way",
                 "as a school subject only",
-                "as something expensive"
+                "as a waste of time",
+                "as something expensive",
+                "in a new way"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "السائح قال إن الزيارة خلّته يفكر في الفن بطريقة جديدة. (ص٧٦)"
         },
         {
@@ -7889,12 +7889,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the Role-Play task, you take turns being ...",
             "options": [
-                "the art teacher and the student",
                 "the tour guide and the tourist only",
                 "two artists",
-                "a painter and a sculptor"
+                "a painter and a sculptor",
+                "the art teacher and the student"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "تعليمات الـRole-Play: خد الأدوار بالتبادل بين مدرس الفن والطالب. (ص٦٨)"
         },
         {
@@ -7906,12 +7906,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which of these words is in the Target Vocabulary table of the Role-Play?",
             "options": [
-                "tunnel",
                 "fabric",
+                "tunnel",
                 "traffic jam",
                 "compass"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "جدول المفردات فيه deserves و fabric و creativity و materials و original و recognition و amazing. (ص٦٨)"
         },
         {
@@ -7923,12 +7923,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the dialogue, \"materials\" refers to ...",
             "options": [
-                "the name of the museum",
                 "the things the artist used to make the work, like fabric and metal",
                 "the price of the painting",
-                "the tourist's opinion"
+                "the tourist's opinion",
+                "the name of the museum"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "الخامات (materials) هي الحاجات اللي الفنان استخدمها في العمل الفني زي القماش والمعدن. (ص٦٧)"
         },
         {
@@ -7940,12 +7940,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which words show that the tourist strongly likes the painting?",
             "options": [
+                "\"This visit really made me think.\"",
                 "\"I've never seen anything like this before.\"",
                 "\"Wow! This painting is so amazing. I love its bright colors.\"",
-                "\"He's not very famous yet.\"",
-                "\"This visit really made me think.\""
+                "\"He's not very famous yet.\""
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "تعبير السائح Wow! This painting is so amazing. I love its bright colors بيوضح إعجابه القوي باللوحة. (ص٦٨)"
         },
         {
@@ -7957,12 +7957,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The guide calls the artist's work original because he used ...",
             "options": [
-                "a lot of imagination and creativity",
                 "old copies of famous paintings",
                 "only one material",
-                "the museum's money"
+                "the museum's money",
+                "a lot of imagination and creativity"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "العمل وصف بأنه original لأنه مبني على خيال وإبداع، مش نسخ لأعمال تانية. (ص٦٨)"
         },
         {
@@ -7991,10 +7991,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Who is Ayman writing the email to?",
             "options": [
-                "Youssef",
-                "Eyad",
                 "Omar",
-                "Amina"
+                "Eyad",
+                "Amina",
+                "Youssef"
             ],
             "answer": 1,
             "explain": "الإيميل مكتوب To: Eyad وبيبدأ بـ Hi Eyad. (ص٦٩)"
@@ -8008,12 +8008,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the email: \"... can be a painter, a musician, a writer, or even an actor.\"",
             "options": [
+                "A symbol",
                 "A star",
                 "An artist",
-                "An actress",
-                "A symbol"
+                "An actress"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب الإيميل: An artist ممكن يكون رسام أو موسيقي أو كاتب أو حتى ممثل. (ص٦٩)"
         },
         {
@@ -8026,11 +8026,11 @@ export const bank: Bank = {
             "text": "Complete the email: \"He was known all over the world and acted in many ... movies.\"",
             "options": [
                 "original",
-                "amazing",
                 "symbol",
-                "imagination"
+                "imagination",
+                "amazing"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الإيميل: amazing movies، يعني أفلام مذهلة. (ص٦٩)"
         },
         {
@@ -8059,10 +8059,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Who was Omar Sharif, according to the email?",
             "options": [
-                "A museum guide",
-                "A famous Egyptian movie star known all over the world",
                 "A painter who lived in Paris",
-                "The writer of the article"
+                "A famous Egyptian movie star known all over the world",
+                "The writer of the article",
+                "A museum guide"
             ],
             "answer": 1,
             "explain": "الإيميل بيقول إن عمر الشريف ممثل مصري معروف في كل العالم ومثل في أفلام كتير. (ص٦٩)"
@@ -8076,12 +8076,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Amina Rizk was known for ...",
             "options": [
+                "her books about art",
                 "her sculptures in Cairo",
                 "her strong roles in theatre and movies",
-                "her paintings of the Nile",
-                "her books about art"
+                "her paintings of the Nile"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الإيميل بيقول إنها معروفة بأدوارها القوية في المسرح والأفلام. (ص٦٩)"
         },
         {
@@ -8127,10 +8127,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What should you say early in your email, according to the Helpful Hints?",
             "options": [
-                "What your school is like",
-                "Why you are writing",
                 "How old you are",
-                "Where you live"
+                "Why you are writing",
+                "Where you live",
+                "What your school is like"
             ],
             "answer": 1,
             "explain": "من Helpful Hints: قول ليه بتبعت الإيميل (سبب الكتابة). (ص٦٩)"
@@ -8144,12 +8144,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which closing phrases does the Helpful Hints box suggest?",
             "options": [
+                "\"The end of my email\"",
                 "\"Goodbye for ever\"",
                 "\"Write back soon!\" or \"Talk to you later!\"",
-                "\"Yours faithfully\" only",
-                "\"The end of my email\""
+                "\"Yours faithfully\" only"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من Helpful Hints: اختم بجملة زي Write back soon! أو Talk to you later! (ص٦٩)"
         },
         {
@@ -8195,12 +8195,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Rokaya's blog post is about her visits to ...",
             "options": [
-                "Japan and Morocco",
-                "Japan and China",
                 "Morocco and Egypt",
-                "Turkey and Japan"
+                "Japan and Morocco",
+                "Turkey and Japan",
+                "Japan and China"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "روكايا زارت اليابان والمغرب، وكل واحدة في قارة مختلفة. (ص٧٢)"
         },
         {
@@ -8212,12 +8212,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Japan and Morocco are in the continents of ...",
             "options": [
+                "Africa and America",
                 "Asia and Australia",
                 "Asia and Africa",
-                "Europe and Asia",
-                "Africa and America"
+                "Europe and Asia"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إنها سافرت في قارتين مختلفتين: آسيا (اليابان) وأفريقيا (المغرب). (ص٧٣)"
         },
         {
@@ -8231,10 +8231,10 @@ export const bank: Bank = {
             "options": [
                 "It is smaller than Marrakech",
                 "It is one of the most organized places she has ever seen",
-                "It is the noisiest city in the world",
-                "It has no traditions"
+                "It has no traditions",
+                "It is the noisiest city in the world"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "روكايا وصفت طوكيو بأنها من أكتر الأماكن المنظمة اللي شافتها. (ص٧٢)"
         },
         {
@@ -8246,12 +8246,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Rokaya said the people of Tokyo are ...",
             "options": [
+                "unfriendly",
                 "noisy and impolite",
                 "polite and respectful",
-                "lazy",
-                "unfriendly"
+                "lazy"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "من أسئلة النص: الناس في طوكيو مؤدبين ويحترمون الآخرين. (ص٧٤)"
         },
         {
@@ -8263,12 +8263,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which beautiful Japanese tradition did Rokaya join?",
             "options": [
-                "A tea ceremony",
-                "A wedding ceremony",
                 "A festival of lights",
-                "A cooking class"
+                "A tea ceremony",
+                "A cooking class",
+                "A wedding ceremony"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "النص بيقول إنها حضرت tea ceremony، وهي تقليد بيوضح الهدوء واللطف. (ص٧٣)"
         },
         {
@@ -8280,12 +8280,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In Marrakech, Rokaya tasted a traditional dish called ...",
             "options": [
+                "Ramen",
                 "Pizza",
                 "Tagine",
-                "Sushi",
-                "Ramen"
+                "Sushi"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من أسئلة النص: أكلت أكلة تقليدية اسمها tagine. (ص٧٣)"
         },
         {
@@ -8299,10 +8299,10 @@ export const bank: Bank = {
             "options": [
                 "They are the same",
                 "Tokyo",
-                "Marrakech",
-                "The text does not say"
+                "The text does not say",
+                "Marrakech"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "النص بيقول إن سكان مراكش أقل من سكان طوكيو، يعني طوكيو أكبر في عدد السكان. (ص٧٢)"
         },
         {
@@ -8314,12 +8314,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Rokaya describes Mount Fuji as ...",
             "options": [
+                "It is near Marrakech",
                 "It is the smallest mountain in Japan",
                 "It is quiet, powerful and more impressive than any mountain she has visited",
-                "It is difficult to see",
-                "It is near Marrakech"
+                "It is difficult to see"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "روكايا وصفت جبل فوجي بأنه هادي وقوي وأكتر إثارة للإعجاب من أي جبل زارته. (ص٧٣)"
         },
         {
@@ -8331,12 +8331,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which landmark did Rokaya visit in Morocco?",
             "options": [
-                "The Koutoubia Mosque",
-                "Mount Fuji",
                 "The Grand Egyptian Museum",
-                "The Tokyo Tower"
+                "The Koutoubia Mosque",
+                "The Tokyo Tower",
+                "Mount Fuji"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "في المغرب زارت جامع الكتبية، وهو مبنى طويل وجميل في وسط المدينة. (ص٧٣)"
         },
         {
@@ -8348,12 +8348,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "We use \"adj + er + than\" or \"more + adj + than\" to ...",
             "options": [
-                "compare two things",
+                "give a command",
                 "show something is the best among three or more",
-                "talk about the future",
-                "give a command"
+                "compare two things",
+                "talk about the future"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من صندوق القاعدة: المقارنة بين حاجتين بتيجي بـ adj+er+than أو more+adj+than. (ص٧٦)"
         },
         {
@@ -8366,11 +8366,11 @@ export const bank: Bank = {
             "text": "We use \"the adj + est\" or \"the most\" to show that something is ...",
             "options": [
                 "always the cheapest",
-                "the best or least among three or more",
                 "better than one other thing",
-                "the same as another thing"
+                "the same as another thing",
+                "the best or least among three or more"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من صندوق القاعدة: التفضيل (superlative) بيوضح إن حاجة الأفضل أو الأقل بين ثلاثة أو أكتر. (ص٧٦)"
         },
         {
@@ -8382,12 +8382,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Choose the correct form: \"The population in Marrakech is ... than Tokyo's.\"",
             "options": [
-                "more small",
                 "smaller",
+                "more small",
                 "the smallest",
                 "smallest"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الدرس: بنقارن بين مدينتين فبنستخدم المقارنة: smaller than. (ص٧٦)"
         },
         {
@@ -8399,10 +8399,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with the correct form: \"That was ... (expensive) meal I've ever had on a trip!\"",
             "options": [
-                "more expensive",
-                "the most expensive",
                 "the more expensive",
-                "expensivest"
+                "the most expensive",
+                "expensivest",
+                "more expensive"
             ],
             "answer": 1,
             "explain": "من تدريب الدرس: expensive صفة طويلة، والتفضيل بيجي the most expensive. (ص٧٦)"
@@ -8416,12 +8416,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Choose the correct form: \"Cairo is ... city in Egypt.\"",
             "options": [
-                "the biggest",
+                "more big",
                 "bigger",
-                "the bigger",
-                "more big"
+                "the biggest",
+                "the bigger"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب الدرس: Cairo is the biggest city in Egypt، تفضيل بين مدن كتير. (ص٧٦)"
         },
         {
@@ -8434,11 +8434,11 @@ export const bank: Bank = {
             "text": "Complete with the correct form: \"My hometown is ... (quiet) than Cairo.\"",
             "options": [
                 "quietest",
-                "quieter",
                 "the quietest",
-                "more quiet"
+                "more quiet",
+                "quieter"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الدرس: quiet صفة قصيرة، فالمقارنة بـ quieter than. (ص٧٥)"
         },
         {
@@ -8450,12 +8450,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with the correct form: \"This museum is much ... (interesting) than the one we visited last week.\"",
             "options": [
-                "interestinger",
                 "more interesting",
+                "interestinger",
                 "the most interesting",
                 "most interesting"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الدرس: interesting صفة طويلة، فالمقارنة بـ more interesting than. (ص٧٦)"
         },
         {
@@ -8467,10 +8467,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with the correct form: \"July is usually ... (hot) month of the year in Egypt.\"",
             "options": [
-                "hotter",
-                "the hottest",
                 "the hotter",
-                "more hot"
+                "the hottest",
+                "more hot",
+                "hotter"
             ],
             "answer": 1,
             "explain": "من تدريب الدرس: hot صفة قصيرة، فالتفضيل بـ the hottest. (ص٧٦)"
@@ -8484,12 +8484,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with the correct form: \"I think travelling by train is ... (comfortable) than flying.\"",
             "options": [
-                "more comfortable",
+                "most comfortable",
                 "the most comfortable",
-                "comfortabler",
-                "most comfortable"
+                "more comfortable",
+                "comfortabler"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب الدرس: comfortable صفة طويلة، فالمقارنة بـ more comfortable than. (ص٧٦)"
         },
         {
@@ -8501,12 +8501,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Petra in Jordan is an ancient city carved into ...",
             "options": [
-                "red rocks",
                 "white marble",
                 "green forests",
-                "black stone"
+                "black stone",
+                "red rocks"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "النص بيقول إن البترا مدينة قديمة محفورة في الصخور الحمراء. (ص٧٧)"
         },
         {
@@ -8518,12 +8518,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How old is the city of Petra?",
             "options": [
-                "Over 10,000 years old",
                 "Over 2,000 years old",
+                "Over 10,000 years old",
                 "Over 500 years old",
                 "About 100 years old"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إن البترا عمرها أكتر من ٢٠٠٠ سنة. (ص٧٦)"
         },
         {
@@ -8535,10 +8535,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which is the most famous building in Petra?",
             "options": [
-                "The Inca Trail",
-                "The Treasury",
                 "The Blue Lagoon",
-                "The Koutoubia Mosque"
+                "The Treasury",
+                "The Koutoubia Mosque",
+                "The Inca Trail"
             ],
             "answer": 1,
             "explain": "النص بيقول إن أشهر مبنى في البترا هو الخزنة (the Treasury). (ص٧٧)"
@@ -8552,12 +8552,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Petra is one of ...",
             "options": [
-                "the oldest museums in Jordan",
-                "the New Seven Wonders of the World",
                 "the four capitals of Asia",
-                "the Inca cities in Peru"
+                "the oldest museums in Jordan",
+                "the Inca cities in Peru",
+                "the New Seven Wonders of the World"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "النص بيقول إن البترا واحدة من عجائب الدنيا السبع الجديدة. (ص٧٧)"
         },
         {
@@ -8569,12 +8569,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Machu Picchu is an old Inca city that sits high in ...",
             "options": [
-                "the Andes mountains",
                 "the Sahara desert",
                 "the red rocks of Jordan",
-                "the north of Morocco"
+                "the north of Morocco",
+                "the Andes mountains"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "ماتشو بيتشو مدينة إنكا قديمة عالية في جبال الأنديز في بيرو. (ص٧٧)"
         },
         {
@@ -8586,12 +8586,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How can travellers get to Machu Picchu?",
             "options": [
-                "By car from Reykjavik",
                 "By train or by hiking the Inca Trail",
+                "By car from Reykjavik",
                 "Only by plane",
                 "By boat on the Nile"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إنك تقدر توصلها بالقطار أو بالمشي على درب الإنكا الشهير. (ص٧٧)"
         },
         {
@@ -8603,12 +8603,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Reykjavik is described as the ... capital in the world.",
             "options": [
-                "oldest",
                 "northernmost",
                 "southernmost",
-                "busiest"
+                "busiest",
+                "oldest"
             ],
-            "answer": 2,
+            "answer": 1,
             "explain": "النص بيقول إن ريكيافيك عاصمة أيسلندا وهي أقصى عاصمة في الشمال. (ص٧٧)"
         },
         {
@@ -8620,12 +8620,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which warm pool can you visit from Reykjavik?",
             "options": [
-                "The Treasury",
-                "The Blue Lagoon",
                 "The Inca Trail",
-                "The Koutoubia pool"
+                "The Treasury",
+                "The Koutoubia pool",
+                "The Blue Lagoon"
             ],
-            "answer": 3,
+            "answer": 2,
             "explain": "من ريكيافيك تقدر تزور البلاجون الأزرق، وهو حوض مياه جوفية دافي. (ص٧٧)"
         },
         {
@@ -8637,12 +8637,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Chefchaouen in Morocco is famous for ...",
             "options": [
-                "its blue streets and houses",
                 "its red rocks",
                 "its geothermal pools",
-                "its Inca ruins"
+                "its Inca ruins",
+                "its blue streets and houses"
             ],
-            "answer": 0,
+            "answer": 3,
             "explain": "شفشاون مشهورة بشوارعها وبيوتها الزرقاء، والمشي فيها زي ما تكون جوه لوحة. (ص٧٧)"
         },
         {
@@ -8654,12 +8654,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In Chefchaouen, the colour blue was believed to bring ...",
             "options": [
-                "health and long life",
                 "peace and happiness",
+                "health and long life",
                 "rain and good crops",
                 "money and luck"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إن اللون الأزرق كانوا بيعتقدوا إنه بيجيب السلام والسعادة. (ص٧٧)"
         },
         {
@@ -8671,12 +8671,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When they reached the Hidden Island, they found strange plants, colourful birds and mysterious ...",
             "options": [
-                "caves",
-                "houses",
                 "cars",
-                "schools"
+                "caves",
+                "schools",
+                "houses"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "من أسئلة القصة: لقوا نباتات غريبة وطيور ملوّنة وكهوف غامضة (mysterious caves). (ص٧٩)"
         },
         {
@@ -8688,12 +8688,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Hany suggested they split into pairs to explore, but told them to stay close and ...",
             "options": [
+                "fast",
                 "noisy",
                 "safe",
-                "quiet",
-                "fast"
+                "quiet"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "هاني اقترح إنهم يتقسموا مجموعات بس يفضلوا قريبين وآمنين. (ص٨٠)"
         },
         {
@@ -8707,10 +8707,10 @@ export const bank: Bank = {
             "options": [
                 "tear",
                 "draw",
-                "buy",
-                "read"
+                "read",
+                "buy"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "مالك استخدم إبداعه في رسم خرائط للجزيرة. (ص٨٠)"
         },
         {
@@ -8722,12 +8722,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Sami said he felt free to ... when they sat by the water and shared stories.",
             "options": [
+                "eat more",
                 "leave",
                 "be himself",
-                "argue",
-                "eat more"
+                "argue"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "سامي قال إنه حسّ إنه حر يكون نفسه وهو مع أصحابه. (ص٨٠)"
         },
         {
@@ -8739,12 +8739,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did the friends discover on the island?",
             "options": [
-                "Beautiful shells, shiny stones and even a waterfall",
-                "A small village and a school",
                 "Cars and houses",
-                "A big city and a market"
+                "Beautiful shells, shiny stones and even a waterfall",
+                "A big city and a market",
+                "A small village and a school"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "القصة بتقول إنهم اكتشفوا أصداف جميلة وأحجار لامعة وشلال كمان. (ص٧٩)"
         },
         {
@@ -8756,12 +8756,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Who led his group carefully, making sure no one got hurt?",
             "options": [
+                "Malik",
                 "Sami",
                 "Faris",
-                "Hany",
-                "Malik"
+                "Hany"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "فارس هو اللي قاد مجموعته بحرص واتأكد إن محدش يتأذى. (ص٧٩)"
         },
         {
@@ -8774,11 +8774,11 @@ export const bank: Bank = {
             "text": "Which discovery did Sami share with the others?",
             "options": [
                 "A new song",
-                "His discovery of a hidden cave",
                 "A map of the sea",
-                "His food and water"
+                "His food and water",
+                "His discovery of a hidden cave"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "سامي شارك اكتشافه لكهف مخفي. (ص٧٨)"
         },
         {
@@ -8790,12 +8790,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did the friends do when they felt tired?",
             "options": [
+                "They slept in the caves",
                 "They sailed back home",
                 "They sat by the water and shared stories",
-                "They stopped exploring for ever",
-                "They slept in the caves"
+                "They stopped exploring for ever"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "لما تعبوا قعدوا جنب المية وشاركوا حكايات. (ص٧٩)"
         },
         {
@@ -8807,12 +8807,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the story, freedom is about ...",
             "options": [
-                "respecting one another, listening and working together",
-                "doing anything you want",
                 "going anywhere alone",
-                "having no rules at all"
+                "respecting one another, listening and working together",
+                "having no rules at all",
+                "doing anything you want"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "القصة بتخلص إن الحرية مش إنك تعمل اللي يعجبك، لكن إنك تحترم الآخر وتسمع له وتشتغل معاه. (ص٧٩)"
         },
         {
@@ -8824,12 +8824,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is the name of Chapter Two of the story?",
             "options": [
+                "Never Stop Trying",
                 "Inspiring Success",
                 "Freedom and Friendship",
-                "Different, but connected",
-                "Never Stop Trying"
+                "Different, but connected"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "عنوان الفصل التاني هو Freedom and Friendship. (ص٧٨)"
         },
         {
@@ -8842,11 +8842,11 @@ export const bank: Bank = {
             "text": "Where has Noura travelled?",
             "options": [
                 "To Africa; she visited Morocco",
-                "To Europe; she visited Italy",
                 "To Asia; she visited Japan",
-                "To America; she visited New York"
+                "To America; she visited New York",
+                "To Europe; she visited Italy"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "نورا قالت إنها سافرت أوروبا وزارت إيطاليا الصيف اللي فات. (ص٨١)"
         },
         {
@@ -8858,12 +8858,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which landmark impressed Noura most?",
             "options": [
-                "Big Ben",
                 "The Colosseum",
+                "Big Ben",
                 "The Eiffel Tower",
                 "The Pyramids"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "نورا قالت إنها زارت الكولوسيوم، وهو أكتر معلم أثر فيها. (ص٨١)"
         },
         {
@@ -8875,12 +8875,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Noura says the Colosseum is one of ... she has ever seen.",
             "options": [
-                "the oldest landmarks",
-                "the newest buildings",
                 "the smallest places",
-                "the busiest markets"
+                "the oldest landmarks",
+                "the busiest markets",
+                "the newest buildings"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "نورا وصفت الكولوسيوم بأنه من أقدم المعالم اللي شافتها في حياتها. (ص٨١)"
         },
         {
@@ -8892,12 +8892,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Nada say she had always wanted to do?",
             "options": [
+                "To buy an Italian necklace",
                 "To learn Italian",
                 "To see the Colosseum",
-                "To travel to Italy by train",
-                "To buy an Italian necklace"
+                "To travel to Italy by train"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "ندى قالت إنها دايمًا كانت عايزة تشوف الكولوسيوم وسمعت إن الاحتفالات التاريخية هناك مذهلة. (ص٨١)"
         },
         {
@@ -8911,10 +8911,10 @@ export const bank: Bank = {
             "options": [
                 "Marrakech",
                 "London",
-                "Rome",
-                "Tokyo"
+                "Tokyo",
+                "Rome"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "ندى قالت إنها زارت لندن. (ص٨٠)"
         },
         {
@@ -8926,12 +8926,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Nada thinks Big Ben is ... the Colosseum.",
             "options": [
-                "less impressive than",
                 "even more impressive than",
+                "less impressive than",
                 "the same as",
                 "older than"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "ندى قالت إنها شايفة بيج بن أكتر إثارة للإعجاب من الكولوسيوم. (ص٨١)"
         },
         {
@@ -8943,12 +8943,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Nada bought ... as a souvenir from London.",
             "options": [
-                "A necklace",
-                "A mask",
                 "A small statue",
-                "A map"
+                "A necklace",
+                "A map",
+                "A mask"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "ندى اشترت عقد (necklace) كتذكار من لندن. (ص٨١)"
         },
         {
@@ -8960,12 +8960,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Nada describes her necklace as ...",
             "options": [
+                "the oldest thing she owns",
                 "a present for Noura",
                 "the most beautiful souvenir she has ever had",
-                "the cheapest thing she bought",
-                "the oldest thing she owns"
+                "the cheapest thing she bought"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "ندى قالت إن العقد أجمل تذكار حصلت عليه. (ص٨١)"
         },
         {
@@ -8978,11 +8978,11 @@ export const bank: Bank = {
             "text": "What does Nada think travelling is?",
             "options": [
                 "Only for famous people",
-                "One of the best ways to learn about the world",
                 "A waste of money",
-                "A way to buy souvenirs"
+                "A way to buy souvenirs",
+                "One of the best ways to learn about the world"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "ندى قالت إن السفر من أفضل الطرق للتعلم عن العالم. (ص٨١)"
         },
         {
@@ -8994,12 +8994,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the Conversation Tip, which forms help make the conversation more descriptive and fun?",
             "options": [
+                "Long lists of numbers",
                 "The past simple only",
                 "Comparatives and superlatives",
-                "Short yes/no answers",
-                "Long lists of numbers"
+                "Short yes/no answers"
             ],
-            "answer": 3,
+            "answer": 0,
             "explain": "نصيحة المحادثة: استخدم المقارنة والتفضيل عشان وصف الأماكن والتجارب يبقى أمتع. (ص٧٢)"
         },
         {
@@ -9011,12 +9011,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Since when haven't Nada and Noura seen each other?",
             "options": [
-                "Since Prep 1",
-                "Since last summer",
                 "Since primary school",
-                "Since last week"
+                "Since Prep 1",
+                "Since last week",
+                "Since last summer"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "ندى بدأت الكلام: I haven't seen you since we were in Prep 1. (ص٨١)"
         },
         {
@@ -9028,12 +9028,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which landmark has Student B seen?",
             "options": [
-                "The Citadel in Cairo",
+                "The Temple of Horus",
                 "The Colosseum in Rome",
-                "Big Ben in London",
-                "The Temple of Horus"
+                "The Citadel in Cairo",
+                "Big Ben in London"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الطالب B قال إنه شاف القلعة في القاهرة، وهي من أكتر المباني اللي أثرت فيه. (ص٨٢)"
         },
         {
@@ -9046,11 +9046,11 @@ export const bank: Bank = {
             "text": "Who built the Citadel in Cairo?",
             "options": [
                 "Mahmoud Mokhtar",
-                "Salah El Din",
                 "King Tutankhamun",
-                "Omar Sharif"
+                "Omar Sharif",
+                "Salah El Din"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الطالب A سأل: Is that the one built by Salah El Din? والطالب B أكد. (ص٨٢)"
         },
         {
@@ -9062,12 +9062,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When was the Citadel built?",
             "options": [
+                "In 1876",
                 "In 1928",
                 "In 1176",
-                "In 1876",
                 "In 1934"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "الطالب B قال إن القلعة اتبنت سنة ١١٧٦. (ص٨١)"
         },
         {
@@ -9079,10 +9079,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The Citadel was built in order to ...",
             "options": [
-                "To be a museum of art",
-                "To protect Cairo from attacks",
                 "To be a school for children",
-                "To store souvenirs"
+                "To protect Cairo from attacks",
+                "To store souvenirs",
+                "To be a museum of art"
             ],
             "answer": 1,
             "explain": "الطالب B قال إنها اتبنت عشان تحمي القاهرة من الهجمات. (ص٨٢)"
@@ -9096,12 +9096,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Did Student B see any special ceremonies at the Citadel?",
             "options": [
-                "No, not when he was there",
+                "No, because the Citadel was closed",
                 "Yes, he saw many ceremonies",
-                "Yes, but he did not enjoy them",
-                "No, because the Citadel was closed"
+                "No, not when he was there",
+                "Yes, but he did not enjoy them"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الطالب B قال: Not when I was there, لكنه اتعلم كتير عن تاريخها. (ص٨٢)"
         },
         {
@@ -9114,11 +9114,11 @@ export const bank: Bank = {
             "text": "According to the Real Talk Tip, which tense do we use to talk about experiences?",
             "options": [
                 "The imperative",
-                "The present perfect",
                 "The past simple",
-                "The future"
+                "The future",
+                "The present perfect"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "نصيحة Real Talk: الـpresent perfect للخبرات زي I've seen the Citadel. (ص٨٢)"
         },
         {
@@ -9130,12 +9130,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to the Real Talk Tip, which tense do we use for specific details or history?",
             "options": [
-                "The present continuous",
                 "The past simple",
+                "The present continuous",
                 "The present perfect",
                 "The comparative"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "نصيحة Real Talk: الـpast simple للتفاصيل والتواريخ زي It was built in 1176. (ص٨٢)"
         },
         {
@@ -9147,10 +9147,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"It was one of the most ... trips we've ever had!\"",
             "options": [
-                "peace",
-                "impressive",
                 "local",
-                "carved"
+                "impressive",
+                "carved",
+                "peace"
             ],
             "answer": 1,
             "explain": "من تدريب المفردات: impressive، يعني رحلة من أكتر الرحلات اللي أثّرت فيهم. (ص٨٢)"
@@ -9164,12 +9164,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"the temple is huge and it has beautifully ... statues of ancient Egyptian kings.\"",
             "options": [
-                "carved",
+                "impressive",
                 "local",
-                "colorful",
-                "impressive"
+                "carved",
+                "colorful"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب المفردات: carved statues، يعني تماثيل محفورة ومنقوشة. (ص٨٢)"
         },
         {
@@ -9182,11 +9182,11 @@ export const bank: Bank = {
             "text": "What did Rodayna buy to remind her of the visit?",
             "options": [
                 "peace",
-                "souvenir",
                 "memory",
-                "ceremony"
+                "ceremony",
+                "souvenir"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: التمثال الصغير ده تذكار (souvenir) من الزيارة. (ص٨٢)"
         },
         {
@@ -9198,12 +9198,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"It's made by a ... artist from Edfu.\"",
             "options": [
-                "colorful",
                 "local",
+                "colorful",
                 "carved",
                 "impressive"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب المفردات: local artist، يعني فنان من نفس المكان. (ص٨٢)"
         },
         {
@@ -9215,10 +9215,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Zeinab felt a sense of ... because the temple was calm and quiet inside.",
             "options": [
-                "memory",
-                "peace",
                 "souvenir",
-                "culture"
+                "peace",
+                "culture",
+                "memory"
             ],
             "answer": 1,
             "explain": "من تدريب المفردات: جو المعبد كان هادي، فكان عندها إحساس بالسلام (peace). (ص٨٢)"
@@ -9232,12 +9232,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"I think this trip gave us the best ... we'll keep forever.\"",
             "options": [
-                "memory",
+                "peace",
                 "souvenir",
-                "ceremony",
-                "peace"
+                "memory",
+                "ceremony"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب المفردات: أفضل ذكرى (memory) هيفضلوا يفتكروها للأبد. (ص٨٢)"
         },
         {
@@ -9250,11 +9250,11 @@ export const bank: Bank = {
             "text": "Complete the post: \"My trip was well ... by a local travel agency.\"",
             "options": [
                 "impressive",
-                "organized",
                 "traditional",
-                "curious"
+                "curious",
+                "organized"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الكتابة: الرحلة كانت منظمة كويس (well organized) عن طريق وكالة سفر محلية. (ص٨٣)"
         },
         {
@@ -9266,12 +9266,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the post: \"I also learned so much about the rich history and lively ... of the country.\"",
             "options": [
-                "population",
                 "culture",
+                "population",
                 "ceremony",
                 "treasures"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الكتابة: ثقافة البلد (culture) هي التاريخ الغني والحياة النابضة. (ص٨٣)"
         },
         {
@@ -9283,10 +9283,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the post: \"I even watched a beautiful marriage ... during my stay.\"",
             "options": [
-                "culture",
-                "ceremony",
                 "souvenir",
-                "treasure"
+                "ceremony",
+                "treasure",
+                "culture"
             ],
             "answer": 1,
             "explain": "من تدريب الكتابة: حفل جواز (marriage ceremony). (ص٨٣)"
@@ -9300,12 +9300,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the post: \"... exploring the Khan El-Khalili market and buying some ... and traditional handicrafts to take home.\"",
             "options": [
-                "souvenirs",
+                "populations",
                 "ceremonies",
-                "landmarks",
-                "populations"
+                "souvenirs",
+                "landmarks"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب الكتابة: بيشتري تذكارات (souvenirs) وحرف تقليدية ياخدها معاه. (ص٨٣)"
         },
         {
@@ -9318,11 +9318,11 @@ export const bank: Bank = {
             "text": "Complete the post: \"I'm leaving with so many amazing memories of Egypt's hidden ...\"",
             "options": [
                 "populations",
-                "treasures",
                 "ceremonies",
-                "souvenirs"
+                "souvenirs",
+                "treasures"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الكتابة: كنوز مصر المخفية (hidden treasures). (ص٨٣)"
         },
         {
@@ -9334,12 +9334,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which landmark did the visitor see first?",
             "options": [
-                "The Citadel",
                 "The Giza Pyramids",
+                "The Citadel",
                 "Khan El-Khalili",
                 "The Temple of Horus"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "البوست بيقول: The first landmark I visited was the Giza Pyramids. (ص٨٣)"
         },
         {
@@ -9351,10 +9351,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The sentence \"Cairo is more crowded than Tanta\" is an example of ...",
             "options": [
-                "a superlative",
-                "a comparative",
                 "the present perfect",
-                "an imperative"
+                "a comparative",
+                "an imperative",
+                "a superlative"
             ],
             "answer": 1,
             "explain": "من صندوق Target Language: بنقارن بين مدينتين، فدي صيغة مقارنة (comparative). (ص٨٣)"
@@ -9368,12 +9368,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The sentence \"Mona is the most intelligent girl in her classroom\" is an example of ...",
             "options": [
-                "a superlative",
+                "a question",
                 "a comparative",
-                "the past simple",
-                "a question"
+                "a superlative",
+                "the past simple"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من صندوق Target Language: the most intelligent بتفضّل مونا على كل البنات، فدي صيغة تفضيل. (ص٨٣)"
         },
         {
@@ -9386,11 +9386,11 @@ export const bank: Bank = {
             "text": "The lesson asks you to include at least six words from ...",
             "options": [
                 "None",
-                "At least 6",
                 "At least 20",
-                "Only 1"
+                "Only 1",
+                "At least 6"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "تعليمات صندوق المفردات: حاول تستخدم ٦ كلمات على الأقل في البوست. (ص٨٣)"
         },
         {
@@ -9402,12 +9402,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The writing task in this lesson is to write ...",
             "options": [
-                "a science report",
                 "a social media post",
+                "a science report",
                 "a long letter to a museum",
                 "a shopping list"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "عنوان الدرس وهدفه إنك تكتب بوست على السوشيال ميديا عن رحلتك. (ص٨٣)"
         },
         {
@@ -9419,10 +9419,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which word appears in the vocabulary box for this writing task?",
             "options": [
-                "compass",
-                "treasures",
                 "tunnel",
-                "tagine"
+                "treasures",
+                "tagine",
+                "compass"
             ],
             "answer": 1,
             "explain": "صندوق المفردات فيه culture و landmark و souvenirs و traditional و impressive و treasures وغيرها. (ص٨٣)"
@@ -9436,12 +9436,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the sample post, when was it published?",
             "options": [
-                "Ten minutes ago",
+                "Two years ago",
                 "Yesterday morning",
-                "Last summer",
-                "Two years ago"
+                "Ten minutes ago",
+                "Last summer"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "البوست مكتوب فوق: 10 minutes ago. (ص٨٣)"
         },
         {
@@ -9454,11 +9454,11 @@ export const bank: Bank = {
             "text": "Where did the visitor buy souvenirs and traditional handicrafts?",
             "options": [
                 "At a travel agency",
-                "At the Khan El-Khalili market",
                 "At the Giza Pyramids",
-                "At the airport"
+                "At the airport",
+                "At the Khan El-Khalili market"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "البوست بيقول إنه اشترى التذكارات من سوق خان الخليلي. (ص٨٣)"
         },
         {
@@ -9487,10 +9487,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why do inventors build a model of their idea?",
             "options": [
-                "To draw a picture of the invention",
-                "To test if the idea works",
                 "To sell the invention quickly",
-                "To find a problem to solve"
+                "To test if the idea works",
+                "To find a problem to solve",
+                "To draw a picture of the invention"
             ],
             "answer": 1,
             "explain": "من أسئلة النص: الموديل بيتبني عشان تختبر إذا كانت الفكرة شغالة. (ص٨٨)"
@@ -9504,12 +9504,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "After the invention works well, the text says you might ...",
             "options": [
+                "make a plan for the first time",
                 "test the model again",
                 "show it to other people, build a real version or try to sell it",
-                "start looking for a new problem",
-                "make a plan for the first time"
+                "start looking for a new problem"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "آخر خطوة في النص هي إنك تعرض الاختراع على الناس أو تحاول تبيعه. (ص٨٨)"
         },
         {
@@ -9522,11 +9522,11 @@ export const bank: Bank = {
             "text": "In the last paragraph, the writer says what matters most is ...",
             "options": [
                 "how big and complex it is",
-                "the impact: how the invention helps people or solves a problem",
                 "how much it costs to build",
-                "who the inventor is"
+                "who the inventor is",
+                "the impact: how the invention helps people or solves a problem"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيأكد إن المهم مش حجم الاختراع، لكن أثره في الناس وحلّه للمشكلة. (ص٨٨)"
         },
         {
@@ -9555,10 +9555,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why is it important to test your model?",
             "options": [
-                "To make it look more complex",
-                "To see if it does what you want, is safe and can be better, then change it if needed",
                 "To sell it quickly",
-                "To show it before it works"
+                "To see if it does what you want, is safe and can be better, then change it if needed",
+                "To show it before it works",
+                "To make it look more complex"
             ],
             "answer": 1,
             "explain": "النص بيقول إنك بعد ما تبني الموديل بتسأل: هل بيعمل اللي أنا عايزه؟ هل آمن؟ هل أقدر أحسّنه؟ ولو مش شغال بتغيّره وتختبره تاني. (ص٨٨)"
@@ -9572,12 +9572,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the vocabulary exercise, which word means \"something that has many parts and may be difficult to understand\"?",
             "options": [
+                "version",
                 "step",
                 "complex",
-                "impact",
-                "version"
+                "impact"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب المفردات: complex يعني حاجة ليها أجزاء كتير وصعب فهمها. (ص٨٩)"
         },
         {
@@ -9590,11 +9590,11 @@ export const bank: Bank = {
             "text": "A strong effect that something has on someone or something is called its ...",
             "options": [
                 "version",
-                "impact",
                 "thought",
-                "step"
+                "step",
+                "impact"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: impact هو التأثير القوي لحاجة على حاجة تانية. (ص٨٩)"
         },
         {
@@ -9623,12 +9623,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The first conditional is formed as ...",
             "options": [
-                "If + present simple, will + infinitive",
-                "If + past simple, would + infinitive",
                 "If + will, would + infinitive",
-                "If + present perfect, will + infinitive"
+                "If + present simple, will + infinitive",
+                "If + present perfect, will + infinitive",
+                "If + past simple, would + infinitive"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "من صندوق Tip: First conditional = If + present simple, will + infinitive. (ص٩١)"
         },
         {
@@ -9640,12 +9640,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Which pattern belongs to the second conditional?",
             "options": [
+                "If + would, will + infinitive",
                 "If + past continuous, will + infinitive",
                 "If + past simple, would + infinitive",
-                "If + present simple, will + infinitive",
-                "If + would, will + infinitive"
+                "If + present simple, will + infinitive"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من صندوق Tip: Second conditional = If + past simple, would + infinitive. (ص٩١)"
         },
         {
@@ -9659,10 +9659,10 @@ export const bank: Bank = {
             "options": [
                 "events in the past",
                 "real or possible situations in the future",
-                "unreal or imaginary situations",
-                "habits in the present"
+                "habits in the present",
+                "unreal or imaginary situations"
             ],
-            "answer": 2,
+            "answer": 3,
             "explain": "صندوق Tip بيقول إن الـfirst conditional للحالات الحقيقية أو الممكنة في المستقبل زي If it rains, we will stay home. (ص٩١)"
         },
         {
@@ -9674,12 +9674,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Imaginary or unreal situations in the present or future are expressed with ...",
             "options": [
-                "the first conditional",
                 "the second conditional",
+                "the first conditional",
                 "the past continuous",
                 "the present perfect"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "صندوق Tip بيقول إن الحالات الخيالية أو غير الحقيقية بتيجي في الـsecond conditional زي If I had wings, I would fly. (ص٩١)"
         },
         {
@@ -9691,12 +9691,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Find the mistake: \"If it will rain tomorrow, we will cancel the picnic.\"",
             "options": [
-                "\"will rain\" should be \"rains\"",
-                "\"will cancel\" should be \"cancels\"",
                 "\"tomorrow\" should be \"yesterday\"",
-                "There is no mistake"
+                "\"will rain\" should be \"rains\"",
+                "There is no mistake",
+                "\"will cancel\" should be \"cancels\""
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "من تدريب الدرس: بعد if في الشرط الأول بنستخدم المضارع البسيط، فالصح If it rains tomorrow. (ص٩١)"
         },
         {
@@ -9708,12 +9708,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Find the mistake: \"If she study hard, she'll pass the exam.\"",
             "options": [
+                "\"hard\" should be \"hardly\"",
                 "There is no mistake",
                 "\"study\" should be \"studies\"",
-                "\"pass\" should be \"passes\"",
-                "\"hard\" should be \"hardly\""
+                "\"pass\" should be \"passes\""
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب الدرس: مع she بنضيف s للفعل في المضارع البسيط، فالصح If she studies hard. (ص٩١)"
         },
         {
@@ -9726,11 +9726,11 @@ export const bank: Bank = {
             "text": "Choose the correct ending: \"If you help me, ...\"",
             "options": [
                 "I finished faster",
-                "I will finish faster",
                 "I would finish faster",
-                "I would have finished faster"
+                "I would have finished faster",
+                "I will finish faster"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الدرس: الحالة حقيقية وممكنة فبنستخدم الأول: will finish. (ص٩١)"
         },
         {
@@ -9742,12 +9742,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete: \"If I finish my homework, I ... (play) video games.\"",
             "options": [
-                "would play",
                 "will play",
+                "would play",
                 "played",
                 "would have played"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الدرس: الشرط الأول: If + present simple, will + infinitive، فـ will play. (ص٩١)"
         },
         {
@@ -9759,12 +9759,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "In the second conditional, the verb after \"if\" is in ...",
             "options": [
-                "the past simple",
-                "the present simple",
                 "the future",
-                "the present perfect"
+                "the past simple",
+                "the present perfect",
+                "the present simple"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "من صندوق Tip: في التاني بنستخدم past simple بعد if زي If I had wings. (ص٩١)"
         },
         {
@@ -9776,12 +9776,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The passage is about ...",
             "options": [
+                "Mahmoud Mokhtar, a sculptor",
                 "Youssef, an artist",
                 "Hany Azer, a famous Egyptian engineer",
-                "Ahmed Zewail, a chemist",
-                "Mahmoud Mokhtar, a sculptor"
+                "Ahmed Zewail, a chemist"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص كله عن هاني عازر، المهندس المصري الشهير. (ص٩٢)"
         },
         {
@@ -9794,11 +9794,11 @@ export const bank: Bank = {
             "text": "Where was Hany Azer born?",
             "options": [
                 "In Cairo, Egypt",
-                "In Tanta, Egypt",
                 "In Berlin, Germany",
-                "In Alexandria, Egypt"
+                "In Alexandria, Egypt",
+                "In Tanta, Egypt"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيقول إنه اتولد في طنطا في مصر وبعدين انتقل لألمانيا. (ص٩٢)"
         },
         {
@@ -9810,12 +9810,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What was Hany Azer's job at the Berlin Main Station?",
             "options": [
-                "He was the ticket seller",
                 "He was the chief engineer",
+                "He was the ticket seller",
                 "He was the station's driver",
                 "He was a biomedical engineer there"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إنه اشتغل chief engineer لمحطة برلين الرئيسية. (ص٩٢)"
         },
         {
@@ -9827,12 +9827,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The Berlin Main Station is one of ...",
             "options": [
-                "the largest train stations in Europe",
-                "the oldest stations in Asia",
                 "the newest airports in Germany",
-                "the smallest stations in the world"
+                "the largest train stations in Europe",
+                "the smallest stations in the world",
+                "the oldest stations in Asia"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "النص بيوصف محطة برلين الرئيسية بأنها واحدة من أكبر محطات القطر في أوروبا. (ص٩٢)"
         },
         {
@@ -9844,12 +9844,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Hany Azer's relative work as?",
             "options": [
+                "A train driver",
                 "A science teacher",
                 "A biomedical engineer",
-                "A civil engineer",
-                "A train driver"
+                "A civil engineer"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "النص بيقول إن قريبه بيشتغل biomedical engineer. (ص٩٢)"
         },
         {
@@ -9862,11 +9862,11 @@ export const bank: Bank = {
             "text": "Biomedical engineers help patients by using ...",
             "options": [
                 "Old books and maps",
-                "Special tools like sensors",
                 "Big machines like trains",
-                "Paints and brushes"
+                "Paints and brushes",
+                "Special tools like sensors"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "النص بيقول إنهم بيستخدموا أدوات خاصة زي الحساسات (sensors) لمساعدة المرضى. (ص٩٢)"
         },
         {
@@ -9878,12 +9878,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Sensors can help people with problems such as ...",
             "options": [
-                "reading old maps",
                 "poor hearing or movement difficulties",
+                "reading old maps",
                 "speaking many languages",
                 "buying train tickets"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "النص بيقول إن الحساسات بتساعد اللي عندهم ضعف في السمع أو صعوبة في الحركة. (ص٩٢)"
         },
         {
@@ -9895,12 +9895,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Hany Azer is a role model because he ...",
             "options": [
-                "Because he supports science and young inventors",
-                "Because he built the pyramids",
                 "Because he won a Nobel Prize",
-                "Because he writes children's books"
+                "Because he supports science and young inventors",
+                "Because he writes children's books",
+                "Because he built the pyramids"
             ],
-            "answer": 0,
+            "answer": 1,
             "explain": "النص بيقول إنه قدوة لأنه بيدعم العلم والمخترعين الشباب في مصر والعالم. (ص٩٢)"
         },
         {
@@ -9912,12 +9912,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete with a word from the box: \"Hany Azer is a famous Egyptian ...\"",
             "options": [
+                "inventor",
                 "chief",
                 "engineer",
-                "sensor",
-                "inventor"
+                "sensor"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "من تدريب المفردات: هاني عازر مهندس مصري مشهور (engineer). (ص٩٢)"
         },
         {
@@ -9930,11 +9930,11 @@ export const bank: Bank = {
             "text": "Complete with a word from the box: \"Biomedical engineers use tools like ... to help patients.\"",
             "options": [
                 "inventors",
-                "sensors",
                 "engineers",
-                "chiefs"
+                "chiefs",
+                "sensors"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: الأدوات اللي بيستخدموها هي الحساسات (sensors). (ص٩٢)"
         },
         {
@@ -9963,10 +9963,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Hany said that leadership is about caring for others and helping them ...",
             "options": [
-                "hide",
-                "shine",
                 "disappear",
-                "cry"
+                "shine",
+                "cry",
+                "hide"
             ],
             "answer": 1,
             "explain": "هاني قال إن القيادة مش إنك تكون الأعلى صوتًا، لكن إنك تهتم بالناس وتساعدهم يلمعوا. (ص٩٤)"
@@ -9980,12 +9980,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What colour was the sky when the friends sailed home?",
             "options": [
+                "cloudy",
                 "gray",
                 "pink",
-                "dark",
-                "cloudy"
+                "dark"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "القصة بتقول إنهم رجعوا بالمركب تحت سما لونها وردي (pink). (ص٩٣)"
         },
         {
@@ -9998,11 +9998,11 @@ export const bank: Bank = {
             "text": "From that day, the four friends became known as \"The Island ...\"",
             "options": [
                 "Teachers",
-                "Explorers",
                 "Chiefs",
-                "Builders"
+                "Builders",
+                "Explorers"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من يومها الأربعة اتعرفوا باسم The Island Explorers. (ص٩٣)"
         },
         {
@@ -10031,10 +10031,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did Malik add about creativity?",
             "options": [
-                "It should be kept secret",
-                "It makes every adventure more fun",
                 "It is only useful for artists",
-                "It is not important for teamwork"
+                "It makes every adventure more fun",
+                "It is not important for teamwork",
+                "It should be kept secret"
             ],
             "answer": 1,
             "explain": "مالك ضاف إن الإبداع بيخلي كل مغامرة أمتع. (ص٩٣)"
@@ -10048,12 +10048,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "How did the friends feel as they sailed back home?",
             "options": [
+                "They were sorry they had gone",
                 "They were afraid of the sea",
                 "Their hearts were full of joy and appreciation",
-                "They were angry with each other",
-                "They were sorry they had gone"
+                "They were angry with each other"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "القصة بتقول إن قلوبهم كانت مليانة فرح وتقدير للعالم ولبعض. (ص٩٣)"
         },
         {
@@ -10066,11 +10066,11 @@ export const bank: Bank = {
             "text": "What did the friends do back in the village?",
             "options": [
                 "They sold the island map",
-                "They shared their story and inspired other children to explore, create and lead with kindness",
                 "They kept their adventure a secret",
-                "They went back to the island at once"
+                "They went back to the island at once",
+                "They shared their story and inspired other children to explore, create and lead with kindness"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "لما رجعوا القرية حكوا قصتهم وألهموا أطفال تانيين يستكشفوا ويبدعوا ويقودوا باللطف. (ص٩٣)"
         },
         {
@@ -10099,10 +10099,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Chapter Three of the story is called ...",
             "options": [
-                "Inspiring Success",
-                "Teamwork",
                 "Freedom and Friendship",
-                "Different, but connected"
+                "Teamwork",
+                "Different, but connected",
+                "Inspiring Success"
             ],
             "answer": 1,
             "explain": "عنوان الفصل التالت هو Teamwork. (ص٩٣)"
@@ -10116,12 +10116,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What grew stronger during the friends' adventure?",
             "options": [
+                "Their boat",
                 "Their hunger",
                 "Their friendship",
-                "Their fear of the sea",
-                "Their boat"
+                "Their fear of the sea"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "القصة بتقول إن صداقتهم كبرت وبقت أقوى بعد الرحلة. (ص٩٣)"
         },
         {
@@ -10167,10 +10167,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What did a student create last year?",
             "options": [
-                "A new kind of phone",
-                "A water-saving device",
                 "A solar-powered backpack",
-                "A robot that talks"
+                "A water-saving device",
+                "A robot that talks",
+                "A new kind of phone"
             ],
             "answer": 1,
             "explain": "زينة قالت إن طالبة عملت جهاز لتوفير المية السنة اللي فاتت. (ص٩٥)"
@@ -10184,12 +10184,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What effect did that student's innovation have?",
             "options": [
+                "It changed the school timetable",
                 "It was sold in other countries",
                 "It made a big impact on her town",
-                "It won a football match",
-                "It changed the school timetable"
+                "It won a football match"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "الاختراع عمل تأثير كبير على مدينتها. (ص٩٥)"
         },
         {
@@ -10202,11 +10202,11 @@ export const bank: Bank = {
             "text": "Lina imagines a design she would make with more time. It is ...",
             "options": [
                 "A water-saving device",
-                "A solar-powered backpack",
                 "A talking robot",
-                "A new school bag"
+                "A new school bag",
+                "A solar-powered backpack"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "لينا قالت إنها لو كان عندها وقت أكتر كانت هتصمم شنطة تعمل بالطاقة الشمسية. (ص٩٦)"
         },
         {
@@ -10235,10 +10235,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What will help them know how to improve their innovation?",
             "options": [
-                "A longer holiday",
-                "Honest feedback",
                 "More homework",
-                "A bigger classroom"
+                "Honest feedback",
+                "A bigger classroom",
+                "A longer holiday"
             ],
             "answer": 1,
             "explain": "لينا قالت إنهم لو خدوا رأي صادق (honest feedback) هيعرفوا يحسّنوا الفكرة. (ص٩٥)"
@@ -10252,12 +10252,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to Zeina, innovations do not have to be perfect at first; they just need to ...",
             "options": [
+                "be famous",
                 "be expensive",
                 "solve a real problem",
-                "look beautiful",
-                "be famous"
+                "look beautiful"
             ],
-            "answer": 1,
+            "answer": 2,
             "explain": "زينة قالت إن الابتكار مش لازم يكون كامل من الأول، المهم إنه يحل مشكلة حقيقية. (ص٩٥)"
         },
         {
@@ -10270,11 +10270,11 @@ export const bank: Bank = {
             "text": "What might happen if they keep trying?",
             "options": [
                 "They will certainly win a prize",
-                "They might make something useful for lots of people",
                 "They will stop learning",
-                "They will lose their idea"
+                "They will lose their idea",
+                "They might make something useful for lots of people"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "لينا ختمت: لو فضلنا نحاول ممكن نعمل حاجة مفيدة لناس كتير. (ص٩٥)"
         },
         {
@@ -10303,10 +10303,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "The tip's example \"If we had more time, we could test more ideas\" uses ...",
             "options": [
-                "the imperative",
-                "the second conditional",
                 "the first conditional",
-                "the past perfect"
+                "the second conditional",
+                "the past perfect",
+                "the imperative"
             ],
             "answer": 1,
             "explain": "المثال فيه if + past simple (had) + could، وده الـsecond conditional اللي بيستخدم للحالات الخيالية. (ص٩١)"
@@ -10320,12 +10320,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "According to Student A, if they brainstorm before the deadline, they might ...",
             "options": [
-                "finish in time",
+                "change the project",
                 "miss the deadline",
-                "forget the idea",
-                "change the project"
+                "finish in time",
+                "forget the idea"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الطالب A قال: If we brainstorm before the deadline, we might finish in time. (ص٩٦)"
         },
         {
@@ -10338,11 +10338,11 @@ export const bank: Bank = {
             "text": "Student B says that if the model works, they could ...",
             "options": [
                 "hide it from others",
-                "show it at school",
                 "sell it in the market",
-                "give it to the teacher"
+                "give it to the teacher",
+                "show it at school"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "الطالب B قال: If your model works, we could show it at school. (ص٩٦)"
         },
         {
@@ -10354,12 +10354,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What will help the students improve their invention?",
             "options": [
-                "More money",
                 "Helpful feedback from people",
+                "More money",
                 "A bigger model",
                 "A longer holiday"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "الطالب A قال إن الناس لو ادّوهم ملاحظات مفيدة (helpful feedback) هيعرفوا يحسّنوا الاختراع. (ص٩٦)"
         },
         {
@@ -10371,10 +10371,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is \"the power of innovation\", according to Student A?",
             "options": [
-                "Only big companies can invent",
-                "Small ideas can make a big difference",
                 "Ideas never work at school",
-                "Innovation needs a lot of money"
+                "Small ideas can make a big difference",
+                "Innovation needs a lot of money",
+                "Only big companies can invent"
             ],
             "answer": 1,
             "explain": "الطالب A ختم: الأفكار الصغيرة ممكن تعمل فرق كبير. (ص٩٦)"
@@ -10388,12 +10388,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"I'm designing a ... water pump for farms in dry areas.\"",
             "options": [
-                "water saving",
+                "feedback",
                 "solar-powered",
-                "deadline",
-                "feedback"
+                "water saving",
+                "deadline"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب المفردات: أسماء بتصمم مضخة مية موفّرة للمية (water saving) للمزارع في المناطق الجافة. (ص٩٦)"
         },
         {
@@ -10406,11 +10406,11 @@ export const bank: Bank = {
             "text": "Complete the dialogue: \"If you ... a good design, it can really help poor communities.\"",
             "options": [
                 "miss",
-                "come up with",
                 "make a difference",
-                "honor"
+                "honor",
+                "come up with"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: لو طلعت بتصميم كويس (come up with) هيقدر يساعد مجتمعات محتاجة. (ص٩٦)"
         },
         {
@@ -10422,12 +10422,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"I want to ... by saving both water and energy.\"",
             "options": [
-                "miss the deadline",
                 "make a difference",
+                "miss the deadline",
                 "come up with",
                 "get feedback"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب المفردات: عايزة تعمل فرق (make a difference) بتوفير المية والطاقة. (ص٩٦)"
         },
         {
@@ -10439,10 +10439,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"Did you test the ... system?\"",
             "options": [
-                "water saving",
-                "solar-powered",
                 "feedback",
-                "deadline"
+                "solar-powered",
+                "deadline",
+                "water saving"
             ],
             "answer": 1,
             "explain": "من تدريب المفردات: النظام اللي بيعمل بالطاقة الشمسية (solar-powered). (ص٩٦)"
@@ -10456,12 +10456,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the dialogue: \"I still need to get some ... from my science teacher before the final model.\"",
             "options": [
-                "feedback",
+                "enemy",
                 "deadline",
-                "victory",
-                "enemy"
+                "feedback",
+                "victory"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب المفردات: محتاجة تاخد ملاحظات (feedback) من مدرسة العلوم قبل الموديل النهائي. (ص٩٦)"
         },
         {
@@ -10474,11 +10474,11 @@ export const bank: Bank = {
             "text": "Complete the dialogue: \"if you don't manage your time carefully, you may miss the ...\"",
             "options": [
                 "version",
-                "deadline",
                 "feedback",
-                "pump"
+                "pump",
+                "deadline"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب المفردات: لو مش نظّمت وقتك ممكن تفوّت الموعد النهائي (deadline). (ص٩٦)"
         },
         {
@@ -10490,12 +10490,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is Asmaa designing?",
             "options": [
+                "A solar-powered car",
                 "A new kind of school bag",
                 "A water-saving water pump for farms in dry areas",
-                "A solar-powered car",
                 "A robot for the science fair"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "أسماء قالت إنها بتصمم مضخة مية موفرة للمية للمزارع في المناطق الجافة. (ص٩٦)"
         },
         {
@@ -10507,10 +10507,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What does Mr. Nasser warn Asmaa about?",
             "options": [
-                "That her teacher will not help her",
-                "That she may miss the deadline if she does not manage her time",
                 "That the pump will cost too much",
-                "That the farm is too far"
+                "That she may miss the deadline if she does not manage her time",
+                "That the farm is too far",
+                "That her teacher will not help her"
             ],
             "answer": 1,
             "explain": "الأب حذرها إنها لو ما نظّمتش وقتها ممكن تفوّت الموعد النهائي. (ص٩٦)"
@@ -10524,12 +10524,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Who was Ahmed Idris?",
             "options": [
-                "A brave Nubian soldier in the Egyptian army",
+                "A scientist who won the Nobel Prize",
                 "A famous Egyptian painter",
-                "A teacher of the Nubian language",
-                "A scientist who won the Nobel Prize"
+                "A brave Nubian soldier in the Egyptian army",
+                "A teacher of the Nubian language"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "النص بيقول إنه كان جندي نوبي شجاع في الجيش المصري. (ص٩٧)"
         },
         {
@@ -10542,11 +10542,11 @@ export const bank: Bank = {
             "text": "What did Ahmed Idris suggest in 1973, before the October War?",
             "options": [
                 "Writing a book about Nubia",
-                "Using the Nubian language as a secret code for the army",
                 "Building a new bridge over the Nile",
-                "Teaching Nubian to all soldiers"
+                "Teaching Nubian to all soldiers",
+                "Using the Nubian language as a secret code for the army"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "في ١٩٧٣ اقترح استخدام اللغة النوبية كشيفرة سرية للجيش. (ص٩٧)"
         },
         {
@@ -10558,12 +10558,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why was his idea very smart?",
             "options": [
+                "Because it was easy to teach to everyone",
                 "Because it used modern computers",
                 "Because the Nubian language was not written and was only known by Nubian people",
-                "Because it was easy to teach to everyone",
                 "Because it was written in English"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "فكرته كانت ذكية لأن النوبية لغة مش مكتوبة ويعرفها النوبيون بس. (ص١٠٤)"
         },
         {
@@ -10575,12 +10575,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Why could the enemy not understand the army's messages?",
             "options": [
-                "Because the messages were written in code numbers",
                 "Because the messages were in the Nubian language",
+                "Because the enemy had no radios",
                 "Because the messages were sent at night",
-                "Because the enemy had no radios"
+                "Because the messages were written in code numbers"
             ],
-            "answer": 3,
+            "answer": 1,
             "explain": "العدو ما كانش يفهم اللغة النوبية، فكانت الرسايل بتوصل آمنة وسرية. (ص٩٧)"
         },
         {
@@ -10592,12 +10592,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the biography: \"Ahmed Idris was a brave Nubian soldier in the Egyptian ...\"",
             "options": [
-                "army",
+                "museum",
                 "navy",
-                "school",
-                "museum"
+                "army",
+                "school"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب الكتابة: كان جندي في الجيش المصري (army). (ص٩٧)"
         },
         {
@@ -10610,11 +10610,11 @@ export const bank: Bank = {
             "text": "Complete the biography: \"His idea was very ... because the Nubian language was not written.\"",
             "options": [
                 "victory",
-                "smart",
                 "secretly",
-                "honored"
+                "honored",
+                "smart"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الكتابة: الفكرة كانت ذكية جدًا (very smart). (ص٩٧)"
         },
         {
@@ -10626,12 +10626,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the biography: \"The ... could not understand it.\"",
             "options": [
-                "victory",
                 "enemy",
+                "victory",
                 "army",
                 "feedback"
             ],
-            "answer": 1,
+            "answer": 0,
             "explain": "من تدريب الكتابة: العدو (the enemy) ما كانش يفهم اللغة. (ص٩٧)"
         },
         {
@@ -10643,10 +10643,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the biography: \"the Egyptian army sent messages safely and ...\"",
             "options": [
-                "smart",
-                "secretly",
                 "honored",
-                "solar-powered"
+                "secretly",
+                "solar-powered",
+                "smart"
             ],
             "answer": 1,
             "explain": "من تدريب الكتابة: الجيش كان بيبعت الرسايل بأمان وسرية (secretly). (ص٩٧)"
@@ -10660,12 +10660,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "Complete the biography: \"In 2017, President Abdel Fattah El-Sisi officially ... Idris with the Order of the Sinai Star.\"",
             "options": [
-                "honored",
+                "make a difference",
                 "secretly",
-                "come up with",
-                "make a difference"
+                "honored",
+                "come up with"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "من تدريب الكتابة: الرئيس كرّم (honored) إدريس بوسام نجمة سيناء. (ص٩٧)"
         },
         {
@@ -10678,11 +10678,11 @@ export const bank: Bank = {
             "text": "Complete the biography: \"for his great role in the ...\"",
             "options": [
                 "version",
-                "victory",
                 "deadline",
-                "feedback"
+                "feedback",
+                "victory"
             ],
-            "answer": 1,
+            "answer": 3,
             "explain": "من تدريب الكتابة: كرّموه لدوره الكبير في الانتصار (victory). (ص٩٧)"
         },
         {
@@ -10694,12 +10694,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "When did President El-Sisi honour Ahmed Idris?",
             "options": [
+                "In 1973",
                 "In 1970",
                 "In 2017",
-                "In 1973",
                 "In 2007"
             ],
-            "answer": 2,
+            "answer": 0,
             "explain": "النص بيقول إن التكريم كان سنة ٢٠١٧. (ص٩٧)"
         },
         {
@@ -10711,10 +10711,10 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What award did Ahmed Idris receive?",
             "options": [
-                "The Nobel Prize",
-                "The Order of the Sinai Star",
                 "The Order of the Nile",
-                "A medal for art"
+                "The Order of the Sinai Star",
+                "A medal for art",
+                "The Nobel Prize"
             ],
             "answer": 1,
             "explain": "النص بيقول إنه أخد وسام نجمة سيناء. (ص٩٧)"
@@ -10728,12 +10728,12 @@ export const bank: Bank = {
             "level": "متوسط",
             "text": "What is your writing task in this lesson?",
             "options": [
-                "To write a biography of 90-100 words about your role model",
+                "To write a shopping list",
                 "To draw a picture of a soldier",
-                "To interview a teacher",
-                "To write a shopping list"
+                "To write a biography of 90-100 words about your role model",
+                "To interview a teacher"
             ],
-            "answer": 0,
+            "answer": 2,
             "explain": "الـYour Task بيطلب سيرة ذاتية من ٩٠ لـ١٠٠ كلمة عن القدوة بتاعتك. (ص٩٧)"
         }
     ]
