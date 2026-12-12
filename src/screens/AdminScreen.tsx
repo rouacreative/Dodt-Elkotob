@@ -4,7 +4,7 @@
 
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
-import { adminApi, type AdminAttempt, type AdminExam, type AdminStudent, type AdminTeacher } from '../exams/api';
+import { adminApi, type AdminAttempt, type AdminExam, type AdminReport, type AdminStudent, type AdminTeacher } from '../exams/api';
 import { Alert, Card, Empty, ExamPage, PageHead, PageLoading, Spinner } from '../components/exam-ui';
 
 type TempPass = { name: string; contact: string; password: string; role: 'teacher' | 'student' };
@@ -27,6 +27,20 @@ const examStatusText = (status: AdminExam['status']) => (
 const examStatusClass = (status: AdminExam['status']) => (
     status === 'draft' ? 'is-draft' : status === 'published' ? 'is-live' : 'is-closed'
 );
+
+const KIND_TEXT: Record<string, string> = {
+    answer: 'الإجابة الصح',
+    text: 'نص السؤال',
+    options: 'الاختيارات',
+    page: 'رقم الصفحة',
+    other: 'حاجة تانية',
+};
+
+const REPORT_STATUS: Record<string, string> = {
+    new: 'جديد',
+    handled: 'اتراجع',
+    ignored: 'مش مشكلة',
+};
 
 const ar = (value: number) => value.toLocaleString('ar-EG');
 
@@ -52,6 +66,29 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
     const [openExam, setOpenExam] = useState('');
     const [examAttempts, setExamAttempts] = useState<AdminAttempt[]>([]);
     const [askDelete, setAskDelete] = useState('');
+    const [reports, setReports] = useState<AdminReport[]>([]);
+
+    // بلاغات الأسئلة: بتتحمّل مع الصفحة، وأي بلاغ جديد بيظهر فوق.
+    const loadReports = async () => {
+        try {
+            const data = await adminApi.reports();
+            setReports(data.reports || []);
+        } catch {
+            // لو فشل التحميل، القسم بيفضل فاضي ومش بيكسر الصفحة.
+        }
+    };
+
+    const setReportStatus = async (id: string, status: 'new' | 'handled' | 'ignored') => {
+        setBusy(`report-${id}`);
+        try {
+            await adminApi.setReportStatus(id, status);
+            setReports((rows) => rows.map((row) => (row.id === id ? { ...row, status } : row)));
+        } catch {
+            setError('مش قادرين نحدّث البلاغ دلوقتي.');
+        } finally {
+            setBusy('');
+        }
+    };
 
     useEffect(() => {
         let alive = true;
@@ -85,6 +122,7 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
         if (user?.admin) {
             void load();
             void loadStudents();
+            void loadReports();
         }
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [user?.id]);
@@ -453,6 +491,52 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                                 </li>
                             );
                         })}
+                    </ul>
+                )}
+            </Card>
+
+            <Card
+                title="بلاغات الأسئلة"
+                note={reports.length ? `${ar(reports.filter((row) => row.status === 'new').length)} جديد من ${ar(reports.length)}` : 'مفيش بلاغات لسه'}
+            >
+                {reports.length === 0 ? <Empty>مفيش بلاغات عن أسئلة لحد دلوقتي.</Empty> : (
+                    <ul className="staff-list">
+                        {reports.map((row) => (
+                            <li key={row.id} className="staff-row">
+                                <div className="staff-row-main is-static">
+                                    <span className="staff-row-title">
+                                        {KIND_TEXT[row.kind] || row.kind}
+                                        <span className="staff-ltr"> · {row.bank_id} · {row.question_id}</span>
+                                    </span>
+                                    <span className="staff-row-meta">{row.note}</span>
+                                    <span className="staff-row-meta">
+                                        {row.page ? `صفحة ${row.page} · ` : ''}
+                                        {row.mode === 'paper' ? 'نموذج امتحان' : row.mode === 'exam' ? 'امتحان' : 'تدريب'}
+                                        {row.created_at ? ` · ${dayOf(row.created_at)}` : ''}
+                                        {' · '}
+                                        {REPORT_STATUS[row.status] || row.status}
+                                    </span>
+                                </div>
+                                <div className="staff-row-foot">
+                                    <button
+                                        type="button"
+                                        className="staff-btn is-ghost is-sm"
+                                        onClick={() => { void setReportStatus(row.id, 'handled'); }}
+                                        disabled={busy === `report-${row.id}` || row.status === 'handled'}
+                                    >
+                                        اتراجع
+                                    </button>
+                                    <button
+                                        type="button"
+                                        className="staff-btn is-ghost is-sm"
+                                        onClick={() => { void setReportStatus(row.id, 'ignored'); }}
+                                        disabled={busy === `report-${row.id}` || row.status === 'ignored'}
+                                    >
+                                        مش مشكلة
+                                    </button>
+                                </div>
+                            </li>
+                        ))}
                     </ul>
                 )}
             </Card>

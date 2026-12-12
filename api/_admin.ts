@@ -3,7 +3,7 @@
 // الحساب الإداري بس اللي بيوصل هنا؛ أي حساب تاني بياخد 403.
 
 import { randomBytes } from 'node:crypto';
-import { bearer, ensureStudentSchema, fail, hashPassword, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
+import { bearer, ensureStudentSchema, fail, hashPassword, q, readBody, serverError, userFromToken, withTx, type Req, type Res } from './_lib.js';
 
 // باسورد مؤقت مقروء: حروف وأرقام من غير ما يتلخبط (بدون 0/O و1/l/I).
 function tempPassword(length = 12) {
@@ -143,6 +143,29 @@ export default async function handler(req: Req, res: Res) {
             );
             if (!rows[0]) return fail(res, 404, 'التلميذ مش موجود');
             return res.status(200).json({ deleted: rows[0] });
+        }
+
+        // بلاغات الطلبة عن الأسئلة: الأحدث الأول، والإدارة بتقفل البلاغ بعد ما تراجعه.
+        if (action === 'reports' || action === 'reportStatus') {
+            await ensureStudentSchema();
+            if (action === 'reports') {
+                const status = String(body.status || '');
+                const rows = await q(
+                    `select id, bank_id, question_id, kind, note, mode, page, status, created_at
+                     from question_reports
+                     where ($1 = '' or status = $1)
+                     order by created_at desc limit 200`,
+                    [status],
+                );
+                return res.status(200).json({ reports: rows });
+            }
+            const id = String(body.id || '');
+            const status = String(body.status || '');
+            if (!id) return fail(res, 400, 'البلاغ مش محدد');
+            if (!['new', 'handled', 'ignored'].includes(status)) return fail(res, 400, 'حالة غير معروفة');
+            const rows = await withTx((run) => run('update question_reports set status = $2 where id = $1 returning id, status', [id, status]));
+            if (!rows[0]) return fail(res, 404, 'البلاغ مش موجود');
+            return res.status(200).json({ report: rows[0] });
         }
 
         if (action === 'exams') {

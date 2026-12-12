@@ -102,6 +102,18 @@ export type AdminStudent = {
     approval_status: string;
 };
 
+export type AdminReport = {
+    id: string;
+    bank_id: string;
+    question_id: string;
+    kind: string;
+    note: string;
+    mode: string;
+    page: string;
+    status: 'new' | 'handled' | 'ignored';
+    created_at: string;
+};
+
 export const adminApi = {
     students: (query = '') =>
         call<{ students: AdminStudent[] }>('/api/admin', { action: 'students', query }),
@@ -132,6 +144,9 @@ export const adminApi = {
     openExam: (examId: string) => call<{ exam: { id: string; title: string; status: string } }>('/api/admin', { action: 'openExam', examId }),
     deleteExam: (examId: string) => call<{ deleted: { id: string; title: string } }>('/api/admin', { action: 'deleteExam', examId }),
     attempts: (examId: string) => call<{ attempts: AdminAttempt[] }>('/api/admin', { action: 'attempts', examId }),
+    reports: (status = '') => call<{ reports: AdminReport[] }>('/api/admin', { action: 'reports', status }),
+    setReportStatus: (id: string, status: 'new' | 'handled' | 'ignored') =>
+        call<{ report: { id: string; status: string } }>('/api/admin', { action: 'reportStatus', id, status }),
 };
 
 export type AttemptRow = {
