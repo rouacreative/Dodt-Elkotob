@@ -131,13 +131,6 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                                 </div>
                             </div>
                         </div>
-                        <div className="absolute -left-2 top-[104px] z-10 flex items-center gap-2 rounded-2xl border border-white/60 bg-surface/95 px-2.5 py-1.5 shadow-lift backdrop-blur">
-                            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-ok/10 text-ok"><CheckCircle2 className="h-4 w-4" /></span>
-                            <div>
-                                <p className="text-[11px] font-extrabold leading-tight text-ink">إجابة صح</p>
-                                <p className="text-[10px] leading-tight text-muted">والشرح معاها</p>
-                            </div>
-                        </div>
                     </div>
 
                     {/* شريط أرقام حقيقية من البنوك */}
