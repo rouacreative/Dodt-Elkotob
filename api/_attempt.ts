@@ -7,6 +7,7 @@ import {
     bearer, clientIp, fail, q, readBody, recordFailure, recentFailures, requireStudent, serverError,
     userFromToken, withTx, type Req, type Res,
 } from './_lib.js';
+import { attemptResult, attemptSummary, submitResult } from './_serializers.js';
 
 type QuestionRow = { id: string; n: number; type: string; text: string; options: string[]; marks: string | number };
 type ExamRow = { id: string; title: string; minutes: number | null; status: string; hide_score: boolean };
@@ -96,8 +97,11 @@ export default async function handler(req: Req, res: Res) {
             const answers = (body.answers || []) as { questionId?: string; chosen?: number | null; text?: string }[];
 
             const out = await withTx(async (run) => {
-                const attempts = await run<{ id: string; exam_id: string; status: string; started_at: string; minutes: number | null }>(
-                    `select a.id, a.exam_id, a.status, a.started_at, e.minutes
+                const attempts = await run<{
+                    id: string; exam_id: string; status: string; started_at: string;
+                    minutes: number | null; hide_score: boolean;
+                }>(
+                    `select a.id, a.exam_id, a.status, a.started_at, e.minutes, e.hide_score
                      from attempts a join exams e on e.id = a.exam_id
                      where a.token = $1`,
                     [raw],
@@ -152,15 +156,19 @@ export default async function handler(req: Req, res: Res) {
                     [attempt.id, score, maxScore, late],
                 );
 
-                return {
-                    attempt: { id: attempt.id, examId: attempt.exam_id, status: 'submitted', late },
-                    exam: { id: attempt.exam_id },
+                // الرد بيمر على serializer: لو hide_score مفتوح، مفيش مجموع
+                // ولا درجة سؤال بترجع للطالب (A2).
+                return submitResult({
+                    attemptId: attempt.id,
+                    examId: attempt.exam_id,
+                    status: 'submitted',
+                    late,
                     score,
                     maxScore,
                     hasOpen: questions.some((question) => question.type === 'open'),
-                    late,
                     perQuestion,
-                };
+                    hideScore: attempt.hide_score === true,
+                });
             });
 
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
@@ -183,19 +191,7 @@ export default async function handler(req: Req, res: Res) {
             );
             const row = rows[0];
             if (!row) return fail(res, 404, 'المحاولة مش موجودة');
-            const hideScore = row.hide_score === true;
-            return res.status(200).json({
-                attempt: {
-                    id: row.id,
-                    studentName: row.student_name,
-                    status: row.status,
-                    submittedAt: row.submitted_at,
-                    late: row.late === true,
-                },
-                exam: { title: row.title },
-                hideScore,
-                ...(hideScore ? {} : { score: row.score, maxScore: row.max_score }),
-            });
+            return res.status(200).json(attemptResult(row));
         }
 
         // محاولات التلميذ المسجّل: بتتقرأ من الحساب مش من الجهاز.
@@ -214,19 +210,7 @@ export default async function handler(req: Req, res: Res) {
                  limit 50`,
                 [user.id],
             );
-            return res.status(200).json({
-                attempts: rows.map((row) => ({
-                    token: row.token,
-                    title: row.title,
-                    status: row.status,
-                    submittedAt: row.submitted_at,
-                    startedAt: row.started_at,
-                    late: row.late === true,
-                    hideScore: row.hide_score === true,
-                    // المدرس اللي قافل عرض الدرجة: الرقم ميرجعش في أي مسار للطالب.
-                    ...(row.hide_score === true ? {} : { score: row.score, maxScore: row.max_score }),
-                })),
-            });
+            return res.status(200).json({ attempts: rows.map(attemptSummary) });
         }
 
         return fail(res, 400, 'إجراء غير معروف');

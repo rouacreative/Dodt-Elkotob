@@ -121,10 +121,26 @@ export default async function handler(req: Req, res: Res) {
         }
 
         // تراكمي: كل محاولات الطالب على أجهزته (توكنات محفوظة في متصفحه).
+        // أي محاولة على امتحان درجته مخفية بتتشال من التجميع (A2): قبل كده كانت
+        // بتتحسب وتتسرّب في المتوسطات، يعني نفس الطالب يقدر يقرا درجته المخفية.
         if (action === 'multi') {
             const tokens = (Array.isArray(body.tokens) ? body.tokens : []).map((item: unknown) => String(item)).filter(Boolean).slice(0, 50);
             if (!tokens.length) return fail(res, 400, 'مفيش محاولات محفوظة');
             const out = await withTx(async (run) => {
+                const meta = await run<{ token: string; hide_score: boolean }>(
+                    `select a.token, e.hide_score
+                     from attempts a join exams e on e.id = a.exam_id
+                     where a.token = any($1::text[])`,
+                    [tokens],
+                );
+                const visible = meta.filter((row) => row.hide_score !== true).map((row) => row.token);
+                const hiddenExcluded = meta.length - visible.length;
+                if (!visible.length) {
+                    return {
+                        error: hiddenExcluded ? 'الدرجة على الامتحانات دي مخفية' : 'مفيش إجابات محفوظة',
+                        code: hiddenExcluded ? 403 : 404,
+                    };
+                }
                 const rows = await run<AnswerRow>(
                     `select an.question_id, q.type, q.topic, q.marks, coalesce(an.awarded_marks, an.auto_marks) as earned,
                             a.student_name
@@ -132,10 +148,15 @@ export default async function handler(req: Req, res: Res) {
                      join answers an on an.attempt_id = a.id
                      join questions q on q.id = an.question_id
                      where a.token = any($1::text[])`,
-                    [tokens],
+                    [visible],
                 );
                 if (!rows.length) return { error: 'مفيش إجابات محفوظة', code: 404 };
-                return { studentName: rows[0].student_name, attempts: tokens.length, ...summarize(bucketize(rows)) };
+                return {
+                    studentName: rows[0].student_name,
+                    attempts: visible.length,
+                    hiddenExcluded,
+                    ...summarize(bucketize(rows)),
+                };
             });
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             return res.status(200).json(out);

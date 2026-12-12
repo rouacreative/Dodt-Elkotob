@@ -3,6 +3,7 @@
 
 import { randomBytes } from 'node:crypto';
 import { fail, readBody, requireApprovedTeacher, serverError, withTx, type Req, type Res } from './_lib.js';
+import { statementRows } from './_serializers.js';
 
 type AttemptRow = {
     student_name: string;
@@ -13,6 +14,7 @@ type AttemptRow = {
     grade: string;
     subject: string;
     title: string;
+    hide_score: boolean;
 };
 
 type StatementRow = {
@@ -50,11 +52,17 @@ export default async function handler(req: Req, res: Res) {
 
                 const attempts = await run<AttemptRow>(
                     `select a.student_name, a.score, a.max_score, a.started_at, a.submitted_at,
-                            e.grade, e.subject, e.title
+                            e.grade, e.subject, e.title, e.hide_score
                      from attempts a join exams e on e.id = a.exam_id
                      where a.exam_id = any($1::uuid[]) and a.status <> 'in_progress'`,
                     [statement.exam_ids],
                 );
+
+                // لو أي امتحان في البيان درجته مخفية، البيان العام بيتحوّل لأسماء بس:
+                // الترتيب نفسه مبني على الدرجات، فإظهار الترتيب بيسرّب الدرجة المخفية
+                // حتى لو الأرقام مش معروضة (A2). الحالة دي بتحصل لو المدرس قفل
+                // الدرجة بعد ما نشر البيان.
+                const hideScores = attempts.some((row) => row.hide_score === true);
 
                 // تجميع لكل طالب: في الامتحان الواحد صف واحد، وفي التراكمي مجموع الامتحانات.
                 const byStudent = new Map<string, { name: string; score: number; max: number; seconds: number; grade: string }>();
@@ -85,6 +93,13 @@ export default async function handler(req: Req, res: Res) {
 
                 const limited = statement.top_n && statement.top_n > 0 ? ranked.slice(0, statement.top_n) : ranked;
                 const sample = attempts[0];
+                // الفلاجز بتتشيك على السيرفر: قبل كده الأرقام كانت بترجع كاملة
+                // والواجهة بس هي اللي بتخفيها (A2).
+                const flags = {
+                    showScore: statement.show_score === true && !hideScores,
+                    showPercent: statement.show_percent === true && !hideScores,
+                    showClass: statement.show_class === true,
+                };
 
                 return {
                     statement: {
@@ -104,15 +119,7 @@ export default async function handler(req: Req, res: Res) {
                         examTitle: statement.scope === 'term' ? '' : sample ? sample.title : '',
                         exams: statement.exam_ids.length,
                     },
-                    rows: limited.map((item) => ({
-                        rank: item.rank,
-                        name: item.name,
-                        score: Math.round(item.score * 100) / 100,
-                        maxScore: Math.round(item.max * 100) / 100,
-                        percent: item.percent,
-                        seconds: item.seconds,
-                        grade: item.grade,
-                    })),
+                    rows: statementRows(limited, flags),
                     total: ranked.length,
                 };
             });
@@ -131,11 +138,16 @@ export default async function handler(req: Req, res: Res) {
             const topN = Number.isInteger(topRaw) && topRaw > 0 ? topRaw : null;
 
             const out = await withTx(async (run) => {
-                const owned = await run<{ id: string }>(
-                    'select id from exams where id = any($1::uuid[]) and teacher_id = $2',
+                const owned = await run<{ id: string; hide_score: boolean }>(
+                    'select id, hide_score from exams where id = any($1::uuid[]) and teacher_id = $2',
                     [examIds, user.id],
                 );
                 if (owned.length !== examIds.length) return { error: 'في امتحان مش بتاعك', code: 403 };
+                // امتحان درجته مخفية مايتحطش في بيان عام: البيان بينشر الدرجات والترتيب،
+                // وده بيلفّ على قرار إخفاء الدرجة (A2).
+                if (owned.some((exam) => exam.hide_score === true)) {
+                    return { error: 'في امتحان درجته مخفية — افتح الدرجة الأول لو عايزه في بيان عام', code: 409 };
+                }
                 // سلَج أطول: البيان عام وفيه أسماء ودرجات، فـ٣٢ بت مش كفاية.
                 const slug = randomBytes(10).toString('hex');
                 const rows = await run<{ slug: string }>(
