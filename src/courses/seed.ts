@@ -41,7 +41,7 @@ export const DEMO_TEACHERS: DemoTeacher[] = [
     {
         id: 'mahmoud',
         name: 'أ. محمود عبد الرحمن',
-        photo: '/demo/people/men-32.jpg',
+        photo: '/demo/people/t-ar.jpg',
         subject: 'اللغة العربية',
         stage: 'الثانوية العامة',
         bio: 'مدرّس لغة عربية للثانوية العامة من ٢٠١٤. بيبني الشرح على النصوص والقراءة، وبيقفل الدرس بأسئلة على نمط الامتحان.',
@@ -51,7 +51,7 @@ export const DEMO_TEACHERS: DemoTeacher[] = [
     {
         id: 'sara',
         name: 'د. سارة الشريف',
-        photo: '/demo/people/women-44.jpg',
+        photo: '/demo/people/t-bio.jpg',
         subject: 'الأحياء والكيمياء',
         stage: 'الثانوية العامة',
         bio: 'دكتورة في علوم الحياة، بتشرح الأحياء والكيمياء بالرسم والتجربة، وكل وحدة بتقفل بمراجعة قصيرة.',
@@ -61,7 +61,7 @@ export const DEMO_TEACHERS: DemoTeacher[] = [
     {
         id: 'noha',
         name: 'أ. نهى سمير',
-        photo: '/demo/people/women-68.jpg',
+        photo: '/demo/people/t-en.jpg',
         subject: 'اللغة الإنجليزية',
         stage: 'الإعدادية',
         bio: 'مدرّسة إنجليزي للمرحلة الإعدادية، شغلها على القواعد والقطع، مع تدريب على أسئلة الاختيار من متعدد.',
@@ -71,7 +71,7 @@ export const DEMO_TEACHERS: DemoTeacher[] = [
     {
         id: 'heba',
         name: 'أ. هبة منصور',
-        photo: '/demo/people/men-52.jpg',
+        photo: '/demo/people/hero-math.jpg',
         subject: 'الرياضيات',
         stage: 'الابتدائية',
         bio: 'مدرّسة رياضيات للمرحلة الابتدائية، بتأسس الحساب والمسائل الكلامية خطوة بخطوة مع ولي الأمر.',

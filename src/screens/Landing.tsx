@@ -55,7 +55,8 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
     onLogin: () => void;
     onStart: () => void;
 }) {
-    const hero = DEMO_TEACHERS[0];
+    // المدرس البطل: صاحبة صورة الفصل (نفس الوش في الصورة والكارت)
+    const hero = DEMO_TEACHERS.filter((t) => t.subject.includes('رياض'))[0] ?? DEMO_TEACHERS[0];
     const heroCourses = coursesOfTeacher(hero.id);
     const [picked, setPicked] = useState<number | null>(null);
     const questions = banks.filter((bank) => bank.kind !== 'predictions').reduce((sum, bank) => sum + bank.total, 0);
@@ -92,24 +93,24 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
 
             {/* ===== الشاشة الأولى: صورة + شارة + كارت متراكب ===== */}
             <section className="relative">
-                <div className="relative h-[470px] w-full overflow-hidden rounded-b-[32px]">
-                    <img src="/demo/subjects/class1-0.jpg" alt="مدرس في فصل" className="absolute inset-0 h-full w-full object-cover" />
+                <div className="relative h-[500px] w-full overflow-hidden rounded-b-[32px]">
+                    <img src={hero.photo} alt={hero.name} className="absolute inset-0 h-full w-full object-cover object-[center_18%]" />
                     <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/10" />
                     <div className="absolute inset-x-0 top-0 flex justify-start p-4">
                         <Badge variant="glass" className="py-1.5"><Sparkles className="h-3.5 w-3.5" />+{ar(182)} بنك أسئلة على منهج الوزارة</Badge>
                     </div>
-                    <div className="absolute inset-x-0 bottom-[92px] px-5 text-white">
+                    <div className="absolute inset-x-0 bottom-[108px] px-5 text-white">
                         <p className="text-[12px] font-bold text-white/70">{hero.subject} · {hero.stage}</p>
                         <h1 className="mt-1 text-[31px] font-extrabold leading-[1.15]">{hero.name}</h1>
                     </div>
                 </div>
 
-                <div className="relative -mt-[76px] px-4">
+                <div className="relative -mt-[64px] px-4">
                     <Card className="rounded-[26px] border-white/60 p-4 shadow-lift">
                         <div className="flex items-center gap-3">
-                            <Avatar src={hero.photo} alt={hero.name} className="h-14 w-14 rounded-2xl ring-[3px]" />
+                            <Avatar src={hero.photo} alt={hero.name} className="h-14 w-14 rounded-2xl object-[center_18%] ring-[3px]" />
                             <div className="min-w-0 flex-1">
-                                <p className="truncate text-[17px] font-extrabold leading-tight text-ink">{hero.name}</p>
+                                <p className="text-[16.5px] font-extrabold leading-snug text-ink">{hero.name}</p>
                                 <p className="mt-0.5 text-[12.5px] font-semibold text-muted">{hero.subject} · {ar(heroCourses.length)} كورس</p>
                             </div>
                             <div className="text-left">
@@ -122,7 +123,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                             <div className="flex items-center">
                                 {DEMO_TEACHERS.slice(0, 3).map((t, i) => (
                                     <img key={t.id} src={t.photo} alt="" loading="lazy"
-                                        className={cn('h-7 w-7 rounded-full object-cover ring-2 ring-paper', i > 0 && '-ms-2')} />
+                                        className={cn('h-7 w-7 rounded-full object-cover object-[center_18%] ring-2 ring-paper', i > 0 && '-ms-2')} />
                                 ))}
                                 <span className="-ms-2 flex h-7 w-7 items-center justify-center rounded-full bg-ink text-[10px] font-extrabold text-white ring-2 ring-paper">+٩</span>
                             </div>
@@ -158,7 +159,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                                                 </span>
                                             </div>
                                             {teacher ? <img src={teacher.photo} alt="" loading="lazy"
-                                                className="absolute -bottom-4 left-3 h-11 w-11 rounded-full object-cover ring-[3px] ring-surface" /> : null}
+                                                className="absolute -bottom-4 left-3 h-11 w-11 rounded-full object-cover object-[center_18%] ring-[3px] ring-surface" /> : null}
                                         </div>
                                         <div className="px-3 pb-3 pt-3">
                                             <p className="truncate text-[15px] font-extrabold leading-tight text-ink">{course.title}</p>
@@ -224,7 +225,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                 <div className="grid grid-cols-2 gap-3">
                     {DEMO_TEACHERS.map((teacher) => <a key={teacher.id} href={`/teachers/${teacher.id}`}>
                         <Card className="flex h-full flex-col items-center rounded-[22px] px-3 py-4 text-center transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
-                            <img src={teacher.photo} alt="" loading="lazy" className="h-[76px] w-[76px] rounded-full object-cover ring-4 ring-paper" />
+                            <img src={teacher.photo} alt="" loading="lazy" className="h-[76px] w-[76px] rounded-full object-cover object-[center_18%] ring-4 ring-paper" />
                             <p className="mt-2 text-[14.5px] font-extrabold leading-tight text-ink">{teacher.name}</p>
                             <p className="mt-0.5 text-[12px] font-semibold text-muted">{teacher.subject}</p>
                             <div className="mt-2 flex items-center gap-1.5">
