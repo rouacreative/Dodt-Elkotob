@@ -40,7 +40,14 @@ for (const file of files) {
 }
 console.log(`فهرس البنوك: ${index.size} نص سؤال`);
 
-const client = new pg.Client({ connectionString: url, ssl: { rejectUnauthorized: false } });
+// التحقق من شهادة القاعدة شغال (A10): نفس قاعدة api/_lib.ts.
+// الشهادة من DATABASE_CA_CERT لو المزوّد مش في مخزن النظام.
+const ssl = url.includes('sslmode=disable')
+    ? undefined
+    : (process.env.DATABASE_CA_CERT
+        ? { rejectUnauthorized: true, ca: process.env.DATABASE_CA_CERT }
+        : { rejectUnauthorized: true });
+const client = new pg.Client({ connectionString: url, ssl });
 await client.connect();
 const rows = await client.query("select id, text from questions where topic is null or topic = ''");
 let matched = 0;
