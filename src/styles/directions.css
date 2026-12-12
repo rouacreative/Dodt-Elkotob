@@ -1,0 +1,142 @@
+/* ==========================================================================
+   تلات اتجاهات للـlanding — نفس التوكنز ونفس الخط، والفرق في الهيكل.
+   ========================================================================== */
+
+.dr {
+    padding: var(--sp-4) 0 calc(var(--sp-7) + 24px);
+    display: grid;
+    gap: var(--sp-5);
+    font-size: var(--fs-body);
+    line-height: var(--lh-body);
+    color: var(--ink);
+}
+
+.dr-h1 { margin: 0; font-size: var(--fs-h1); font-weight: var(--fw-display); line-height: var(--lh-head); color: var(--navy); }
+.dr-h2 { margin: 0; font-size: var(--fs-h2); font-weight: var(--fw-sub); color: var(--navy); }
+.dr-kicker { margin: 0; font-size: var(--fs-caption); font-weight: var(--fw-sub); color: var(--gold); }
+.dr-name { margin: 0; font-size: var(--fs-display); font-weight: var(--fw-display); line-height: var(--lh-head); color: var(--navy); }
+.dr-meta { margin: 0; font-size: var(--fs-small); color: var(--muted); }
+.dr-bio { margin: 0; font-size: var(--fs-small); color: var(--ink); }
+.dr-lede { margin: 0; font-size: var(--fs-body); color: var(--ink); }
+.dr-small { margin: 0; font-size: var(--fs-small); color: var(--muted); }
+.dr-link { font-size: var(--fs-small); font-weight: var(--fw-sub); color: var(--navy); text-decoration: none; }
+
+.dr-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: var(--btn-h);
+    padding: 0 var(--sp-5);
+    border-radius: var(--rad-md);
+    border: 1px solid var(--navy);
+    background: var(--navy);
+    color: #fff;
+    font-family: inherit;
+    font-size: var(--fs-body);
+    font-weight: var(--fw-sub);
+    text-decoration: none;
+    cursor: pointer;
+}
+.dr-btn.is-ghost { background: transparent; color: var(--navy); border-color: var(--line); }
+.dr-btn.is-light { background: #fff; color: var(--navy); border-color: #fff; }
+
+.dr-sec { display: grid; gap: var(--sp-3); }
+.dr-grid { display: grid; gap: var(--sp-3); }
+
+/* ---------- اتجاه ١: المدرس ---------- */
+.dr-hero-teacher {
+    display: grid;
+    gap: var(--sp-2);
+    justify-items: start;
+    padding: var(--sp-5);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-lg);
+}
+.dr-hero-photo { width: 112px; height: 112px; border-radius: var(--rad-pill); margin-bottom: var(--sp-2); }
+.dr-tstrip { display: grid; gap: var(--sp-2); }
+.dr-tmini {
+    display: flex;
+    align-items: center;
+    gap: var(--sp-3);
+    padding: var(--sp-3);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-md);
+    text-decoration: none;
+    color: inherit;
+}
+.dr-tmini img { width: 52px; height: 52px; border-radius: var(--rad-pill); flex: none; }
+.dr-tmini-body { display: grid; gap: 2px; }
+.dr-tmini-name { font-size: var(--fs-body); font-weight: var(--fw-sub); }
+.dr-tmini-price { font-size: var(--fs-caption); color: var(--navy); font-weight: var(--fw-sub); }
+
+.dr-band {
+    display: grid;
+    gap: var(--sp-3);
+    padding: var(--sp-5);
+    background: var(--navy);
+    color: #fff;
+    border-radius: var(--rad-lg);
+}
+.dr-band-t { margin: 0; font-size: var(--fs-h3); font-weight: var(--fw-sub); line-height: 1.5; }
+
+/* ---------- اتجاه ٢: المنتج ---------- */
+.dr-split { display: grid; gap: var(--sp-4); }
+.dr-split-copy { display: grid; gap: var(--sp-3); justify-items: start; }
+.dr-stack { display: grid; gap: var(--sp-2); }
+.dr-float {
+    display: grid;
+    gap: 6px;
+    padding: var(--sp-3) var(--sp-4);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-lg);
+    box-shadow: var(--shadow-card);
+}
+.dr-float.is-q { border-color: var(--navy); }
+.dr-float-t { font-size: var(--fs-caption); font-weight: var(--fw-sub); color: var(--muted); }
+.dr-q { margin: 0; font-size: var(--fs-small); font-weight: var(--fw-sub); }
+.dr-opt {
+    display: block;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--rad-md);
+    font-size: var(--fs-small);
+}
+.dr-opt.is-right { border-color: var(--success); background: #f2f9f5; font-weight: var(--fw-sub); }
+.dr-tag-ok { font-size: var(--fs-caption); font-weight: var(--fw-sub); color: var(--success); }
+.dr-big { font-size: var(--fs-h2); font-weight: var(--fw-display); color: var(--navy); line-height: 1.1; }
+.dr-cards { display: grid; gap: var(--sp-2); }
+.dr-card {
+    display: grid;
+    gap: 4px;
+    padding: var(--sp-3) var(--sp-4);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--rad-md);
+}
+.dr-card-t { font-size: var(--fs-body); font-weight: var(--fw-sub); }
+.dr-card-b { font-size: var(--fs-small); color: var(--muted); }
+
+/* ---------- اتجاه ٣: الكورسات ---------- */
+.dr-first { display: grid; gap: var(--sp-3); }
+.dr-chips { display: flex; gap: var(--sp-2); flex-wrap: wrap; }
+.dr-chip {
+    padding: 8px 14px;
+    border-radius: var(--rad-pill);
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-size: var(--fs-small);
+    font-weight: var(--fw-sub);
+    color: var(--navy);
+}
+.dr-chip.is-on { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+@media (min-width: 720px) {
+    .dr-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .dr-split { grid-template-columns: 1fr 1fr; align-items: center; }
+    .dr-btn { width: auto; }
+    .dr-tstrip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

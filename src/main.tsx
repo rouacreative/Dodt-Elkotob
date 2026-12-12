@@ -5,6 +5,7 @@ import './styles/global.css';
 import './styles/tokens.css';
 import './styles/landing.css';
 import './styles/courses.css';
+import './styles/directions.css';
 import { Analytics } from '@vercel/analytics/react';
 import { siteVisits } from './lib/visits';
 

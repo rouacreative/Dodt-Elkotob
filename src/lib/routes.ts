@@ -27,6 +27,7 @@ export type Route =
     | { kind: 'courses' }
     | { kind: 'course'; slug: string }
     | { kind: 'teachers' }
+    | { kind: 'direction'; n: string }
     | { kind: 'teacher-page'; teacherId: string }
     | { kind: 'admin' }
     | { kind: 'take'; examId: string }
@@ -133,6 +134,8 @@ export const helpPath = () => '/help/password';
 export const coursesPath = () => '/courses';
 export const coursePath = (slug: string) => `/courses/${enc(slug)}`;
 export const teachersPath = () => '/teachers';
+// تلات اتجاهات للـlanding للمقارنة (مؤقتة).
+export const directionPath = (n: string) => `/d/${n}`;
 export const teacherProfilePath = (id: string) => `/teachers/${enc(id)}`;
 export const takePath = (examId: string) => `/e/${enc(examId)}`;
 // الطالب بيدخل بكود الامتحان من غير لينكات.
@@ -190,6 +193,7 @@ export function parsePath(pathname: string): Route {
     if (head === 'help' && a === 'password') return { kind: 'help' };
     if (head === 'courses') return a ? { kind: 'course', slug: a } : { kind: 'courses' };
     if (head === 'teachers') return a ? { kind: 'teacher-page', teacherId: a } : { kind: 'teachers' };
+    if (head === 'd' && a && ['1', '2', '3'].includes(a)) return { kind: 'direction', n: a };
     if (head === 'student' && a === 'login') return { kind: 'student-login' };
     if (head === 'student' && a === 'register') return { kind: 'student-register' };
     if (head === 'student') return { kind: 'student' };
@@ -281,6 +285,7 @@ export function routePath(route: Route): string {
         case 'courses': return coursesPath();
         case 'course': return coursePath(route.slug);
         case 'teachers': return teachersPath();
+        case 'direction': return directionPath(route.n);
         case 'teacher-page': return teacherProfilePath(route.teacherId);
         case 'study': return route.lessonKey
             ? lessonPath(route.yearId, route.subjectId, route.lessonKey, false)

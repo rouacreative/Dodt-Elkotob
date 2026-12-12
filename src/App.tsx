@@ -22,6 +22,7 @@ import { CoursesScreen } from './screens/CoursesScreen';
 import { CourseScreen } from './screens/CourseScreen';
 import { TeachersScreen } from './screens/TeachersScreen';
 import { TeacherProfileScreen } from './screens/TeacherProfileScreen';
+import { DirectionCourses, DirectionProduct, DirectionTeacher } from './screens/directions';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
 import { ResultScreen } from './screens/ResultScreen';
@@ -47,6 +48,7 @@ import {
     coursePath,
     teachersPath,
     teacherProfilePath,
+    directionPath,
     adminPath,
     takePath,
     joinPath,
@@ -62,7 +64,7 @@ import { listeningScriptOf } from './lib/listening';
 import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'courses' | 'course' | 'teachers' | 'teacher-profile' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'courses' | 'course' | 'teachers' | 'teacher-profile' | 'direction' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -95,6 +97,7 @@ export function App() {
     const [takeExamId, setTakeExamId] = useState('');
     const [courseSlug, setCourseSlug] = useState('');
     const [profileTeacherId, setProfileTeacherId] = useState('');
+    const [directionN, setDirectionN] = useState('1');
     // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
     const [resultToken, setResultToken] = useState('');
     // سلَج بيان الأوائل المفتوح دلوقتي.
@@ -374,6 +377,11 @@ export function App() {
             go('teachers');
             return;
         }
+        if (route.kind === 'direction') {
+            setDirectionN(route.n);
+            go('direction');
+            return;
+        }
         if (route.kind === 'teacher-page') {
             setProfileTeacherId(route.teacherId);
             go('teacher-profile');
@@ -483,6 +491,7 @@ export function App() {
         if (screen === 'course') return coursePath(courseSlug);
         if (screen === 'teachers') return teachersPath();
         if (screen === 'teacher-profile') return teacherProfilePath(profileTeacherId);
+        if (screen === 'direction') return directionPath(directionN);
         if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
         if (screen === 'join') return joinPath();
@@ -707,6 +716,13 @@ export function App() {
         if (screen !== 'done' || !sessionId) return;
         clearSession(sessionId);
     }, [screen, sessionId]);
+
+    if (screen === 'direction') {
+        const shared = { onHome: goHome, onBooks: () => { setYearId(''); go('books'); } };
+        if (directionN === '2') return <DirectionProduct {...shared} />;
+        if (directionN === '3') return <DirectionCourses {...shared} />;
+        return <DirectionTeacher {...shared} />;
+    }
 
     if (screen === 'courses') {
         return <CoursesScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} />;
