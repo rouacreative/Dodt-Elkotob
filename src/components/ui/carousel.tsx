@@ -35,12 +35,12 @@ export function CarouselNav({ placement = 'overlay' }: { placement?: 'overlay' |
     // الأسهم فوق السلايدر نفسه — مش بلوك تحته، عشان مفيش فراغ بين الأقسام
     return <div className={placement === 'below' ? 'mt-2 flex items-center justify-center gap-3' : 'pointer-events-none absolute inset-y-0 -inset-x-1 flex items-center justify-between'}>
         <button type="button" aria-label="السابق" onClick={() => ctx.api?.scrollPrev()}
-            className="pointer-events-auto flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface/95 text-ink shadow-soft backdrop-blur transition hover:bg-surface active:scale-95">
-            <ChevronRight className="h-4 w-4" />
+            className="pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full text-ink motion-safe:transition motion-safe:active:scale-95">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface/95 shadow-soft"><ChevronRight className="h-4 w-4" /></span>
         </button>
         <button type="button" aria-label="التالي" onClick={() => ctx.api?.scrollNext()}
-            className="pointer-events-auto flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface/95 text-ink shadow-soft backdrop-blur transition hover:bg-surface active:scale-95">
-            <ChevronLeft className="h-4 w-4" />
+            className="pointer-events-auto flex h-11 w-11 items-center justify-center rounded-full text-ink motion-safe:transition motion-safe:active:scale-95">
+            <span className="flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface/95 shadow-soft"><ChevronLeft className="h-4 w-4" /></span>
         </button>
     </div>;
 }

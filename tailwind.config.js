@@ -19,6 +19,8 @@ export default {
                 accent: {
                     DEFAULT: 'rgb(var(--nx-rgb-accent) / <alpha-value>)',
                     2: 'rgb(var(--nx-rgb-accent-2) / <alpha-value>)',
+                    strong: 'rgb(var(--nx-rgb-accent-strong) / <alpha-value>)',
+                    pressed: 'rgb(var(--nx-rgb-accent-pressed) / <alpha-value>)',
                     soft: 'rgb(255 237 232 / <alpha-value>)',
                 },
                 ok: 'rgb(var(--nx-rgb-ok) / <alpha-value>)',

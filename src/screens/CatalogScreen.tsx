@@ -45,7 +45,7 @@ export function CatalogScreen({ page, onHome, onCourses, onTeachers, onLogin }: 
                     <span aria-hidden="true" className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-accent-soft text-accent-2"><Icon className="h-6 w-6" /></span>
                     <h2 id="catalog-state-title" className="text-[19px] font-extrabold leading-tight text-ink">{heading}</h2>
                     <p className="mt-2 text-[14px] font-semibold leading-relaxed text-muted">{description}</p>
-                    <a href={path()} className="mt-4 inline-flex min-h-12 items-center justify-center rounded-2xl bg-accent-2 px-5 py-2 text-center text-[15px] font-extrabold !text-white shadow-soft focus-visible:ring-2 focus-visible:ring-accent/35">{cta}</a>
+                    <a href={path()} className="mt-4 inline-flex min-h-12 items-center justify-center rounded-2xl bg-accent-strong hover:bg-accent-pressed active:bg-accent-pressed px-5 py-2 text-center text-[15px] font-extrabold !text-white shadow-soft focus-visible:ring-2 focus-visible:ring-accent/35">{cta}</a>
                 </Card>
             </main>
         </div>

@@ -1,3 +1,4 @@
+import { PathMotion } from '../components/PathMotion';
 import { PageShell } from '../components/PageShell';
 import { AppHeader } from '../components/AppHeader';
 import { ZoomFig } from '../components/ZoomFig';
@@ -192,7 +193,7 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     };
     const progress = Math.round(((pos + 1) / queue.length) * 100);
     const nextLabel = isLast ? (mode === 'exam' ? 'خلّص واعرف درجتك' : 'شوف درجتك') : 'التالي';
-    return <PageShell>
+    return <PathMotion><PageShell>
         <div className="bwq-shell bwq-exam">
             <AppHeader onHome={onHome} />
             <div className="ex-wrap">
@@ -389,5 +390,5 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                 {copied ? <p className="bwq-copied" role="status">اتنسخ رابط النموذج ✓</p> : null}
             </div>
         </div>
-    </PageShell>;
+    </PageShell></PathMotion>;
 }

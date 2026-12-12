@@ -154,5 +154,9 @@
     --nx-rgb-line: 237 232 226;
     --nx-rgb-accent: 255 90 60;
     --nx-rgb-accent-2: 232 69 42;
+    --nx-rgb-accent-strong: 211 66 43;
+    --nx-rgb-accent-pressed: 196 58 36;
+    --nx-accent-strong: rgb(var(--nx-rgb-accent-strong));
+    --nx-accent-pressed: rgb(var(--nx-rgb-accent-pressed));
     --nx-rgb-ok: 18 128 92;
 }

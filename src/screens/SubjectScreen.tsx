@@ -1,3 +1,4 @@
+import { PathMotion } from '../components/PathMotion';
 import { useState } from 'react';
 import { SiteLayout } from '../components/SiteLayout';
 import { AppHeader } from '../components/AppHeader';
@@ -110,7 +111,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
         {label}
         {count === undefined ? null : <span className="bwq-tab-n">{ar(count)}</span>}
     </button>;
-    return <SiteLayout
+    return <PathMotion><SiteLayout
         head={<AppHeader onHome={onHome} onLogin={onLogin} />}
         trail={<Crumb
             onBack={onBack}
@@ -384,5 +385,5 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
             onTeachers={onTeachers || onHome}
             onLogin={onLogin || onHome}
         />
-    </SiteLayout>;
+    </SiteLayout></PathMotion>;
 }

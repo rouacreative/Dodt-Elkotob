@@ -73,7 +73,7 @@ body { background: var(--nx-bg); }
 .bwq-actions { padding: 0 16px; display: grid; gap: 8px; }
 .bwq-big { min-height: 52px; border-radius: 18px; font-size: 15px; font-weight: 800; }
 .bwq-big-main {
-    background: var(--nx-accent); color: #fff; border: 0;
+    background: var(--nx-accent-strong); color: #fff; border: 0;
     box-shadow: 0 12px 26px -10px rgba(255, 90, 60, .7);
 }
 .bwq-big-alt { background: var(--nx-surface); border: 1px solid var(--nx-line); color: var(--nx-ink); }
@@ -111,7 +111,7 @@ body { background: var(--nx-bg); }
 .ex-opt.is-right .ex-opt-n { background: #12805C; color: #fff; }
 .ex-opt.is-right .ex-opt-mark { color: #0B5F45; }
 .ex-opt.is-wrong { border-color: var(--nx-accent); background: #FFEDE8; box-shadow: inset 0 0 0 2px var(--nx-accent); }
-.ex-opt.is-wrong .ex-opt-n { background: var(--nx-accent); color: #fff; }
+.ex-opt.is-wrong .ex-opt-n { background: var(--nx-accent-strong); color: #fff; }
 .ex-opt.is-wrong .ex-opt-mark { color: var(--nx-accent-2); }
 
 /* ---- صندوق الشرح والتصحيح ---- */
@@ -129,7 +129,7 @@ body { background: var(--nx-bg); }
 /* ---- الزرار الأساسي في آخر الشاشة + شيب الصفحة ---- */
 .ex-foot-btns > button:last-child,
 .ex-next {
-    background: var(--nx-accent) !important; color: #fff !important; border: 0 !important;
+    background: var(--nx-accent-strong) !important; color: #fff !important; border: 0 !important;
     box-shadow: 0 12px 26px -10px rgba(255, 90, 60, .7);
 }
 .ex-foot-btns > button:first-child { background: var(--nx-surface); color: var(--nx-ink); border: 1px solid var(--nx-line); }
@@ -169,7 +169,7 @@ body { background: var(--nx-bg); }
 
 /* ---- أزرار الدروس: كورال واحد والباقي أبيض ---- */
 .bwq-mini {
-    background: var(--nx-accent) !important; color: #fff !important; border: 0 !important;
+    background: var(--nx-accent-strong) !important; color: #fff !important; border: 0 !important;
     border-radius: 14px !important; font-weight: 800 !important;
     box-shadow: 0 8px 20px -10px rgba(255, 90, 60, .7) !important;
 }
@@ -236,3 +236,19 @@ body { background: var(--nx-bg); }
 .ex-src { background: transparent !important; }
 /* ---- سطر الفوتر المقطوع تحت الزرار ---- */
 .bwq-footline, .ex-wrap .bwq-footline, .bwq-exam .bwq-footline { display: none !important; }
+
+/* Solid coral stays accessible without changing the decorative brand color. */
+.bwq-big-main:is(:hover, :active):not(:disabled),
+.bwq-mini:not(.is-alt, .is-link):is(:hover, :active):not(:disabled),
+.ex-next:is(:hover, :active):not(:disabled) { background: var(--nx-accent-pressed) !important; }
+.bwq-mini, .ex-exit { min-height: 44px; }
+
+/* Main flow CTAs use the original saturated coral with large bold text. */
+.bwq-big-main, .ex-next, .ex-foot-btns > button.ex-next:last-child {
+    background: var(--nx-accent) !important;
+    font-size: 19px !important;
+    font-weight: 800;
+}
+.bwq-big-main:is(:hover, :active):not(:disabled),
+.ex-next:is(:hover, :active):not(:disabled),
+.ex-foot-btns > button.ex-next:last-child:is(:hover, :active):not(:disabled) { background: var(--nx-accent-2) !important; }
