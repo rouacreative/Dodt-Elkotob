@@ -226,14 +226,21 @@ export async function addTeamTeacher(ownerId: string, email: string, name: strin
 }
 
 // باسورد مؤقت جديد لمدرس في الفريق، وبيرجع نصه عشان صاحب الفريق يبعته.
+// تغيير الباسورد وإلغاء كل جلسات المدرس في معاملة واحدة (A8): قبل كده الجلسات
+// القديمة كانت بتفضل شغالة بعد إعادة التعيين، فالباسورد الجديد مش بيقفل حد.
 export async function resetTeamPassword(ownerId: string, teacherId: string): Promise<string | null> {
     const password = tempPassword();
-    const rows = await q<{ id: string }>(
-        `update profiles set password_hash = $3
-         where id = $1 and owner_id = $2 and role = 'teacher' returning id`,
-        [teacherId, ownerId, hashPassword(password)],
-    );
-    return rows[0] ? password : null;
+    const hash = hashPassword(password);
+    return withTx(async (run) => {
+        const rows = await run<{ id: string }>(
+            `update profiles set password_hash = $3
+             where id = $1 and owner_id = $2 and role = 'teacher' returning id`,
+            [teacherId, ownerId, hash],
+        );
+        if (!rows[0]) return null;
+        await run('delete from sessions where profile_id = $1', [teacherId]);
+        return password;
+    });
 }
 
 export async function removeTeamTeacher(ownerId: string, teacherId: string): Promise<boolean> {
