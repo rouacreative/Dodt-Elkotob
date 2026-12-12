@@ -67,7 +67,7 @@ export function HomeScreen({ onYearSubject, onBooks, onJoin }: {
                     href="#pick"
                     onClick={(e) => { e.preventDefault(); scrollToId('pick'); }}
                 >ابدأ التدريب</a>
-                <p className="lp-note">محتاج حساب؟ مش هنا. التمرين نفسه مش محتاج.</p>
+                <p className="lp-note">لو حبيت تحتفظ بدرجاتك، الحساب خطوة بعدين — مش شرط تبدأ.</p>
             </section>
 
             {/* ---------- اختيار الصف والدرس في خطوتين ---------- */}

@@ -191,3 +191,14 @@
     .lp-cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .lp-data { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+/* ---------- إطار الصفحة والهيدر: نفس كريم الصفحة، وزرار دخول هادي ---------- */
+/* الصفحة كلها بلون واحد عشان مايبانش شريط بلون تاني على الجناب. */
+.bwq-page:has(.lp) { background: #FAF7F0; }
+
+/* في الهبوط فيه زرار أساسي واحد بس. دخول الحساب بيبقى حد هادي مش زرار ذهبي. */
+.bwq-page:has(.lp) .bwq-login.is-student {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .45);
+    color: #fff;
+}
