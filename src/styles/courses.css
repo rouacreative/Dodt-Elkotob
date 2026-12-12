@@ -164,3 +164,13 @@
     .cc-selects { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .cc-btn { width: auto; }
 }
+
+.cc-empty-state {
+    display: grid; justify-items: start; gap: 12px;
+    padding: clamp(18px, 4vw, 30px); border: 1px solid var(--nx-line);
+    border-radius: 22px; background: var(--nx-surface); color: var(--nx-ink);
+}
+.cc-empty-state h2, .cc-empty-state p { margin: 0; }
+.cc-empty-state h2 { font-size: 1.15rem; }
+.cc-empty-state p { color: var(--nx-muted); }
+.cc-empty-state .cc-btn { box-sizing: border-box; width: auto; max-width: 100%; margin-top: 4px; }

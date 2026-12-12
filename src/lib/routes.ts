@@ -27,7 +27,6 @@ export type Route =
     | { kind: 'courses' }
     | { kind: 'course'; slug: string }
     | { kind: 'teachers' }
-    | { kind: 'direction'; n: string }
     | { kind: 'next' }
     | { kind: 'start' }
     | { kind: 'teacher-page'; teacherId: string }
@@ -137,7 +136,6 @@ export const coursesPath = () => '/courses';
 export const coursePath = (slug: string) => `/courses/${enc(slug)}`;
 export const teachersPath = () => '/teachers';
 // تلات اتجاهات للـlanding للمقارنة (مؤقتة).
-export const directionPath = (n: string) => `/d/${n}`;
 // صفحة الهبوط الجديدة (الهوية الجديدة).
 export const nextPath = () => '/';
 // شاشة بداية التدريب (اختيار المرحلة والصف والمادة) بالهوية الجديدة.
@@ -200,7 +198,7 @@ export function parsePath(pathname: string): Route {
     if (head === 'help' && a === 'password') return { kind: 'help' };
     if (head === 'courses') return a ? { kind: 'course', slug: a } : { kind: 'courses' };
     if (head === 'teachers') return a ? { kind: 'teacher-page', teacherId: a } : { kind: 'teachers' };
-    if (head === 'd' && a && ['1', '2', '3'].includes(a)) return { kind: 'direction', n: a };
+    if (head === 'd' && a && ['1', '2', '3'].includes(a)) return { kind: 'next' };
     // /n تفضل شغالة كاسم قديم للصفحة الجديدة.
     if (head === 'n') return { kind: 'next' };
     if (head === 'start') return { kind: 'start' };
@@ -295,7 +293,6 @@ export function routePath(route: Route): string {
         case 'courses': return coursesPath();
         case 'course': return coursePath(route.slug);
         case 'teachers': return teachersPath();
-        case 'direction': return directionPath(route.n);
         case 'next': return nextPath();
         case 'start': return startPath();
         case 'teacher-page': return teacherProfilePath(route.teacherId);

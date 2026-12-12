@@ -1,11 +1,7 @@
-// صفحة الهبوط: مكوّنات shadcn/ui + Tailwind، بطبقات مش بلوكات.
-// صورة كبيرة + شارة فوقها + كارت متراكب على حدها + كومة وشوش + تقييم + سلايدر.
-// الصور مؤقتة للعرض (public/demo) والبيانات من src/courses/seed.
-
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import {
     BookOpen, CheckCircle2, GraduationCap, Home, Layers, Play,
-    Sparkles, User, Users, XCircle,
+    Sparkles, User, Users,
 } from 'lucide-react';
 import logo from '../assets/photos/logo.jpg';
 import { ar } from '../lib/text';
@@ -18,13 +14,6 @@ import { Badge } from '../components/ui/badge';
 import { Card } from '../components/ui/card';
 import { Carousel, CarouselContent, CarouselItem, CarouselNav } from '../components/ui/carousel';
 import { cn } from '../lib/cn';
-
-const SAMPLE = {
-    q: 'إيه اللي بيميّز الخلية النباتية عن الخلية الحيوانية؟',
-    options: ['الجدار الخلوي', 'النواة', 'السيتوبلازم', 'الغشاء البلازمي'],
-    answer: 0,
-    explain: 'الخلية النباتية ليها جدار خلوي من السليلوز، والخلية الحيوانية مفيهاش جدار خلوي.',
-};
 
 function SecHead({ kicker, title, action, onAction }: { kicker: string; title: string; action?: string; onAction?: () => void }) {
     return <div className="mb-3 flex items-end justify-between gap-3">
@@ -46,7 +35,6 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
     onLogin: () => void;
     onStart: () => void;
 }) {
-    const [picked, setPicked] = useState<number | null>(null);
     const pageRef = useRef<HTMLDivElement>(null);
     const tabsRef = useRef<HTMLElement>(null);
 
@@ -210,44 +198,6 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                     </CarouselContent>
                     <CarouselNav placement="below" />
                 </Carousel>
-            </section>
-
-            {/* ===== جرّب سؤال ===== */}
-            <section className="rv mt-6 px-4">
-                <SecHead kicker="بدون حساب" title="جرّب سؤال دلوقتي" />
-                <Card className="rounded-[26px] p-4">
-                    <div className="flex items-start gap-2">
-                        <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-soft text-[11px] font-extrabold text-accent-2">١</span>
-                        <p className="text-[15.5px] font-extrabold leading-relaxed text-ink">{SAMPLE.q}</p>
-                    </div>
-                    <div className="mt-3 space-y-2">
-                        {SAMPLE.options.map((option, index) => {
-                            const done = picked !== null;
-                            const right = index === SAMPLE.answer;
-                            const chosen = picked === index;
-                            return <button key={option} type="button" onClick={() => setPicked(index)}
-                                className={cn(
-                                    'flex w-full items-center gap-2.5 rounded-2xl border px-3 py-2.5 text-start text-[14px] font-semibold transition',
-                                    !done && 'border-line bg-paper/60 text-ink hover:border-accent/40 hover:bg-accent-soft/60',
-                                    done && right && 'border-ok/40 bg-ok/10 text-ok',
-                                    done && chosen && !right && 'border-accent/40 bg-accent-soft text-accent-2',
-                                    done && !chosen && !right && 'border-line bg-paper/40 text-muted',
-                                )}>
-                                <span className={cn('flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-extrabold',
-                                    done && right ? 'bg-ok text-white' : done && chosen ? 'bg-accent text-white' : 'bg-surface text-muted ring-1 ring-line')}>
-                                    {ar(index + 1)}
-                                </span>
-                                <span className="flex-1">{option}</span>
-                                {done && right ? <CheckCircle2 className="h-4 w-4 text-ok" /> : null}
-                                {done && chosen && !right ? <XCircle className="h-4 w-4 text-accent" /> : null}
-                            </button>;
-                        })}
-                    </div>
-                    {picked !== null ? <div className="mt-3 rounded-2xl border-s-[3px] border-s-accent bg-paper px-3 py-2.5">
-                        <p className="text-[12.5px] font-extrabold text-ink">{picked === SAMPLE.answer ? 'إجابة صح.' : 'الإجابة الصح هي الأولى.'}</p>
-                        <p className="mt-1 text-[12.5px] leading-relaxed text-muted">{SAMPLE.explain}</p>
-                    </div> : null}
-                </Card>
             </section>
 
             {/* ===== ليه دودة الكتب: حقائق من المحتوى نفسه، مش أرقام تسويق ===== */}
