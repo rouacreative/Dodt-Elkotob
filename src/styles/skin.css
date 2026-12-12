@@ -222,3 +222,15 @@ body { background: var(--nx-bg); }
     border: 1px solid var(--nx-line) !important; border-style: solid !important;
     background: var(--nx-surface) !important; color: var(--nx-muted) !important; opacity: 1 !important;
 }
+
+/* ---- الورقة البيضاء حوالين السؤال: إطار رمادي مش دهبي ---- */
+.ex-paper {
+    border: 1px solid var(--nx-line) !important;
+    box-shadow: 0 6px 20px rgba(11, 18, 32, .06) !important;
+    border-radius: 22px !important;
+    background: var(--nx-surface) !important;
+}
+/* ---- شريط مصدر السؤال: مفيش خلفية وردية ---- */
+.ex-src { background: transparent !important; }
+/* ---- سطر الفوتر المقطوع تحت الزرار ---- */
+.bwq-footline, .ex-wrap .bwq-footline, .bwq-exam .bwq-footline { display: none !important; }
