@@ -40,6 +40,7 @@ const lessonSlug = (key) => {
 const { STAGES } = await importTs('src/data/curriculum.ts');
 const { PAPERS } = await importTs('src/data/papers/index.ts');
 const { subjectSlug } = await importTs('src/lib/slugs.ts');
+const { TRAINING_SETS } = await importTs('src/data/training/index.ts');
 
 const banksDir = path.join(root, 'public', 'banks');
 const bankFiles = fs.readdirSync(banksDir).filter((name) => name.endsWith('.json') && !['index.json', 'manifest.json'].includes(name));
@@ -74,6 +75,10 @@ for (const stage of STAGES) {
             add(base, { priority: 0.9, changefreq: 'weekly', lastmod: today });
             add(`${base}/exams`, { priority: 0.7, changefreq: 'weekly', lastmod: today });
             add(`${base}/books`, { priority: 0.5, changefreq: 'weekly', lastmod: today });
+            // تاب التدريب: صفحات بتتجمع من بنوك التدريب والتوقعات، ولازم تتفهرس زي الدروس.
+            const trainingCount = TRAINING_SETS.filter((set) => set.bankId === subject.bankId)
+                .reduce((n, set) => n + (set.questions || []).length, 0);
+            if (trainingCount) add(`${base}/training`, { priority: 0.7, changefreq: 'weekly', lastmod: today });
             add(`/study/${enc(year.id)}/${enc(slug)}`, { priority: 0.7, changefreq: 'weekly', lastmod: today });
             add(`/exam/${enc(year.id)}/${enc(slug)}`, { priority: 0.6, changefreq: 'weekly', lastmod: today });
 
@@ -131,12 +136,15 @@ Sitemap: ${SITE}/sitemap.xml
 `;
 
 const totalQuestions = banks.reduce((sum, bank) => sum + (bank.questions || []).length, 0);
+const trainingQuestions = TRAINING_SETS.reduce((n, set) => n + (set.questions || []).length, 0);
+const predictionQuestions = TRAINING_SETS.reduce((n, set) => n + (set.questions || []).filter((q) => q.source === 'predictions').length, 0);
 const llms = `# دودة الكتب (Dodt El-Kotob)
 
 > منصة مصرية لأسئلة الاختيار من متعدد على مناهج وزارة التربية والتعليم، مرتبة بالمرحلة والصف والمادة والدرس، بوضع «دراسة» (إجابة وشروح فورًا) و«امتحان» (درجة في الآخر). المحتوى مجاني للطلبة، ولوحة المدرس بتخلي المدرس يعمل امتحانات أونلاين وملازم وكتب PDF.
 
 - عدد البنوك: ${banks.length} بنك أسئلة
 - عدد الأسئلة: ${totalQuestions} سؤال
+- أسئلة التدريب والتوقعات: ${trainingQuestions} سؤال (منها ${predictionQuestions} سؤال توقعات من فيديوهات مراجعة، مش امتحانات وزارية)
 - اللغة: العربية (المحتوى)، مع مواد لغات أجنبية
 - الدولة: مصر
 
@@ -149,6 +157,7 @@ const llms = `# دودة الكتب (Dodt El-Kotob)
 
 ## ملاحظات
 - كل صفحة مادة فيها قايمة دروس البنك وعدد الأسئلة، وكل درس فيه وضع دراسة وامتحان.
+- تاب التدريب (/years/<الصف>/<المادة>/training) فيه أسئلة إضافية على كتاب الطالب، وأسئلة «توقعات» مستخرجة من فيديوهات مراجعة وموسومة بشارة توقعات.
 - صفحات الإدارة (/admin) والنتائج الخاصة (/r/, /h/, /e/) مش للفهرسة.
 - الملف الكامل للروابط: ${SITE}/sitemap.xml
 `;
