@@ -69,6 +69,29 @@ import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } fro
 type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'courses' | 'course' | 'teachers' | 'teacher-profile' | 'direction' | 'next' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
 type Mode = 'study' | 'exam' | 'paper';
 
+// آخر صف ومادة اختارهم الطالب على الجهاز ده، عشان «ابدأ التدريب» يوديه على طول.
+const LAST_PICK_KEY = 'dodt:last-pick';
+
+function readLastPick(): { yearId: string; subjectId: string } | null {
+    try {
+        const raw = window.localStorage.getItem(LAST_PICK_KEY);
+        if (!raw) return null;
+        const parsed = JSON.parse(raw) as { yearId?: string; subjectId?: string };
+        if (!parsed || !parsed.yearId || !parsed.subjectId) return null;
+        return { yearId: parsed.yearId, subjectId: parsed.subjectId };
+    } catch {
+        return null;
+    }
+}
+
+function saveLastPick(yearId: string, subjectId: string) {
+    try {
+        window.localStorage.setItem(LAST_PICK_KEY, JSON.stringify({ yearId, subjectId }));
+    } catch {
+        // التخزين ممكن يكون مقفول (تصفح خاص) — مفيش مشكلة، الطالب هيختار عادي.
+    }
+}
+
 export function App() {
     const [screen, setScreen] = useState<Screen>('home');
     const [stageId, setStageId] = useState(STAGES[0].id);
@@ -176,6 +199,7 @@ export function App() {
         setYearId(yearId);
         setSubjectId(subjectId);
         setSubjectTab(hasBank ? 'lessons' : hasPapers ? 'exams' : 'lessons');
+        if (hasBank) saveLastPick(yearId, subjectId);
         go('subject');
     };
 
@@ -729,7 +753,14 @@ export function App() {
             onCourses={() => go('courses')}
             onTeachers={() => go('teachers')}
             onLogin={() => go('teacher')}
-            onStart={() => go('courses')}
+            onStart={() => {
+                const last = readLastPick();
+                if (last) {
+                    openYearSubject(last.yearId, last.subjectId);
+                    return;
+                }
+                go('home');
+            }}
         />;
     }
 
