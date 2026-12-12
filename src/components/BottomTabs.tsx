@@ -19,7 +19,7 @@ export function BottomTabs({ active, onHome, onCourses, onTeachers, onLogin }: {
     ];
     return <nav dir="rtl" aria-label="تنقل الموقع"
         className="tw fixed inset-x-0 bottom-0 z-40 mx-auto flex max-w-[560px] items-stretch justify-between border-t border-line bg-surface/95 px-2 pb-[max(env(safe-area-inset-bottom),4px)] pt-1.5 font-cairo backdrop-blur-xl">
-        {tabs.map((tab) => <button key={tab.key} type="button" onClick={tab.action}
+        {tabs.map((tab) => <button key={tab.key} type="button" onClick={tab.action} aria-current={tab.key === active ? 'page' : undefined}
             className={cn('flex flex-1 flex-col items-center gap-0.5 rounded-2xl py-1.5 text-[10.5px] font-bold transition',
                 tab.key === active ? 'text-accent' : 'text-muted hover:text-ink')}>
             {tab.icon}

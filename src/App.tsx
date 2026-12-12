@@ -18,10 +18,7 @@ import { BookletPrintScreen } from './screens/BookletPrintScreen';
 import { BookPrintScreen } from './screens/BookPrintScreen';
 import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
 import { HelpScreen } from './screens/HelpScreen';
-import { CoursesScreen } from './screens/CoursesScreen';
-import { CourseScreen } from './screens/CourseScreen';
-import { TeachersScreen } from './screens/TeachersScreen';
-import { TeacherProfileScreen } from './screens/TeacherProfileScreen';
+import { CatalogScreen } from './screens/CatalogScreen';
 import { Landing } from './screens/Landing';
 import { StartScreen } from './screens/StartScreen';
 import { saveLastPick } from './lib/lastPick';
@@ -743,23 +740,9 @@ export function App() {
         />;
     }
 
-    if (screen === 'courses') {
-        return <CoursesScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} />;
-    }
-
-    if (screen === 'course') {
-        return <CourseScreen
-            onHome={goHome}
-            onBooks={() => { setYearId(''); go('books'); }}
-        />;
-    }
-
-    if (screen === 'teachers') {
-        return <TeachersScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} />;
-    }
-
-    if (screen === 'teacher-profile') {
-        return <TeacherProfileScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} />;
+    if (screen === 'courses' || screen === 'course' || screen === 'teachers' || screen === 'teacher-profile') {
+        return <CatalogScreen page={screen} onHome={goHome} onCourses={() => go('courses')}
+            onTeachers={() => go('teachers')} onLogin={() => go('teacher')} />;
     }
 
     if (screen === 'help') {

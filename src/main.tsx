@@ -4,7 +4,6 @@ import { App } from './App';
 import './styles/global.css';
 import './styles/tokens.css';
 import './styles/landing.css';
-import './styles/courses.css';
 import './styles/next.css';
 import './styles/tw.css';
 import './styles/skin.css';
