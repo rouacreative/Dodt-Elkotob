@@ -176,8 +176,8 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                                         <div className="px-3 pb-3 pt-3">
                                             <p className="truncate text-[15px] font-extrabold leading-tight text-ink">{course.title}</p>
                                             <p className="mt-1 text-[12px] font-semibold text-muted">{teacher ? teacher.name : ''}</p>
-                                            <div className="mt-2 flex items-center justify-between">
-                                                <span className="inline-flex items-center gap-1 text-[11.5px] font-semibold text-muted">
+                                            <div className="mt-2 flex flex-wrap items-center justify-between gap-x-2 gap-y-1">
+                                                <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-muted">
                                                     <BookOpen className="h-3.5 w-3.5" />{ar(lessonCount(course))} درس
                                                     <Clock3 className="ms-1.5 h-3.5 w-3.5" />{ar(Math.round(minutesOf(course) / 60))} ساعة
                                                 </span>
@@ -194,7 +194,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== جرّب سؤال ===== */}
-            <section className="rv px-4 pt-6">
+            <section className="rv px-4 pt-5">
                 <SecHead kicker="بدون حساب" title="جرّب سؤال دلوقتي" />
                 <Card className="rounded-[26px] p-4">
                     <div className="flex items-start gap-2">

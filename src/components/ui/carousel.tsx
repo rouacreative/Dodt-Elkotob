@@ -21,7 +21,7 @@ export function Carousel({ options, className, children }: {
 export function CarouselContent({ className, children }: { className?: string; children: ReactNode }) {
     const ctx = useContext(CarouselCtx);
     return <div className="overflow-hidden" ref={ctx ? ctx.viewportRef : undefined}>
-        <div className={cn('flex touch-pan-y items-stretch gap-3 pb-1', className)}>{children}</div>
+        <div className={cn('flex touch-pan-y items-start gap-3 pb-2', className)}>{children}</div>
     </div>;
 }
 
