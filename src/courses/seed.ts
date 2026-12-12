@@ -41,7 +41,7 @@ export const DEMO_TEACHERS: DemoTeacher[] = [
     {
         id: 'mahmoud',
         name: 'أ. محمود عبد الرحمن',
-        photo: '/demo/people/t1.jpg',
+        photo: '/demo/people/t10.jpg',
         subject: 'اللغة العربية',
         stage: 'الثانوية العامة',
         bio: 'مدرّس لغة عربية للثانوية العامة من ٢٠١٤. بيبني الشرح على النصوص والقراءة، وبيقفل الدرس بأسئلة على نمط الامتحان.',
