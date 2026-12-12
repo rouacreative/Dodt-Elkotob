@@ -94,7 +94,7 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                 <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-accent/15 blur-3xl" />
                 <div className="pointer-events-none absolute -left-20 top-44 h-56 w-56 rounded-full bg-[#FFE0B2]/45 blur-3xl" />
                 <div className="relative">
-                    <Badge variant="soft"><Sparkles className="h-3.5 w-3.5" />{ar(banks.length)} بنك أسئلة على منهج الوزارة</Badge>
+                    <Badge variant="soft">{ar(banks.length)} بنك أسئلة على منهج الوزارة</Badge>
                     <h1 className="mt-2.5 text-[29px] font-extrabold leading-[1.22] text-ink">
                         ذاكر من بنك أسئلة<br />على منهج الوزارة
                     </h1>
