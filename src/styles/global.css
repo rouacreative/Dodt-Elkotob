@@ -65,8 +65,8 @@
     /* الخطوط */
     --font-text: 'NxDigits', 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
     --font-display: 'NxDigits', 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
-    --ds-font-text: 'Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
-    --ds-font-display: 'Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+    --ds-font-text: 'NxDigits', 'Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
+    --ds-font-display: 'NxDigits', 'Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
 
     /* قياسات */
     --r-sm: 10px;
@@ -3177,19 +3177,19 @@ button.bwq-login {
     background: linear-gradient(180deg, #fff 0%, var(--line-soft) 100%);
 }
 .pg-card-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
-.pg-card-title { font-family: 'Cairo', sans-serif; font-weight: 700; color: var(--ink); font-size: 15px; margin-inline-end: auto; }
+.pg-card-title { font-family: 'NxDigits', 'Cairo', sans-serif; font-weight: 700; color: var(--ink); font-size: 15px; margin-inline-end: auto; }
 .pg-pill {
     display: inline-flex; align-items: center; gap: 5px;
     padding: 4px 10px; border-radius: 999px;
     background: var(--gold-soft); border: 1px solid #f2d99a; color: #7a5a00;
     font-size: 12.5px; font-weight: 600;
 }
-.pg-pill b { font-family: 'Cairo', sans-serif; }
+.pg-pill b { font-family: 'NxDigits', 'Cairo', sans-serif; }
 .pg-pill.is-flame { background: #fff; border-color: var(--line); color: var(--ink-2); }
 .pg-pill.is-flame.is-on { background: #fff3e6; border-color: #f6cf9f; color: #a35b00; }
 .pg-card-body { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .pg-card-note { color: var(--ink-2); font-size: 12.5px; }
-.pg-card-note b { color: var(--ink); font-family: 'Cairo', sans-serif; }
+.pg-card-note b { color: var(--ink); font-family: 'NxDigits', 'Cairo', sans-serif; }
 .pg-bar {
     display: block; flex: 1 1 140px; min-width: 90px; height: 9px;
     background: #eee4d0; border-radius: 999px; overflow: hidden;
@@ -3214,9 +3214,9 @@ button.bwq-login {
 .pg-celebrate.is-in { opacity: 1; transform: translateY(0); }
 .pg-celebrate-emoji { font-size: 28px; line-height: 1; }
 .pg-celebrate-body { display: flex; flex-direction: column; gap: 4px; }
-.pg-celebrate-title { font-family: 'Cairo', sans-serif; font-size: 16px; color: var(--gold); }
+.pg-celebrate-title { font-family: 'NxDigits', 'Cairo', sans-serif; font-size: 16px; color: var(--gold); }
 .pg-celebrate-line { font-size: 12.5px; color: #e8eefb; }
-.pg-celebrate-line b { color: #fff; font-family: 'Cairo', sans-serif; }
+.pg-celebrate-line b { color: #fff; font-family: 'NxDigits', 'Cairo', sans-serif; }
 .pg-celebrate-badges { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
 .pg-badge { background: rgba(255, 194, 31, .16); border: 1px solid rgba(255, 194, 31, .45); color: var(--gold); border-radius: 999px; padding: 3px 9px; font-size: 11.5px; }
 .pg-celebrate-x { margin-inline-start: auto; background: none; border: 0; color: #b9c6e2; font-size: 20px; line-height: 1; cursor: pointer; }
