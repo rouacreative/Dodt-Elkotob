@@ -19,6 +19,9 @@ export type DemoCourse = {
     // null = مجاني
     price: number | null;
     oldPrice?: number;
+    // تقييم تجريبي وعدد طلبة — أرقام عرض مؤقتة.
+    rating: number;
+    students: number;
     units: DemoUnit[];
 };
 
@@ -29,53 +32,66 @@ export type DemoTeacher = {
     subject: string;
     stage: string;
     bio: string;
+    // تقييم تجريبي وعدد طلبة — أرقام عرض مؤقتة.
+    rating: number;
+    students: number;
 };
 
 export const DEMO_TEACHERS: DemoTeacher[] = [
     {
         id: 'mahmoud',
         name: 'أ. محمود عبد الرحمن',
-        photo: '/demo/teachers/mahmoud.svg',
+        photo: '/demo/people/t1.jpg',
         subject: 'اللغة العربية',
         stage: 'الثانوية العامة',
         bio: 'مدرّس لغة عربية للثانوية العامة من ٢٠١٤. بيبني الشرح على النصوص والقراءة، وبيقفل الدرس بأسئلة على نمط الامتحان.',
+        rating: 4.9,
+        students: 1240,
     },
     {
         id: 'sara',
         name: 'د. سارة الشريف',
-        photo: '/demo/teachers/sara.svg',
+        photo: '/demo/people/t19.jpg',
         subject: 'الأحياء والكيمياء',
         stage: 'الثانوية العامة',
         bio: 'دكتورة في علوم الحياة، بتشرح الأحياء والكيمياء بالرسم والتجربة، وكل وحدة بتقفل بمراجعة قصيرة.',
+        rating: 4.8,
+        students: 980,
     },
     {
         id: 'noha',
         name: 'أ. نهى سمير',
-        photo: '/demo/teachers/noha.svg',
+        photo: '/demo/people/t26.jpg',
         subject: 'اللغة الإنجليزية',
         stage: 'الإعدادية',
         bio: 'مدرّسة إنجليزي للمرحلة الإعدادية، شغلها على القواعد والقطع، مع تدريب على أسئلة الاختيار من متعدد.',
+        rating: 4.7,
+        students: 610,
     },
     {
         id: 'heba',
         name: 'أ. هبة منصور',
-        photo: '/demo/teachers/heba.svg',
+        photo: '/demo/people/t4.jpg',
         subject: 'الرياضيات',
         stage: 'الابتدائية',
         bio: 'مدرّسة رياضيات للمرحلة الابتدائية، بتأسس الحساب والمسائل الكلامية خطوة بخطوة مع ولي الأمر.',
+        rating: 4.9,
+        students: 430,
     },
 ];
 
 export const DEMO_COURSES: DemoCourse[] = [
     {
         slug: 'arabic-sec3',
+        rating: 4.9,
+        students: 1240,
         title: 'اللغة العربية — الثانوية العامة',
         teacherId: 'mahmoud',
         stageName: 'المرحلة الثانوية',
         gradeName: 'الصف الثالث الثانوي',
         subjectName: 'اللغة العربية',
         yearId: 'sec-3',
-        cover: '/demo/covers/arabic-sec3.svg',
+        cover: '/demo/subjects/ar.jpg',
         description: 'كورس كامل على منهج اللغة العربية للثانوية العامة: نصوص وقراءة ونحو وتعبير، وكل درس بيقفل بأسئلة على نمط الامتحان مع التصحيح والشرح.',
         price: 350,
         oldPrice: 500,
@@ -98,13 +114,15 @@ export const DEMO_COURSES: DemoCourse[] = [
     },
     {
         slug: 'biology-sec3',
+        rating: 4.8,
+        students: 860,
         title: 'الأحياء — الثانوية العامة',
         teacherId: 'sara',
         stageName: 'المرحلة الثانوية',
         gradeName: 'الصف الثالث الثانوي',
         subjectName: 'الأحياء',
         yearId: 'sec-3',
-        cover: '/demo/covers/biology-sec3.svg',
+        cover: '/demo/subjects/bio.jpg',
         description: 'الأحياء بالرسم والتجربة: الخلية والوراثة والتنوع، مع مراجعة قصيرة بعد كل وحدة وأسئلة على نمط الوزارة.',
         price: 300,
         units: [
@@ -121,13 +139,15 @@ export const DEMO_COURSES: DemoCourse[] = [
     },
     {
         slug: 'chemistry-sec3',
+        rating: 4.7,
+        students: 540,
         title: 'الكيمياء — الثانوية العامة',
         teacherId: 'sara',
         stageName: 'المرحلة الثانوية',
         gradeName: 'الصف الثالث الثانوي',
         subjectName: 'الكيمياء',
         yearId: 'sec-3',
-        cover: '/demo/covers/chemistry-sec3.svg',
+        cover: '/demo/subjects/chem.jpg',
         description: 'الكيمياء من المعادلة للتطبيق: الاتزان والكيمياء العضوية، وحل مسائل بالخطوات مع تصحيح فوري.',
         price: 300,
         units: [
@@ -143,13 +163,15 @@ export const DEMO_COURSES: DemoCourse[] = [
     },
     {
         slug: 'english-prep3',
+        rating: 4.6,
+        students: 320,
         title: 'English — الثالث الإعدادي',
         teacherId: 'noha',
         stageName: 'المرحلة الإعدادية',
         gradeName: 'الصف الثالث الإعدادي',
         subjectName: 'اللغة الإنجليزية',
         yearId: 'prep-3',
-        cover: '/demo/covers/english-prep3.svg',
+        cover: '/demo/subjects/en.jpg',
         description: 'قواعد وقطع وكتابة للثالث الإعدادي، مع تدريب على أسئلة الاختيار من متعدد في كل درس.',
         price: null,
         units: [
@@ -165,13 +187,15 @@ export const DEMO_COURSES: DemoCourse[] = [
     },
     {
         slug: 'math-primary2',
+        rating: 4.9,
+        students: 210,
         title: 'الرياضيات — الثاني الابتدائي',
         teacherId: 'heba',
         stageName: 'المرحلة الابتدائية',
         gradeName: 'الصف الثاني الابتدائي',
         subjectName: 'الرياضيات',
         yearId: 'primary-2',
-        cover: '/demo/covers/math-primary2.svg',
+        cover: '/demo/subjects/math.jpg',
         description: 'تأسيس الرياضيات للثاني الابتدائي: الجمع والطرح والقياس، بتمارين قصيرة كل درس.',
         price: null,
         units: [

@@ -23,6 +23,7 @@ import { CourseScreen } from './screens/CourseScreen';
 import { TeachersScreen } from './screens/TeachersScreen';
 import { TeacherProfileScreen } from './screens/TeacherProfileScreen';
 import { DirectionCourses, DirectionProduct, DirectionTeacher } from './screens/directions';
+import { Landing } from './screens/Landing';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
 import { ResultScreen } from './screens/ResultScreen';
@@ -49,6 +50,7 @@ import {
     teachersPath,
     teacherProfilePath,
     directionPath,
+    nextPath,
     adminPath,
     takePath,
     joinPath,
@@ -64,7 +66,7 @@ import { listeningScriptOf } from './lib/listening';
 import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'courses' | 'course' | 'teachers' | 'teacher-profile' | 'direction' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'courses' | 'course' | 'teachers' | 'teacher-profile' | 'direction' | 'next' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -377,6 +379,10 @@ export function App() {
             go('teachers');
             return;
         }
+        if (route.kind === 'next') {
+            go('next');
+            return;
+        }
         if (route.kind === 'direction') {
             setDirectionN(route.n);
             go('direction');
@@ -492,6 +498,7 @@ export function App() {
         if (screen === 'teachers') return teachersPath();
         if (screen === 'teacher-profile') return teacherProfilePath(profileTeacherId);
         if (screen === 'direction') return directionPath(directionN);
+        if (screen === 'next') return nextPath();
         if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
         if (screen === 'join') return joinPath();
@@ -716,6 +723,15 @@ export function App() {
         if (screen !== 'done' || !sessionId) return;
         clearSession(sessionId);
     }, [screen, sessionId]);
+
+    if (screen === 'next') {
+        return <Landing
+            onCourses={() => go('courses')}
+            onTeachers={() => go('teachers')}
+            onLogin={() => go('teacher')}
+            onStart={() => go('courses')}
+        />;
+    }
 
     if (screen === 'direction') {
         const shared = { onHome: goHome, onBooks: () => { setYearId(''); go('books'); } };
