@@ -5,7 +5,7 @@
     "type": "module",
     "description": "دودة الكتب — موقع أسئلة اختيار من متعدد على مناهج وزارة التربية والتعليم",
     "scripts": {
-        "prebuild": "node scripts/check-banks.mjs && node scripts/check-excluded-pages.mjs && node --test tests/*.test.mjs",
+        "prebuild": "node scripts/check-banks.mjs && node scripts/check-excluded-pages.mjs && tsc -p tsconfig.api.json --noEmit && node --test tests/*.test.mjs",
         "check:banks": "node scripts/check-banks.mjs",
         "dev": "vite",
         "build": "node scripts/gen-bank-meta.mjs && node scripts/gen-bank-index.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && node scripts/gen-data-meta.mjs && tsc --noEmit && vite build",
@@ -13,6 +13,7 @@
         "check:papers": "node scripts/check-papers.mjs",
         "audit:listening": "node scripts/listening-audit.mjs",
         "test": "node --test tests/*.test.mjs",
+        "test:api": "node --test tests/api/*.test.mjs",
         "export:banks": "node scripts/export-banks.mjs",
         "gen:meta": "node scripts/gen-bank-meta.mjs",
         "merge:bank": "node scripts/merge-bank.mjs",
