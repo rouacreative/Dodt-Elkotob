@@ -48,7 +48,8 @@ function SecHead({ kicker, title, action, onAction }: { kicker: string; title: s
     </div>;
 }
 
-export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
+export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
+    onHome: () => void;
     onCourses: () => void;
     onTeachers: () => void;
     onLogin: () => void;
@@ -82,7 +83,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             {/* ===== هيدر رفيع ===== */}
             <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2.5 backdrop-blur-xl">
                 <a className="flex items-center gap-2 text-[17px] font-extrabold text-ink" href="/"
-                    onClick={(e) => { e.preventDefault(); onStart(); }}>
+                    onClick={(e) => { e.preventDefault(); onHome(); }}>
                     <img src={logo} alt="" className="h-9 w-9 rounded-full object-cover ring-1 ring-line" />
                     <span>دودة الكتب</span>
                 </a>
@@ -313,7 +314,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
         <nav aria-label="تنقل الموقع"
             className="fixed inset-x-0 bottom-0 z-40 mx-auto flex max-w-[560px] items-stretch justify-between border-t border-line bg-surface/95 px-2 pb-[max(env(safe-area-inset-bottom),4px)] pt-1.5 backdrop-blur-xl">
             {[
-                { icon: <Home className="h-[22px] w-[22px]" />, label: 'الرئيسية', on: true, action: onStart },
+                { icon: <Home className="h-[22px] w-[22px]" />, label: 'الرئيسية', on: true, action: onHome },
                 { icon: <BookOpen className="h-[22px] w-[22px]" />, label: 'الكورسات', on: false, action: onCourses },
                 { icon: <Users className="h-[22px] w-[22px]" />, label: 'المدرسين', on: false, action: onTeachers },
                 { icon: <User className="h-[22px] w-[22px]" />, label: 'حسابي', on: false, action: onLogin },

@@ -222,7 +222,7 @@ export function App() {
         setAnswers({});
         setTAnswers({});
         setPicked(null);
-        go('home');
+        go('next');
     };
 
     // لو الرابط جاي بجلسة محفوظة، أول بدء تلقائي بيتخطى لحد ما الاسترجاع يخلص،
@@ -766,6 +766,7 @@ export function App() {
 
     if (screen === 'next') {
         return <Landing
+            onHome={() => go('next')}
             onCourses={() => go('courses')}
             onTeachers={() => go('teachers')}
             onLogin={() => go('teacher')}

@@ -139,7 +139,7 @@ export const teachersPath = () => '/teachers';
 // تلات اتجاهات للـlanding للمقارنة (مؤقتة).
 export const directionPath = (n: string) => `/d/${n}`;
 // صفحة الهبوط الجديدة (الهوية الجديدة).
-export const nextPath = () => '/n';
+export const nextPath = () => '/';
 // شاشة بداية التدريب (اختيار المرحلة والصف والمادة) بالهوية الجديدة.
 export const startPath = () => '/start';
 export const teacherProfilePath = (id: string) => `/teachers/${enc(id)}`;
@@ -164,7 +164,8 @@ export const examAllPath = (yearId: string, subjectId: string) => `/exam/${enc(y
 
 export function parsePath(pathname: string): Route {
     const clean = pathname.replace(/\/+$/, '');
-    if (!clean) return { kind: 'home' };
+    // الجذر بقى الصفحة الجديدة (كان صفحة التدريب القديمة).
+    if (!clean) return { kind: 'next' };
     const seg = clean.split('/').filter(Boolean).map(decode);
     const head = seg[0];
     const a = seg[1];
@@ -200,6 +201,7 @@ export function parsePath(pathname: string): Route {
     if (head === 'courses') return a ? { kind: 'course', slug: a } : { kind: 'courses' };
     if (head === 'teachers') return a ? { kind: 'teacher-page', teacherId: a } : { kind: 'teachers' };
     if (head === 'd' && a && ['1', '2', '3'].includes(a)) return { kind: 'direction', n: a };
+    // /n تفضل شغالة كاسم قديم للصفحة الجديدة.
     if (head === 'n') return { kind: 'next' };
     if (head === 'start') return { kind: 'start' };
     if (head === 'student' && a === 'login') return { kind: 'student-login' };
