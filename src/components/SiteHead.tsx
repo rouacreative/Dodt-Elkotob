@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import logo from '../assets/photos/logo.jpg';
-import { scrollToId } from '../lib/quiz';
 import { auth, type ExamUser } from '../exams/auth';
 
 // الهيدر: العلامة على اليمين، وروابط الموقع على الشمال.
@@ -41,10 +40,6 @@ export function SiteHead({ onHome, onBooks, variant = 'none' }: {
         setUser(null);
         window.location.href = '/';
     };
-    const jump = (id: string) => (event: React.MouseEvent) => {
-        event.preventDefault();
-        scrollToId(id);
-    };
     const brand = <>
         <img className="bwq-mark" src={logo} alt="" />
         <span className="bwq-logo">دودة الكتب</span>
@@ -81,8 +76,8 @@ export function SiteHead({ onHome, onBooks, variant = 'none' }: {
             )}
             {variant === 'home'
                 ? <nav className="bwq-nav" aria-label="روابط الموقع">
-                    <a href="#stages" onClick={jump('stages')}>الصفوف</a>
-                    <a href="#how" onClick={jump('how')}>إزاي تذاكر</a>
+                    <a href="/courses">الكورسات</a>
+                    <a href="/teachers">المدرسين</a>
                 </nav>
                 : null}
             {variant === 'none' && onHome

@@ -18,6 +18,10 @@ import { BookletPrintScreen } from './screens/BookletPrintScreen';
 import { BookPrintScreen } from './screens/BookPrintScreen';
 import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
 import { HelpScreen } from './screens/HelpScreen';
+import { CoursesScreen } from './screens/CoursesScreen';
+import { CourseScreen } from './screens/CourseScreen';
+import { TeachersScreen } from './screens/TeachersScreen';
+import { TeacherProfileScreen } from './screens/TeacherProfileScreen';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
 import { ResultScreen } from './screens/ResultScreen';
@@ -39,6 +43,10 @@ import {
     studentRegisterPath,
     registerPath,
     helpPath,
+    coursesPath,
+    coursePath,
+    teachersPath,
+    teacherProfilePath,
     adminPath,
     takePath,
     joinPath,
@@ -54,7 +62,7 @@ import { listeningScriptOf } from './lib/listening';
 import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'courses' | 'course' | 'teachers' | 'teacher-profile' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -85,6 +93,8 @@ export function App() {
     // الجلسة دي رجعت بعد ريفريش (بنقول للطالب إن إجاباته رجعت).
     const [sessionRestored, setSessionRestored] = useState(false);
     const [takeExamId, setTakeExamId] = useState('');
+    const [courseSlug, setCourseSlug] = useState('');
+    const [profileTeacherId, setProfileTeacherId] = useState('');
     // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
     const [resultToken, setResultToken] = useState('');
     // سلَج بيان الأوائل المفتوح دلوقتي.
@@ -351,6 +361,24 @@ export function App() {
             go('help');
             return;
         }
+        if (route.kind === 'courses') {
+            go('courses');
+            return;
+        }
+        if (route.kind === 'course') {
+            setCourseSlug(route.slug);
+            go('course');
+            return;
+        }
+        if (route.kind === 'teachers') {
+            go('teachers');
+            return;
+        }
+        if (route.kind === 'teacher') {
+            setProfileTeacherId(route.teacherId);
+            go('teacher-profile');
+            return;
+        }
         if (route.kind === 'teacher') {
             go('teacher');
             return;
@@ -451,6 +479,10 @@ export function App() {
         if (screen === 'student-register') return studentRegisterPath();
         if (screen === 'register') return registerPath();
         if (screen === 'help') return helpPath();
+        if (screen === 'courses') return coursesPath();
+        if (screen === 'course') return coursePath(courseSlug);
+        if (screen === 'teachers') return teachersPath();
+        if (screen === 'teacher-profile') return teacherProfilePath(profileTeacherId);
         if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
         if (screen === 'join') return joinPath();
@@ -675,6 +707,27 @@ export function App() {
         if (screen !== 'done' || !sessionId) return;
         clearSession(sessionId);
     }, [screen, sessionId]);
+
+    if (screen === 'courses') {
+        return <CoursesScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} onTeachers={() => go('teachers')} />;
+    }
+
+    if (screen === 'course') {
+        return <CourseScreen
+            slug={courseSlug}
+            onHome={goHome}
+            onBooks={() => { setYearId(''); go('books'); }}
+            onStart={openYearSubject}
+        />;
+    }
+
+    if (screen === 'teachers') {
+        return <TeachersScreen onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} />;
+    }
+
+    if (screen === 'teacher-profile') {
+        return <TeacherProfileScreen teacherId={profileTeacherId} onHome={goHome} onBooks={() => { setYearId(''); go('books'); }} />;
+    }
 
     if (screen === 'help') {
         return <HelpScreen onHome={goHome} onLogin={() => go('teacher')} />;

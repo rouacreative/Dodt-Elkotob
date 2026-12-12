@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="صورة مدرس تجريبية">
+  <defs>
+    <linearGradient id="a1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12294F"/>
+      <stop offset="1" stop-color="#2A5A7C"/>
+    </linearGradient>
+  </defs>
+  <circle cx="80" cy="80" r="80" fill="url(#a1)"/>
+  <circle cx="80" cy="62" r="26" fill="#FAF7F0" fill-opacity=".92"/>
+  <path d="M26 152c6-32 28-48 54-48s48 16 54 48z" fill="#FAF7F0" fill-opacity=".92"/>
+</svg>

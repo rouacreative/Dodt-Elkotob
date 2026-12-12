@@ -4,6 +4,7 @@ import { App } from './App';
 import './styles/global.css';
 import './styles/tokens.css';
 import './styles/landing.css';
+import './styles/courses.css';
 import { Analytics } from '@vercel/analytics/react';
 import { siteVisits } from './lib/visits';
 
