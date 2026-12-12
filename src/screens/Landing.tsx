@@ -112,13 +112,13 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                     <div className="relative mt-7">
                         {(() => {
                             const back = DEMO_COURSES.filter((c) => c.slug !== heroCourse.slug)[0];
-                            return back ? <div className="absolute -top-5 left-1 w-[78%] rotate-[5deg] overflow-hidden rounded-[18px] border border-line/70 bg-surface shadow-soft">
+                            return back ? <div className="absolute -top-7 left-0 w-[84%] rotate-[6deg] overflow-hidden rounded-[18px] border border-line/70 bg-surface shadow-soft">
                                 <div className="aspect-[16/9] w-full overflow-hidden">
                                     <img src={back.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
                                 </div>
                             </div> : null;
                         })()}
-                        <div className="relative mx-4 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
+                        <div className="relative mx-7 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
                             <div className="relative aspect-[16/9] w-full overflow-hidden">
                                 <img src={heroCourse.cover} alt="" className="h-full w-full object-cover" />
                                 <Badge className="absolute right-2.5 top-2.5 shadow-soft">{priceLabel(heroCourse)}</Badge>
@@ -131,7 +131,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                                 </div>
                             </div>
                         </div>
-                        <div className="absolute -bottom-4 left-1 z-10 flex items-center gap-2 rounded-2xl border border-line/70 bg-surface px-2.5 py-1.5 shadow-lift">
+                        <div className="absolute left-2 top-[92px] z-10 flex items-center gap-2 rounded-2xl border border-white/60 bg-surface/95 px-2.5 py-1.5 shadow-lift backdrop-blur">
                             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-ok/10 text-ok"><CheckCircle2 className="h-4 w-4" /></span>
                             <div>
                                 <p className="text-[11px] font-extrabold leading-tight text-ink">إجابة صح</p>
