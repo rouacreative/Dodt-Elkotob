@@ -56,6 +56,9 @@ for (const file of fs.readdirSync(srcDir).filter((name) => name.endsWith('.ts') 
         page: question.page || '',
         type: question.type || 'mcq',
         ...(question.image ? { image: question.image } : {}),
+        // نص الاستماع وصفحته: بيتصدّروا لو موجودين، عشان أي وكيل بيقرا البنك يشوفهم
+        ...(question.transcript ? { transcript: question.transcript } : {}),
+        ...(question.transcriptPage ? { transcriptPage: question.transcriptPage } : {}),
     }));
     total += questions.length;
     fs.writeFileSync(
