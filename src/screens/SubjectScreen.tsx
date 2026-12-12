@@ -325,7 +325,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                     ? <section className="bwq-sec">
                         <h2 className="bwq-sec-t">مصدر المواصفة على موقع الوزارة</h2>
                         <div className="bwq-links">
-                            {specLinks.map((paper) => <a key={`${paper.id}-spec`} className="bwq-link" href={paper.sourceUrl} target="_blank" rel="noopener noreferrer">
+                            {specLinks.map((paper) => <a key={`${paper.id}-spec`} className="bwq-link" href={paper.sourceUrl || undefined} target="_blank" rel="noopener noreferrer">
                                 <span className="bwq-link-tag">صفحة</span>
                                 <span className="bwq-link-body">
                                     <span className="bwq-link-t">{paper.title} — صفحة مواصفات الوزارة، والورقة نفسها من إعداد دودة الكتب</span>
@@ -338,7 +338,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
                     ? <section className="bwq-sec">
                         <h2 className="bwq-sec-t">ملفات الوزارة الأصلية (PDF)</h2>
                         <div className="bwq-links">
-                            {pdfLinks.map((paper) => <a key={`${paper.id}-src`} className="bwq-link" href={paper.sourceUrl} target="_blank" rel="noopener noreferrer">
+                            {pdfLinks.map((paper) => <a key={`${paper.id}-src`} className="bwq-link" href={paper.sourceUrl || undefined} target="_blank" rel="noopener noreferrer">
                                 <span className="bwq-link-tag">PDF</span>
                                 <span className="bwq-link-body">
                                     <span className="bwq-link-t">{paper.title} — ملف الوزارة</span>

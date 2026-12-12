@@ -157,7 +157,7 @@ export type PaperMeta = {
 export const PAPER_META: PaperMeta[] = ${JSON.stringify(paperMeta, null, 4)};
 
 export const paperLoaders: Record<string, () => Promise<{ paper: ModelPaper; images: Record<string, string> }>> = {
-${paperLoaders.map(([id, from]) => `    ${JSON.stringify(id)}: () => import('${from}').then((m) => ({ paper: m.paper, images: m.images || {} })),`).join('\n')}
+${paperLoaders.map(([id, from]) => `    ${JSON.stringify(id)}: () => import('${from}').then((m) => ({ paper: m.paper, images: (m as { images?: Record<string, string> }).images || {} })),`).join('\n')}
 };
 `;
 fs.writeFileSync(path.join(papersDir, 'meta.ts'), papersMetaSrc);
