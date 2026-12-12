@@ -55,6 +55,8 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
     onStart: () => void;
 }) {
     const [picked, setPicked] = useState<number | null>(null);
+    // كارت الهيرو الأمامي: كورس بغلاف واضح وملوّن
+    const heroCourse = DEMO_COURSES.filter((c) => /math|chem|bio/.test(c.cover))[0] ?? DEMO_COURSES[0];
     const questions = banks.filter((bank) => bank.kind !== 'predictions').reduce((sum, bank) => sum + bank.total, 0);
 
     useEffect(() => {
@@ -108,7 +110,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
 
                     {/* ٣ كروت كورسات متراكبة: الكارتين الخلفيتين بيبانوا من الجنب */}
                     <div className="relative mt-6">
-                        {[DEMO_COURSES[1], DEMO_COURSES[2]].map((course, i) => <div key={course.slug}
+                        {DEMO_COURSES.filter((c) => c.slug !== heroCourse.slug).slice(0, 2).map((course, i) => <div key={course.slug}
                             className={cn('absolute w-[74%] overflow-hidden rounded-[18px] border border-line/70 bg-surface shadow-soft',
                                 i === 0 ? '-top-3 right-0 -rotate-[7deg]' : '-top-2 left-0 rotate-[6deg]')}>
                             <div className="aspect-[16/9] w-full overflow-hidden">
@@ -117,18 +119,18 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                         </div>)}
                         <div className="relative mx-5 mt-5 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
                             <div className="relative aspect-[16/9] w-full overflow-hidden">
-                                <img src={DEMO_COURSES[0].cover} alt="" className="h-full w-full object-cover" />
-                                <Badge className="absolute right-2.5 top-2.5 shadow-soft">{priceLabel(DEMO_COURSES[0])}</Badge>
+                                <img src={heroCourse.cover} alt="" className="h-full w-full object-cover" />
+                                <Badge className="absolute right-2.5 top-2.5 shadow-soft">{priceLabel(heroCourse)}</Badge>
                             </div>
                             <div className="px-3 py-2.5">
-                                <p className="truncate text-[13.5px] font-extrabold leading-tight text-ink">{DEMO_COURSES[0].title}</p>
+                                <p className="truncate text-[13.5px] font-extrabold leading-tight text-ink">{heroCourse.title}</p>
                                 <div className="mt-1 flex items-center justify-between">
-                                    <span className="text-[11.5px] font-semibold text-muted">{teacherById(DEMO_COURSES[0].teacherId)?.name}</span>
-                                    <Stars value={DEMO_COURSES[0].rating} />
+                                    <span className="text-[11.5px] font-semibold text-muted">{teacherById(heroCourse.teacherId)?.name}</span>
+                                    <Stars value={heroCourse.rating} />
                                 </div>
                             </div>
                         </div>
-                        <div className="absolute -bottom-4 right-2 z-10 flex items-center gap-2 rounded-2xl border border-line/70 bg-surface px-2.5 py-1.5 shadow-lift">
+                        <div className="absolute left-3 top-[86px] z-10 flex items-center gap-2 rounded-2xl border border-line/70 bg-surface px-2.5 py-1.5 shadow-lift">
                             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-ok/10 text-ok"><CheckCircle2 className="h-4 w-4" /></span>
                             <div>
                                 <p className="text-[11px] font-extrabold leading-tight text-ink">إجابة صح</p>
