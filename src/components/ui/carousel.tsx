@@ -29,11 +29,11 @@ export function CarouselItem({ className, children }: { className?: string; chil
     return <div className={cn('min-w-0 shrink-0 grow-0 basis-[82%]', className)}>{children}</div>;
 }
 
-export function CarouselNav() {
+export function CarouselNav({ placement = 'overlay' }: { placement?: 'overlay' | 'below' } = {}) {
     const ctx = useContext(CarouselCtx);
     if (!ctx || !ctx.api) return null;
     // الأسهم فوق السلايدر نفسه — مش بلوك تحته، عشان مفيش فراغ بين الأقسام
-    return <div className="pointer-events-none absolute inset-y-0 -inset-x-1 flex items-center justify-between">
+    return <div className={placement === 'below' ? 'mt-2 flex items-center justify-center gap-3' : 'pointer-events-none absolute inset-y-0 -inset-x-1 flex items-center justify-between'}>
         <button type="button" aria-label="السابق" onClick={() => ctx.api?.scrollPrev()}
             className="pointer-events-auto flex h-8 w-8 items-center justify-center rounded-full border border-line bg-surface/95 text-ink shadow-soft backdrop-blur transition hover:bg-surface active:scale-95">
             <ChevronRight className="h-4 w-4" />

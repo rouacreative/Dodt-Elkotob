@@ -199,7 +199,7 @@ export function isArabic(text: string): boolean {
 }
 
 export function ar(value: number): string {
-    return value.toLocaleString('ar-EG');
+    return value.toLocaleString('ar-EG-u-nu-arab').replace(/,/g, '٬');
 }
 // جمع العدد العربي: ١ درس واحد، ٢ درسان، ٣–١٠ دروس، ١١+ درسًا
 // صيغة الدرجة في الواجهة: المفرد «درجة واحدة» مش «١ درجات».

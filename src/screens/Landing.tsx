@@ -181,9 +181,9 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
             {/* ===== المواد: سلايدر من بنوك الأسئلة الحقيقية ===== */}
             <section className="rv mt-6 px-4 pb-[calc(var(--landing-tabs-height,76px)+16px)] scroll-mb-[calc(var(--landing-tabs-height,76px)+16px)]">
                 <SecHead kicker="على منهج الوزارة" title="مواد جاهزة" action="شوف الكل" onAction={onStart} />
-                <Carousel options={{ dragFree: true }}>
+                <Carousel>
                     <CarouselContent>
-                        {subjects.slice(0, 12).map((subject) => <CarouselItem key={`${subject.yearId}-${subject.subjectId}`}>
+                        {subjects.slice(0, 12).map((subject) => <CarouselItem key={`${subject.yearId}-${subject.subjectId}`} className="basis-full">
                             <a href={subjectPath(subject.yearId, subject.subjectId)} className="block"
                                 onClick={(e) => { e.preventDefault(); onStart(); }}>
                                 <Card className="relative rounded-[24px] transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
@@ -208,7 +208,7 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                             </a>
                         </CarouselItem>)}
                     </CarouselContent>
-                    <CarouselNav />
+                    <CarouselNav placement="below" />
                 </Carousel>
             </section>
 
