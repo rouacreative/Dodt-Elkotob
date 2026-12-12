@@ -73,7 +73,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
         {/* ===== الوش: صورة + شارة + كارت متراكب ===== */}
         <section className="nx-hero">
             <div className="nx-hero-photo">
-                <img src={hero.photo} alt={`صورة ${hero.name}`} />
+                <img src="/demo/subjects/class1-0.jpg" alt="حصة على السبورة" />
                 <span className="nx-hero-badge">+{ar(182)} بنك أسئلة على منهج الوزارة</span>
                 <h1 className="nx-hero-name">{hero.name}</h1>
                 <p className="nx-hero-sub">{hero.subject} · {hero.stage}</p>
@@ -81,6 +81,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
 
             <div className="nx-hero-card">
                 <div className="nx-hero-card-top">
+                    <img className="nx-hero-avatar" src={hero.photo} alt="" />
                     <div>
                         <div className="nx-hero-card-name">{hero.name}</div>
                         <div className="nx-hero-card-sub">{hero.subject} · {ar(heroCourses.length)} كورس</div>

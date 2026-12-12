@@ -113,7 +113,9 @@
     display: grid;
     gap: 10px;
 }
-.nx-hero-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.nx-hero-card-top { display: flex; align-items: center; gap: 10px; }
+.nx-hero-card-top > div { flex: 1 1 auto; }
+.nx-hero-avatar { width: 52px; height: 52px; border-radius: 999px; object-fit: cover; flex: none; border: 2px solid #fff; box-shadow: 0 4px 12px rgba(11,18,32,.16); }
 .nx-hero-card-name { font-size: 18px; font-weight: 800; color: var(--nx-ink); }
 .nx-hero-card-sub { font-size: 13px; color: var(--nx-muted); font-weight: 600; }
 .nx-stars { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 800; color: var(--nx-ink); }
@@ -238,7 +240,7 @@
 .nx-teachers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .nx-tcard { display: grid; gap: 8px; text-decoration: none; color: inherit; background: var(--nx-surface); border-radius: var(--nx-r); box-shadow: var(--nx-shadow-soft); padding: 12px; transition: transform .16s ease, box-shadow .16s ease; }
 .nx-tcard:active { transform: scale(.985); box-shadow: var(--nx-shadow); }
-.nx-tcard img { width: 100%; aspect-ratio: 1; border-radius: 16px; object-fit: cover; display: block; }
+.nx-tcard img { width: 72px; height: 72px; border-radius: 999px; object-fit: cover; display: block; }
 .nx-tcard-name { font-size: 15px; font-weight: 800; }
 .nx-tcard-meta { font-size: 12px; color: var(--nx-muted); font-weight: 600; }
 
