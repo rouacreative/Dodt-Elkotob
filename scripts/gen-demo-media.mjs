@@ -42,6 +42,7 @@ function cover(i) {
     <rect x="0" y="300" width="640" height="100"/>
   </g>
   <rect x="0" y="0" width="640" height="10" fill="${GOLD}" fill-opacity=".85"/>
+  <rect x="440" y="320" width="160" height="44" rx="22" fill="${GOLD}" fill-opacity=".9"/>
 </svg>`;
 }
 
