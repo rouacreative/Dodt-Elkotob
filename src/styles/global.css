@@ -63,8 +63,8 @@
     --bwq-ink: #1f2937;
 
     /* الخطوط */
-    --font-text: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
-    --font-display: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+    --font-text: 'NxDigits', 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+    --font-display: 'NxDigits', 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
     --ds-font-text: 'Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
     --ds-font-display: 'Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', Tahoma, Arial, sans-serif;
 

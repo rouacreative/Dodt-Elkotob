@@ -24,7 +24,7 @@ export default {
                 ok: 'rgb(var(--nx-rgb-ok) / <alpha-value>)',
             },
             fontFamily: {
-                cairo: ['Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', 'Tahoma', 'Arial', 'sans-serif'],
+                cairo: ['NxDigits', 'Cairo', 'SF Arabic', 'Geeza Pro', 'Segoe UI', 'Tahoma', 'Arial', 'sans-serif'],
             },
             borderRadius: { xl: '14px', '2xl': '18px', '3xl': '24px', '4xl': '30px' },
             boxShadow: {

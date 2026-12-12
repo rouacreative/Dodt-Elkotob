@@ -9,6 +9,7 @@
     --nx-accent: #FF5A3C;
     --nx-accent-2: #E8452A;
     --nx-ok: #12805C;
+    --nx-track: #E5E5E5;
 }
 
 /* ==========================================================================
@@ -161,6 +162,7 @@ body { background: var(--nx-bg); }
 .pg-card { background: var(--nx-surface) !important; border: 1px solid var(--nx-line) !important; border-radius: 20px !important; box-shadow: 0 2px 10px rgba(11, 18, 32, .05) !important; }
 .pg-card-title, .pg-card-head { color: var(--nx-ink) !important; }
 .pg-card-note { color: var(--nx-muted) !important; }
+.pg-bar { background: var(--nx-track) !important; }
 .pg-bar-fill { background: var(--nx-accent) !important; }
 .pg-pill, .pg-badge { background: rgba(11, 18, 32, .06) !important; color: var(--nx-ink) !important; border-color: transparent !important; }
 .pg-meter-n { color: var(--nx-muted) !important; }
