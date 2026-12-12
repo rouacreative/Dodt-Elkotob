@@ -6,6 +6,6 @@
     </linearGradient>
   </defs>
   <circle cx="80" cy="80" r="80" fill="url(#a2)"/>
-  <circle cx="80" cy="62" r="26" fill="#FAF7F0" fill-opacity=".92"/>
-  <path d="M26 152c6-32 28-48 54-48s48 16 54 48z" fill="#FAF7F0" fill-opacity=".92"/>
+  <text x="80" y="104" text-anchor="middle" font-size="76" font-weight="800"
+        font-family="Cairo, 'Segoe UI', Tahoma, sans-serif" fill="#FAF7F0">ن</text>
 </svg>

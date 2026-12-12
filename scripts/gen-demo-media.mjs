@@ -21,9 +21,9 @@ const palettes = [
     ['#2A1A2E', '#5A2A44'],
 ];
 
-// غلاف الكورس: تدرّج كحلي + دوائر خفيفة + شريط ذهبي. من غير نص عربي،
-// عشان الخط جوه SVG مش مضمون على كل جهاز.
-function cover(i) {
+// غلاف الكورس: تدرّج كحلي + دوائر خفيفة + حرف المادة كبير وشفاف + شريحة ذهبية.
+// الحرف بيتكتب بخط النظام جوه SVG، ومش معتمد على تحميل خط خارجي.
+function cover(i, glyph) {
     const [a, b] = palettes[i % palettes.length];
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="غلاف كورس تجريبي">
   <defs>
@@ -41,13 +41,15 @@ function cover(i) {
   <g fill="${CREAM}" fill-opacity=".06">
     <rect x="0" y="300" width="640" height="100"/>
   </g>
+  <text x="560" y="300" text-anchor="middle" font-size="260" font-weight="800"
+        font-family="Cairo, 'Segoe UI', Tahoma, sans-serif" fill="#FAF7F0" fill-opacity=".12">${glyph}</text>
   <rect x="0" y="0" width="640" height="10" fill="${GOLD}" fill-opacity=".85"/>
   <rect x="440" y="320" width="160" height="44" rx="22" fill="${GOLD}" fill-opacity=".9"/>
 </svg>`;
 }
 
-// صورة المدرس: ظل رأس وكتفين على خلفية دائرية — بديل محترم لصورة شخص حقيقي.
-function avatar(i) {
+// صورة المدرس: دايرة بتدرّج وحرف اسمه — بديل محترم لصورة شخص حقيقي.
+function avatar(i, letter) {
     const [a, b] = palettes[i % palettes.length];
     return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="صورة مدرس تجريبية">
   <defs>
@@ -57,15 +59,26 @@ function avatar(i) {
     </linearGradient>
   </defs>
   <circle cx="80" cy="80" r="80" fill="url(#a${i})"/>
-  <circle cx="80" cy="62" r="26" fill="${CREAM}" fill-opacity=".92"/>
-  <path d="M26 152c6-32 28-48 54-48s48 16 54 48z" fill="${CREAM}" fill-opacity=".92"/>
+  <text x="80" y="104" text-anchor="middle" font-size="76" font-weight="800"
+        font-family="Cairo, 'Segoe UI', Tahoma, sans-serif" fill="${CREAM}">${letter}</text>
 </svg>`;
 }
 
-const courses = ['arabic-sec3', 'biology-sec3', 'chemistry-sec3', 'english-prep3', 'math-primary2'];
-courses.forEach((slug, i) => fs.writeFileSync(path.join(covers, `${slug}.svg`), cover(i)));
+const courses = [
+    ['arabic-sec3', 'ع'],
+    ['biology-sec3', 'أ'],
+    ['chemistry-sec3', 'ك'],
+    ['english-prep3', 'E'],
+    ['math-primary2', 'ر'],
+];
+courses.forEach(([slug, glyph], i) => fs.writeFileSync(path.join(covers, `${slug}.svg`), cover(i, glyph)));
 
-const people = ['mahmoud', 'sara', 'noha', 'heba'];
-people.forEach((id, i) => fs.writeFileSync(path.join(teachers, `${id}.svg`), avatar(i)));
+const people = [
+    ['mahmoud', 'م'],
+    ['sara', 'س'],
+    ['noha', 'ن'],
+    ['heba', 'ه'],
+];
+people.forEach(([id, letter], i) => fs.writeFileSync(path.join(teachers, `${id}.svg`), avatar(i, letter)));
 
 console.log(`اتولد ${courses.length} غلاف و${people.length} صورة مدرس في public/demo`);
