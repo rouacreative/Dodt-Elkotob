@@ -68,8 +68,8 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
         .sort((a, b) => b.total - a.total);
     const heroSubject = subjects[0];
 
-    return <PathMotion><div ref={pageRef} dir="rtl" lang="ar" className="tw min-h-dvh bg-paper pb-[calc(var(--landing-tabs-height,76px)+16px)] font-cairo text-ink">
-        <div className="mx-auto w-full max-w-[560px]">
+    return <div ref={pageRef} dir="rtl" lang="ar" className="tw min-h-dvh bg-paper pb-[calc(var(--landing-tabs-height,76px)+16px)] font-cairo text-ink">
+        <PathMotion className="mx-auto w-full max-w-[560px]">
             {/* ===== هيدر رفيع ===== */}
             <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2.5 backdrop-blur-xl">
                 <a className="flex items-center gap-2 text-[17px] font-extrabold text-ink" href="/"
@@ -218,23 +218,17 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                     دودة الكتب
                 </div>
                 <p className="mt-2 text-[12.5px] leading-relaxed text-muted">أسئلة على منهج الوزارة، وتصحيح على طول، وشرح لكل سؤال.</p>
-                <div className="mt-4 grid grid-cols-2 gap-2 text-[13px] font-semibold text-ink">
-                    <a href="/courses" className="rounded-xl min-h-11 flex items-center border border-line bg-paper px-3 py-2" onClick={(e) => { e.preventDefault(); onCourses(); }}>الكورسات</a>
-                    <a href="/teachers" className="rounded-xl min-h-11 flex items-center border border-line bg-paper px-3 py-2" onClick={(e) => { e.preventDefault(); onTeachers(); }}>المدرسين</a>
-                    <a href="/books" className="rounded-xl min-h-11 flex items-center border border-line bg-paper px-3 py-2">كتب المنهج</a>
-                    <a href="/teacher" className="rounded-xl min-h-11 flex items-center border border-line bg-paper px-3 py-2">دخول المدرس</a>
-                </div>
-                <div className="mt-4 flex items-center gap-2 rounded-2xl border border-white/10 min-h-11 flex items-center border border-line bg-paper px-3 py-2.5">
-                    <img src={logo} alt="" className="h-6 w-6 rounded-full object-cover" />
-                    <p className="text-[11.5px] font-semibold text-muted">الدودة بالنظارة: أسئلة على المنهج، وتصحيح على طول.</p>
+                <div className="mt-3 flex flex-wrap gap-x-5 text-[13px] font-bold">
+                    <a href="/books" className="inline-flex min-h-11 items-center !text-accent-strong underline underline-offset-4">كتب المنهج</a>
+                    <a href="/teacher" className="inline-flex min-h-11 items-center !text-accent-strong underline underline-offset-4">دخول المدرس</a>
                 </div>
                 <p className="mt-4 text-[11px] leading-relaxed text-muted">كل الأرقام في الصفحة دي من بنوك أسئلة المنصة نفسها.</p>
             </footer>
-        </div>
+        </PathMotion>
 
         {/* ===== الشريط السفلي ===== */}
         <nav ref={tabsRef} aria-label="تنقل الموقع"
-            className="fixed inset-x-0 bottom-0 z-40 mx-auto flex max-w-[560px] items-stretch justify-between border-t border-line bg-surface/95 px-2 pb-[max(env(safe-area-inset-bottom),4px)] pt-1.5 backdrop-blur-xl">
+            className="fixed inset-x-0 bottom-0 z-50 mx-auto flex max-w-[560px] items-stretch justify-between border-t border-line bg-surface px-2 pb-[max(env(safe-area-inset-bottom),4px)] pt-1.5 backdrop-blur-xl">
             {[
                 { icon: <Home className="h-[22px] w-[22px]" />, label: 'الرئيسية', on: true, action: onHome },
                 { icon: <BookOpen className="h-[22px] w-[22px]" />, label: 'الكورسات', on: false, action: onCourses },
@@ -247,5 +241,5 @@ export function Landing({ onHome, onCourses, onTeachers, onLogin, onStart }: {
                 {tab.label}
             </button>)}
         </nav>
-    </div></PathMotion>;
+    </div>;
 }

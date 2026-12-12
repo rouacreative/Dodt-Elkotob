@@ -3,10 +3,10 @@ import { LazyMotion, domAnimation, m, useReducedMotion } from 'framer-motion';
 
 const easing = [0.22, 1, 0.36, 1] as const;
 
-export function PathMotion({ children }: { children: ReactNode }) {
+export function PathMotion({ children, className }: { children: ReactNode; className?: string }) {
     const reduce = useReducedMotion();
     return <LazyMotion features={domAnimation} strict>
-        <m.div data-path-motion initial={reduce ? false : { opacity: 0.88 }} animate={{ opacity: 1 }}
+        <m.div data-path-motion className={className} initial={reduce ? false : { opacity: 0.88 }} animate={{ opacity: 1 }}
             transition={{ duration: reduce ? 0 : 0.16, ease: easing }}>{children}</m.div>
     </LazyMotion>;
 }
