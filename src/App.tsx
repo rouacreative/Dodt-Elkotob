@@ -17,6 +17,7 @@ import { StudentAuthScreen } from './screens/StudentAuthScreen';
 import { BookletPrintScreen } from './screens/BookletPrintScreen';
 import { BookPrintScreen } from './screens/BookPrintScreen';
 import { TeacherRegisterScreen } from './screens/TeacherRegisterScreen';
+import { HelpScreen } from './screens/HelpScreen';
 import { AdminScreen } from './screens/AdminScreen';
 import { ExamRunScreen } from './screens/ExamRunScreen';
 import { ResultScreen } from './screens/ResultScreen';
@@ -37,6 +38,7 @@ import {
     studentLoginPath,
     studentRegisterPath,
     registerPath,
+    helpPath,
     adminPath,
     takePath,
     joinPath,
@@ -52,7 +54,7 @@ import { listeningScriptOf } from './lib/listening';
 import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
-type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
+type Screen = 'home' | 'stage' | 'year' | 'subject' | 'quiz' | 'done' | 'books' | 'teacher' | 'student' | 'student-login' | 'student-register' | 'register' | 'help' | 'admin' | 'take' | 'join' | 'result' | 'statement' | 'booklet-print' | 'book-print';
 type Mode = 'study' | 'exam' | 'paper';
 
 export function App() {
@@ -331,6 +333,10 @@ export function App() {
             go('admin');
             return;
         }
+        if (route.kind === 'help') {
+            go('help');
+            return;
+        }
         if (route.kind === 'teacher') {
             go('teacher');
             return;
@@ -430,6 +436,7 @@ export function App() {
         if (screen === 'student-login') return studentLoginPath();
         if (screen === 'student-register') return studentRegisterPath();
         if (screen === 'register') return registerPath();
+        if (screen === 'help') return helpPath();
         if (screen === 'admin') return adminPath();
         if (screen === 'take') return takePath(takeExamId);
         if (screen === 'join') return joinPath();
@@ -654,6 +661,10 @@ export function App() {
         if (screen !== 'done' || !sessionId) return;
         clearSession(sessionId);
     }, [screen, sessionId]);
+
+    if (screen === 'help') {
+        return <HelpScreen onHome={goHome} onLogin={() => go('teacher')} />;
+    }
 
     if (screen === 'register') {
         return <TeacherRegisterScreen onHome={goHome} onLogin={() => go('teacher')} />;

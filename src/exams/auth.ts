@@ -103,9 +103,12 @@ export const auth: AuthProvider = {
     },
     async signIn(email: string, password: string) {
         const data = await post('/api/auth', { action: 'login', email, password });
-        const session: Session = { token: data.token as string, user: data.user as ExamUser };
+        // الحساب اللي لسه مستني الموافقة أو اترفض: السيرفر بيرجّع حالته من غير توكن،
+        // فبنعرضها في الذاكرة بس وما بنحفظش جلسة في المتصفح.
+        const token = String(data.token || '');
+        const session: Session = { token, user: data.user as ExamUser };
         memory = session;
-        write(session);
+        write(token ? session : null);
         return session;
     },
     // تسجيل مدرس جديد: الحساب بيفضل pending، فمفيش جلسة هنا.

@@ -43,6 +43,11 @@ export default async function handler(req: Req, res: Res) {
                 return fail(res, 401, 'بيانات الدخول غلط');
             }
             await clearFailures(accountKey);
+            // حساب المدرس مش بيتصدر له جلسة قبل الموافقة: الواجهة بتعرض حالته بس،
+            // ومفيش توكن يفضل في إيده يقدر ينادي بيه أي مسار.
+            if (user.role === 'teacher' && user.status !== 'approved') {
+                return res.status(200).json({ pending: true, status: user.status, user });
+            }
             const token = await createSession(user.id);
             return res.status(200).json({ token, user });
         }

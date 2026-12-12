@@ -3406,3 +3406,7 @@ button.bwq-login {
     white-space: pre-wrap;
     word-break: break-word;
 }
+
+/* صفحة المساعدة: خطوات مرقّمة مقروءة على الموبايل. */
+.staff-help-list { margin: 0 0 16px; padding-inline-start: 20px; }
+.staff-help-list li { font-size: 15px; line-height: 2; margin-bottom: 6px; }

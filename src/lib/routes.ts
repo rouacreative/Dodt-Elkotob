@@ -23,6 +23,7 @@ export type Route =
     | { kind: 'student-login' }
     | { kind: 'student-register' }
     | { kind: 'register' }
+    | { kind: 'help' }
     | { kind: 'admin' }
     | { kind: 'take'; examId: string }
     | { kind: 'join' }
@@ -122,6 +123,8 @@ export const studentLoginPath = () => '/student/login';
 export const studentRegisterPath = () => '/student/register';
 export const registerPath = () => '/teacher/register';
 export const adminPath = () => '/admin';
+// صفحة مساعدة: استرجاع باسورد المدرس عبر الإدارة.
+export const helpPath = () => '/help/password';
 export const takePath = (examId: string) => `/e/${enc(examId)}`;
 // الطالب بيدخل بكود الامتحان من غير لينكات.
 export const joinPath = () => '/join';
@@ -175,6 +178,7 @@ export function parsePath(pathname: string): Route {
     if (head === 'admin') {
         return { kind: 'admin' };
     }
+    if (head === 'help' && a === 'password') return { kind: 'help' };
     if (head === 'student' && a === 'login') return { kind: 'student-login' };
     if (head === 'student' && a === 'register') return { kind: 'student-register' };
     if (head === 'student') return { kind: 'student' };
@@ -262,6 +266,7 @@ export function routePath(route: Route): string {
         case 'student-register': return studentRegisterPath();
         case 'register': return registerPath();
         case 'admin': return adminPath();
+        case 'help': return helpPath();
         case 'study': return route.lessonKey
             ? lessonPath(route.yearId, route.subjectId, route.lessonKey, false)
             : route.slug ? lessonSlugPath(route.yearId, route.subjectId, route.slug, false) : studyPath(route.yearId, route.subjectId);

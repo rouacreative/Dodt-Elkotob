@@ -533,6 +533,7 @@ export function TeacherScreen({ onHome }: { onHome: () => void }) {
                     </button>
                     <div className="staff-divider">أو</div>
                     <a className="staff-btn is-ghost" href="/teacher/register">اعمل حساب مدرس جديد</a>
+                    <a className="staff-link" href="/help/password">نسيت كلمة السر؟</a>
                 </Card>
                 <button type="button" className="staff-link" onClick={onHome}>رجوع للرئيسية</button>
             </ExamPage>
