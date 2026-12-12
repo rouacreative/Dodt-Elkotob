@@ -28,7 +28,8 @@ function evalTs(file, stubs = {}) {
 const trainingDir = path.join(root, 'src/data/training');
 const trainingFiles = fs.readdirSync(trainingDir).filter((f) => f.endsWith('.ts') && f !== 'index.ts' && f !== 'meta.ts');
 const banks = new Map();
-const trainingLoaders = [];
+// بنك واحد ممكن يكون موزّع على أكتر من ملف، فبنجمعهم تحت نفس المعرّف.
+const trainingFilesByBank = new Map();
 for (const file of trainingFiles) {
   const mod = evalTs(path.join(trainingDir, file));
   const sets = mod.SETS;
@@ -48,7 +49,9 @@ for (const file of trainingFiles) {
     }
   }
   banks.set(bankId, row);
-  trainingLoaders.push([bankId, rel(`./${file.replace(/\.ts$/, '')}`)]);
+  const list = trainingFilesByBank.get(bankId) || [];
+  list.push(rel(`./${file.replace(/\.ts$/, '')}`));
+  trainingFilesByBank.set(bankId, list);
 }
 const trainingMetaSrc = `// مولّد من scripts/gen-data-meta.mjs — متعدّلش بإيدك.
 // وصف خفيف لكل بنك تدريب (بيتحمّل مع الموقع) + loader لملف البنك (بيتحمّل وقت الحاجة).
@@ -70,7 +73,9 @@ ${[...banks.values()].map((row) => `    ${JSON.stringify(row.bankId)}: ${JSON.st
 };
 
 export const trainingLoaders: Record<string, () => Promise<TrainingSet[]>> = {
-${trainingLoaders.map(([id, from]) => `    ${JSON.stringify(id)}: () => import('${from}').then((m) => m.SETS),`).join('\n')}
+${[...trainingFilesByBank.entries()].map(([id, files]) => files.length === 1
+    ? `    ${JSON.stringify(id)}: () => import('${files[0]}').then((m) => m.SETS),`
+    : `    ${JSON.stringify(id)}: () => Promise.all([${files.map((f) => `import('${f}')`).join(', ')}]).then((mods) => mods.flatMap((m) => m.SETS)),`).join('\n')}
 };
 `;
 fs.writeFileSync(path.join(trainingDir, 'meta.ts'), trainingMetaSrc);
@@ -156,6 +161,6 @@ ${paperLoaders.map(([id, from]) => `    ${JSON.stringify(id)}: () => import('${f
 };
 `;
 fs.writeFileSync(path.join(papersDir, 'meta.ts'), papersMetaSrc);
-console.log(`training banks: ${banks.size}, loaders: ${trainingLoaders.length}`);
+console.log(`training banks: ${banks.size}, files: ${trainingFiles.length}`);
 console.log(`papers: ${paperMeta.length}, loaders: ${paperLoaders.length}`);
 if (dupes.length) console.warn(`أوراق مكرّرة المعرّف اتخطّت: ${dupes.length}\n  ${dupes.join('\n  ')}`);

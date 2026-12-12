@@ -46,7 +46,7 @@ export function SubjectScreen({ subject, yearId, yearName, subjectPapers, bank, 
     subject?: Subject;
     yearId: string;
     yearName?: string;
-    subjectPapers: ModelPaper[];
+    subjectPapers: PaperMeta[];
     bank?: Bank;
     tab: SubjectTab;
     onTab: (tab: SubjectTab) => void;
