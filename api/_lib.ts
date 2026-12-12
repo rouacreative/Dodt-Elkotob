@@ -17,13 +17,49 @@ export type Res = {
 
 let pool: Pool | null = null;
 
+// هوية القاعدة من غير أي سر: المضيف + اسم القاعدة بس. بتستخدم في فحص
+// إن الـpreview مش بيشاور على قاعدة الإنتاج، وفي اللوجات.
+export function databaseIdentity(connectionString: string): string {
+    try {
+        const url = new URL(connectionString);
+        return `${url.hostname}/${url.pathname.replace(/^\//, '')}`;
+    } catch {
+        return 'unknown';
+    }
+}
+
+// إعدادات TLS: التحقق من الشهادة شغال دايماً (A10).
+// قبل كده كان rejectUnauthorized:false، يعني أي مان في النص أو شهادة مزوّرة
+// كانت هتعدّي، والباسوردات والجلسات تتبعت على اتصال مش موثوق.
+// DATABASE_CA_CERT (اختياري) بيتحط فيه شهادة الـCA بتاعة المزوّد لو مش في
+// قايمة الشهادات الافتراضية.
+export function sslOptions(connectionString: string) {
+    if (connectionString.includes('sslmode=disable')) return undefined;
+    const ca = process.env.DATABASE_CA_CERT;
+    return ca ? { rejectUnauthorized: true, ca } : { rejectUnauthorized: true };
+}
+
+// نشر preview (أو أي بيئة مش production) مش مسموح له يشاور على نفس قاعدة
+// الإنتاج. ده فحص في الكود؛ التأكيد التشغيلي على إعدادات فيرسل نفسه لازم
+// يتعمل من لوحة المنصة.
+export function assertEnvironmentSeparated(): void {
+    const env = process.env.VERCEL_ENV;
+    const current = process.env.DATABASE_URL;
+    const production = process.env.PRODUCTION_DATABASE_URL;
+    if (!current) return;
+    if (env && env !== 'production' && production && databaseIdentity(production) === databaseIdentity(current)) {
+        throw new Error('البيئة دي مش منفصلة: DATABASE_URL بيشاور على قاعدة الإنتاج');
+    }
+}
+
 function db() {
     if (!pool) {
         const connectionString = process.env.DATABASE_URL;
         if (!connectionString) throw new Error('DATABASE_URL مش متظبط');
+        assertEnvironmentSeparated();
         pool = new Pool({
             connectionString,
-            ssl: connectionString.includes('sslmode=disable') ? undefined : { rejectUnauthorized: false },
+            ssl: sslOptions(connectionString),
             max: 3,
         });
     }
