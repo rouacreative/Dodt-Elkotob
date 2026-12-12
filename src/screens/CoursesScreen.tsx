@@ -36,7 +36,6 @@ export function CoursesScreen({ onHome, onBooks }: { onHome: () => void; onBooks
             <header className="cc-head">
                 <h1 className="cc-h1">الكورسات</h1>
                 <p className="cc-sub">{ar(DEMO_COURSES.length)} كورسات على المنهج · تقدر تجرب أي درس من غير حساب.</p>
-                <a className="cc-btn is-ghost" href="/teachers">شوف المدرسين</a>
             </header>
 
             <div className="cc-filters">
