@@ -185,3 +185,40 @@ body { background: var(--nx-bg); }
 @media (max-width: 899px) {
     .ex-foot.is-sticky { padding-bottom: calc(14px + env(safe-area-inset-bottom)); }
 }
+
+/* ---- شاشة السؤال: فوتر مخفي، بار نضيف، وكارت أبيض بحد رمادي ---- */
+.bwq-exam .bwq-foot, .ex-wrap .bwq-foot { display: none !important; }
+.ex-bar {
+    border: 0 !important; background: var(--nx-bg) !important; box-shadow: none !important;
+    padding: 10px 12px 6px !important; gap: 10px !important;
+}
+.ex-bar-mid { width: 100%; }
+.ex-count { font-size: 12px; }
+.ex-progress { height: 6px !important; background: rgba(11, 18, 32, .09) !important; border-radius: 999px !important; }
+.ex-progress i { background: var(--nx-accent) !important; }
+.ex-q {
+    border: 1px solid var(--nx-line) !important;
+    box-shadow: 0 6px 20px rgba(11, 18, 32, .06) !important;
+    background: var(--nx-surface) !important;
+}
+.ex-main > .ex-q, .ex-q * { border-color: inherit; }
+.ex-src { color: var(--nx-muted) !important; }
+.ex-chip.is-page { background: rgba(11, 18, 32, .06) !important; color: var(--nx-ink) !important; border: 0 !important; }
+.ex-report { border-top: 0 !important; }
+
+/* ---- كارت التقدّم: شريط كورال على تراك رمادي ---- */
+.pg-bar-fill { background: var(--nx-accent) !important; background-image: none !important; }
+
+/* ---- شرائح: الأساسي الوحيد الكورال ---- */
+.bwq-chipx.is-solid { background: var(--nx-surface) !important; border: 1px solid var(--nx-line) !important; color: var(--nx-ink) !important; }
+
+/* ---- صف أزرار الدرس ---- */
+.bwq-lesson-row { display: flex !important; flex-wrap: wrap !important; align-items: center !important; gap: 6px !important; }
+.bwq-lesson-row > * { flex: 0 0 auto !important; }
+.bwq-mini { padding: 7px 12px !important; font-size: 12.5px !important; min-height: 34px; }
+
+/* ---- «الترم الثاني — قريبًا»: مقفول بس مقروء ---- */
+.bwq-term.is-soon {
+    border: 1px solid var(--nx-line) !important; border-style: solid !important;
+    background: var(--nx-surface) !important; color: var(--nx-muted) !important; opacity: 1 !important;
+}
