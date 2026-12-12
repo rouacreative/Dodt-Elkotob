@@ -234,7 +234,10 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         : null}
                     {q.transcript
                         ? <section className="ex-transcript">
-                            <p className="ex-transcript-t">نص الاستماع — اقرأه الأول</p>
+                            <p className="ex-transcript-t">
+                                نص الاستماع — اقرأه الأول
+                                {q.transcriptPage ? <span className="ex-transcript-p"> · صفحة {q.transcriptPage} من كتاب الوزارة</span> : null}
+                            </p>
                             <p className="ex-transcript-b">{q.transcript}</p>
                         </section>
                         : null}

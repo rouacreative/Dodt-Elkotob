@@ -26,6 +26,8 @@ export type BankVideo = {
 export type Question = {
     // نص الاستماع اللي الطالب بيقراه قبل السؤال (لحد ما يتسجل صوت حقيقي)
     transcript?: string;
+    // صفحة نص الاستماع المطبوعة في الكتاب (مش صفحة الدرس)
+    transcriptPage?: string;
     id: string;
     unit?: string;
     lesson: string;

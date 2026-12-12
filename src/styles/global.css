@@ -3391,3 +3391,4 @@ button.bwq-login {
 }
 .ex-report button:disabled { opacity: .5; cursor: default; }
 .ex-report-note { margin: 0; font-size: 13px; color: #2f6b3a; }
+.ex-transcript-p { font-weight: 400; color: #8a7a4a; }

@@ -1,0 +1,80 @@
+{
+  "papers": 48,
+  "listeningQuestions": 60,
+  "supported": 53,
+  "unsupported": 7,
+  "contradicted": 3,
+  "fillerDistractors": 80,
+  "rows": [
+    {
+      "paper": "prep-2--arabic--spec-paper-1",
+      "title": "اللغة العربية — الصف الثاني الإعدادي — ورقة على جدول المواصفات الرسمي",
+      "question": "كم صندوقًا للقمامة المفصولة وُضع في الحي الجديد؟",
+      "marked": "ثلاثة صناديق",
+      "covered": "1/2",
+      "contradicted": true,
+      "betterOption": "صندوقان",
+      "fillerDistractors": 0
+    },
+    {
+      "paper": "primary-2--arabic--spec-paper-2",
+      "title": "اللغة العربية - الصف الثاني الابتدائي - الفصل الدراسي الأول - ورقة نموذجية ٢ على مواصفات الوزارة",
+      "question": "لِمَاذَا قَالَ أَبُوهَا إِنَّهَا بِنْتٌ مُهَذَّبَةٌ؟",
+      "marked": "لِأَنَّهَا سَاعَدَتِ الْعَجُوزَ",
+      "covered": "1/3",
+      "contradicted": true,
+      "betterOption": "لِأَنَّهَا قَرَأَتِ الْكِتَابَ",
+      "fillerDistractors": 0
+    },
+    {
+      "paper": "primary-2--arabic--spec-paper-3",
+      "title": "اللغة العربية - الصف الثاني الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
+      "question": "أَيْنَ ذَهَبَ خَالِدٌ مَعَ أُمِّهِ؟",
+      "marked": "الْمَكْتَبَة",
+      "covered": "0/1",
+      "contradicted": true,
+      "betterOption": "الْمَدْرَسَة",
+      "fillerDistractors": 2
+    },
+    {
+      "paper": "primary-2--arabic--spec-paper-3",
+      "title": "اللغة العربية - الصف الثاني الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
+      "question": "لِمَاذَا قَالَتْ أُمُّهُ إِنَّهُ وَلَدٌ رَحِيمٌ؟",
+      "marked": "لِأَنَّهُ أَخَذَ الْقِطَّةَ وَأَطْعَمَهَا",
+      "covered": "2/4",
+      "contradicted": false,
+      "betterOption": null,
+      "fillerDistractors": 3
+    },
+    {
+      "paper": "primary-3--arabic--spec-paper-2",
+      "title": "اللغة العربية - الصف الثالث الابتدائي - الفصل الدراسي الأول - ورقة نموذجية ٢ على مواصفات الوزارة",
+      "question": "مَاذَا غَرَسَ عُمَرُ فِي الْحُفْرَةِ؟",
+      "marked": "نَبَاتًا صَغِيرًا",
+      "covered": "1/2",
+      "contradicted": false,
+      "betterOption": null,
+      "fillerDistractors": 3
+    },
+    {
+      "paper": "primary-4--arabic--spec-paper-2",
+      "title": "اللغة العربية - الصف الرابع الابتدائي - الفصل الدراسي الأول - ورقة نموذجية ٢ على مواصفات الوزارة",
+      "question": "مَا الْفِكْرَةُ الرَّئِيسَةُ لِنَصِّ الِاسْتِمَاعِ؟",
+      "marked": "أَنَّ الْهَدَفَ يَحْتَاجُ إِلَى خُطُوَاتٍ مُنَظَّمَةٍ",
+      "covered": "2/4",
+      "contradicted": false,
+      "betterOption": null,
+      "fillerDistractors": 3
+    },
+    {
+      "paper": "primary-6--arabic--spec-paper-1",
+      "title": "اللغة العربية - الصف السادس الابتدائي - الفصل الدراسي الأول - ورقة نموذجية على مواصفات الوزارة",
+      "question": "مَاذَا كَانَتْ تَفْعَلُ سَمَرُ فِي نِهَايَةِ كُلِّ يَوْمٍ؟",
+      "marked": "تُرَاجِعُ فِي آخِرِ كُلِّ يَوْمٍ مَا أَنْجَزَتْهُ، وَتَسْأَلُ نَفْسَهَا عَمَّا يُحَسِّنُ أَدَاءَهَا فِي الْغَدِ",
+      "covered": "4/10",
+      "contradicted": false,
+      "betterOption": null,
+      "fillerDistractors": 1
+    }
+  ]
+}
