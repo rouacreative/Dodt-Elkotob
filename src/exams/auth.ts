@@ -28,7 +28,10 @@ export interface AuthProvider {
     stored(): Session | null;
     verify(): Promise<ExamUser | null>;
     signIn(email: string, password: string): Promise<Session>;
-    signUp(email: string, name: string, password: string): Promise<{ pending: true; email: string }>;
+    signUp(
+        email: string, name: string, password: string,
+        request?: { school: string; subject: string; stage: string; whatsapp: string },
+    ): Promise<{ pending: true; email: string }>;
     signOut(): Promise<void>;
     token(): string | null;
 }
@@ -106,8 +109,11 @@ export const auth: AuthProvider = {
         return session;
     },
     // تسجيل مدرس جديد: الحساب بيفضل pending، فمفيش جلسة هنا.
-    async signUp(email: string, name: string, password: string) {
-        const data = await post('/api/auth', { action: 'register', email, name, password });
+    async signUp(
+        email: string, name: string, password: string,
+        request?: { school: string; subject: string; stage: string; whatsapp: string },
+    ) {
+        const data = await post('/api/auth', { action: 'register', email, name, password, ...(request || {}) });
         return { pending: true as const, email: String(data?.email || email) };
     },
     async signOut() {

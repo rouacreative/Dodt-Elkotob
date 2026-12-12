@@ -4,6 +4,7 @@
 
 import { useEffect, useState } from 'react';
 import { auth, type ExamUser } from '../exams/auth';
+import { welcomeMessage, whatsappShareLink } from '../exams/welcome';
 import { adminApi, type AdminAttempt, type AdminExam, type AdminReport, type AdminStudent, type AdminTeacher } from '../exams/api';
 import { Alert, Card, Empty, ExamPage, PageHead, PageLoading, Spinner } from '../components/exam-ui';
 
@@ -67,6 +68,7 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
     const [examAttempts, setExamAttempts] = useState<AdminAttempt[]>([]);
     const [askDelete, setAskDelete] = useState('');
     const [reports, setReports] = useState<AdminReport[]>([]);
+    const [welcome, setWelcome] = useState<{ name: string; text: string; link: string } | null>(null);
 
     // بلاغات الأسئلة: بتتحمّل مع الصفحة، وأي بلاغ جديد بيظهر فوق.
     const loadReports = async () => {
@@ -350,6 +352,17 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                 </Card>
             ) : null}
 
+            {welcome ? (
+                <Card className="is-auth" title="رسالة الترحيب" note="انسخها وابعتها من واتساب">
+                    <p className="staff-state-text">رسالة جاهزة لـ <b>{welcome.name}</b>.</p>
+                    <pre className="staff-welcome" dir="rtl">{welcome.text}</pre>
+                    <div className="staff-actions">
+                        <a className="staff-btn is-primary" href={welcome.link} target="_blank" rel="noreferrer">افتح واتساب</a>
+                        <button type="button" className="staff-btn is-quiet" onClick={() => setWelcome(null)}>قفل</button>
+                    </div>
+                </Card>
+            ) : null}
+
             <Card
                 title="المدرسين"
                 note={pendingCount ? `${ar(teachers.length)} مدرس · ${ar(pendingCount)} مستني` : `${ar(teachers.length)} مدرس`}
@@ -374,6 +387,14 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                                     <div className="staff-row-main is-static">
                                         <span className="staff-row-title">{teacher.full_name || 'من غير اسم'}</span>
                                         <span className="staff-row-meta staff-ltr">{teacher.email}</span>
+                                        {teacher.school || teacher.subject || teacher.stage ? (
+                                            <span className="staff-row-meta">
+                                                {[teacher.school, teacher.subject, teacher.stage].filter(Boolean).join(' · ')}
+                                            </span>
+                                        ) : null}
+                                        {teacher.whatsapp ? (
+                                            <span className="staff-row-meta staff-ltr" dir="ltr">{teacher.whatsapp}</span>
+                                        ) : null}
                                         <span className="staff-row-meta">
                                             {ar(teacher.exams)} امتحان · {ar(teacher.published)} منشور
                                             {teacher.created_at ? ` · سجل ${dayOf(teacher.created_at)}` : ''}
@@ -401,6 +422,18 @@ export function AdminScreen({ onHome, onTeacher }: { onHome: () => void; onTeach
                                         ) : null}
                                         {teacher.approval_status === 'suspended' || teacher.approval_status === 'rejected' ? (
                                             <button type="button" className="staff-btn is-ghost is-sm" onClick={() => decide(teacher, 'activate')} disabled={busy.startsWith(teacher.id)}>تنشيط</button>
+                                        ) : null}
+                                        {teacher.approval_status === 'approved' ? (
+                                            <button
+                                                type="button"
+                                                className="staff-btn is-ghost is-sm"
+                                                onClick={() => {
+                                                    const text = welcomeMessage(teacher.full_name || '', teacher.email);
+                                                    setWelcome({ name: teacher.full_name || teacher.email, text, link: whatsappShareLink(teacher.whatsapp || '', text) });
+                                                }}
+                                            >
+                                                رسالة الترحيب
+                                            </button>
                                         ) : null}
                                         <button type="button" className="staff-btn is-ghost is-sm" onClick={() => resetPassword(teacher)} disabled={busy.startsWith(teacher.id)}>
                                             {busy === `${teacher.id}:reset` ? <><Spinner />…</> : 'باسورد مؤقت'}

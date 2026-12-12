@@ -73,7 +73,10 @@ export const examsApi = {
 };
 
 
-export type PendingTeacher = { id: string; full_name: string; email: string; approval_status: string; created_at: string };
+export type PendingTeacher = {
+    id: string; full_name: string; email: string; approval_status: string; created_at: string;
+    school?: string | null; subject?: string | null; stage?: string | null; whatsapp?: string | null;
+};
 
 // المدرس زي ما بيظهر في لوحة الإدارة: حالته وعدد امتحاناته والمنشور منها.
 export type AdminTeacher = PendingTeacher & { is_admin: boolean; exams: number; published: number };

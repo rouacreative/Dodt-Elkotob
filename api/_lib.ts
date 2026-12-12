@@ -161,14 +161,16 @@ export async function loginWithPassword(email: string, password: string) {
 }
 
 // تسجيل مدرس جديد: الحساب بيتعمل بحالة pending لحد موافقة الإدارة.
-export async function registerTeacher(email: string, name: string, password: string) {
+export type TeacherRequest = { school?: string; subject?: string; stage?: string; whatsapp?: string };
+
+export async function registerTeacher(email: string, name: string, password: string, extra: TeacherRequest = {}) {
     const existing = await one('select id from profiles where lower(email) = lower($1) limit 1', [email]);
     if (existing) return { error: 'فيه حساب بالإيميل ده بالفعل', code: 409 as const };
     const rows = await q<ProfileRow>(
-        `insert into profiles (role, full_name, email, password_hash, approval_status)
-         values ('teacher', $1, $2, $3, 'pending')
+        `insert into profiles (role, full_name, email, password_hash, approval_status, school, subject, stage, whatsapp)
+         values ('teacher', $1, $2, $3, 'pending', $4, $5, $6, $7)
          returning id, role, full_name, email, approval_status, is_admin`,
-        [name, email, hashPassword(password)],
+        [name, email, hashPassword(password), extra.school || null, extra.subject || null, extra.stage || null, extra.whatsapp || null],
     );
     return { user: toUser(rows[0]) };
 }
@@ -327,6 +329,11 @@ export function ensureStudentSchema(): Promise<void> {
             await q('alter table profiles add column if not exists teacher_code text');
             await q('create unique index if not exists profiles_teacher_code_key on profiles (upper(teacher_code)) where teacher_code is not null');
             await q('create index if not exists profiles_teacher_idx on profiles (teacher_id) where teacher_id is not null');
+            // بيانات طلب المعلم: المدرسة والمادة والمرحلة ورقم الواتساب اللي الإدارة بتبعت عليه.
+            await q('alter table profiles add column if not exists school text');
+            await q('alter table profiles add column if not exists subject text');
+            await q('alter table profiles add column if not exists stage text');
+            await q('alter table profiles add column if not exists whatsapp text');
             await q('create index if not exists attempts_student_started_idx on attempts (student_id, started_at desc) where student_id is not null');
             // مجموعات المدرس: اسم وكود، والطلبة بينضافوا للمجموعة بالموبايل.
             await q(`create table if not exists student_groups (

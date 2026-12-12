@@ -54,7 +54,16 @@ export default async function handler(req: Req, res: Res) {
             if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fail(res, 400, 'اكتب إيميل صح');
             if (name.length < 2) return fail(res, 400, 'اكتب اسمك');
             if (password.length < 8) return fail(res, 400, 'الباسورد لازم ٨ حروف أو أكتر');
-            const out = await registerTeacher(email, name, password);
+            // بيانات الطلب: المدرسة والمادة والمرحلة ورقم الواتساب اللي الإدارة هترد عليه.
+            const school = String(body.school || '').trim().slice(0, 120);
+            const subject = String(body.subject || '').trim().slice(0, 60);
+            const stage = String(body.stage || '').trim().slice(0, 60);
+            const whatsapp = String(body.whatsapp || '').replace(/[^0-9]/g, '').slice(0, 15);
+            if (school.length < 2) return fail(res, 400, 'اكتب اسم المدرسة');
+            if (subject.length < 2) return fail(res, 400, 'اكتب المادة');
+            if (stage.length < 2) return fail(res, 400, 'اختار المرحلة');
+            if (!/^01[0125][0-9]{8}$/.test(whatsapp)) return fail(res, 400, 'اكتب رقم واتساب مصري صح (٠١…)');
+            const out = await registerTeacher(email, name, password, { school, subject, stage, whatsapp });
             if ('error' in out) return fail(res, out.code || 500, out.error || 'خطأ في السيرفر');
             // مفيش جلسة هنا: الحساب مستني موافقة الإدارة.
             return res.status(200).json({ pending: true, email: out.user!.email });

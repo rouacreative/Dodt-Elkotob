@@ -29,6 +29,7 @@ export default async function handler(req: Req, res: Res) {
             const rows = await withTx((run) =>
                 run(
                     `select p.id, p.full_name, p.email, p.approval_status, p.is_admin, p.created_at,
+                            p.school, p.subject, p.stage, p.whatsapp,
                             (select count(*)::int from exams e where e.teacher_id = p.id) as exams,
                             (select count(*)::int from exams e where e.teacher_id = p.id and e.status = 'published') as published
                      from profiles p
