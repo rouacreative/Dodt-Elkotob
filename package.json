@@ -11,6 +11,7 @@
         "build": "node scripts/gen-bank-meta.mjs && node scripts/export-banks.mjs && node scripts/gen-seo.mjs && node scripts/gen-data-meta.mjs && tsc --noEmit && vite build",
         "preview": "vite preview",
         "check:papers": "node scripts/check-papers.mjs",
+        "test": "node --test tests/*.test.mjs",
         "export:banks": "node scripts/export-banks.mjs",
         "gen:meta": "node scripts/gen-bank-meta.mjs",
         "merge:bank": "node scripts/merge-bank.mjs",

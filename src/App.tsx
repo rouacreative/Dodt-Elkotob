@@ -46,6 +46,7 @@ import {
     bookPrintPath,
 } from './lib/routes';
 import type { Route } from './lib/routes';
+import { clearSession, loadSession, newSessionId, saveSession, sessionIdFromUrl, type SessionState } from './lib/session';
 import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
@@ -75,6 +76,10 @@ export function App() {
     const [paperId, setPaperId] = useState('');
     // الورقة المحمّلة كاملة (أسئلة + صور) بعد فتحها؛ القوايم بتستخدم PAPER_META الخفيف.
     const [loadedPaper, setLoadedPaper] = useState<ModelPaper | undefined>(undefined);
+    // جلسة الحل المحفوظة على الجهاز: معرّفها في الرابط وحالتها في localStorage.
+    const [sessionId, setSessionId] = useState<string | null>(null);
+    // الجلسة دي رجعت بعد ريفريش (بنقول للطالب إن إجاباته رجعت).
+    const [sessionRestored, setSessionRestored] = useState(false);
     const [takeExamId, setTakeExamId] = useState('');
     // كود جلسة الطالب اللي بيفتح بيه صفحة نتيجته.
     const [resultToken, setResultToken] = useState('');
@@ -141,6 +146,20 @@ export function App() {
         go('subject');
     };
 
+    // «جلسة جديدة»: بيمسح الجلسة المحفوظة ويرجّع الطالب لصفحة المادة يبدأ من الأول.
+    const startFreshSession = () => {
+        if (!window.confirm('هتبدأ جلسة جديدة وتفقد إجاباتك في الجلسة دي. تمام؟')) return;
+        if (sessionId) clearSession(sessionId);
+        setSessionId(null);
+        setSessionRestored(false);
+        setAnswers({});
+        setTAnswers({});
+        setPicked(null);
+        setPos(0);
+        recorded.current = new Set();
+        go('subject');
+    };
+
     const goHome = () => {
         setAnswers({});
         setTAnswers({});
@@ -148,7 +167,16 @@ export function App() {
         go('home');
     };
 
+    // جلسة جديدة: معرّف عشوائي بيتحط في الرابط، والحفظ بيحصل بعد كده مع كل تغيير.
+    const openSession = () => {
+        const id = newSessionId();
+        setSessionId(id);
+        setSessionRestored(false);
+        return id;
+    };
+
     const start = async (nextMode: 'study' | 'exam', id?: string, key: string | null = null, minutes = 10) => {
+        openSession();
         const meta = banks.filter((b) => b.id === (id || bankId))[0];
         if (!meta) return;
         // الأسئلة بتتحمّل هنا وقت بدء الحل؛ لو فشل التحميل مفيش امتحان فاضي.
@@ -182,6 +210,7 @@ export function App() {
 
     // التدريب: نفس بنك المادة، لكن الأسئلة بتيجي من بنك التدريب المنفصل.
     const startTraining = async (id: string, key: string | null) => {
+        openSession();
         const meta = banks.filter((b) => b.id === id)[0];
         if (!meta) return;
         const target = bank && bank.id === meta.id ? bank : await loadBank(meta.id);
@@ -228,6 +257,7 @@ export function App() {
     const subjectPapers = year ? PAPER_META.filter((p) => p.subject === (subject ? subject.name : subjectId) && p.year === year.id) : [];
 
     const startPaper = async (id: string) => {
+        openSession();
         // الورقة نفسها (بأسئلتها وصورها) بتتحمّل هنا وقت الفتح، مش مع أول صفحة.
         const loaded = await loadPaper(id);
         if (!loaded) return;
@@ -533,8 +563,63 @@ export function App() {
             return;
         }
         const path = currentPath();
-        if (path !== window.location.pathname) window.history.pushState(null, '', path);
-    }, [screen, stageId, yearId, subjectId, subjectTab, mode, paperId, lesson]);
+        // معرّف الجلسة بيفضل في الرابط طول ما الجلسة شغالة، عشان الريفريش يرجّعها.
+        const url = sessionId ? `${path}?s=${sessionId}` : path;
+        if (url !== `${window.location.pathname}${window.location.search}`) window.history.pushState(null, '', url);
+    }, [screen, stageId, yearId, subjectId, subjectTab, mode, paperId, lesson, sessionId]);
+
+    // حفظ الجلسة مع كل تغيير: الأسئلة، الإجابات، الموضع، ووقت النهاية المطلق.
+    useEffect(() => {
+        if (screen !== 'quiz' || !sessionId || !queue.length) return;
+        const state: SessionState = {
+            v: 1,
+            id: sessionId,
+            kind: mode,
+            bankId,
+            lessonKey: lesson,
+            paperId: paperId || null,
+            trainingMode,
+            queue,
+            answers,
+            trainingAnswers: tAnswers,
+            pos,
+            deadlineAt: deadline ?? null,
+            spanMin,
+            timedOut,
+            startedAt: Date.now(),
+        };
+        saveSession(state);
+    }, [screen, sessionId, mode, bankId, lesson, paperId, trainingMode, queue, answers, tAnswers, pos, deadline, spanMin, timedOut]);
+
+    // استرجاع الجلسة لو الرابط فيه معرّف وجلسة محفوظة على الجهاز ده.
+    useEffect(() => {
+        const id = sessionIdFromUrl();
+        if (!id) return;
+        const saved = loadSession(id);
+        if (!saved) return;
+        setSessionId(saved.id);
+        setSessionRestored(true);
+        setBankId(saved.bankId);
+        setLesson(saved.lessonKey);
+        setPaperId(saved.paperId || '');
+        setMode(saved.kind);
+        setTrainingMode(saved.trainingMode);
+        setQueue(saved.queue as typeof queue);
+        setAnswers(saved.answers);
+        setTAnswers(saved.trainingAnswers as typeof tAnswers);
+        setPos(saved.pos);
+        setDeadline(saved.deadlineAt ?? undefined);
+        setSpanMin(saved.spanMin);
+        setTimedOut(saved.timedOut);
+        if (saved.paperId) void loadPaper(saved.paperId).then((loaded) => { if (loaded) setLoadedPaper(loaded.paper); });
+        go('quiz');
+    }, []);
+
+    // خلصت الجلسة: بنمسحها من الجهاز عشان فتح نفس اللينك بعد كده يبدأ من الأول.
+    useEffect(() => {
+        if (screen !== 'done' || !sessionId) return;
+        clearSession(sessionId);
+    }, [screen, sessionId]);
 
     if (screen === 'register') {
         return <TeacherRegisterScreen onHome={goHome} onLogin={() => go('teacher')} />;
@@ -778,5 +863,7 @@ export function App() {
         draftScope={mode === 'paper' ? paperId : bankId}
         timeSource={mode === 'paper' && currentPaper ? paperTime(currentPaper).source : undefined}
         documentText={mode === 'paper' && currentPaper ? (currentPaper.document ?? undefined) : undefined}
+        onClearSession={startFreshSession}
+        restored={sessionRestored}
     />;
 }

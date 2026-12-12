@@ -47,7 +47,7 @@ function sourceLink(source: { url: string; timestampSeconds?: number }) {
     return source.url + (source.url.indexOf('?') >= 0 ? '&' : '?') + 't=' + t + 's';
 }
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, trainingValue, onTrainingAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope }: {
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, trainingValue, onTrainingAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope, onClearSession, restored }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -69,6 +69,10 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     documentText?: string;
     // نطاق المسودة (بنك أو ورقة) عشان الـids المتكررة بين البنوك ماتتلخبطش
     draftScope?: string;
+    // مسح الجلسة المحفوظة والبدء من جديد
+    onClearSession?: () => void;
+    // الجلسة دي رجعت بعد ريفريش، فبنقول للطالب إن إجاباته رجعت معاها
+    restored?: boolean;
 }) {
     const q = queue[pos];
     // سؤال تدريب من نوع غير الاختيار من متعدد: بيتعرض ويتصحح بجسمه الخاص
@@ -158,6 +162,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
             <div className="ex-wrap">
                 <div className="ex-bar">
                     <button type="button" className="ex-exit" onClick={onBack}>رجوع</button>
+                    {onClearSession
+                        ? <button type="button" className="ex-exit ex-reset" onClick={onClearSession} title="امسح الجلسة المحفوظة على الجهاز وابدأ من جديد">جلسة جديدة</button>
+                        : null}
                     {mode === 'paper'
                         ? <button type="button" className="ex-copy" aria-label="انسخ رابط النموذج" onClick={copyPaper}>⧉</button>
                         : null}
@@ -173,6 +180,9 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                 </div>
                 {timeSource === 'estimate'
                     ? <p className="ex-time-note">الورقة مش مذكورة فيها مدة، فمفيش مؤقت.</p>
+                    : null}
+                {restored
+                    ? <p className="ex-time-note ex-restored">رجّعنا جلستك زي ما سيبتها: نفس الأسئلة ونفس الإجابات. لو عايز تبدأ من الأول اضغط «جلسة جديدة».</p>
                     : null}
                 <main className="ex-main">
                     {mode === 'paper'

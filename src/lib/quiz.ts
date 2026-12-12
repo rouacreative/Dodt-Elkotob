@@ -20,10 +20,20 @@ export function examVariants(total: number): number {
     return 1;
 }
 
-export function shuffle<T>(list: T[]): T[] {
+// مولّد أرقام شبه عشوائي ببذرة ثابتة: نفس البذرة = نفس الترتيب، عشان الجلسة
+// المحفوظة تقدر تعيد بناء نفس الأسئلة بنفس الترتيب بعد الريفريش.
+export function seededRandom(seed: number): () => number {
+    let state = seed >>> 0;
+    return () => {
+        state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+        return state / 4294967296;
+    };
+}
+
+export function shuffle<T>(list: T[], rnd: () => number = Math.random): T[] {
     const copy = list.slice();
     for (let i = copy.length - 1; i > 0; i -= 1) {
-        const j = Math.floor(Math.random() * (i + 1));
+        const j = Math.floor(rnd() * (i + 1));
         const tmp = copy[i];
         copy[i] = copy[j];
         copy[j] = tmp;
@@ -32,10 +42,10 @@ export function shuffle<T>(list: T[]): T[] {
 }
 
 // كل محاولة بتاخد ترتيب أسئلة جديد وترتيب اختيارات جديد، ومؤشر الإجابة بيتحرك مع الاختيار.
-export function prepare(list: Question[], limit?: number): Question[] {
-    const picked = limit ? shuffle(list).slice(0, Math.min(limit, list.length)) : shuffle(list);
+export function prepare(list: Question[], limit?: number, rnd: () => number = Math.random): Question[] {
+    const picked = limit ? shuffle(list, rnd).slice(0, Math.min(limit, list.length)) : shuffle(list, rnd);
     return picked.map((q) => {
-        const order = shuffle(q.options.map((_, i) => i));
+        const order = shuffle(q.options.map((_, i) => i), rnd);
         return { ...q, options: order.map((i) => q.options[i]), answer: order.indexOf(q.answer) };
     });
 }
