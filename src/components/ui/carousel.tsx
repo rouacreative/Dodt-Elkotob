@@ -21,7 +21,7 @@ export function Carousel({ options, className, children }: {
 export function CarouselContent({ className, children }: { className?: string; children: ReactNode }) {
     const ctx = useContext(CarouselCtx);
     return <div className="overflow-hidden" ref={ctx ? ctx.viewportRef : undefined}>
-        <div className={cn('flex touch-pan-y gap-3', className)}>{children}</div>
+        <div className={cn('flex touch-pan-y items-stretch gap-3 pb-1', className)}>{children}</div>
     </div>;
 }
 
@@ -32,7 +32,7 @@ export function CarouselItem({ className, children }: { className?: string; chil
 export function CarouselNav() {
     const ctx = useContext(CarouselCtx);
     if (!ctx || !ctx.api) return null;
-    return <div className="mt-3 flex items-center gap-2">
+    return <div className="mt-2 flex items-center gap-2">
         <button type="button" aria-label="السابق" onClick={() => ctx.api?.scrollPrev()}
             className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-surface text-ink shadow-card transition hover:bg-paper active:scale-95">
             <ChevronRight className="h-4 w-4" />

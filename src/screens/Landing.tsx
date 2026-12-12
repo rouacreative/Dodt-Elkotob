@@ -82,7 +82,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
     return <div dir="rtl" lang="ar" className="tw min-h-dvh bg-paper pb-[92px] font-cairo text-ink">
         <div className="mx-auto w-full max-w-[560px]">
             {/* ===== هيدر رفيع ===== */}
-            <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-line/80 bg-paper/85 px-4 py-2.5 backdrop-blur-xl">
+            <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-line bg-paper/95 px-4 py-2.5 backdrop-blur-xl">
                 <a className="flex items-center gap-2 text-[17px] font-extrabold text-ink" href="/"
                     onClick={(e) => { e.preventDefault(); onStart(); }}>
                     <img src={logo} alt="" className="h-9 w-9 rounded-full object-cover ring-1 ring-line" />
@@ -95,7 +95,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             <section className="relative">
                 <div className="relative h-[500px] w-full overflow-hidden rounded-b-[32px]">
                     <img src={hero.photo} alt={hero.name} className="absolute inset-0 h-full w-full object-cover object-[center_18%]" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/10" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/25 to-transparent" />
                     <div className="absolute inset-x-0 top-0 flex justify-start p-4">
                         <Badge variant="glass" className="py-1.5"><Sparkles className="h-3.5 w-3.5" />+{ar(182)} بنك أسئلة على منهج الوزارة</Badge>
                     </div>
@@ -147,9 +147,9 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                             const teacher = teacherById(course.teacherId);
                             return <CarouselItem key={course.slug}>
                                 <a href={`/courses/${course.slug}`} className="block">
-                                    <Card className="overflow-hidden rounded-[24px] transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
+                                    <Card className="relative rounded-[24px] transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
                                         <div className="relative">
-                                            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-[24px]">
+                                            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-[24px] bg-paper">
                                                 <img src={course.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
                                                 <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
                                                 <Badge variant={course.price === null ? 'ok' : 'default'}
@@ -182,7 +182,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
             </section>
 
             {/* ===== جرّب سؤال ===== */}
-            <section className="rv px-4 pt-7">
+            <section className="rv px-4 pt-6">
                 <SecHead kicker="بدون حساب" title="جرّب سؤال دلوقتي" />
                 <Card className="rounded-[26px] p-4">
                     <div className="flex items-start gap-2">
@@ -264,7 +264,6 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                             <p className="text-[14.5px] font-extrabold text-ink">{step.t}</p>
                             <p className="mt-0.5 text-[12px] leading-relaxed text-muted">{step.b}</p>
                         </div>
-                        <span className="tnum text-[13px] font-extrabold text-line">{ar(i + 1)}</span>
                     </Card>)}
                 </div>
             </section>
