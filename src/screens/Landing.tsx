@@ -93,7 +93,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                 <div className="pointer-events-none absolute -left-20 top-44 h-56 w-56 rounded-full bg-[#FFE0B2]/45 blur-3xl" />
                 <div className="relative">
                     <Badge variant="soft"><Sparkles className="h-3.5 w-3.5" />+{ar(182)} بنك أسئلة على منهج الوزارة</Badge>
-                    <h1 className="mt-3 text-[31px] font-extrabold leading-[1.22] text-ink">
+                    <h1 className="mt-2.5 text-[29px] font-extrabold leading-[1.22] text-ink">
                         ذاكر من بنك أسئلة<br />على منهج الوزارة
                     </h1>
                     <p className="mt-2 max-w-[19rem] text-[13.5px] font-semibold leading-relaxed text-muted">
@@ -106,17 +106,17 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                         <Button size="lg" variant="outline" onClick={onCourses}>الكورسات</Button>
                     </div>
 
-                    {/* ٣ كروت كورسات متراكبة */}
-                    <div className="relative mt-5 h-[258px]">
+                    {/* ٣ كروت كورسات متراكبة: الكارتين الخلفيتين بيبانوا من الجنب */}
+                    <div className="relative mt-6">
                         {[DEMO_COURSES[1], DEMO_COURSES[2]].map((course, i) => <div key={course.slug}
-                            className={cn('absolute w-[64%] overflow-hidden rounded-[20px] border border-line/70 bg-surface shadow-soft',
-                                i === 0 ? '-rotate-[6deg] right-0 top-1' : 'rotate-[5deg] left-0 top-7')}>
-                            <div className="aspect-[16/10] w-full overflow-hidden">
+                            className={cn('absolute w-[74%] overflow-hidden rounded-[18px] border border-line/70 bg-surface shadow-soft',
+                                i === 0 ? '-top-3 right-0 -rotate-[7deg]' : '-top-2 left-0 rotate-[6deg]')}>
+                            <div className="aspect-[16/9] w-full overflow-hidden">
                                 <img src={course.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
                             </div>
                         </div>)}
-                        <div className="absolute inset-x-1 top-8 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
-                            <div className="relative aspect-[16/10] w-full overflow-hidden">
+                        <div className="relative mx-5 mt-5 overflow-hidden rounded-[22px] border border-line/70 bg-surface shadow-lift">
+                            <div className="relative aspect-[16/9] w-full overflow-hidden">
                                 <img src={DEMO_COURSES[0].cover} alt="" className="h-full w-full object-cover" />
                                 <Badge className="absolute right-2.5 top-2.5 shadow-soft">{priceLabel(DEMO_COURSES[0])}</Badge>
                             </div>
@@ -128,7 +128,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                                 </div>
                             </div>
                         </div>
-                        <div className="absolute -bottom-1 right-1 flex items-center gap-2 rounded-2xl border border-line/70 bg-surface px-2.5 py-1.5 shadow-lift">
+                        <div className="absolute -bottom-4 right-2 z-10 flex items-center gap-2 rounded-2xl border border-line/70 bg-surface px-2.5 py-1.5 shadow-lift">
                             <span className="flex h-7 w-7 items-center justify-center rounded-full bg-ok/10 text-ok"><CheckCircle2 className="h-4 w-4" /></span>
                             <div>
                                 <p className="text-[11px] font-extrabold leading-tight text-ink">إجابة صح</p>
@@ -138,7 +138,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
                     </div>
 
                     {/* شريط وشوش المدرسين */}
-                    <div className="mt-5 flex items-center gap-2.5 rounded-2xl border border-line/70 bg-surface/80 px-3 py-2 backdrop-blur">
+                    <div className="mt-8 flex items-center gap-2.5 rounded-2xl border border-line/70 bg-surface/80 px-3 py-2 backdrop-blur">
                         <div className="flex items-center">
                             {DEMO_TEACHERS.map((teacher, i) => <img key={teacher.id} src={teacher.photo} alt="" loading="lazy"
                                 className={cn('h-7 w-7 rounded-full object-cover object-[center_18%] ring-2 ring-surface', i > 0 && '-ms-2')} />)}
