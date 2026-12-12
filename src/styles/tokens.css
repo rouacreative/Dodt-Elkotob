@@ -84,3 +84,17 @@
     --success: #1F7A4D;
     --danger: #B42318;
 }
+
+/* ---------- قنوات RGB لنفس ألوان الهوية ----------
+   الـTailwind بيقرا القيم دي في tailwind.config.js، فمصدر اللون واحد. */
+:root {
+    --nx-rgb-bg: 248 246 243;
+    --nx-rgb-surface: 255 255 255;
+    --nx-rgb-ink: 11 18 32;
+    --nx-rgb-ink-2: 27 36 56;
+    --nx-rgb-muted: 107 114 128;
+    --nx-rgb-line: 237 232 226;
+    --nx-rgb-accent: 255 90 60;
+    --nx-rgb-accent-2: 232 69 42;
+    --nx-rgb-ok: 18 128 92;
+}

@@ -1,0 +1,26 @@
+/* Tailwind للواجهة الجديدة. القيم كلها من توكنز الهوية في tokens.css. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html { -webkit-text-size-adjust: 100%; }
+}
+
+@layer utilities {
+    /* دخول ناعم عند التمرير */
+    .rv {
+        opacity: 0;
+        transform: translateY(16px);
+        transition: opacity .6s ease, transform .6s cubic-bezier(.22, .61, .36, 1);
+        will-change: opacity, transform;
+    }
+    .rv.in { opacity: 1; transform: none; }
+    .no-sb { scrollbar-width: none; }
+    .no-sb::-webkit-scrollbar { display: none; }
+    .tnum { font-variant-numeric: tabular-nums; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rv { opacity: 1; transform: none; transition: none; }
+}

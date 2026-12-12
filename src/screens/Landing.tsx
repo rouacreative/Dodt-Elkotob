@@ -1,25 +1,25 @@
-// صفحة الهبوط الجديدة: طبقات مش بلوكات. صورة مدرس، كارت متراكب عليها،
-// سلايدر كورسات، سؤال بيتصحح قدام الطالب، مدرسين، أرقام، خطوات، فوتر.
+// صفحة الهبوط: مكوّنات shadcn/ui + Tailwind، بطبقات مش بلوكات.
+// صورة كبيرة + شارة فوقها + كارت متراكب على حدها + كومة وشوش + تقييم + سلايدر.
 // الصور مؤقتة للعرض (public/demo) والبيانات من src/courses/seed.
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
+import {
+    BookOpen, CheckCircle2, Clock3, GraduationCap, Home, Layers, Play,
+    Sparkles, Star, User, Users, XCircle,
+} from 'lucide-react';
 import logo from '../assets/photos/logo.jpg';
 import { ar } from '../lib/text';
 import { DEMO_COURSES, DEMO_TEACHERS, coursesOfTeacher, lessonCount, minutesOf, teacherById } from '../courses/seed';
 import { priceLabel } from '../courses/cards';
 import { PAPER_META } from '../data/papers';
 import { banks } from '../data/banks';
+import { Button } from '../components/ui/button';
+import { Badge } from '../components/ui/badge';
+import { Card } from '../components/ui/card';
+import { Avatar } from '../components/ui/avatar';
+import { Carousel, CarouselContent, CarouselItem, CarouselNav } from '../components/ui/carousel';
+import { cn } from '../lib/cn';
 
-const StarIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.3 6.2 20.4l1.1-6.4L2.6 9.4l6.5-.9z" /></svg>;
-const HomeIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z" /></svg>;
-const BookIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z" /><path d="M20 18v3H6.5A2.5 2.5 0 0 1 4 18.5" /></svg>;
-const UsersIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0" /><path d="M16.5 5.4a3 3 0 0 1 0 5.6M18 20a5.6 5.6 0 0 0-1.6-4" /></svg>;
-const UserIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6" /><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" /></svg>;
-const PlayIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z" fill="currentColor" stroke="none" /></svg>;
-const CheckIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>;
-const SparkIcon = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6.3 6.3l2.8 2.8M14.9 14.9l2.8 2.8M17.7 6.3l-2.8 2.8M9.1 14.9l-2.8 2.8" /></svg>;
-
-// سؤال تجريبي حقيقي: أول سؤال اختيار من متعدد في أول بنك منهج.
 const SAMPLE = {
     q: 'إيه اللي بيميّز الخلية النباتية عن الخلية الحيوانية؟',
     options: ['الجدار الخلوي', 'النواة', 'السيتوبلازم', 'الغشاء البلازمي'],
@@ -27,24 +27,26 @@ const SAMPLE = {
     explain: 'الخلية النباتية ليها جدار خلوي من السليلوز، والخلية الحيوانية مفيهاش جدار خلوي.',
 };
 
-function useReveal() {
-    useEffect(() => {
-        const nodes = Array.from(document.querySelectorAll('.nx-reveal'));
-        if (!('IntersectionObserver' in window)) {
-            nodes.forEach((node) => node.classList.add('is-in'));
-            return;
-        }
-        const io = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-in');
-                    io.unobserve(entry.target);
-                }
-            });
-        }, { rootMargin: '0px 0px -12% 0px' });
-        nodes.forEach((node) => io.observe(node));
-        return () => io.disconnect();
-    }, []);
+function Stars({ value, className }: { value: number; className?: string }) {
+    return <span className={cn('inline-flex items-center gap-1', className)}>
+        <span className="inline-flex items-center gap-0.5">
+            {[0, 1, 2, 3, 4].map((i) => <Star key={i} className="h-3.5 w-3.5 fill-amber-400 text-amber-400" />)}
+        </span>
+        <b className="tnum text-[13px] font-extrabold text-ink">{ar(value)}</b>
+    </span>;
+}
+
+function SecHead({ kicker, title, action, onAction }: { kicker: string; title: string; action?: string; onAction?: () => void }) {
+    return <div className="mb-3 flex items-end justify-between gap-3">
+        <div>
+            <p className="text-[11.5px] font-extrabold tracking-wide text-accent">{kicker}</p>
+            <h2 className="mt-0.5 text-[22px] font-extrabold leading-tight text-ink">{title}</h2>
+        </div>
+        {action ? <button type="button" onClick={onAction}
+            className="shrink-0 rounded-full border border-line bg-surface px-3 py-1.5 text-[12.5px] font-bold text-muted transition hover:text-ink">
+            {action}
+        </button> : null}
+    </div>;
 }
 
 export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
@@ -53,169 +55,254 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
     onLogin: () => void;
     onStart: () => void;
 }) {
-    useReveal();
     const hero = DEMO_TEACHERS[0];
     const heroCourses = coursesOfTeacher(hero.id);
     const [picked, setPicked] = useState<number | null>(null);
-    const railRef = useRef<HTMLDivElement | null>(null);
-
     const questions = banks.filter((bank) => bank.kind !== 'predictions').reduce((sum, bank) => sum + bank.total, 0);
 
-    return <div className="nx" dir="rtl" lang="ar">
-        <header className="nx-head">
-            <a className="nx-brand" href="/" onClick={(e) => { e.preventDefault(); onStart(); }}>
-                <img src={logo} alt="" />
-                <span>دودة الكتب</span>
-            </a>
-            <button type="button" className="nx-login" onClick={onLogin}>دخول</button>
-        </header>
+    useEffect(() => {
+        const nodes = Array.from(document.querySelectorAll('.rv'));
+        if (!('IntersectionObserver' in window)) {
+            nodes.forEach((node) => node.classList.add('in'));
+            return;
+        }
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in');
+                    io.unobserve(entry.target);
+                }
+            });
+        }, { rootMargin: '0px 0px -10% 0px' });
+        nodes.forEach((node) => io.observe(node));
+        return () => io.disconnect();
+    }, []);
 
-        {/* ===== الوش: صورة + شارة + كارت متراكب ===== */}
-        <section className="nx-hero">
-            <div className="nx-hero-photo">
-                <img src="/demo/subjects/class1-0.jpg" alt="حصة على السبورة" />
-                <span className="nx-hero-badge">+{ar(182)} بنك أسئلة على منهج الوزارة</span>
-                <h1 className="nx-hero-name">{hero.name}</h1>
-                <p className="nx-hero-sub">{hero.subject} · {hero.stage}</p>
-            </div>
+    return <div dir="rtl" lang="ar" className="min-h-dvh bg-paper pb-[92px] font-cairo text-ink">
+        <div className="mx-auto w-full max-w-[560px]">
+            {/* ===== هيدر رفيع ===== */}
+            <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-line/80 bg-paper/85 px-4 py-2.5 backdrop-blur-xl">
+                <a className="flex items-center gap-2 text-[17px] font-extrabold text-ink" href="/"
+                    onClick={(e) => { e.preventDefault(); onStart(); }}>
+                    <img src={logo} alt="" className="h-9 w-9 rounded-full object-cover ring-1 ring-line" />
+                    <span>دودة الكتب</span>
+                </a>
+                <Button variant="outline" size="sm" className="rounded-full px-4" onClick={onLogin}>دخول</Button>
+            </header>
 
-            <div className="nx-hero-card">
-                <div className="nx-hero-card-top">
-                    <img className="nx-hero-avatar" src={hero.photo} alt="" />
-                    <div>
-                        <div className="nx-hero-card-name">{hero.name}</div>
-                        <div className="nx-hero-card-sub">{hero.subject} · {ar(heroCourses.length)} كورس</div>
+            {/* ===== الشاشة الأولى: صورة + شارة + كارت متراكب ===== */}
+            <section className="relative">
+                <div className="relative h-[470px] w-full overflow-hidden rounded-b-[32px]">
+                    <img src="/demo/subjects/class1-0.jpg" alt="مدرس في فصل" className="absolute inset-0 h-full w-full object-cover" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/55 to-ink/10" />
+                    <div className="absolute inset-x-0 top-0 flex justify-start p-4">
+                        <Badge variant="glass" className="py-1.5"><Sparkles className="h-3.5 w-3.5" />+{ar(182)} بنك أسئلة على منهج الوزارة</Badge>
                     </div>
-                    <span className="nx-stars">{[0,1,2,3,4].map((i) => <StarIcon key={i} />)}<b>{ar(hero.rating)}</b></span>
+                    <div className="absolute inset-x-0 bottom-[92px] px-5 text-white">
+                        <p className="text-[12px] font-bold text-white/70">{hero.subject} · {hero.stage}</p>
+                        <h1 className="mt-1 text-[31px] font-extrabold leading-[1.15]">{hero.name}</h1>
+                    </div>
                 </div>
-                <div className="nx-studentline">
-                    <span className="nx-faces">
-                        {DEMO_TEACHERS.slice(0, 3).map((t) => <img key={t.id} src={t.photo} alt="" />)}
-                    </span>
-                    <span>+{ar(2400)} طالب بيتدربوا</span>
-                </div>
-                <button type="button" className="nx-cta" onClick={onStart}>
-                    <PlayIcon /> ابدأ التدريب
-                </button>
-                <p className="nx-cta-note">من غير حساب · من غير كارت · اختار درسك وابدأ</p>
-            </div>
-        </section>
 
-        {/* ===== الكورسات: سلايدر ===== */}
-        <section className="nx-sec nx-reveal">
-            <div className="nx-sec-head">
-                <h2 className="nx-h2">كورسات على المنهج</h2>
-                <a className="nx-more" href="/courses" onClick={(e) => { e.preventDefault(); onCourses(); }}>شوف الكل</a>
-            </div>
-            <div className="nx-rail" ref={railRef}>
-                {DEMO_COURSES.map((course) => {
-                    const teacher = teacherById(course.teacherId);
-                    return <a key={course.slug} className="nx-ccard" href={`/courses/${course.slug}`}>
-                        <div className="nx-ccard-cover">
-                            <img src={course.cover} alt="" loading="lazy" />
-                            <span className={`nx-pill${course.price === null ? ' is-free' : ''}`}>{priceLabel(course)}</span>
-                            {teacher ? <img className="nx-ccard-face" src={teacher.photo} alt="" loading="lazy" /> : null}
+                <div className="relative -mt-[76px] px-4">
+                    <Card className="rounded-[26px] border-white/60 p-4 shadow-lift">
+                        <div className="flex items-center gap-3">
+                            <Avatar src={hero.photo} alt={hero.name} className="h-14 w-14 rounded-2xl ring-[3px]" />
+                            <div className="min-w-0 flex-1">
+                                <p className="truncate text-[17px] font-extrabold leading-tight text-ink">{hero.name}</p>
+                                <p className="mt-0.5 text-[12.5px] font-semibold text-muted">{hero.subject} · {ar(heroCourses.length)} كورس</p>
+                            </div>
+                            <div className="text-left">
+                                <Stars value={hero.rating} />
+                                <p className="mt-0.5 text-[11px] font-semibold text-muted">تقييم الطلاب</p>
+                            </div>
                         </div>
-                        <div className="nx-ccard-body">
-                            <span className="nx-ccard-title">{course.title}</span>
-                            <span className="nx-ccard-meta">{teacher ? teacher.name : ''}</span>
-                            <span className="nx-ccard-meta">{ar(lessonCount(course))} درس · {ar(Math.round(minutesOf(course) / 60))} ساعة · {course.gradeName}</span>
-                            <span className="nx-ccard-foot">
-                                <span className="nx-stars">{[0,1,2,3,4].map((i) => <StarIcon key={i} />)}<b>{ar(course.rating)}</b></span>
-                                <span className="nx-ccard-meta">+{ar(course.students)} طالب</span>
-                            </span>
+
+                        <div className="mt-3 flex items-center justify-between rounded-2xl bg-paper px-3 py-2">
+                            <div className="flex items-center">
+                                {DEMO_TEACHERS.slice(0, 3).map((t, i) => (
+                                    <img key={t.id} src={t.photo} alt="" loading="lazy"
+                                        className={cn('h-7 w-7 rounded-full object-cover ring-2 ring-paper', i > 0 && '-ms-2')} />
+                                ))}
+                                <span className="-ms-2 flex h-7 w-7 items-center justify-center rounded-full bg-ink text-[10px] font-extrabold text-white ring-2 ring-paper">+٩</span>
+                            </div>
+                            <p className="text-[12px] font-semibold text-muted">+{ar(2400)} طالب بيتدربوا</p>
                         </div>
-                    </a>;
-                })}
-            </div>
-        </section>
 
-        {/* ===== جرّب سؤال ===== */}
-        <section className="nx-sec nx-reveal">
-            <div className="nx-sec-head">
-                <h2 className="nx-h2">جرّب سؤال دلوقتي</h2>
-                <span className="nx-more">بدون حساب</span>
-            </div>
-            <div className="nx-try">
-                <p className="nx-try-q">{SAMPLE.q}</p>
-                {SAMPLE.options.map((option, index) => {
-                    const state = picked === null ? '' : index === SAMPLE.answer ? ' is-right' : index === picked ? ' is-wrong' : '';
-                    return <button
-                        key={option}
-                        type="button"
-                        className={`nx-opt${state}`}
-                        onClick={() => setPicked(index)}
-                    >
-                        <span className="nx-opt-n">{ar(index + 1)}</span>
-                        <span>{option}</span>
-                    </button>;
-                })}
-                {picked !== null ? <p className="nx-explain"><b>{picked === SAMPLE.answer ? 'صح.' : 'الإجابة الصح هي الأولى.'}</b> {SAMPLE.explain}</p> : null}
-            </div>
-        </section>
-
-        {/* ===== المدرسين ===== */}
-        <section className="nx-sec nx-reveal">
-            <div className="nx-sec-head">
-                <h2 className="nx-h2">المدرسين</h2>
-                <a className="nx-more" href="/teachers" onClick={(e) => { e.preventDefault(); onTeachers(); }}>شوف الكل</a>
-            </div>
-            <div className="nx-teachers">
-                {DEMO_TEACHERS.map((teacher) => <a key={teacher.id} className="nx-tcard" href={`/teachers/${teacher.id}`}>
-                    <img src={teacher.photo} alt="" loading="lazy" />
-                    <span className="nx-tcard-name">{teacher.name}</span>
-                    <span className="nx-tcard-meta">{teacher.subject}</span>
-                    <span className="nx-tcard-meta">{ar(coursesOfTeacher(teacher.id).length)} كورس</span>
-                </a>)}
-            </div>
-        </section>
-
-        {/* ===== شريط الأرقام ===== */}
-        <section className="nx-stats nx-reveal">
-            <div className="nx-stat"><span className="nx-stat-n">{ar(questions)}</span><span className="nx-stat-l">سؤال على المنهج</span></div>
-            <div className="nx-stat"><span className="nx-stat-n">{ar(PAPER_META.length)}</span><span className="nx-stat-l">نموذج امتحان</span></div>
-            <div className="nx-stat"><span className="nx-stat-n">{ar(DEMO_TEACHERS.length)}</span><span className="nx-stat-l">مدرس</span></div>
-        </section>
-
-        {/* ===== إزاي تذاكر ===== */}
-        <section className="nx-sec nx-reveal">
-            <h2 className="nx-h2" style={{ marginBottom: 14 }}>إزاي تذاكر</h2>
-            <div className="nx-steps">
-                <div className="nx-step">
-                    <span className="nx-step-ico"><BookIcon /></span>
-                    <span><span className="nx-step-t">اختار درسك</span><br /><span className="nx-step-b">من المرحلة للصف للمادة، في خطوتين.</span></span>
+                        <Button size="lg" className="mt-3 w-full" onClick={onStart}>
+                            <Play className="h-5 w-5 fill-current" /> ابدأ التدريب
+                        </Button>
+                        <p className="mt-2 text-center text-[11.5px] font-semibold text-muted">من غير حساب · من غير كارت · اختار درسك وابدأ</p>
+                    </Card>
                 </div>
-                <div className="nx-step">
-                    <span className="nx-step-ico"><CheckIcon /></span>
-                    <span><span className="nx-step-t">حل الأسئلة</span><br /><span className="nx-step-b">كل سؤال بيتصحح على طول، والشرح بيظهر معاه.</span></span>
-                </div>
-                <div className="nx-step">
-                    <span className="nx-step-ico"><SparkIcon /></span>
-                    <span><span className="nx-step-t">شوف اللي غلطت فيه</span><br /><span className="nx-step-b">الإجابات الغلط بتتجمع لك عشان ترجع لها.</span></span>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        {/* ===== الفوتر ===== */}
-        <footer className="nx-foot">
-            <div className="nx-foot-brand"><img src={logo} alt="" /> دودة الكتب</div>
-            <div className="nx-foot-links">
-                <a href="/courses" onClick={(e) => { e.preventDefault(); onCourses(); }}>الكورسات</a>
-                <a href="/teachers" onClick={(e) => { e.preventDefault(); onTeachers(); }}>المدرسين</a>
-                <a href="/books">كتب المنهج</a>
-                <a href="/teacher">دخول المدرس</a>
-                <a href="/help/password">نسيت كلمة السر</a>
-            </div>
-            <div className="nx-worm"><img src={logo} alt="" /> الدودة بالنظارة: أسئلة على المنهج، وتصحيح على طول.</div>
-            <p className="nx-foot-note">أسئلة معمولة على المنهج، ونماذج امتحانات وزارة. الصور والكورسات في الصفحة دي بيانات تجريبية للعرض.</p>
-        </footer>
+            {/* ===== الكورسات: سلايدر ===== */}
+            <section className="rv px-4 pt-7">
+                <SecHead kicker="على منهج الوزارة" title="كورسات جاهزة" action="شوف الكل" onAction={onCourses} />
+                <Carousel options={{ dragFree: true }}>
+                    <CarouselContent>
+                        {DEMO_COURSES.map((course) => {
+                            const teacher = teacherById(course.teacherId);
+                            return <CarouselItem key={course.slug}>
+                                <a href={`/courses/${course.slug}`} className="block">
+                                    <Card className="overflow-hidden rounded-[24px] transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
+                                        <div className="relative">
+                                            <div className="relative aspect-[16/10] w-full overflow-hidden rounded-t-[24px]">
+                                                <img src={course.cover} alt="" loading="lazy" className="h-full w-full object-cover" />
+                                                <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
+                                                <Badge variant={course.price === null ? 'ok' : 'default'}
+                                                    className="absolute right-3 top-3 shadow-soft">{priceLabel(course)}</Badge>
+                                                <span className="absolute bottom-3 right-3 inline-flex items-center gap-1 rounded-full bg-ink/70 px-2 py-1 text-[11px] font-bold text-white backdrop-blur">
+                                                    <GraduationCap className="h-3.5 w-3.5" />{course.gradeName}
+                                                </span>
+                                            </div>
+                                            {teacher ? <img src={teacher.photo} alt="" loading="lazy"
+                                                className="absolute -bottom-4 left-3 h-11 w-11 rounded-full object-cover ring-[3px] ring-surface" /> : null}
+                                        </div>
+                                        <div className="px-3 pb-3 pt-3">
+                                            <p className="truncate text-[15px] font-extrabold leading-tight text-ink">{course.title}</p>
+                                            <p className="mt-1 text-[12px] font-semibold text-muted">{teacher ? teacher.name : ''}</p>
+                                            <div className="mt-2 flex items-center justify-between">
+                                                <span className="inline-flex items-center gap-1 text-[11.5px] font-semibold text-muted">
+                                                    <BookOpen className="h-3.5 w-3.5" />{ar(lessonCount(course))} درس
+                                                    <Clock3 className="ms-1.5 h-3.5 w-3.5" />{ar(Math.round(minutesOf(course) / 60))} ساعة
+                                                </span>
+                                                <Stars value={course.rating} />
+                                            </div>
+                                        </div>
+                                    </Card>
+                                </a>;
+                            </CarouselItem>;
+                        })}
+                    </CarouselContent>
+                    <CarouselNav />
+                </Carousel>
+            </section>
+
+            {/* ===== جرّب سؤال ===== */}
+            <section className="rv px-4 pt-7">
+                <SecHead kicker="بدون حساب" title="جرّب سؤال دلوقتي" />
+                <Card className="rounded-[26px] p-4">
+                    <div className="flex items-start gap-2">
+                        <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-accent-soft text-[11px] font-extrabold text-accent-2">١</span>
+                        <p className="text-[15.5px] font-extrabold leading-relaxed text-ink">{SAMPLE.q}</p>
+                    </div>
+                    <div className="mt-3 space-y-2">
+                        {SAMPLE.options.map((option, index) => {
+                            const done = picked !== null;
+                            const right = index === SAMPLE.answer;
+                            const chosen = picked === index;
+                            return <button key={option} type="button" onClick={() => setPicked(index)}
+                                className={cn(
+                                    'flex w-full items-center gap-2.5 rounded-2xl border px-3 py-2.5 text-start text-[14px] font-semibold transition',
+                                    !done && 'border-line bg-paper/60 text-ink hover:border-accent/40 hover:bg-accent-soft/60',
+                                    done && right && 'border-ok/40 bg-ok/10 text-ok',
+                                    done && chosen && !right && 'border-accent/40 bg-accent-soft text-accent-2',
+                                    done && !chosen && !right && 'border-line bg-paper/40 text-muted',
+                                )}>
+                                <span className={cn('flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[11px] font-extrabold',
+                                    done && right ? 'bg-ok text-white' : done && chosen ? 'bg-accent text-white' : 'bg-surface text-muted ring-1 ring-line')}>
+                                    {ar(index + 1)}
+                                </span>
+                                <span className="flex-1">{option}</span>
+                                {done && right ? <CheckCircle2 className="h-4 w-4 text-ok" /> : null}
+                                {done && chosen && !right ? <XCircle className="h-4 w-4 text-accent" /> : null}
+                            </button>;
+                        })}
+                    </div>
+                    {picked !== null ? <div className="mt-3 rounded-2xl border-s-[3px] border-s-accent bg-paper px-3 py-2.5">
+                        <p className="text-[12.5px] font-extrabold text-ink">{picked === SAMPLE.answer ? 'إجابة صح.' : 'الإجابة الصح هي الأولى.'}</p>
+                        <p className="mt-1 text-[12.5px] leading-relaxed text-muted">{SAMPLE.explain}</p>
+                    </div> : null}
+                </Card>
+            </section>
+
+            {/* ===== المدرسين ===== */}
+            <section className="rv px-4 pt-7">
+                <SecHead kicker="كل مادة ومدرّسها" title="المدرسين" action="شوف الكل" onAction={onTeachers} />
+                <div className="grid grid-cols-2 gap-3">
+                    {DEMO_TEACHERS.map((teacher) => <a key={teacher.id} href={`/teachers/${teacher.id}`}>
+                        <Card className="flex h-full flex-col items-center rounded-[22px] px-3 py-4 text-center transition duration-200 hover:-translate-y-0.5 hover:shadow-soft">
+                            <img src={teacher.photo} alt="" loading="lazy" className="h-[76px] w-[76px] rounded-full object-cover ring-4 ring-paper" />
+                            <p className="mt-2 text-[14.5px] font-extrabold leading-tight text-ink">{teacher.name}</p>
+                            <p className="mt-0.5 text-[12px] font-semibold text-muted">{teacher.subject}</p>
+                            <div className="mt-2 flex items-center gap-1.5">
+                                <Badge variant="soft" className="px-2 py-0.5 text-[11px]">{ar(coursesOfTeacher(teacher.id).length)} كورس</Badge>
+                                <Stars value={teacher.rating} />
+                            </div>
+                        </Card>
+                    </a>)}
+                </div>
+            </section>
+
+            {/* ===== شريط الأرقام ===== */}
+            <section className="rv px-4 pt-7">
+                <div className="relative overflow-hidden rounded-[28px] bg-ink px-4 py-6 shadow-soft">
+                    <div className="pointer-events-none absolute -left-10 -top-14 h-40 w-40 rounded-full bg-accent/25 blur-2xl" />
+                    <div className="pointer-events-none absolute -bottom-16 right-0 h-40 w-40 rounded-full bg-accent/10 blur-2xl" />
+                    <div className="relative grid grid-cols-3 divide-x divide-x-reverse divide-white/10 text-center text-white">
+                        <div><p className="tnum text-[24px] font-extrabold leading-none">{ar(questions)}</p><p className="mt-1.5 text-[11px] font-semibold text-white/60">سؤال على المنهج</p></div>
+                        <div><p className="tnum text-[24px] font-extrabold leading-none">{ar(PAPER_META.length)}</p><p className="mt-1.5 text-[11px] font-semibold text-white/60">نموذج امتحان</p></div>
+                        <div><p className="tnum text-[24px] font-extrabold leading-none">{ar(DEMO_TEACHERS.length)}</p><p className="mt-1.5 text-[11px] font-semibold text-white/60">مدرس</p></div>
+                    </div>
+                </div>
+            </section>
+
+            {/* ===== إزاي تذاكر ===== */}
+            <section className="rv px-4 pt-7">
+                <SecHead kicker="٣ خطوات" title="إزاي تذاكر" />
+                <div className="space-y-2.5">
+                    {[
+                        { icon: <Layers className="h-5 w-5" />, t: 'اختار درسك', b: 'من المرحلة للصف للمادة، في خطوتين.' },
+                        { icon: <CheckCircle2 className="h-5 w-5" />, t: 'حل الأسئلة', b: 'كل سؤال بيتصحح على طول، والشرح بيظهر معاه.' },
+                        { icon: <Sparkles className="h-5 w-5" />, t: 'شوف اللي غلطت فيه', b: 'الإجابات الغلط بتتجمع لك عشان ترجع لها.' },
+                    ].map((step, i) => <Card key={step.t} className="flex items-center gap-3 rounded-[22px] px-3.5 py-3">
+                        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-accent-soft text-accent-2">{step.icon}</span>
+                        <div className="min-w-0 flex-1">
+                            <p className="text-[14.5px] font-extrabold text-ink">{step.t}</p>
+                            <p className="mt-0.5 text-[12px] leading-relaxed text-muted">{step.b}</p>
+                        </div>
+                        <span className="tnum text-[13px] font-extrabold text-line">{ar(i + 1)}</span>
+                    </Card>)}
+                </div>
+            </section>
+
+            {/* ===== الفوتر ===== */}
+            <footer className="mt-8 rounded-t-[32px] bg-ink px-5 pb-8 pt-7 text-white">
+                <div className="flex items-center gap-2 text-[17px] font-extrabold">
+                    <img src={logo} alt="" className="h-9 w-9 rounded-full object-cover ring-1 ring-white/20" />
+                    دودة الكتب
+                </div>
+                <p className="mt-2 text-[12.5px] leading-relaxed text-white/60">أسئلة على منهج الوزارة، وتصحيح على طول، وشرح لكل سؤال.</p>
+                <div className="mt-4 grid grid-cols-2 gap-2 text-[13px] font-semibold text-white/75">
+                    <a href="/courses" className="rounded-xl bg-white/5 px-3 py-2" onClick={(e) => { e.preventDefault(); onCourses(); }}>الكورسات</a>
+                    <a href="/teachers" className="rounded-xl bg-white/5 px-3 py-2" onClick={(e) => { e.preventDefault(); onTeachers(); }}>المدرسين</a>
+                    <a href="/books" className="rounded-xl bg-white/5 px-3 py-2">كتب المنهج</a>
+                    <a href="/teacher" className="rounded-xl bg-white/5 px-3 py-2">دخول المدرس</a>
+                </div>
+                <div className="mt-4 flex items-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-3 py-2.5">
+                    <img src={logo} alt="" className="h-6 w-6 rounded-full object-cover" />
+                    <p className="text-[11.5px] font-semibold text-white/70">الدودة بالنظارة: أسئلة على المنهج، وتصحيح على طول.</p>
+                </div>
+                <p className="mt-4 text-[11px] leading-relaxed text-white/40">الصور والكورسات في الصفحة دي بيانات تجريبية للعرض، ومش بيانات مدرسين حقيقيين.</p>
+            </footer>
+        </div>
 
         {/* ===== الشريط السفلي ===== */}
-        <nav className="nx-tabs" aria-label="تنقل الموقع">
-            <a className="nx-tab is-on" href="/" onClick={(e) => { e.preventDefault(); onStart(); }}><HomeIcon />الرئيسية</a>
-            <a className="nx-tab" href="/courses" onClick={(e) => { e.preventDefault(); onCourses(); }}><BookIcon />الكورسات</a>
-            <a className="nx-tab" href="/teachers" onClick={(e) => { e.preventDefault(); onTeachers(); }}><UsersIcon />المدرسين</a>
-            <button type="button" className="nx-tab" onClick={onLogin}><UserIcon />حسابي</button>
+        <nav aria-label="تنقل الموقع"
+            className="fixed inset-x-0 bottom-0 z-40 mx-auto flex max-w-[560px] items-stretch justify-between border-t border-line bg-surface/95 px-2 pb-[max(env(safe-area-inset-bottom),4px)] pt-1.5 backdrop-blur-xl">
+            {[
+                { icon: <Home className="h-[22px] w-[22px]" />, label: 'الرئيسية', on: true, action: onStart },
+                { icon: <BookOpen className="h-[22px] w-[22px]" />, label: 'الكورسات', on: false, action: onCourses },
+                { icon: <Users className="h-[22px] w-[22px]" />, label: 'المدرسين', on: false, action: onTeachers },
+                { icon: <User className="h-[22px] w-[22px]" />, label: 'حسابي', on: false, action: onLogin },
+            ].map((tab) => <button key={tab.label} type="button" onClick={tab.action}
+                className={cn('flex flex-1 flex-col items-center gap-0.5 rounded-2xl py-1.5 text-[10.5px] font-bold transition',
+                    tab.on ? 'text-accent' : 'text-muted hover:text-ink')}>
+                {tab.icon}
+                {tab.label}
+            </button>)}
         </nav>
     </div>;
 }
