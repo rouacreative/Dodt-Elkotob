@@ -47,7 +47,10 @@ export function HomeScreen({ onYearSubject, onBooks, onJoin }: {
         return () => { alive = false; };
     }, []);
 
-    const papers = PAPER_META.slice(0, 3);
+    // تلات نماذج من مواد مختلفة (ثانوية أولاً) عشان الكروت توري تنوع المنصة مش مادة واحدة.
+    const seniorPapers = PAPER_META.filter((paper) => paper.year === 'sec-3');
+    const pool = seniorPapers.length >= 3 ? seniorPapers : PAPER_META;
+    const papers = pool.filter((paper, index) => pool.findIndex((other) => other.subject === paper.subject) === index).slice(0, 3);
 
     return <SiteLayout
         head={<SiteHead variant="home" onBooks={onBooks} />}
