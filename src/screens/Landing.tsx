@@ -78,7 +78,7 @@ export function Landing({ onCourses, onTeachers, onLogin, onStart }: {
         return () => io.disconnect();
     }, []);
 
-    return <div dir="rtl" lang="ar" className="min-h-dvh bg-paper pb-[92px] font-cairo text-ink">
+    return <div dir="rtl" lang="ar" className="tw min-h-dvh bg-paper pb-[92px] font-cairo text-ink">
         <div className="mx-auto w-full max-w-[560px]">
             {/* ===== هيدر رفيع ===== */}
             <header className="sticky top-0 z-40 flex items-center justify-between gap-3 border-b border-line/80 bg-paper/85 px-4 py-2.5 backdrop-blur-xl">

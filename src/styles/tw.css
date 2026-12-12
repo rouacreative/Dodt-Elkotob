@@ -5,6 +5,17 @@
 
 @layer base {
     html { -webkit-text-size-adjust: 100%; }
+    /* المشروع فيه صفحات قديمة بتعمل ستايل على عناصر button/a/img مباشرة،
+       والـpreflight مقفول عشانها. الريسِت ده محصور في .tw وبس، وبصفر خصوصية
+       (:where) عشان كلاسات Tailwind تكسب عليه دايماً. */
+    .tw :where(button, input, select) {
+        appearance: none; border: 0; background: none; padding: 0; margin: 0;
+        font: inherit; color: inherit; border-radius: 0; cursor: pointer; text-align: inherit;
+        white-space: normal; line-height: inherit;
+    }
+    .tw :where(a) { color: inherit; text-decoration: none; }
+    .tw :where(img, svg) { display: block; max-width: 100%; }
+    .tw :where(p, h1, h2, h3, b, span) { margin: 0; font-size: inherit; font-weight: inherit; line-height: inherit; }
 }
 
 @layer utilities {
