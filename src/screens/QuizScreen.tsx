@@ -9,6 +9,7 @@ import { loadDraft, saveDraft } from '../lib/drafts';
 import { TrainingBody } from '../components/TrainingBody';
 import { gradeTraining, isScored, trainingCorrectText, type TrainingAnswerValue } from '../lib/training';
 import { isListeningQuestion } from '../lib/flags';
+import { isListeningSection } from '../lib/listening';
 import type { Question } from '../data/types';
 
 // ساعة صغيرة في شريط الوقت، عشان الطالب يفرّق بين المؤقت والعداد.
@@ -48,7 +49,7 @@ function sourceLink(source: { url: string; timestampSeconds?: number }) {
     return source.url + (source.url.indexOf('?') >= 0 ? '&' : '?') + 't=' + t + 's';
 }
 
-export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, trainingValue, onTrainingAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope, onClearSession, restored }: {
+export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, onPrev, onAnswer, trainingValue, onTrainingAnswer, onNext, footTitle, deadline, onTimeUp, timeSource, documentText, draftScope, onClearSession, restored, paperListening }: {
     queue: QuizQ[];
     mode: 'study' | 'exam' | 'paper';
     pos: number;
@@ -72,6 +73,8 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
     draftScope?: string;
     // مسح الجلسة المحفوظة والبدء من جديد
     onClearSession?: () => void;
+    // نص الاستماع بتاع ورقة الامتحان (لو الورقة فيها قسم استماع)
+    paperListening?: string;
     // الجلسة دي رجعت بعد ريفريش، فبنقول للطالب إن إجاباته رجعت معاها
     restored?: boolean;
 }) {
@@ -231,6 +234,12 @@ export function QuizScreen({ queue, mode, pos, chosen, picked, onHome, onBack, o
                         ? <p className="ex-src">
                             <span className="ex-chip is-page">صفحة {pageLabel(q.page)} من كتاب الوزارة</span>
                         </p>
+                        : null}
+                    {mode === 'paper' && paperListening && isListeningSection(q.section)
+                        ? <section className="ex-transcript">
+                            <p className="ex-transcript-t">نص الاستماع — اقرأه الأول</p>
+                            <p className="ex-transcript-b">{paperListening}</p>
+                        </section>
                         : null}
                     {q.transcript
                         ? <section className="ex-transcript">

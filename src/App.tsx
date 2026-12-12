@@ -48,6 +48,7 @@ import {
 import type { Route } from './lib/routes';
 import { clearSession, loadSession, newSessionId, saveSession, sessionIdFromUrl, type SessionState } from './lib/session';
 import { isUnanswerableListening, listeningEnabled } from './lib/flags';
+import { listeningScriptOf } from './lib/listening';
 import type { Bank, ModelPaper } from './data/types';
 import { useSeo, organizationLd, websiteLd, courseLd, quizLd, breadcrumbLd } from './lib/seo';
 
@@ -618,8 +619,16 @@ export function App() {
         setSessionId(saved.id);
         setSessionRestored(true);
         setBankId(saved.bankId);
-        if (saved.yearId) setYearId(saved.yearId);
-        if (saved.subjectId) setSubjectId(saved.subjectId);
+        if (saved.yearId) {
+            setYearId(saved.yearId);
+            // المرحلة كمان، وإلا عنوان الصفحة بيرجع لأول صف في أول مرحلة
+            const restoredStage = stageOfYear(saved.yearId);
+            if (restoredStage) setStageId(restoredStage.id);
+        }
+        if (saved.subjectId) {
+            const restoredSubject = subjectOf(saved.yearId || yearId, saved.subjectId);
+            setSubjectId(restoredSubject ? restoredSubject.id : saved.subjectId);
+        }
         setLesson(saved.lessonKey);
         setPaperId(saved.paperId || '');
         setMode(saved.kind);
@@ -890,5 +899,6 @@ export function App() {
         documentText={mode === 'paper' && currentPaper ? (currentPaper.document ?? undefined) : undefined}
         onClearSession={startFreshSession}
         restored={sessionRestored}
+        paperListening={currentPaper ? listeningScriptOf(currentPaper.teacherScript) : undefined}
     />;
 }
