@@ -138,7 +138,6 @@ export function App() {
     }, [screen, paperId, pos]);
 
 
-    const openStage = (id: string) => { setStageId(id); go('stage'); };
     const openYear = (id: string) => { setYearId(id); go('year'); };
     // التاب الافتراضى: الدروس لو فيه بنك أسئلة، وإلا نماذج الامتحانات لو المادة ليها نماذج بس.
     const openSubject = (id: string, wanted?: SubjectTab) => {
@@ -750,7 +749,6 @@ export function App() {
 
     if (screen === 'home') {
         return <HomeScreen
-            onStage={openStage}
             onYearSubject={openYearSubject}
             onBooks={() => { setYearId(''); go('books'); }}
             onJoin={() => { window.history.replaceState({}, '', joinPath()); go('join'); }}

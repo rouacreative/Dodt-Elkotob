@@ -17,8 +17,7 @@ import { paperPath } from '../lib/routes';
 
 type Sample = { question: Question; lesson: string };
 
-export function HomeScreen({ onStage, onYearSubject, onBooks, onJoin }: {
-    onStage: (id: string) => void;
+export function HomeScreen({ onYearSubject, onBooks, onJoin }: {
     // اختيار الصف والمادة من غير ما الطالب يعدّي على صفحة الصف.
     onYearSubject: (yearId: string, subjectId: string) => void;
     onBooks: () => void;
