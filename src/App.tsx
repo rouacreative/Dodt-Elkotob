@@ -296,6 +296,8 @@ export function App() {
     // ---------- الراوتنج ----------
     // الشاشة مصدر الحقيقة، والـURL بيتبعها؛ والروابط القديمة بالـhash بتتحوّل لمسار حقيقي.
     const applyRoute = async (route: Route) => {
+        // في جلسة محفوظة بتترجع: مسار الصفحة مايبدأش جلسة جديدة فوقها.
+        if (pendingRestore.current) return;
         if (route.kind === 'home') {
             setAnswers({});
             setTAnswers({});
